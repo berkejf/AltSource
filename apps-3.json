@@ -1,19 +1,147 @@
 {
   "name": "热门应用源③",
   "subtitle": "第 3 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 156 个，按更新频率分成 4 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 159 个，按更新频率分成 4 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.3",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.ios151.one",
+    "com.verback.YTLite",
+    "io.nekohasekai.screensharing",
     "com.aigch.OpenParsec",
-    "com.thm.orcaios",
-    "com.makr.orchard",
-    "com.g8row.photosbackup",
-    "com.github.pacalini.picaComic"
+    "com.thm.orcaios"
   ],
   "apps": [
+    {
+      "name": "One",
+      "bundleIdentifier": "com.ios151.one",
+      "developerName": "ios151",
+      "subtitle": "「ONE·一个」第三方客户端",
+      "localizedDescription": "「ONE·一个」的第三方原生客户端，SwiftUI 编写，iOS 16 以上。涵盖图文、影视点播、阅读、电台、写真与漫画，支持系统播放器与外部播放器、下载到「文件」App、收藏与搜索。",
+      "iconURL": "https://raw.githubusercontent.com/ios151/One-releases/main/icon.png",
+      "tintColor": "#33D587",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-10T03:11:36Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.1-25/One-unsigned.ipa",
+          "size": 1736669,
+          "buildVersion": "25",
+          "buildNumber": "25",
+          "localizedDescription": "## 2.0.1 (build 25)\n\n- 改进：去掉直播入口\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-12-07T21:33:52Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.0-24/One-unsigned.ipa",
+          "size": 1743406,
+          "buildVersion": "24",
+          "buildNumber": "24",
+          "localizedDescription": "## 2.0.0 (build 24)\n\n- 新增：「我的 → 账号」的会员信息里显示会员到期日，过期了会标红\n- 改进：「立即刷新」线上配置时直接读最新内容，改了配置不用再等几分钟\n- 改进：图片域名不通时更快换到备用域名，缓存过的封面滑回来立刻显示，同一张图不再重复下载和解码\n- 改进：下载更稳，服务器限流时更有耐心；续传时服务器上的文件换了会自动重来；在「文件」App 里删掉下载的视频后，回到 One 会自动清掉记录；删除下载任务前先确认\n- 修复：电台和视频不再同时出声；视频起播时没取到地址，现在会出现「重试」，不用退出页面重进；mp4 或本地文件播到一半失败也会给出提示和「重试」\n- 修复：下拉刷新失败后不再清空已有的列表；搜索按时间筛选时翻页中途出错不再丢结果；演员主页和评论刷新失败后能继续往下翻\n- 修复：本机收藏、关注、播放进度里有一条数据损坏时，不再连累整份数据\n- 修复：隐私模式下，口令答对后立刻退到后台不再绕过上锁；口令页还盖着时不再弹截图反馈\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.7.2",
+          "date": "2026-12-04T17:49:08Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.2-23/One-unsigned.ipa",
+          "size": 1705590,
+          "buildVersion": "23",
+          "buildNumber": "23",
+          "localizedDescription": "## 1.7.2 (build 23)\n\n- 修复：同一条公告不再每次打开都弹；「有新版本」的提示也只在真有新版时才出现\n- 修复：个别 ASS 外挂字幕加载时会让 App 闪退\n- 修复：个别域名的证书出问题时，不再误报「检测到抓包」，会自动换别的域名重试\n- 改进：服务器临时抽风时更稳，重连失败不再让原本能用的页面跟着失效，也不会反复重试一直卡着\n- 改进：登录账号的令牌、手机号等敏感信息不再以明文留在本机缓存里\n- 新增：游客账号过期（提示「Expired token」）时，自动换一个新账号并重试，换好后弹一句「当前账号已自动更新」\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于把图片和视频保存到相册"
+        }
+      }
+    },
+    {
+      "name": "Opaline",
+      "bundleIdentifier": "com.verback.YTLite",
+      "developerName": "verback2308",
+      "subtitle": "轻量 YouTube 客户端",
+      "localizedDescription": "轻量 YouTube 客户端，支持 SponsorBlock 跳过赞助片段、恢复踩数显示，最高 1080p 播放。无广告、无追踪、无额外依赖。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp",
+      "tintColor": "#C53458",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.12.0",
+          "date": "2026-09-10T02:02:27Z",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
+          "size": 6685919,
+          "localizedDescription": "**New**\n\n- Hold anywhere on the video to seek ([#116](https://github.com/verback2308/Opaline/issues/116)). Press and hold on the picture, then drag sideways. The seek bar follows your finger and the video jumps where you let go, so you no longer have to hit the thin bar at the bottom. The taps you already know still work: the sides seek, the middle pauses.\n- Search inside a channel ([#117](https://github.com/verback2308/Opaline/issues/117)). Channel pages have a magnifier now, and whatever you type there searches that channel only. YouTube serves no filters for this kind of search, so there ar",
+          "minOSVersion": "12.0"
+        },
+        {
+          "version": "1.11.0",
+          "date": "2026-08-26T14:49:46Z",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.11.0/Opaline_1.11.0.ipa",
+          "size": 6666724,
+          "localizedDescription": "**New**\n\n- Double tap to pause ([#107](https://github.com/verback2308/Opaline/issues/107)). The player is split into three zones: a quarter on each side seeks, and the half between them pauses. Nothing appears over the video when you use them.\n- Separate default quality for Wi-Fi and mobile data ([#108](https://github.com/verback2308/Opaline/issues/108)). Two rows in Settings; the quality you already picked stays as your Wi-Fi setting.\n- Remove a video from watch history ([#105](https://github.com/verback2308/Opaline/issues/105)) and tell the feed it missed ([#106](https://github.com/verback23",
+          "minOSVersion": "12.0"
+        },
+        {
+          "version": "1.10.0",
+          "date": "2026-08-20T13:01:23Z",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.10.0/Opaline_1.10.0.ipa",
+          "size": 6650280,
+          "localizedDescription": "The big one in this version is downloads. A video can be saved to the device and watched with no network at all. You can download subtitles, dubbed audio, comments as well. The other half of the release is playlists/mixes/jams, which now open a proper queue that does not stop after the first 20 videos.\r\n\r\n**New**\r\n\r\n- Downloads ([#54](https://github.com/verback2308/Opaline/issues/54)). Save a video to the device and watch it offline. A new Downloads screen in the Library shows what you have, and the download state appears wherever a video appears. You choose what a download brings with it, so ",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/player.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/channel.webp"
+      ]
+    },
+    {
+      "name": "Open Screen Sharing",
+      "bundleIdentifier": "io.nekohasekai.screensharing",
+      "developerName": "nekohasekai",
+      "subtitle": "远程桌面客户端",
+      "localizedDescription": "免费开源的远程桌面客户端，针对 Mac 屏幕共享与公网环境做了优化，同时完整支持标准 VNC 与 RDP 协议。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
+      "tintColor": "#822DD7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.12",
+          "date": "2026-12-01T14:56:52Z",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.12/OpenScreenSharing.ipa",
+          "size": 11817127,
+          "localizedDescription": "* Fixes and improvements",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.11",
+          "date": "2026-11-26T04:39:39Z",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.11/OpenScreenSharing.ipa",
+          "size": 11813792,
+          "localizedDescription": "* Stash idle assistive ball into screen edge\n* Fixes and improvements",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.10",
+          "date": "2026-11-24T04:34:33Z",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.10/OpenScreenSharing.ipa",
+          "size": 11765704,
+          "localizedDescription": "* Replace floating toolbar handle with assistive ball\n* Fixes and improvements",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/images/session.webp"
+      ]
+    },
     {
       "name": "OpenParsec",
       "bundleIdentifier": "com.aigch.OpenParsec",
@@ -293,6 +421,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.3.9",
+          "date": "2026-12-12T14:38:40Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
+          "size": 15834359,
+          "localizedDescription": "## 简体中文\n\n> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### 更新内容\n\n- **作品详情滑动切换与边缘返回**：从任意列表打开作品后，可在中间区域顺滑左右切换相邻作品并在接近末尾时自动续载；「允许从右侧滑动返回」与滑动切换自然共存，左右边缘均支持即时响应与平滑缩放返回。\n- **大图查看器翻页优化**：提升未缩放及放大状态下的左右翻页灵敏度，保留放大浏览的顺滑惯性并优化触边翻页体验，切换页面后自动重置缩放。\n- **体验与稳定性提升**：加固版本升级时的偏好设置迁移与引导状态保留，优化多图详情页引导响应，并进一步精简设置与界面文案。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/D",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.3.7",
           "date": "2026-12-11T02:49:16Z",
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.7/PixAP-iOS.ipa",
@@ -306,14 +442,6 @@
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.6/PixAP-iOS.ipa",
           "size": 15585762,
           "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **图片翻译（实验性）**：配置支持识图的自定义 AI 后，可在大图右上角菜单翻译漫画与图片文字，点击译文可查看原图。\n- **启动页与搜索体验**：「启动时打开」支持直接指定首页或速览的具体分栏（#2）；在搜索页再点底部「搜索」可直接呼出键盘（#4）。\n- **下载进度修复**：修复小说字体与离线翻译语言包一直加载的问题，显示下载进度并支持后台继续下载（#3）。\n- **显示与交互修复**：修复桌面小组件文字颜色异常、作品卡片文字区过宽，以及小说字体选项大小不一和长按菜单动画问题。\n- **更多控制**：新增桌面小组件内容过滤、小说关键词屏蔽与自定义图片缓存上限。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.5",
-          "date": "2026-12-07T15:57:58Z",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.5/PixAP-iOS.ipa",
-          "size": 14114656,
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- 优化小说翻页稳定性与已译章节缓存，改善特辑正文翻译体验。\n- 修复大图手势关闭、评论区键盘适配、iPad 布局间距与统计页切后台锁定问题。\n- 补全登录、历史、下载与设置页多语言文案，统一液态玻璃外观切换与外链图标。\n- 用户可以选择参与完全匿名地将用户总数+1\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
           "minOSVersion": "26.0"
         }
       ],
@@ -1083,6 +1211,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.5.2",
+          "date": "2026-12-12T09:51:33Z",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa",
+          "size": 10450528,
+          "localizedDescription": "## Swift C001APK（S001）v2.5.2\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.5.2`\n- **Commit**：`2b3dc9a` — 问题修复/UI调整 - 顶栏横向滚动列表加入长按展开菜单 - 个人主页/话题/数码设备等详情页顶栏下方的分类栏改为竖向滚轮样式，并放入右下角，可左滑/右滑/长按/上下滑动（收起后的提示条也有相同的手势） - 用户空间长按签名可拷贝内容 - 可删除自己发布的评论/动态（长按/右上角菜单中） - 评论区/楼中楼的可跳转内容现在也可使用长按菜单，可双击复制文本 - 修复：拥有HDR的Live图，保存后丢失HDR - 修复：Live图播放的时候缩放异常 - 修复：全屏查看Gif无法单击隐藏菜单 - 修复：被删除/不存在的帖子跳转/链接复制异常 - 修复：动态详情页的堆叠图片被意外展开 - 修复：数码设备详情页切换分类后退出再进入无限加载 - 修复：部分元素间距过大 - 修复：发图片/表情异常、表情显示异常、表情分类错误，删除多余已失效表情 - 修复：评论置顶/删除评论/删除动态等功能 - 修复：评论置顶/取消置顶反复重排序/状态更新不及时 - 其他bug修复 - 更多无缝动画\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.3.1",
           "date": "2026-12-06T16:37:59Z",
           "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa",
@@ -1096,14 +1232,6 @@
           "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa",
           "size": 10513051,
           "localizedDescription": "## Swift C001APK（S001）v2.3.0\r\n\r\n> **iOS 端最好的酷安第三方客户端，没有之一**\r\n\r\n### 🏷️ 版本与提交信息\r\n- **Tag 版本**：`v2.3.0`\r\n- **Commit**：`fe08e04` — 重大更新\r\n- 1. 加入首页头像长按菜单，精简顶栏UI\r\n- 2. 刷动态页面全新翻页动画，提升流畅度\r\n- 3. 全新顶部分类栏\r\n- 4. 分区页面重写，可自定义不同尺寸小组件，自由组合所有入口\r\n- 5. 修复数码设备同名话题无限加载讨论分类的问题\r\n- 6. 内置浏览器隐藏底栏并加入右上角菜单/前进后退按钮，加入自动取色\r\n- 7. 修复其他页面底栏无法自动收起\r\n- 8. 其他bug修复和更多无缝动画\r\n\r\n\r\n### 📦 安装包下载与加速镜像\r\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.3.0-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-v2.3.0-unsigned.ipa)\r\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/sw",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.2.7",
-          "date": "2026-12-03T14:22:42Z",
-          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa",
-          "size": 10354082,
-          "localizedDescription": "## Swift C001APK（S001）v2.2.7\r\n\r\n> **iOS 端最好的酷安第三方客户端，没有之一**\r\n\r\n### 🏷️ 版本与提交信息\r\n- **Tag 版本**：`v2.2.7`\r\n- **Commit**：`f0af1b2` — 动态详情页点赞/收藏/转发按钮UI修改，修复Live图保存失败\r\n\r\n\r\n### 📦 安装包下载与加速镜像\r\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.7-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-v2.2.7-unsigned.ipa)\r\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\r\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuw",
           "minOSVersion": "26.0"
         }
       ],
@@ -1527,10 +1655,20 @@
       "developerName": "Kyosee",
       "subtitle": "Venera 个人增强分支",
       "localizedDescription": "原版 Venera 的个人维护增强分支，通过插件接入多种漫画图源，提供本地收藏与阅读进度同步。",
-      "iconURL": "https://raw.githubusercontent.com/Kyosee/VeneraX/v3.0.4/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://raw.githubusercontent.com/Kyosee/VeneraX/v3.0.5/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#D55A2E",
       "category": "books",
       "versions": [
+        {
+          "version": "3.0.5",
+          "date": "2026-12-12T13:01:43Z",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.5/VeneraX-ios-3.0.5%2B271.ipa",
+          "size": 41342090,
+          "buildVersion": "271",
+          "buildNumber": "271",
+          "localizedDescription": "## 下载安装 / Downloads\n\n**手动安装或更新请从下表选择完整安装包。** 不确定 Android 架构时请选择通用 APK。\n**For manual installs or updates, choose a full package below.** Use the universal APK if unsure of your Android architecture.\n\n> `.patch` 和 `update-manifest.json` 仅供应用自动更新使用，无法直接安装，无需手动下载。\n> `.patch` files and `update-manifest.json` are for in-app updates only. They cannot be installed manually.\n\n| 平台 / Platform | 安装包 / Package | 其他版本 / Alternatives |\n| --- | --- | --- |\n| Android | [通用 APK / Universal](https://github.com/Kyosee/VeneraX/releases/download/v3.0.5/VeneraX-3.0.5.apk) | [ARM64](https://github.com/Kyosee/VeneraX",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "3.0.4",
           "date": "2026-12-04T09:31:52Z",
@@ -1549,16 +1687,6 @@
           "buildVersion": "267",
           "buildNumber": "267",
           "localizedDescription": "## 下载安装 / Downloads\n\n**手动安装或更新请从下表选择完整安装包。** 不确定 Android 架构时请选择通用 APK。\n**For manual installs or updates, choose a full package below.** Use the universal APK if unsure of your Android architecture.\n\n> `.patch` 和 `update-manifest.json` 仅供应用自动更新使用，无法直接安装，无需手动下载。\n> `.patch` files and `update-manifest.json` are for in-app updates only. They cannot be installed manually.\n\n| 平台 / Platform | 安装包 / Package | 其他版本 / Alternatives |\n| --- | --- | --- |\n| Android | [通用 APK / Universal](https://github.com/Kyosee/VeneraX/releases/download/v3.0.3/VeneraX-3.0.3.apk) | [ARM64](https://github.com/Kyosee/VeneraX",
-          "minOSVersion": "15.1"
-        },
-        {
-          "version": "3.0.2",
-          "date": "2026-11-24T14:57:44Z",
-          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.2/VeneraX-ios-3.0.2%2B266.ipa",
-          "size": 40285175,
-          "buildVersion": "266",
-          "buildNumber": "266",
-          "localizedDescription": "## 下载安装 / Downloads\n\n**手动安装或更新请从下表选择完整安装包。** 不确定 Android 架构时请选择通用 APK。\n**For manual installs or updates, choose a full package below.** Use the universal APK if unsure of your Android architecture.\n\n> `.patch` 和 `update-manifest.json` 仅供应用自动更新使用，无法直接安装，无需手动下载。\n> `.patch` files and `update-manifest.json` are for in-app updates only. They cannot be installed manually.\n\n| 平台 / Platform | 安装包 / Package | 其他版本 / Alternatives |\n| --- | --- | --- |\n| Android | [通用 APK / Universal](https://github.com/Kyosee/VeneraX/releases/download/v3.0.2/VeneraX-3.0.2.apk) | [ARM64](https://github.com/Kyosee/VeneraX",
           "minOSVersion": "15.1"
         }
       ],
@@ -1659,27 +1787,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.51",
-          "date": "2026-12-10T17:56:22Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
-          "size": 3678660,
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.51\n\nPick the right icon for sideloaded apps, replace files from Wi-Fi Sharing, App Store icons from your language's store, a",
+          "version": "0.9.62",
+          "date": "2026-12-12T16:02:27Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
+          "size": 3755035,
+          "localizedDescription": "> **Requires:** iOS 15.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested with a free Apple ID certificate on iOS 15.8.8, 16, 17, 18 and iPadOS 27.0.1). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.62\n\nWQ Files now runs on iOS 15. The Cache Cleaner deletes crash logs ",
           "minOSVersion": "26.0"
         },
         {
-          "version": "0.9.50",
-          "date": "2026-12-07T19:05:23Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
-          "size": 3618141,
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that rea",
+          "version": "0.9.61",
+          "date": "2026-12-12T14:41:36Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.61/WQFiles.ipa",
+          "size": 3725934,
+          "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested on iPadOS 27.0.1 with free, development and Ad Hoc distribution signatures). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.61\n\nhotd0g needs less than 0.9.60 said: no Siri entitlement, and a signatur",
           "minOSVersion": "26.0"
         },
         {
-          "version": "0.9.32",
-          "date": "2026-11-30T11:23:15Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-          "size": 2368670,
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that n",
+          "version": "0.9.60",
+          "date": "2026-12-12T13:55:46Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.60/WQFiles.ipa",
+          "size": 3719354,
+          "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query (or hotd0g with **Prefer hotd0g**); iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g. Tested through hotd0g on iOS 16 and 18.5.\n> **hotd0g needs:** a signature and provisioning profile with `com.apple.developer.siri`. On iOS 18 and iOS 27 it also needs a FileProvider carrier bookmark; iOS 16/17 reach the folders without one. Where worse_query works (iOS 26/27), the carrier is optional and only speeds up listing. Without Siri the app still opens its own folders and says why other apps' data stays closed; see [Sig",
           "minOSVersion": "26.0"
         }
       ],
@@ -1793,96 +1921,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/files.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/settings.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/tweaks.webp"
-      ]
-    },
-    {
-      "name": "WrapPin",
-      "bundleIdentifier": "com.suversal.wrappin",
-      "developerName": "suversal",
-      "subtitle": "虚拟定位与路线测试",
-      "localizedDescription": "WrapPin 在一张地图上选择、测试并移动 iPhone 向系统报告的位置，适合测试基于位置的 App 与步行导航。iOS 18–26 需要用电脑生成配对文件，iOS 27 以上可以在设备上用六位码配对。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/icon.webp",
-      "tintColor": "#2FB0CA",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.29",
-          "date": "2026-11-30T13:16:28Z",
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
-          "size": 7310602,
-          "localizedDescription": "## WrapPin 1.0.29（Build 108）\n\n### 更新内容\n\n- 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n- 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n- 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\n### What's New\n\n- Custom Route Road Planning (#74): Added a Straight line / Walking / Driving routing selector to the custom route editor, with up to 3 alternative routes for 2-point routes, sequential road routing for up to 25 waypoints, and offline-cached saved road routes.\n- Fix Custom Route Preview ",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.28",
-          "date": "2026-11-29T14:42:45Z",
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Standard-1.0.28-build107-unsigned.ipa",
-          "size": 7290189,
-          "localizedDescription": "## WrapPin 1.0.28（Build 107）\n\n### 更新内容\n\n- 修复 iOS 26+ 返回与关闭按钮失效（#70）：修复自定义线路编辑器返回按钮、选点卡片及线路预览关闭按钮在 Liquid Glass 交互下无法触发的问题，并补齐图标按钮 44×44 点击热区。\n- 适配 iPhone Duo 与横屏双栏（#71）：支持 iPhone Duo 外屏、展开内屏及书本/桌面折痕避让，同时开放 iPhone 横屏双栏侧边栏与自定义线路宽屏分栏编辑。\n- 界面与安全区优化：修复精准选点控件贴入非对称安全区、较矮窗口弹窗截断及短屏底部面板碰撞问题。\n\n### What's New\n\n- Liquid Glass Back & Close Button Fixes (#70): Fixed back and close buttons failing to trigger in the custom route editor, location selection card, and route preview card on iOS 26+, and restored full 44×44 tap targets on icon buttons.\n- iPhone Duo & Landscape Split-Sidebar Adaptation (#71): Adapte",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.27",
-          "date": "2026-11-26T14:45:47Z",
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa",
-          "size": 7254821,
-          "localizedDescription": "## WrapPin 1.0.27（Build 106）\n\n### 更新内容\n- **支持保存自定义路线**：可在“收藏与历史”中管理、重命名或删除已保存的自定义路线，一键载入路线途经点、坐标模式与速度。\n- **地图最近搜索记录**：在搜索框下方展示近期搜过的地点，点击即可快速复用。\n- **iOS 26+ Liquid Glass 与交互打磨**：适配 Liquid Glass 视觉风格，优化底部面板拖拽物理手感，以及首页地图、路线编辑和精确选点的浮层细节。\n\n### What's New\n- **Saved Custom Routes**: Save custom routes for reuse, rename or delete them in Saved Places, and reload their waypoints, coordinate mode and speed in one tap.\n- **Recent Map Searches**: Show recent searches below the map search bar for quick reuse without retyping.\n- **iOS 26+ Liquid Glass & Interaction Polish**: Refined Liquid Glass styling, sm",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/fixed-location.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/walking-active.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/settings.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/privacy.webp"
-      ]
-    },
-    {
-      "name": "XMGO",
-      "bundleIdentifier": "com.xmgo.player",
-      "developerName": "juzinailao",
-      "subtitle": "喜马拉雅听书客户端",
-      "localizedDescription": "第三方喜马拉雅听书客户端：推荐、榜单、分类、搜索专辑与主播，书架收藏与收听历史，跳过广告直接听书。Flutter 独立客户端，中文界面。",
-      "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/assets/branding/xmgo.png",
-      "tintColor": "#D45C35",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-12-08T01:51:22Z",
-          "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
-          "size": 27988910,
-          "localizedDescription": "# XMGO 0.1.0（Build 7）\n\nXMGO 是一个独立的 iOS 音频客户端，基于 XMPlus 开源源码。提供内容发现、搜索、书架、收听历史和离线下载。\n\n- iOS 26 支持原生 Liquid Glass，较早系统使用兼容材质。支持亮色、暗色及跟随系统。\n- 底部导航保留首页、搜索和书架。点击首页头像可打开个人侧栏，页面随横向拖动联动。\n- 统一榜单、分类、播放器、下载、偏好设置和弹层的视觉样式。\n\n## 下载与安装\n\n下载 **XMGO.ipa**。此为 arm64 真机版，最低支持 iOS 15.0。IPA 未包含开发者签名，安装时请使用支持 IPA 自签的工具及你自己的签名。**XMGO.ipa.sha256** 用于核对下载完整性。\n\n源码采用 AGPL-3.0-or-later，第三方内容保留各自的许可。应用内可通过「关于 → 开源许可证」查看署名。",
-          "minOSVersion": "15.0",
-          "buildVersion": "7",
-          "buildNumber": "7"
-        }
-      ]
-    },
-    {
-      "name": "YouProEXTRA",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "alibusut",
-      "subtitle": "YouTube 增强版",
-      "localizedDescription": "YouTube 的 YouPro 修改版，包含去广告、后台播放、下载、iSponsorBlock、画中画，以及大量可自定义的选项。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp",
-      "tintColor": "#49CF34",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "21.49.5",
-          "buildVersion": "21.49.5",
-          "date": "2026-12-07T09:39:34Z",
-          "localizedDescription": "### Latest Release, ENJOY!!\r\n> [!NOTE]\r\n> - 📺Full 4KHDR support.\r\n> - 📦Downloads working partially. depending on hardware codecs. \r\n> - 🫧 Liquid Glass and iPhone Duo support.\r\n> \r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTweaks` `YouSpeed` `YouMute` `YouLoop` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa4/YouProExtra_21.49.5_1.3.4.ipa",
-          "size": 137252271,
-          "minOSVersion": "16.0",
-          "buildNumber": "21.49.5"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/list.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/play.webp"
       ]
     }
   ],

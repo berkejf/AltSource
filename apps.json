@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 156 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 159 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -11,7 +11,7 @@
     "dev.huichen.atlas",
     "com.aether.ps4ios",
     "app.aidoku.Aidoku",
-    "com.mak5er.aircard"
+    "com.linkpass888.airbeep"
   ],
   "apps": [
     {
@@ -163,6 +163,45 @@
       ]
     },
     {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "developerName": "LinkPass888",
+      "subtitle": "Silence iOS call-recording disclosure tones",
+      "localizedDescription": "An iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored at any time. Requires iOS 18.1+.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
+      "tintColor": "#D533BF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.0.5",
+          "date": "2026-12-12T16:10:52Z",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
+          "size": 260357,
+          "localizedDescription": "## [3.0.5] - 2026-12-13\n\n### English / Improved\n- **iCloud Drive hint.** If detection fails because the carrier bookmark\n  cannot be built, the home screen now suggests opening the Files app and\n  creating any folder or file in iCloud Drive, then trying again. A standing\n  note also reminds you to make sure iCloud Drive is turned on for the\n  system Files app.\n\n---\n\n### 中文 / 优化\n- **iCloud 云盘提示。** 因 carrier bookmark 无法建立导致检测失败时，首页\n  会提示打开「文件」App，在 iCloud 云盘里随便新建一个文件夹或文件后\n  再试；下方注释常驻提醒：请确保系统「文件」App 的 iCloud 云盘处于\n  开启状态。",
+          "minOSVersion": "18.1"
+        },
+        {
+          "version": "3.0.4",
+          "date": "2026-12-12T12:26:58Z",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.4/airbeep-v3.0.4-unsigned.ipa",
+          "size": 259932,
+          "localizedDescription": "## [3.0.4] - 2026-12-12\n\n### English / Improved\n- **Much smaller app.** Switched to a traditional light/dark icon set; the\n  download shrinks from about 5.3 MB to about 260 KB.\n- **Clearer home screen.** The lock switch is now **Lock cache**, with\n  preventing system write-back explained in its subtitle, and a note to\n  always unlock the cache before uninstalling the app.\n- **Detection failures now explain themselves.** If the current tone state\n  cannot be detected, the home screen shows why the switches are unavailable\n  and links straight to the log.\n- Built with the iOS 27.1 SDK.\n\n---\n\n###",
+          "minOSVersion": "18.1"
+        },
+        {
+          "version": "3.0.3",
+          "date": "2026-12-12T10:41:59Z",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.3/airbeep-v3.0.3-unsigned.ipa",
+          "size": 5274656,
+          "localizedDescription": "## [3.0.3] - 2026-12-12\n\n### English / Added\n- **Dark app icon.** The icon now follows the system appearance, with a\n  redesigned glyph.\n- Open-source acknowledgements now include WCLab.\n\n### English / Improved\n- **No Siri entitlement needed, any certificate works, including\n  self-signed.** Connection attempts are retried with the known combinations\n  before reporting failure.\n\n---\n\n### 中文 / 新增\n- **深色图标。** 图标跟随系统外观，并重新设计了图形。\n- 开源项目致谢新增 WCLab。\n\n### 中文 / 优化\n- **不再需要 Siri 权限，不挑证书，自签也能用。** 连接失败时先按已知\n  组合自动重试，仍失败才报错。",
+          "minOSVersion": "18.1"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/images/main.webp"
+      ]
+    },
+    {
       "name": "AirCard-iOS",
       "bundleIdentifier": "com.mak5er.aircard",
       "developerName": "Mak5er",
@@ -257,6 +296,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "5.3.0",
+          "date": "2026-12-12T12:32:00Z",
+          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0%2B261211-ios-unsigned.ipa",
+          "size": 23663604,
+          "buildVersion": "261211",
+          "buildNumber": "261211",
+          "localizedDescription": "### 播放与选集\r\n\r\n- 修复片源倒序、缺集或穿插特别篇时，续播、上一集、下一集和 DLNA 投屏可能跳错集的问题。\r\n- 新增「切到后台时暂停播放」开关，默认开启。切到后台、切换剧集或关闭播放页时，都会保存当前进度。\r\n- 优化进度条拖动体验，拖动时预览目标位置，松手后跳转。短距离快进、快退或调整弹幕偏移后，弹幕会立即重新对时。\r\n- 修复快速连续选集时，较早的播放请求覆盖最后一次选择，或上一集的弹幕、片头片尾标注出现在当前集的问题。\r\n- 优化「一起看」的播放进度与房间状态同步。断线重连后恢复控制权限，聊天消息重复到达或中途漏收时会重新校准记录。\r\n\r\n### 追番与观看历史\r\n\r\n- 新增选集列表长按标记，可直接切换单集的「看过」状态。标记先保存在本机，已连接 Bangumi 时会同步到对应分集。（#44，@Yullieuli）\r\n- 单集看完的判定从 95% 调整为 90%。开启「播放完成自动点格子」后，达到该进度即可标记看过。（#44，@Yullieuli）\r\n- 优化播放页「追番」按钮，可直接选择想看、在看、看过、搁置或抛弃。修改后立即显示新状态，并保留原有评分、标签、短评和观看进度。（#44，@Yullieuli）\r\n- 优化追番列表，大量收藏可分页加载，剩余集数会结合本机标记和 Bangumi 进度计算。AniBaka 服务器暂时无法连接时，可查看上次缓存的收藏",
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "5.2.5",
           "date": "2026-11-18T12:04:44Z",
           "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.5%2B261113/baka-5.2.5%2B261113-ios-unsigned.ipa",
@@ -274,16 +323,6 @@
           "buildVersion": "1101",
           "buildNumber": "1101",
           "localizedDescription": "### 新增\r\n\r\n- Windows 新增 AnimeJaNai 实时超分：播放器底栏一键开关，可与 Anime4K、DLSS 叠加；支持 TensorRT / DirectML 后端自动选择，提供质量、均衡、性能三档与原版、Sharp1 两种模型，附细节锐化、亮度、对比度、饱和度、伽马调节及原画/超分同帧对比。\r\n- AnimeJaNai 可选 RIFE 补帧：支持 2×、3×、4× 倍率，提供完整（原分辨率处理）与快速（最高 540p 处理）两种方案。\r\n- 新增“画质设置”面板，整合 AnimeJaNai 与 DLSS 全部选项；播放器内长按增强按钮或进入“实验室”页面均可打开，运行状态、安装进度与诊断信息集中展示。\r\n- Windows 播放器底栏常显 Anime4K / AnimeJaNai / DLSS 开关，点按切换、长按进入画质设置，无需先在实验室开启。\r\n- 评论区改版：正文按 Markdown / BBCode 渲染，评论中的时间点自动识别为跳转链接，点击可seek到对应进度或指定集数；表情贴图正常显示，加载时改用骨架占位。\r\n\r\n### 优化\r\n\r\n- 更新优化内置源规则\r\n- DLSS 与 AnimeJaNai 运行库改由组织维护的 media-kit fork 统一打包，应用内不再捆绑原生桥接代码，减小安装体积。\r\n- 充分优化日志系统\r\n- 优化了一些",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "5.2.3",
-          "date": "2026-10-21T11:26:14Z",
-          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.3%2B1020/baka-5.2.3%2B1020-ios-unsigned.ipa",
-          "size": 23775885,
-          "buildVersion": "1020",
-          "buildNumber": "1020",
-          "localizedDescription": "- 支持绑定、更换找回邮箱，通过邮箱验证码修改或找回密码；已填写 QQ 的账户可直接使用对应 QQ 邮箱找回。\r\n- 优化自动搜源与换源逻辑，减少重复加载，修复短标题误匹配及历史匹配记录可能关联到其他作品的问题。\r\n- 优化媒体代理、播放鉴权与 HLS 处理，更新部分内置源，改善播放兼容性与去广告处理。\r\n- 优化弹幕加载，减少重复请求，修复部分弹幕颜色解析错误，以及切集后旧弹幕加载结果覆盖当前内容的问题。\r\n- 调整番剧详情、评分、角色、收藏和评论界面，优化桌面播放器侧栏与剧集缩略图展示。\r\n- 公告与置顶评论支持关闭后记住状态，内容更新后再次提示。\r\n- 优化 Bangumi 数据缺失及请求异常的处理，完善网络设置说明。\r\n- 修复 Windows 首次构建可能遗漏原生依赖的问题，并增加发行包依赖校验。\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.2.2+1017...5.2.3+1020",
           "minOSVersion": "13.0"
         }
       ],
@@ -621,11 +660,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.6.1-nightly.20261210.0410",
-          "date": "2026-12-10T11:00:28Z",
+          "version": "2.6.1-nightly.20261212.1412",
+          "date": "2026-12-12T14:46:24Z",
           "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261210/ARMSX2-nightly-20261210-0a9a34bac5-iOS-arm64.ipa",
-          "size": 41576863,
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261212/ARMSX2-nightly-20261212-3587306ea1-iOS-arm64.ipa",
+          "size": 42357603,
           "minOSVersion": "17.0"
         }
       ],
@@ -1053,6 +1092,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.3.5",
+          "date": "2026-12-12T13:40:42Z",
+          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+          "size": 9566762,
+          "localizedDescription": "## Camlo v1.3.5 (Build 28)\n\n### 修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n- **重构为同包 `Light / Dark` 原生状态树** *(特别感谢 [@skyblue-girl](https://github.com/skyblue-girl) 在 [#10](https://github.com/Kianuni/Camlo/issues/10) 提供的真机对照排查与补丁参考)*：针对 `PosterBoard / CollectionsPoster` 在真机锁屏上不按描述符 `dark` 字段切换独立 `7401` 副包的机制，现将标准动画通道（`LayeredAnimation`）下的日间与夜间图层树合并编译进同一套 `7400` `.ca` 包内，由 `<Stage> Light` / `<Stage> Dark` 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 `CAEmitterLayer` 的粒子 `birthRate` 归零以降低锁屏待机功耗。\n- **明确 3D 陀螺仪（`ParameterizedCA`）与昼夜自动切换的通道边界**：因 `ParameterizedCA` 底层由 `<wallpaperPropertyGroups>`（`v_sleep` / `v_lock` / `v_home`）",
+          "minOSVersion": "26.0",
+          "buildVersion": "28",
+          "buildNumber": "28"
+        },
+        {
           "version": "1.3.4",
           "date": "2026-11-20T07:44:48Z",
           "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.4/Camlo_v1.3.4_Bilingual.ipa",
@@ -1071,16 +1120,6 @@
           "minOSVersion": "26.0",
           "buildVersion": "26",
           "buildNumber": "26"
-        },
-        {
-          "version": "1.3.2",
-          "date": "2026-11-17T23:46:39Z",
-          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.2/Camlo_v1.3.2_Bilingual.ipa",
-          "size": 9540236,
-          "localizedDescription": "## Camlo v1.3.2 (Build 25)\n\n### 修复 iPhone Duo（折叠屏）所有壁纸缩小为 1/3 与展开内屏偏移问题 (#4)\n- **彻底修复缩放比例 (`retinaMultiplier: 3 → 1`)**：在 `WallpaperKit` `<wallpapers>` 多屏描述中，由于 Camlo 以逻辑点坐标（外屏 `466×678`、内屏 `951×669`）编译底层 Core Animation 图层树，将其 `retinaMultiplier` 设为 `3` 会导致系统 `WKParameterizedCAPackageLoader` 将绘制尺寸再除以 `3`，从而把壁纸缩小为约 `1/3`（实测 `951×669` px）；现已修正为 `retinaMultiplier = 1` 并保留完整物理像素资源。\n- **修复展开内屏居中偏移 (`BACKGROUND_INNER` / `FLOATING_INNER` position 对齐)**：在折叠屏展开状态下，`WKParameterizedCAWallpaperRepresentedView` 会将 `BACKGROUND_INNER` / `FLOATING_INNER` 直接挂入外屏 `__capRootLayer__` 的 `hostingLayer`（中心点 `233 339`",
-          "minOSVersion": "26.0",
-          "buildVersion": "25",
-          "buildNumber": "25"
         }
       ],
       "appPermissions": {
@@ -1310,27 +1349,27 @@
       "category": "social",
       "versions": [
         {
-          "version": "1.1.4",
-          "date": "2026-12-12T07:58:33Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.4/Coop-1.1.4-unsigned.ipa",
-          "size": 14724997,
-          "localizedDescription": "### 新增\n\n- 首页的板块、「消息」里的「通知」「私信」等胶囊，选中的字加粗一点，和橙色一起跟着胶囊滑动。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 8c4cf40。",
+          "version": "1.1.8",
+          "date": "2026-12-12T14:01:25Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.8/Coop-1.1.8-unsigned.ipa",
+          "size": 15081648,
+          "localizedDescription": "### 新增\n\n- 「设置」里每一项前面加了图标，点进去的「实验性」「NodeImage」里也有，跟着「图标风格」换；设置项按用途重新分了组，比如「我的签名」「小尾巴」和 NodeImage 都在「发帖和回复」里。\n- 「字体」从「外观」挪到了「设置」→「实验性」：它还在测试中，遇到显示不对请摇一摇反馈；这个功能以后可能改动，也可能随时去掉。\n- 「字体」里可以把帖子的标题、正文、回复和私信调小三档或调大两档，在系统字号上加减；页面顶上的帖子预览跟着字体和字号马上变。\n\n### 修复\n\n- 导入字体：在「文件」里选好字体点「打开」后，字体导入进来，不再没有反应。\n- 等宽字体：「等宽字体」里只列出英文字母和数字等宽的字体，霞鹜文楷这类字体不再出现在这里；「阅读字体」里也不再列出等宽字体。\n- 导入同名的字体：导入的字体和已导入的同名时（比如同一款字体的单个粗细和可变字体），写明要先删掉原来的，不再说它不是 iOS 能用的字体。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 7f31f24。",
           "minOSVersion": "27.0"
         },
         {
-          "version": "1.1.3",
-          "date": "2026-12-12T06:47:20Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.3/Coop-1.1.3-unsigned.ipa",
-          "size": 14737038,
-          "localizedDescription": "### 新增\n\n- 帖子里的表格放不下时，整张表横着划，表格下面常显一条滚动条，右边还有内容时渐渐隐去；每列有最窄和最宽，长的格子不再压得很高。\n\n### 修复\n\n- iPhone Duo 外屏竖拿时，有的表格比屏幕宽一点，右边框藏在屏外，看不出还能划。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 71f2882。",
+          "version": "1.1.7",
+          "date": "2026-12-12T10:24:50Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.7/Coop-1.1.7-unsigned.ipa",
+          "size": 14769751,
+          "localizedDescription": "### 修复\n\n- 导入字体：在「文件」里选好字体点「打开」后，「已导入」里先显示「正在导入…」，没导入成功时弹出原因；导入在后台进行，不再卡住界面；还在 iCloud 里的字体文件先下载再导入。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 096018d。",
           "minOSVersion": "27.0"
         },
         {
-          "version": "1.1.2",
-          "date": "2026-12-12T05:53:16Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.2/Coop-1.1.2-unsigned.ipa",
-          "size": 14718490,
-          "localizedDescription": "### 修复\n\n- 在其他 iPhone 上，打开帖子或私信再返回后，首页的板块和「消息」里的「通知」「私信」马上点得动，不用先切一次 Tab。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 2db9b9e。",
+          "version": "1.1.6",
+          "date": "2026-12-12T10:01:45Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.6/Coop-1.1.6-unsigned.ipa",
+          "size": 14763461,
+          "localizedDescription": "### 新增\n\n- 在「设置」→「外观」→「字体」里从「文件」导入字体（.ttf、.otf、.ttc），帖子的标题、正文、回复和私信换成它；代码块、行内代码和终端输出可以另选一款等宽字体。按钮、顶栏和胶囊仍用系统字体。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 3481c60。",
           "minOSVersion": "27.0"
         }
       ]
@@ -1668,6 +1707,50 @@
       ]
     },
     {
+      "name": "DSMgr",
+      "bundleIdentifier": "com.iky.dsmgr",
+      "developerName": "kuroyukihime0",
+      "subtitle": "面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4",
+      "localizedDescription": "DSMgr 是一款基于 Kotlin Multiplatform 与 Compose Multiplatform 构建的 Synology NAS 管理客户端，支持 Android、iOS、macOS、Windows 和 Linux，并针对 DSM 7.3 / 7.4 适配。它集中管理文件、Synology Photos、Docker 容器、下载任务、存储、套件与虚拟机，并内置 AI 运维助手。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
+      "tintColor": "#BF2D25",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.3",
+          "date": "2026-12-09T02:31:58Z",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.3/DSMgr-1.7.3.ipa",
+          "size": 18289779,
+          "localizedDescription": "### 稳定性加固与相册细节修复\n- **全站 `BindPagerTabSync` 极端时序竞态消除**：引入 `PagerSyncTracker` 同步标记外部点击目标与来自 Pager 的回写来源，彻底消除惯性停稳瞬间点击 Tab 被弹回旧页、以及打断跨页动画继续拖拽时被反向抢占手势的问题；同步补齐 `LaunchedEffect(pagerState, selectedPage)` 与 `selectedPage >= 0` 保护。\n- **相册交互与状态一致性打磨**：\n  - **右侧时间轴滑块加固**：`TimelineEdgeScrubber` 改为 `.pointerInput(Unit)` + `try/finally` 复位 `isDragging`，避免拖动中容器高度变化导致气泡常驻；空闲态移除 26dp 单击拦截，解决 7–9 列高密度模式下最右列照片点击被误吞问题；\n  - **保留个人/共享空间各自滚动位置**：切回已缓存空间时不再强制滚回顶部，未命中缓存时在加载前调用非挂起 `requestScrollToItem(0)`，避免网络返回后打断用户滚动；\n  - **批量删除防串台与空态可下拉刷新**：批量删除期间禁止切换 Tab 并通过 `reloadSeq` 校验结果落盘；相册 3 处空态统一接入 `DsmgrEmptyState` 支持下拉刷新。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.7.1",
+          "date": "2026-12-08T11:46:48Z",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.1/DSMgr-1.7.1.ipa",
+          "size": 18288841,
+          "localizedDescription": "### 终端引擎升级与 AI 运维协同\n- **全新纯 KMP 2D VT100/xterm 终端引擎**：全面升级容器与宿主机终端渲染核心，完整支持备用屏缓冲区（`CSI ?1049h/l`、`?1047h/l`、`?47h/l`）、光标绝对/相对定位、滚动区域（`DECSTBM`）、行内编辑、反显（`7m/27m`）及 16/256/24-bit 真彩色。\n  - 运行 `top` / `htop` / `watch` / `less` / `vim` / `nano` 等全屏实时刷新程序时原地平滑刷新，不再刷屏堆积，退出后自动恢复主屏历史记录。\n  - 备用屏采用无折行固定网格并支持双向滚动，视口缩放自动防抖同步 PTY 尺寸（`SIGWINCH`），底部快捷栏新增 `q` 键方便移动端一键退出 `top` / `less`。\n- **终端一键 AI 接管**：终端顶部栏新增「AI 接管」入口，点击输入问题（或留空自动分析）即可抓取最近终端命令与纯净输出，并自动明确告知 AI 运维助手当前环境为 **NAS 宿主机终端（`exec_host_shell`）** 或指定 **Docker 容器（`exec_container_shell`）**，无缝发起排查与修复会话；宿主机终端转交 AI 时自动跳过退出停机，避免与 AI 后续命令执行冲突。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.7.2",
+          "date": "2026-12-08T11:46:32Z",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.2/DSMgr-1.7.2.ipa",
+          "size": 18288450,
+          "localizedDescription": "### 问题修复\n- **彻底修复相册滑动切换个人空间 / 共享空间后无法点击照片与无法滚动列表**：\n  - 将 `PhotosScreen` 的 `allPhotosGridState` 与 `foldersGridState` 拆分为各 Tab 独立实例，彻底消除 `HorizontalPager` 滑动切换时同一 `LazyGridState` 在相邻活跃页面间迁移导致的滚动与点击异常；\n  - `PhotosScreen.switchTab` 改为基于实时 `MutableState`（`activeTabName`）判重，消除快速往返滑动在重组前丢失切回回调的问题。\n- **全站 `HorizontalPager` 滑动同步可靠性加固（`BindPagerTabSync`）**：\n  - 通过原子快照（`PagerSyncSnapshot`）同步监听 `currentPage`、`settledPage`、`isScrollInProgress` 与 `programmaticTargetPage`，滑动中实时响应、静止后强制按 `settledPage` 兜底对齐，防止相册卡在不可交互的 `PhotosTabPeekPlaceholder`，并同步加固首页根 Tab、控制面板、Docker、下载中心、日志中心与套件中心共 7 个滑动分页页面。",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/01_auth_light.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/02_dashboard_light.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/05_files.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/07_docker.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/09_opshub.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/14_storage.webp"
+      ]
+    },
+    {
       "name": "DukeX",
       "bundleIdentifier": "com.mafty.dukex",
       "developerName": "Manic EMU Development Team",
@@ -1972,94 +2055,6 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/home-phone-r.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/game-card-phone-r.webp"
-      ]
-    },
-    {
-      "name": "Erosion-CN",
-      "bundleIdentifier": "com.jbdotparty.Erosion",
-      "developerName": "Kianuni",
-      "subtitle": "MobileGestalt 工具箱中文版",
-      "localizedDescription": "Erosion 工具箱的简体中文本地化版本，针对 iOS 与 iPadOS 27.x 强化了写入与备份流程，部分支持 26.x。重签名时至少需要一个 App Group 权限。",
-      "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
-      "tintColor": "#D54133",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.8",
-          "date": "2026-11-28T02:48:12Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-          "size": 7081576,
-          "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [",
-          "minOSVersion": "26.0",
-          "buildVersion": "33",
-          "buildNumber": "33"
-        },
-        {
-          "version": "1.0.7",
-          "date": "2026-11-25T03:13:04Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.7/Erosion_v1.0.7_Bilingual.ipa",
-          "size": 6948364,
-          "localizedDescription": "## Erosion-CN v1.0.7 (Build 32)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Expanded Built-In Splash Ad Blocker Paths (`AdCacheBlockerView`) / 扩充主流应用内置开屏广告路径识别** *(Thanks to [@oooasis](https://github.com/oooasis) and [@itmubai](https://github.com/itmubai) for testing and sharing in [#58](https://github.c",
-          "minOSVersion": "26.0",
-          "buildVersion": "32",
-          "buildNumber": "32"
-        },
-        {
-          "version": "1.0.6",
-          "date": "2026-11-19T13:48:12Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.6/Erosion_v1.0.6_Bilingual.ipa",
-          "size": 6948787,
-          "localizedDescription": "## Erosion-CN v1.0.6 (Build 31)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **General Splash Ad Blocker Whitelist & Manual Manager (`AdWhitelistStore` / `AdWhitelistManagerSheet`) / 去广告应用与路径通用白名单及手动管理面板** *(Thanks to [@appleoner](https://github.com/appleoner) for suggesting [#56](https://github.com/Kianuni",
-          "minOSVersion": "26.0",
-          "buildVersion": "31",
-          "buildNumber": "31"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {}
-      }
-    },
-    {
-      "name": "EscapeOS",
-      "bundleIdentifier": "com.ipaside.escapeos",
-      "developerName": "pwnapplehat",
-      "subtitle": "应用数据容器浏览器",
-      "localizedDescription": "EscapeOS 用来浏览和备份其他 App 的 Data 容器，不需要越狱也不碰钥匙串。适合导出应用数据、做本机备份，需要配合 iPASide 侧载。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/icon.webp",
-      "tintColor": "#C02A36",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.3.2",
-          "date": "2026-11-11T14:19:37Z",
-          "downloadURL": "https://github.com/pwnapplehat/EscapeOS/releases/download/v0.3.2/EscapeOS-0.3.2.ipa",
-          "size": 7683406,
-          "localizedDescription": "## Added\n\n- **App Groups.** An app's page lists its groups when the install record includes them, and opens a group that has a folder. Reset App Data still does not touch groups.\n- **Import a backup.** Backups, Import Backup copies an exported EscapeOS backup zip back into Files, On My iPhone, EscapeOS, Backups. A zip that is not one of these backups is refused. An existing name is kept.\n\n## Changed\n\n- **Search Whole App.** A file opens the folder it is in and marks that file. A folder still opens.\n- **iOS 26.0 is the minimum.** The IPA does not install below that.\n\nApp Groups, search, and bac",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.3.1",
-          "date": "2026-11-11T13:41:30Z",
-          "downloadURL": "https://github.com/pwnapplehat/EscapeOS/releases/download/v0.3.1/EscapeOS-0.3.1.ipa",
-          "size": 7663665,
-          "localizedDescription": "## Fixed\n\n- **Import from Files and Import Pairing File work after a re-sign.** Tapping Open used to do nothing when the App ID on the signature was not the bundle id (eSign and similar). The picker now copies the chosen file into EscapeOS and reads that copy. A finished import shows a confirmation. Confirmed on device the same day.\n\n`EscapeOS-0.3.1.ipa` SHA-256:\n\n```\n61305edcd5860e7599192479dcbb22dfe1bd2b1cec632362726231c3e9710011\n```\n\n`libidevice_ffi.a` is unchanged from 0.3.0:\n\n```\n6524066d54ef23e00d46445c04dfc694e180196d54119d718f68434fa225be35\n```",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.3.0",
-          "date": "2026-11-11T12:59:02Z",
-          "downloadURL": "https://github.com/pwnapplehat/EscapeOS/releases/download/v0.3.0/EscapeOS-0.3.0.ipa",
-          "size": 7659511,
-          "localizedDescription": "## Changed\n\n- Opening another app's data uses [worse_query](https://github.com/forcequitOS/worse_query) instead of bad_query. Upstream's range is iOS 26.0 through 26.7.2, and iOS 27.2.\n- The IPA includes the App Group `group.com.ipaside.escapeos`. iPASide builds that include App Group signing register that group. iPASide 1.2.14 does not include that signer yet; it is on main and described in `docs/app-group-signing.md` there.\n- A custom certificate that already has its own App Groups still works. EscapeOS uses a group that is actually in the installed signature.\n\nChecked on an iPhone 17 on 202",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/images/pair.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/images/settings.webp"
       ]
     }
   ],
