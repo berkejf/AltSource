@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 159 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 160 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1409,6 +1409,28 @@
       ]
     },
     {
+      "name": "DarkSpeed",
+      "bundleIdentifier": "com.huami.darkspeed",
+      "developerName": "huami1314",
+      "subtitle": "状态栏网速悬浮显示",
+      "localizedDescription": "网速悬浮窗：在状态栏区域实时显示上传下载速度，可调位置、大小、单位，支持锁屏显示与帧率文字。实验性底层实现，需用有效证书签名安装，免费 ID 可能权限不足，兼容性看机型与系统版本。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/DarkSpeed/main/Resources/icon.png",
+      "tintColor": "#74CD27",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-08-08T10:01:04Z",
+          "downloadURL": "https://github.com/huami1314/DarkSpeed/releases/download/v1.0-1/DarkSpeed_1.0-1.ipa",
+          "size": 951557,
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "localizedDescription": "TrollSpeed for DarkSword\r\n**DarkSpeed 支持 DarkSword 所支持的全部设备。由于 MTE，DarkSpeed 无法在 M5、A19 和 A19 Pro 设备上工作。**\r\n\r\n### 使用提醒\r\n\r\n- IPA 需要签名后安装。\r\n- CH/A 设备首次弹出提示时，请允许网络权限。\r\n- DarkSpeed HUD 启动成功后，请勿关闭或强制结束 DarkSpeed。\r\n\r\n### 已知问题\r\n\r\n- iOS 18.7 与 18.7.1 在部分设备上可能仍有兼容性问题。\r\n\r\n感谢 Lara 提供 RemoteCall 参考，以及 i_82 / Lessica 的 TrollSpeed 项目。\r\n\r\n---\r\n\r\n**DarkSpeed supports all devices supported by DarkSword. It will not work on M5, A19, or A19 Pro devices due to MTE.**\r\n\r\n### Notes\r\n\r\n- The IPA must be signed before installation.\r\n- On CH/A devices, allow network access when prompted for the first time.\r\n- After th",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Dartotsu",
       "bundleIdentifier": "ani.aayush262.dartotsu",
       "developerName": "aayush2622",
@@ -2016,46 +2038,6 @@
           }
         ]
       }
-    },
-    {
-      "name": "EmuPC",
-      "bundleIdentifier": "io.github.emupc.EmuPC",
-      "developerName": "EmuPC",
-      "subtitle": "Play the Windows games you own",
-      "localizedDescription": "Run Windows games from Steam, GOG, Epic, EA, itch.io, or Amazon Games on iPhone and iPad through FEX-Emu, Wine, and Metal. Play with a controller, touch controls, or keyboard and mouse; JIT is required.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
-      "tintColor": "#2D66C2",
-      "category": "games",
-      "versions": [
-        {
-          "version": "2.0.9",
-          "date": "2026-12-08T04:19:51Z",
-          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.9/EmuPC-2.0.9.ipa",
-          "size": 181372560,
-          "localizedDescription": "## New in 2.0.9\n\n- **Mods:** a new **Mods** tab finds mods for the games in your library on Thunderstore, the Hollow Knight community's mod list and Steam Workshop. **Get** adds a mod and everything it needs, such as BepInEx. Turn mods on and off or remove them, and the game's own files come back. Adult and outdated mods are hidden, and Hollow Knight files are checked against the list's checksums.\n- **Your own mod files:** add a .zip, .7z, .dll or folder to any game (Game details › Mods, or the Mods tab). EmuPC puts it in the right folder and keeps any file it replaces.\n- **Play with friends:*",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.8",
-          "date": "2026-12-07T21:33:01Z",
-          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.8/EmuPC-2.0.8.ipa",
-          "size": 180713213,
-          "localizedDescription": "## New in 2.0.8\n\n- **Amazon Games (Prime Gaming):** sign in with your Amazon account in Settings › Amazon Games, then download, update, repair and start your Amazon games, including Prime Gaming claims. EmuPC gives each game what the Amazon Games app normally would, so there's no Amazon launcher to install. This is new: if a game doesn't download or start, please open an issue with the log.\n- **Controllers in SDL games (such as Hades):** SDL2 and SDL3 games now see your controller. SDL's raw-input mode was skipping EmuPC's pads (#3). If a game needs the old behaviour, add `env.SDL_JOYSTICK_RAW",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.7",
-          "date": "2026-12-06T03:04:52Z",
-          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.7/EmuPC-2.0.7.ipa",
-          "size": 180406763,
-          "localizedDescription": "32-bit controller fix and Steam Families labels.\n\n### New\n- **Steam Families labels** in **Download games**: games lent by a family member show a **Family** badge on their card, and their page explains Steam's family rules (one person plays a shared game at a time).\n\n### Fixed\n- **Controllers missing in 32-bit `XInput1_4` games such as Hades (#3)**: rebuilt the 32-bit `XInput` DLLs (`xinput1_4.dll`, `xinput1_1.dll`, `xinput1_2.dll`, `xinputuap.dll`) and `arm64ec` `xinputuap.dll` with EmuPC's iOS controller bridge. 32-bit games that load `XInput1_4.dll` now detect controllers out of the box wit",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/home-phone-r.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/game-card-phone-r.webp"
-      ]
     }
   ],
   "news": []
