@@ -1,19 +1,181 @@
 {
   "name": "热门应用源④",
   "subtitle": "第 4 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 160 个，按更新频率分成 4 个源，这里是第 4 个（10 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 165 个，按更新频率分成 4 个源，这里是第 4 个（15 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.4",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
-    "com.zhangfuhao.wqtoolkit",
-    "com.suversal.wrappin",
-    "com.xmgo.player",
-    "com.google.ios.youtube",
-    "com.google.ios.youtubemusic"
+    "com.huami.wclab",
+    "cz.kolbi.wqfiles",
+    "com.wqguard.app",
+    "mumu.pduola.WQManager",
+    "com.zhangfuhao.wqtoolkit"
   ],
   "apps": [
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "subtitle": "在 iPhone 上开关微信灰度实验",
+      "localizedDescription": "在 iPhone 上直接开关微信灰度实验，修改微信本地实验缓存，无需注入、重签微信或越狱。使用前请先退出微信并备份数据；修改实验缓存可能导致微信功能异常。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
+      "tintColor": "#C8273A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-12T08:55:43Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+          "size": 1138249,
+          "localizedDescription": "- 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n- 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-12-12T08:43:15Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.2/WCLab_2.0.2.ipa",
+          "size": 1136932,
+          "localizedDescription": "- 修复：巨魔版（iOS 17）装好后界面点不动——检测环境时不再去连 siriactionsd，巨魔本来就有直接权限\n- 修复：2.0.1 在 iOS 27.0.1 上一直停在「检测中」——逃逸探测的总耗时收敛（连接失败不再每次死等 5 秒，失败即退避），不会再把检测挂住\n- 优化：`/private/var/mobile/Library` 改走 File Provider 的 `fid=<inode>`（fsgetpath 扫 inode 16），不再用 Photos 穿越（那会在第 5 层掐断连接）",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-12-12T08:17:18Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.1/WCLab_2.0.1.ipa",
+          "size": 1136433,
+          "localizedDescription": "- 修复：iOS 27.3 RC 上找不到微信容器",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/images/1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/images/2.webp"
+      ]
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "文件浏览器与 App 数据管理器",
+      "localizedDescription": "面向 iOS 26 与 27 的文件浏览器、应用数据管理器与缓存清理工具，基于 worse_query 沙盒技术实现，无需越狱也无需内核漏洞。可浏览每个应用的数据容器、App Group、扩展与守护进程目录。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
+      "tintColor": "#27D7D7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.63",
+          "date": "2026-12-12T20:11:37Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+          "size": 3775340,
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.63\n\nClearer help when the Siri Shortcuts service behind hotd0g stops working, a selection toolbar that fits in every language, a",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.9.62",
+          "date": "2026-12-12T16:02:27Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
+          "size": 3755035,
+          "localizedDescription": "> **Requires:** iOS 15.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested with a free Apple ID certificate on iOS 15.8.8, 16, 17, 18 and iPadOS 27.0.1). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.62\n\nWQ Files now runs on iOS 15. The Cache Cleaner deletes crash logs ",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.9.61",
+          "date": "2026-12-12T14:41:36Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.61/WQFiles.ipa",
+          "size": 3725934,
+          "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested on iPadOS 27.0.1 with free, development and Ad Hoc distribution signatures). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.61\n\nhotd0g needs less than 0.9.60 said: no Siri entitlement, and a signatur",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/images/home.webp"
+      ]
+    },
+    {
+      "name": "WQGuard",
+      "bundleIdentifier": "com.wqguard.app",
+      "developerName": "Kianuni",
+      "subtitle": "沙盒逃逸检测",
+      "localizedDescription": "面向 iOS 26.2 以上与 27.x 的零依赖沙盒逃逸检测引擎，附带 Mach-O 静态二进制审计与固件 CVE 防护。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
+      "tintColor": "#264ED3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.6",
+          "date": "2026-11-20T07:45:40Z",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
+          "size": 2788591,
+          "localizedDescription": "## WQGuard v1.3.6 (Build 27)\n\n### Highlights / 更新摘要\n\n#### 1. Engine 2 Real-World IPA ZIP Compatibility Fix (Issue #2)\nResolved two real-world IPA scanning failures reported in [Issue #2](https://github.com/Kianuni/WQGuard/issues/2) while keeping strict archive integrity and anti-tampering checks enforced:\n- **Streaming `GPFlag` bit-3 (`0x0008`) without trailing Data Descriptor**: App Store / IPA repackagers frequently keep bit 3 set in Local File Headers even after populating Central Directory sizes and CRCs without emitting a trailing Data Descriptor (`descLen == 0`). `NativeZIPArchiveReader`",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.3.5",
+          "date": "2026-11-20T03:34:18Z",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.5/WQGuard_v1.3.5.ipa",
+          "size": 2773064,
+          "localizedDescription": "## WQGuard v1.3.5 (Build 26)\n\n全面推进 **CMS 签名链 / 双槽权限 / Mach-O / ZIP64 / 代理防 Brotli 护盾全链路安全加固**，并针对 **iOS 26 / iOS 27 真机系统注册表特性与内部服务容器组** 完成零误报精细校准；全量 **50 个 XCTest 测试套件（1,019 项测试）**在 Swift 严格并发模式下 100% 通过，且完成 `WQGuard_v1.3.5.ipa` 真机实测验证。\n\n---\n\n### 中文更新说明\n\n* **全栈密码学签名与双槽权限防伪加固（`CSBlobParser` / `ChannelClassifier` / `IPAPackageScanner`）**：\n  * 升级 CMS PKCS#7 证书链时间窗口、叶子扩展（EKU / BasicConstraints）与签名属性绑定校验，强化 `CodeResources` 哈希密封与 Mach-O 全切片一致性核验，封堵双槽 XML/DER 权限遮蔽、离线伪造 TestFlight 与嵌套 `.appex` / `.xpc` / 版本化 `.framework` 越权跳板。\n* **Mach-O / ZIP64 / 容器取证深度防绕过与 DoS 防护（`MachOParser` / `MachOScanner` / `Co",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.3.4",
+          "date": "2026-11-19T05:42:51Z",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.4/WQGuard_v1.3.4.ipa",
+          "size": 2376779,
+          "localizedDescription": "## WQGuard v1.3.4 (Build 25)\n\n全面消除 iOS 26 / iOS 27 真机预装系统应用、团队自域钥匙串通配符、TestFlight 测试版应用及 `/private/var` 临时路径解包误报，打通企业签 / 侧载重签后的 `WQGuard` 宿主自白名单闭环，并保留全套密码学签名链验真、Mach-O / ZIP64 全链路防绕过解析、2026 最新漏洞特征库、ARM64 `svc #0x80` 直接系统调用扫描与 13 项固件 CVE 暴露雷达。\n\n---\n\n### 中文更新说明\n\n- **iOS 26 / 27 官方预装与第一方应用零误报加固（`InstalledAppRegistryScanner`）**：\n  - 完整覆盖驻留于 `/private/var/containers/Bundle/Application/<UUID>/` 且在 CoreTrust 静态缓存中省略 `SignerIdentity` 的 120+ 款 Apple 原厂预装可卸载应用与系统 UI 服务（如设置、Siri、信息、健康、App Store、快捷指令、文件、时钟、日历、备忘录、提醒事项、翻译、遥控器、聚焦、库乐队、Swift Playgrounds 等）及官方非 `com.apple.*` 应用（如 App Store 签名的 `Shazam`）。\n  - 完",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/images/dashboard.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/images/firmware.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/images/ipa.webp"
+      ]
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "developerName": "hseons",
+      "subtitle": "App 数据备份与缓存管理",
+      "localizedDescription": "WQManager 是免越狱的应用数据管理工具，可以备份与还原应用的 Documents 与 Preferences、清理缓存、查看容器占用。基于沙盒漏洞实现，不需要越狱也不需要连接电脑。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
+      "tintColor": "#8FB927",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.7.1",
+          "date": "2026-12-10T10:02:06Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+          "size": 1725248,
+          "localizedDescription": "**备份加密，扫描提速，界面体验升级**\n\n- 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n- 优化应用扫描、大文件浏览与文件搜索速度。\n- 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n**升级提示**\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n**安装**\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.1.ipa` | 0.7.1 (build 10)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.1-dSYM.zip` | 调试符号 |\n\n```\n30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63  WQManager",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.7.0",
+          "date": "2026-12-08T09:50:08Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+          "size": 1343436,
+          "localizedDescription": "**全新 UI，备份与记录体验升级**\n\n- 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n- 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n- 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n**安装**\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.0.ipa` | 0.7.0 (build 9)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.0.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.0-dSYM.zip` | 调试符号 |\n\n```\n909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1  WQManager-0.7.0.ipa\n```",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.6.2",
+          "date": "2026-12-01T15:15:00Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+          "size": 1137838,
+          "localizedDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| ",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/images/apps.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/images/cleaner.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/images/history.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/images/settings.webp"
+      ]
+    },
     {
       "name": "WQToolkit",
       "bundleIdentifier": "com.zhangfuhao.wqtoolkit",
@@ -206,6 +368,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
+      ]
+    },
+    {
+      "name": "小浣熊阅读",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "开源小说阅读器",
+      "localizedDescription": "开源 iOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持搜书、书架、本地 TXT/EPUB、离线听书与漫画。应用不提供书源，书源需自行导入。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#28B85F",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.1.24",
+          "date": "2026-12-12T20:45:44Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.24/legado-ios-v0.1.24-build39-unsigned.ipa",
+          "size": 31960557,
+          "localizedDescription": "小浣熊阅读 0.1.24（构建 39），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 正文支持简繁转换。长按选中文字后，可以划线、写批注，或为本书添加净化规则。\n- 有声书可以调节播放倍速、定时关闭，也可以按书设置跳过片头和片尾的时长。\n- 在阅读统计的热力图上点选日期，可查看当天的阅读时间轴。\n- 支持用键盘、翻页器或手柄翻页。漫画可选上下滚动、从左往右或从右往左翻页。\n- 改进书源兼容性，支持通过阅读口令导入书源和净化规则。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。此版本尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "minOSVersion": "15.0",
+          "buildVersion": "39",
+          "buildNumber": "39"
+        },
+        {
+          "version": "0.1.23",
+          "date": "2026-12-12T12:12:17Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.23/legado-ios-v0.1.23-build38-unsigned.ipa",
+          "size": 30903779,
+          "localizedDescription": "小浣熊阅读 0.1.23（构建 38），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 适配 iPhone Duo（#29）。进入「外观 → 阅读布局」可选自动、单页或双页。横向半折时，上屏显示正文，下屏保留进度条和阅读工具。\n- 展开、合拢或调整窗口大小时保留阅读位置。双页适用于分页文字，空间不足时会回到单页。书架网格可按宽度自动显示 2 到 6 列，也可保留手动列数。\n- 新增多人朗读，可为不同角色分配音色。书架支持并发追更，正文加载失败时可直接换源。\n\n请下载未签名 IPA，用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已在 iPhone Duo 模拟器验证阅读流程，横折布局使用模拟折痕测试，尚未在真机上验证安装和开合。\n\n应用不提供书源或在线书库，在线阅读请自行导入书源。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.22",
+          "date": "2026-12-11T15:40:34Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.22/legado-ios-v0.1.22-build37-unsigned.ipa",
+          "size": 30550874,
+          "localizedDescription": "小浣熊阅读 0.1.22（构建 37），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读预设支持分别导入日间与夜间自定义背景图片，并可独立设置与重置文字颜色，开启外观联动后可跟随系统自动切换。\n- 修复 iOS 17 等环境下无法选定 JSON 文件导入朗读引擎的问题，增强各类编码与字段格式兼容；微软 Edge 在线朗读扩展至 14 个中文音色（含云扬 `zh-CN-YunyangNeural`）。\n- 修复快速连续点击翻页时偶发动画中断瞬跳的问题（覆盖、滑动、仿真模式）。\n- 修复 iOS 15 退出阅读后底部标签栏消失、批量测试书源崩溃及多处稳定性问题。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。",
+          "minOSVersion": "15.0"
+        }
       ]
     },
     {

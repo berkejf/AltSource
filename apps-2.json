@@ -1,19 +1,160 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 160 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 165 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.spotify.client",
+    "app.ehpanda",
     "io.github.emupc.EmuPC",
     "com.jbdotparty.Erosion",
-    "com.ipaside.escapeos",
-    "com.huami.facet",
-    "thewonderofyou.Feather"
+    "com.ipaside.escapeos"
   ],
   "apps": [
+    {
+      "name": "EeveeSpotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "EeveeSpotify 社区",
+      "subtitle": "Spotify 改版客户端",
+      "localizedDescription": "Spotify 改版客户端（EeveeSpotify 插件注入版）：让 Spotify 以为你是 Premium 会员，免费听歌、自定义歌词。原仓库已被 DMCA 下架，现为社区接力维护的第三方编译包；下载、超高音质等服务器端会员功能不可用。",
+      "iconURL": "https://i.ibb.co/ZWtsW0w/Spotify-icon-svg.png",
+      "tintColor": "#339CD5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "9.2.2",
+          "date": "2026-12-07T19:43:16Z",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/1.0.0-beta.20-LG-2026-12-07-19-35-04/EeveeSpotify-9.2.2-ESR-1.0.0-beta.20-LG-patched.ipa",
+          "size": 135664793,
+          "buildVersion": "04",
+          "buildNumber": "04",
+          "localizedDescription": "**Vitrine 1.0.0-beta.20** on **Spotify 9.2.2**\n\n- `EeveeSpotify-9.2.2-ESR-1.0.0-beta.20-LG.ipa`: for SideStore\n- `EeveeSpotify-9.2.2-ESR-1.0.0-beta.20-LG-patched.ipa`: patched for signing with a certificate, so things like widgets and notifications work\n\nThe AltStore source reads these by name: `-LG.ipa` feeds Spotify Liquid Glass and\n`-LG-patched.ipa` feeds Spotify Liquid Glass patched.\n\nBuilt from 446525edefa5fad0ead37b3a7f0353b21f13bedb.\n\nhi vitrine beta 20",
+          "minOSVersion": "16.1"
+        },
+        {
+          "version": "9.1.90",
+          "date": "2026-11-24T03:29:26Z",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/1.0.0-beta.17-LG-2026-11-24-03-23-02/EeveeSpotify-9.1.90-ESR-1.0.0-beta.17-LG-patched.ipa",
+          "size": 137419047,
+          "buildVersion": "02",
+          "buildNumber": "02",
+          "localizedDescription": "**Vitrine 1.0.0-beta.17** on **Spotify 9.1.90**\n\n- `EeveeSpotify-9.1.90-ESR-1.0.0-beta.17-LG.ipa`: for SideStore\n- `EeveeSpotify-9.1.90-ESR-1.0.0-beta.17-LG-patched.ipa`: patched for signing with a certificate, so things like widgets and notifications work\n\nThe AltStore source reads these by name: `-LG.ipa` feeds Spotify Liquid Glass and\n`-LG-patched.ipa` feeds Spotify Liquid Glass patched.\n\nBuilt from e24b6192aa60b5907093fe4f63e2cb1bec1b6edf.\n\nhi vitrine beta 17",
+          "minOSVersion": "16.1"
+        }
+      ]
+    },
+    {
+      "name": "EhPanda",
+      "bundleIdentifier": "app.ehpanda",
+      "developerName": "EhPanda Team",
+      "subtitle": "E-Hentai 非官方客户端",
+      "localizedDescription": "使用 SwiftUI 与 TCA 架构开发的非官方 E-Hentai 客户端，界面接近原生体验，支持画廊浏览、搜索、收藏与下载。注意 2.8.x 起最低要求 iOS 26.0，2.7.x 要求 iOS 17.0。",
+      "iconURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/icon.png",
+      "tintColor": "#8228CC",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-11-30T09:08:57Z",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
+          "size": 21045449,
+          "localizedDescription": "EhPanda 3.1.0 includes the following improvements.\n\n- Tags you keep in My Tags are marked in every list and on gallery pages. Add or remove a tag from its menu, and manage your tag sets in Settings.\n- Webtoons can always be read vertically. Turn it on in Reading settings, and EhPanda switches when a gallery's pages are tall.\n- Waiting downloads are listed in the order they will run, and each gallery's menu can download it now, next or at another place in the queue.\n- The Read button shows the page you will resume at and how far you've read. Lists mark the galleries you've favorited and strike ",
+          "minOSVersion": "27.0",
+          "buildVersion": "170",
+          "buildNumber": "170"
+        },
+        {
+          "version": "3.0.0",
+          "date": "2026-11-12T18:13:21Z",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.0.0/EhPanda-AltStore.ipa",
+          "size": 18858405,
+          "localizedDescription": "EhPanda 3.0 is rebuilt with a new look.\r\n\r\n- Download galleries to read offline, sort them into folders, and keep downloading in the background.\r\n- Jump to galleries around any date with Seek to Date.\r\n- Log in with your username and password again, even behind a Cloudflare check.\r\n- Report comments, see a warning before posting, and block users.\r\n- Larger text, VoiceOver and Voice Control now work across the app.\r\n- Every screen rotates with your device, so the Enables landscape setting is gone.\r\n- The Auto-Lock setting is gone. To lock EhPanda, touch and hold its icon, then choose Require Fa",
+          "minOSVersion": "27.0",
+          "buildVersion": "163",
+          "buildNumber": "163"
+        },
+        {
+          "version": "2.8.1",
+          "date": "2026-07-20T12:12:04Z",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.8.1/EhPanda.ipa",
+          "size": 7352364,
+          "localizedDescription": "1. feat: Adapt to the new Liquid Glass design.\r\n3. fix: Gesture issue in the reading page.\r\n4. fix: Crash issue in eh setting page.\r\n5. fix: A minor issue in search page.",
+          "minOSVersion": "26.0",
+          "buildVersion": "158",
+          "buildNumber": "158"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "We need this permission to save images to your photo library."
+        }
+      },
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/iphone/01-home.png",
+            "width": 1260,
+            "height": 2730
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/iphone/02-detail.png",
+            "width": 1260,
+            "height": 2730
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/iphone/03-reading.png",
+            "width": 1260,
+            "height": 2730
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/iphone/04-comments.png",
+            "width": 1260,
+            "height": 2730
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/iphone/05-downloads.png",
+            "width": 1260,
+            "height": 2730
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/iphone/06-filters.png",
+            "width": 1260,
+            "height": 2730
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/iphone/07-more.png",
+            "width": 1260,
+            "height": 2730
+          }
+        ],
+        "ipad": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/ipad/01-home.png",
+            "width": 2752,
+            "height": 2064
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/ipad/02-reading.png",
+            "width": 2752,
+            "height": 2064
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/ipad/03-downloads.png",
+            "width": 2752,
+            "height": 2064
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/ipad/04-more.png",
+            "width": 2752,
+            "height": 2064
+          }
+        ]
+      }
+    },
     {
       "name": "EmuPC",
       "bundleIdentifier": "io.github.emupc.EmuPC",
@@ -1371,6 +1512,44 @@
       ]
     },
     {
+      "name": "Lily",
+      "bundleIdentifier": "local.lily.ios",
+      "developerName": "Visxoz",
+      "subtitle": "YT Music 客户端",
+      "localizedDescription": "原生 SwiftUI 的 YouTube Music 第三方客户端（非官方、非改版注入）：无缝播放、逐字歌词、离线下载、均衡器与睡眠定时。需 iOS 26.0 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/Visxoz/Lily-ios/main/docs/icon.png",
+      "tintColor": "#2AD49B",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.9",
+          "date": "2026-12-12T01:08:03Z",
+          "downloadURL": "https://github.com/Visxoz/Lily-ios/releases/download/v1.0.9/Lily.ipa",
+          "size": 12435026,
+          "localizedDescription": "<img src=\"https://raw.githubusercontent.com/Visxoz/Lily-ios/v1.0.9/docs/banner.svg\" width=\"100%\" alt=\"Lily: a native YouTube Music client for iPhone\">\n\n## Highlights\n\n- **iPad support.** Lily runs on iPad in any orientation, with tabs down the side, the mini player along the bottom, and side by side layouts in landscape.\n- **Multiple accounts.** Sign in to more than one Google account and switch between them, brand channels included.\n- **Discord Rich Presence.** Show what you're playing on Discord, album art and all.\n- **Chromecast (experimental).** Cast to a TV or speaker. Add the Cast button",
+          "minOSVersion": "26.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "1.0.8",
+          "date": "2026-12-07T23:31:06Z",
+          "downloadURL": "https://github.com/Visxoz/Lily-ios/releases/download/v1.0.8/Lily.ipa",
+          "size": 11185058,
+          "localizedDescription": "<img src=\"https://raw.githubusercontent.com/Visxoz/Lily-ios/v1.0.8/docs/banner.svg\" width=\"100%\" alt=\"Lily: a native YouTube Music client for iPhone\">\r\n\r\n## Automix got a lot better\r\n\r\nAutomix now uses on-device models to actually listen to your music. It finds the beat and the bars, matches tempo, keeps one singer from talking over the next, and picks up on key, so songs blend into each other like a DJ mixed them instead of just fading. To try it, go to Settings, Playback, turn on Automix, then tap Download next to Beat detection (a one-time 21 MB download). Play anything that isn't an album ",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-12-04T23:55:25Z",
+          "downloadURL": "https://github.com/Visxoz/Lily-ios/releases/download/v1.0.7/Lily.ipa",
+          "size": 10240841,
+          "localizedDescription": "<img src=\"https://raw.githubusercontent.com/Visxoz/Lily-ios/v1.0.7/docs/banner.svg\" width=\"100%\" alt=\"Lily: a native YouTube Music client for iPhone\">\n\n**Lily now uses two App IDs. The new Home Screen widget is an extension with an App ID of its own, so installing or updating Lily takes one more of the ten App IDs a free Apple ID can register each week. If your store says you're out of App IDs, wait for an older one to expire, then try again.**\n\n## Top Features\n\n- Downloads and History show their icon on the accent.\n- The engine reads FLAC, ready for lossless sources.\n- Replay tells a year as ",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "LinuxRunner",
       "bundleIdentifier": "dev.linuxrunner.app",
       "developerName": "mxhm11cr",
@@ -1415,6 +1594,44 @@
         "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/main/assets/screenshots/applications/firefox-github.jpg",
         "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/main/assets/screenshots/applications/freecad-metal-iphone.jpg",
         "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/main/assets/screenshots/applications/vesktop-redacted.png"
+      ]
+    },
+    {
+      "name": "Livebox",
+      "bundleIdentifier": "NNSAD.Livebox",
+      "developerName": "noneedtobesad7-sketch",
+      "subtitle": "LC 应用管理",
+      "localizedDescription": "在 LiveContainer 里管理侧载应用：商店源、GitHub 绑定与外链三种更新来源，下载、更新检查、IPA 归档与更新前快照。未签名 IPA，需 iOS 17.6 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/noneedtobesad7-sketch/Livebox/main/screenshots/livebox_icon.png",
+      "tintColor": "#C0702A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2026-12-12T16:50:30Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.7.0/Livebox-2.7.0-unsigned.ipa",
+          "size": 2913460,
+          "localizedDescription": "## 主要变更\n\n- 新增底部「仓库」Tab（商店左边）：搜索 GitHub 仓库，支持按应用名 / 仓库名 / 作者三种方式\n- 搜索栏右侧标签按钮：模拟器 / 音乐 / 视频 / 工具 / 游戏 / 侧载，可与名称组合搜索\n- 搜索栏下方「仅 ipa」开关：只保留 Release 里带 .ipa 资产的仓库\n- 结果按 10 条分页，最多加载 20 条；未搜索时不显示列表\n- 仓库详情：顶部头像/Star/topics，Release 与资产列表（仅 ipa 开关决定是否只显示 .ipa）；右上角「关注」「添加」\n- 搜索栏下方「我的关注」「我的仓库」：本地保存的关注列表与仓库列表\n- 从仓库下载的 ipa：新安装会绑定该仓库（出现在应用页「已绑定」），更新则把仓库加入「我的仓库」\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.7.0 (build 68) |\n| 基线 | 2.6.4 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `E768BFC21506AE6557B79A28DE9299B27A97B5820C986C2D2905376BC18E06",
+          "minOSVersion": "17.6",
+          "buildVersion": "68",
+          "buildNumber": "68"
+        },
+        {
+          "version": "2.6.4",
+          "date": "2026-12-12T15:52:17Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.6.4/Livebox-2.6.4-unsigned.ipa",
+          "size": 2826165,
+          "localizedDescription": "- 应用页长按修复：磁贴由 Button 改为点按启动 + 长按手势，长按会弹出可滚动的操作面板（上一版长按被按钮手势吞掉，弹不出来）",
+          "minOSVersion": "17.6"
+        },
+        {
+          "version": "2.6.3",
+          "date": "2026-12-12T15:35:18Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.6.3/Livebox-2.6.3-unsigned.ipa",
+          "size": 2826812,
+          "localizedDescription": "## 主要变更\n\n- 安装/更新统一按多任务状态切换：多任务启用 → 交给 LiveContainer（原流程）；未启用 + 开关打开 → 文件级安装/更新（新装也直接放入 Applications）；未启用 + 开关关闭 → 提示需要多任务\n- 设置开关改名为「文件级安装更新」，仍位于「Livebox 运行状态」的多任务状态下方，多任务启用时不可打开\n- 文件级更新成功后补全安装记录并刷新列表：商店详情不再停在「安装」，已更新的版本显示「最新」\n- 旧 .app 没有 LCAppInfo.plist 时不再静默继续，直接取消并提示，避免新建空容器导致数据看起来丢失\n- 应用页长按由系统菜单改为可滚动的「操作」面板（搜索/更新源/回退/分享 plist/删除），不再出现下滑复位、选不到底部项的问题\n- 日志：文件级安装/更新分别写 `Install (file-level)`、`FileUpdate` / `FileInstall`\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.6.3 (build 66) |\n| 基线 | 2.6.2 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |",
+          "minOSVersion": "17.6"
+        }
       ]
     },
     {
@@ -1910,175 +2127,6 @@
         "entitlements": [],
         "privacy": {}
       }
-    },
-    {
-      "name": "MoviePilotLite",
-      "bundleIdentifier": "com.altman.moviepilot",
-      "developerName": "singleton-altman",
-      "subtitle": "MoviePilot 跨端客户端",
-      "localizedDescription": "基于 MoviePilot 的 Flutter 跨端客户端，对接 MoviePilot v2 API，在手机上完成订阅、搜索、下载、整理与系统运维等常用操作。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.webp",
-      "tintColor": "#31D7AE",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.3.3",
-          "date": "2026-12-04T13:12:49Z",
-          "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-12-04/ios-v1.3.3-2026-12-04.ipa",
-          "size": 37758545,
-          "buildVersion": "04",
-          "buildNumber": "04",
-          "localizedDescription": "MoviePilot Release\n\n- Version: 1.3.3\n- Build Date: 2026-12-04\n- Android: Signed universal APK\n- Android: Signed arm64-v8a APK\n- iOS: Unsigned IPA\n\niOS 安装说明：\n- IPA 为未签名包\n- 请使用自己的 Apple Developer 账号通过 AltStore、Sideloadly 或 Xcode 进行签名安装\n\n\n## What's Changed\n* fix(push): iOS 设置 JPush Alias 报 6002 超时且提示原始异常串 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/166\n* feat: 适配 Vue 插件（PVE 守护神 / 爱快路由 / 豆瓣档案 / 夸克网盘 / 随机图床） by @xijin285 in https://github.com/singleton-altman/MoviePilotLite/pull/167\n* feat(media_detail): 豆瓣评论与详情页 UI 优化 by @singleton-altman in https://github.com/s",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.3.1",
-          "date": "2026-11-06T06:45:48Z",
-          "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.1-2026-11-06/ios-v1.3.1-2026-11-06.ipa",
-          "size": 37490597,
-          "buildVersion": "06",
-          "buildNumber": "06",
-          "localizedDescription": "MoviePilot Release\n\n- Version: 1.3.1\n- Build Date: 2026-11-06\n- Android: Signed universal APK\n- Android: Signed arm64-v8a APK\n- iOS: Unsigned IPA\n\niOS 安装说明：\n- IPA 为未签名包\n- 请使用自己的 Apple Developer 账号通过 AltStore、Sideloadly 或 Xcode 进行签名安装\n\n\n## What's Changed\n* fix(android): 订阅日历小组件去除重复时间文案并适配更多尺寸 by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/163\n* 适配 MoviePilot v3 与多服务器:信封按形状解封、设置原生类型、媒体库按可用服务器加载 by @anlan-home in https://github.com/singleton-altman/MoviePilotLite/pull/154\n* Dev by @singleton-altman in https://github.com/singleton-altman/MoviePilotLite/pull/164\n\n\n*",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-11-06T05:26:51Z",
-          "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.0-2026-11-06/ios-v1.3.0-2026-11-06.ipa",
-          "size": 37490129,
-          "buildVersion": "06",
-          "buildNumber": "06",
-          "localizedDescription": "MoviePilot Release\n\n- Version: 1.3.0\n- Build Date: 2026-11-06\n- Android: Signed universal APK\n- Android: Signed arm64-v8a APK\n- iOS: Unsigned IPA\n\niOS 安装说明：\n- IPA 为未签名包\n- 请使用自己的 Apple Developer 账号通过 AltStore、Sideloadly 或 Xcode 进行签名安装\n\n\n## What's Changed\n* feat: 随机图床插件原生适配 (RandomPic v2.3.1) by @xijin285 in https://github.com/singleton-altman/MoviePilotLite/pull/161\n\n## New Contributors\n* @xijin285 made their first contribution in https://github.com/singleton-altman/MoviePilotLite/pull/161\n\n**Full Changelog**: https://github.com/singleton-altman/MoviePilotLite/compare/release-v1.3.0-2026-10-30.",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/recommend.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/explorer.webp"
-      ]
-    },
-    {
-      "name": "Musly",
-      "bundleIdentifier": "com.dddevid.musly",
-      "developerName": "dddevid",
-      "subtitle": "自建音乐库播放器",
-      "localizedDescription": "免费的 Navidrome 客户端兼 Subsonic 播放器，界面参考 Apple Music。可串流自己搭在 Navidrome、Subsonic 或 Airsonic 上的音乐库。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/icon.webp",
-      "tintColor": "#A630C3",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.1.0",
-          "date": "2026-12-08T16:59:41Z",
-          "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.1.0/musly-ios.ipa",
-          "size": 14410784,
-          "localizedDescription": "## 🎉 Musly v2.1.0\n\n### 📦 Downloads\n\n**Android:**\n- `app-release.apk` (universal APK for all devices)\n\n**iOS:**\n- `musly-ios.ipa` (sideload with AltStore, Sideloadly, or similar — not signed, iOS 15.0+)\n\n**Windows:**\n- `musly-setup.exe` (setup installer, run to install Musly)\n- `musly-windows.zip` (portable version, extract and run)\n\n**macOS:**\n- `musly-macos.dmg` (drag Musly.app to Applications — not notarized)\n\n**Linux:**\n- `*.deb` (Debian, Ubuntu, Linux Mint)\n- `*.rpm` (Fedora, RHEL, openSUSE)\n- `*.pkg.tar.zst` (Arch Linux, Manjaro)\n- `*.AppImage` (Universal AppImage for any distro)\n- `*.fla",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.0.3",
-          "date": "2026-10-18T18:19:33Z",
-          "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.0.3/musly-ios.ipa",
-          "size": 14317899,
-          "localizedDescription": "## 🎉 Musly v2.0.3\n\n### 📦 Downloads\n\n**Android:**\n- `app-release.apk` (universal APK for all devices)\n\n**iOS:**\n- `musly-ios.ipa` (sideload with AltStore, Sideloadly, or similar — not signed, iOS 15.0+)\n\n**Windows:**\n- `musly-setup.exe` (setup installer, run to install Musly)\n- `musly-windows.zip` (portable version, extract and run)\n\n**macOS:**\n- `musly-macos.dmg` (drag Musly.app to Applications — not notarized)\n\n**Linux:**\n- `*.deb` (Debian, Ubuntu, Linux Mint)\n- `*.rpm` (Fedora, RHEL, openSUSE)\n- `*.pkg.tar.zst` (Arch Linux, Manjaro)\n- `*.AppImage` (Universal AppImage for any distro)\n- `*.fla",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-08-26T20:40:22Z",
-          "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.0.2/musly-ios.ipa",
-          "size": 13928367,
-          "localizedDescription": "## 🎉 Musly v2.0.2\n\n### 📦 Downloads\n\n**Android:**\n- `app-release.apk` (universal APK for all devices)\n\n**iOS:**\n- `musly-ios.ipa` (sideload with AltStore, Sideloadly, or similar — not signed)\n\n**Windows:**\n- `musly-setup.exe` (setup installer, run to install Musly)\n- `musly-windows.zip` (portable version, extract and run)\n\n**macOS:**\n- `musly-macos.dmg` (drag Musly.app to Applications — not notarized)\n\n**Linux:**\n- `musly-linux-x64.tar.gz` (extract and run musly)\n\n### 📝 Changelog\nSee [CHANGELOG.md](https://github.com/dddevid/Musly/blob/master/CHANGELOG.md)\n\n### 🌍 Translations\nContribute transla",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/images/player.webp"
-      ]
-    },
-    {
-      "name": "NeoFreeBird",
-      "bundleIdentifier": "com.atebits.Tweetie2",
-      "developerName": "NeoFreeBird",
-      "subtitle": "Modified Twitter with classic branding and QoL tweaks",
-      "localizedDescription": "NeoFreeBird is a modified Twitter app with classic branding reverts, BHTwitter, and other quality-of-life modifications. Open the NeoFreeBird settings by holding the Twitter/X icon at the top of the main feed.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
-      "tintColor": "#ADD628",
-      "category": "social",
-      "versions": [
-        {
-          "version": "7.4.2",
-          "date": "2026-12-10T22:04:15Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
-          "size": 295337284,
-          "localizedDescription": "# Version 7.4.2\r\n\r\n## Fixes\r\n- Fixed tweets and replies being unable to be sent\r\n- Fixed extremely slow loading times by @tristanpinto in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n## New Contributors\r\n* @tristanpinto made their first contribution in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v7.4.1...v7.4.2",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "6.11.1",
-          "date": "2026-12-10T04:11:02Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-Twitter_6.11.1_12.51.ipa",
-          "size": 295310976,
-          "localizedDescription": "# Version 6.11.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on the Dim theme\r\n- Fixed the “Lock Twitter” option permanently locking users out of the app\r\n- Fixed the web reply option not workin",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "7.4.1",
-          "date": "2026-12-10T04:09:31Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-Twitter_7.4.1_12.51.ipa",
-          "size": 295331780,
-          "localizedDescription": "# Version 7.4.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Added a manual login button (click this once you’ve finished logging in through the web view but are stuck at the home timeline)\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline1.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline3.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline4.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline5.webp"
-      ]
-    },
-    {
-      "name": "NusaNX",
-      "bundleIdentifier": "com.nusanx.studio",
-      "developerName": "optimalabsistem",
-      "subtitle": "Switch 游戏转原生应用",
-      "localizedDescription": "NusaNX 能把 Nintendo Switch 的游戏容器（.nsp / .xci）在设备上直接转换成原生 iOS / iPadOS ARM64 应用，并调用 Apple Metal 渲染。需要自备游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
-      "tintColor": "#30B582",
-      "category": "games",
-      "versions": [
-        {
-          "version": "0.3.1",
-          "date": "2026-11-29T11:54:38Z",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3.1/NusaNX-0.3.1.ipa",
-          "size": 11600073,
-          "localizedDescription": "### Fixes & Improvements\r\n    - **Unreal Engine Shader Scanning:** Added support for\r\n    unencrypted UE4 v9 FrozenIndex `.pak` files, raised scan limits\r\n    (512 MB per member / 4 GB total), split archive vs. inline scan\r\n    budgets, and improved IoStore TOC diagnostics.\r\n    - **NVN / OpenGL & Metal Runtime:** Clamped and vertically scaled\r\n    tall 2D/buffer textures to stay within Metal's 16,384 px texture\r\n    height limit, added non-black frame & GL shader/PSO diagnostics,\r\n    and removed false `[RED]` log warnings on missing optional\r\n    pipeline prewarm seed lists.\r\n    - **Service",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.1",
-          "date": "2026-11-18T15:08:38Z",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/v0.1.1-beta/NusaNX.0.1.1.Beta.ipa",
-          "size": 4820492,
-          "localizedDescription": "## Fixed & Improved\r\n\r\n    - Fixed a file picker bug.\r\n    - Fixed excessive texture re-uploads causing severe FPS drops in Grand Bazaar and Other Games.\r\n   \r\n    ## Experimental\r\n\r\n    - Added on-device `.nup` support, including updates and DLC.\r\n    - Some shaders and character textures may still appear black.\r\n    - Game compatibility varies; LiveContainer may require the file picker fix.\r\n\r\n    ## Requirements\r\n\r\n    **For running converted games:**\r\n    - **iPad:** Apple M1 chip or later, running iPadOS 26.0 or later.\r\n    - **iPhone:** A17 Pro chip or later, running iOS 26.0 or later.\r\n",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1",
-          "date": "2026-11-17T23:47:36Z",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/v0.1-beta/NusaNX.0.1.Beta.ipa",
-          "size": 4731271,
-          "localizedDescription": "NusaNx converts supported Nintendo Switch game dumps into standalone native iOS and iPadOS IPA packages, directly on your device.\r\n\r\n  ## Features\r\n  - Import and extract `.nsp` and `.xci` game containers on-device.\r\n  - Build standalone unsigned IPA packages from supported games.\r\n  - Native ARM64 game execution with Apple Metal 4 graphics.\r\n  - On-device shader translation.\r\n  - Touch controls and physical controller support.\r\n  - Hardened beta build with integrity checks, symbol stripping, and reduced metadata exposure.\r\n\r\n  ## Requirements\r\n  For running converted games:\r\n  - **iPad:** App",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/images/main.webp"
-      ]
     }
   ],
   "news": []

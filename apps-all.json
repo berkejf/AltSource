@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，160 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，165 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -240,6 +240,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/wallet.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/pairing.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/wallpapers.webp"
+      ]
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "本机装侧载工具",
+      "localizedDescription": "在 iPhone 本机直接安装 AltStore、SideStore 等侧载工具的开源应用，不用电脑配合。需 iOS 17.4 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/site/assets/icon.png",
+      "tintColor": "#CD6927",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-11T20:08:05Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.2.0/AltLoad.ipa",
+          "size": 12655110,
+          "localizedDescription": "## AltLoad 2.2.0\n\nLocalDevVPN left the App Store, so AltLoad now works with WireGuard, and a step-by-step guide sets it up for you.\n\n### New\n- **No more LocalDevVPN.** AltLoad adds its own tunnel to the free WireGuard app and answers it on your iPhone. Only the address your iPhone uses to reach itself goes through it, so your browsing never does.\n- **Works with other apps.** SideStore, StikDebug and other apps made for LocalDevVPN can use the same tunnel. Turn on **Work for other apps** in VPN Options.\n- **First steps.** A new install shows you how to pair your iPhone and turn on the VPN, one ",
+          "minOSVersion": "17.4",
+          "buildVersion": "19",
+          "buildNumber": "19"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-12-05T17:07:26Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.1.0/AltLoad.ipa",
+          "size": 12394782,
+          "localizedDescription": "## AltLoad 2.1.0\n\nPick the version you install, nightlies show as nightlies, and pairing files that didn't work now do.\n\n### New\n- **Pick a version.** Advanced Options on the install screen lists every version of the app that runs on your iPhone. A picked version stays on refresh until you choose Latest again.\n- **Logs in Settings.** The log is a box at the bottom of Settings, with Copy, Share, Clear and Report a Problem under it.\n- **Settings › Advanced** holds Certificate Name, Background Keep-Alive and Sources, so Settings is shorter.\n- **Tool logos** in Tools.\n\n### Fixed\n- **Nightlies.** A",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-30T08:15:15Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
+          "size": 13689198,
+          "localizedDescription": "## AltLoad 2.0.0\n\nSideStore signs in again, AltLoad works with Shortcuts, and certificates are reused instead of revoked.\n\n### New\n- **Shortcuts.** 31 actions to refresh and install apps, set the location or play a route, check LocalDevVPN, place pairing files, fix SideStore's sign-in and more.\n- **Use SideStore's certificate.** When an Apple ID has no certificate left, AltLoad can sign with SideStore's instead of revoking it. For AltStore or another app, import its .p12 in Tools › Certificates.\n- **Increased Memory Limit** is added to IPAs you bring yourself. If Apple refuses it, the app is s",
+          "minOSVersion": "17.4"
+        }
       ]
     },
     {
@@ -1295,6 +1333,28 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/images/analysis.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/images/download.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/images/my.webp"
+      ]
+    },
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "subtitle": "原生音乐客户端",
+      "localizedDescription": "独立维护的原生音乐客户端，应用不内置音乐平台，在「设置 › 插件」安装第三方插件后接入音源，可用功能由插件决定。支持逐字歌词、歌单、下载与 iCloud 同步。IPA 未签名，需签名后安装。2026-12-07 曾因腾讯音乐侵权通知清空仓库，现已带着插件化新版回归。",
+      "iconURL": "https://raw.githubusercontent.com/Wow-CaiCai/Coda/main/docs/assets/icon.png",
+      "tintColor": "#6B26BA",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.6",
+          "date": "2026-12-12T19:46:02Z",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
+          "size": 11041413,
+          "localizedDescription": "### 新增\n\n- 新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。\n- iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\n- iOS 与 iPadOS 支持 AutoMix，与 Mac 使用同一套 MeloX AutoMix：可选智能混音或固定交叉淡化，并可设置过渡长度、淡化曲线、速度匹配、跳过安静的开头与分析失败时的处理方式等；交接期间进度条下方显示「混音中」与过渡进度。\n- 新增「期望音质」：Wi-Fi 与蜂窝网络（Mac 为常规网络与个人热点、低数据模式）各设一档，可选标准、较高、极高、无损、Hi-Res、母带或最高，按当前网络生效；音源达不到时使用能找到的最高音质，并可开启「优先全景声」。\n- 「音源优选」改为按歌曲逐项列出官方音源的各档音质与各自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间）；新增「本地」分区，列出已下载与已缓存的文件，可直接切换并从当前位置继续播放，无需联网。\n- 支持自定义音源返回的加密音频，完整下载并解密后播放；加密音频与逐字歌词由应用的统一解密入口处理，对所有插件开放。\n- 新增「听歌报告」：按周、月、年或全部时间统计听歌时长、最常听的歌曲与歌手、听歌趋势、听歌时段与最长连续听歌天数，可生成分享卡片并存储到照片；记录保存在本机，无需登录，可在",
+          "minOSVersion": "16.0",
+          "buildVersion": "101",
+          "buildNumber": "101"
+        }
       ]
     },
     {
@@ -3396,6 +3456,44 @@
       ]
     },
     {
+      "name": "Lily",
+      "bundleIdentifier": "local.lily.ios",
+      "developerName": "Visxoz",
+      "subtitle": "YT Music 客户端",
+      "localizedDescription": "原生 SwiftUI 的 YouTube Music 第三方客户端（非官方、非改版注入）：无缝播放、逐字歌词、离线下载、均衡器与睡眠定时。需 iOS 26.0 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/Visxoz/Lily-ios/main/docs/icon.png",
+      "tintColor": "#2AD49B",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.9",
+          "date": "2026-12-12T01:08:03Z",
+          "downloadURL": "https://github.com/Visxoz/Lily-ios/releases/download/v1.0.9/Lily.ipa",
+          "size": 12435026,
+          "localizedDescription": "<img src=\"https://raw.githubusercontent.com/Visxoz/Lily-ios/v1.0.9/docs/banner.svg\" width=\"100%\" alt=\"Lily: a native YouTube Music client for iPhone\">\n\n## Highlights\n\n- **iPad support.** Lily runs on iPad in any orientation, with tabs down the side, the mini player along the bottom, and side by side layouts in landscape.\n- **Multiple accounts.** Sign in to more than one Google account and switch between them, brand channels included.\n- **Discord Rich Presence.** Show what you're playing on Discord, album art and all.\n- **Chromecast (experimental).** Cast to a TV or speaker. Add the Cast button",
+          "minOSVersion": "26.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "1.0.8",
+          "date": "2026-12-07T23:31:06Z",
+          "downloadURL": "https://github.com/Visxoz/Lily-ios/releases/download/v1.0.8/Lily.ipa",
+          "size": 11185058,
+          "localizedDescription": "<img src=\"https://raw.githubusercontent.com/Visxoz/Lily-ios/v1.0.8/docs/banner.svg\" width=\"100%\" alt=\"Lily: a native YouTube Music client for iPhone\">\r\n\r\n## Automix got a lot better\r\n\r\nAutomix now uses on-device models to actually listen to your music. It finds the beat and the bars, matches tempo, keeps one singer from talking over the next, and picks up on key, so songs blend into each other like a DJ mixed them instead of just fading. To try it, go to Settings, Playback, turn on Automix, then tap Download next to Beat detection (a one-time 21 MB download). Play anything that isn't an album ",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-12-04T23:55:25Z",
+          "downloadURL": "https://github.com/Visxoz/Lily-ios/releases/download/v1.0.7/Lily.ipa",
+          "size": 10240841,
+          "localizedDescription": "<img src=\"https://raw.githubusercontent.com/Visxoz/Lily-ios/v1.0.7/docs/banner.svg\" width=\"100%\" alt=\"Lily: a native YouTube Music client for iPhone\">\n\n**Lily now uses two App IDs. The new Home Screen widget is an extension with an App ID of its own, so installing or updating Lily takes one more of the ten App IDs a free Apple ID can register each week. If your store says you're out of App IDs, wait for an older one to expire, then try again.**\n\n## Top Features\n\n- Downloads and History show their icon on the accent.\n- The engine reads FLAC, ready for lossless sources.\n- Replay tells a year as ",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "LinuxRunner",
       "bundleIdentifier": "dev.linuxrunner.app",
       "developerName": "mxhm11cr",
@@ -3440,6 +3538,44 @@
         "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/main/assets/screenshots/applications/firefox-github.jpg",
         "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/main/assets/screenshots/applications/freecad-metal-iphone.jpg",
         "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/main/assets/screenshots/applications/vesktop-redacted.png"
+      ]
+    },
+    {
+      "name": "Livebox",
+      "bundleIdentifier": "NNSAD.Livebox",
+      "developerName": "noneedtobesad7-sketch",
+      "subtitle": "LC 应用管理",
+      "localizedDescription": "在 LiveContainer 里管理侧载应用：商店源、GitHub 绑定与外链三种更新来源，下载、更新检查、IPA 归档与更新前快照。未签名 IPA，需 iOS 17.6 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/noneedtobesad7-sketch/Livebox/main/screenshots/livebox_icon.png",
+      "tintColor": "#C0702A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2026-12-12T16:50:30Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.7.0/Livebox-2.7.0-unsigned.ipa",
+          "size": 2913460,
+          "localizedDescription": "## 主要变更\n\n- 新增底部「仓库」Tab（商店左边）：搜索 GitHub 仓库，支持按应用名 / 仓库名 / 作者三种方式\n- 搜索栏右侧标签按钮：模拟器 / 音乐 / 视频 / 工具 / 游戏 / 侧载，可与名称组合搜索\n- 搜索栏下方「仅 ipa」开关：只保留 Release 里带 .ipa 资产的仓库\n- 结果按 10 条分页，最多加载 20 条；未搜索时不显示列表\n- 仓库详情：顶部头像/Star/topics，Release 与资产列表（仅 ipa 开关决定是否只显示 .ipa）；右上角「关注」「添加」\n- 搜索栏下方「我的关注」「我的仓库」：本地保存的关注列表与仓库列表\n- 从仓库下载的 ipa：新安装会绑定该仓库（出现在应用页「已绑定」），更新则把仓库加入「我的仓库」\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.7.0 (build 68) |\n| 基线 | 2.6.4 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `E768BFC21506AE6557B79A28DE9299B27A97B5820C986C2D2905376BC18E06",
+          "minOSVersion": "17.6",
+          "buildVersion": "68",
+          "buildNumber": "68"
+        },
+        {
+          "version": "2.6.4",
+          "date": "2026-12-12T15:52:17Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.6.4/Livebox-2.6.4-unsigned.ipa",
+          "size": 2826165,
+          "localizedDescription": "- 应用页长按修复：磁贴由 Button 改为点按启动 + 长按手势，长按会弹出可滚动的操作面板（上一版长按被按钮手势吞掉，弹不出来）",
+          "minOSVersion": "17.6"
+        },
+        {
+          "version": "2.6.3",
+          "date": "2026-12-12T15:35:18Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.6.3/Livebox-2.6.3-unsigned.ipa",
+          "size": 2826812,
+          "localizedDescription": "## 主要变更\n\n- 安装/更新统一按多任务状态切换：多任务启用 → 交给 LiveContainer（原流程）；未启用 + 开关打开 → 文件级安装/更新（新装也直接放入 Applications）；未启用 + 开关关闭 → 提示需要多任务\n- 设置开关改名为「文件级安装更新」，仍位于「Livebox 运行状态」的多任务状态下方，多任务启用时不可打开\n- 文件级更新成功后补全安装记录并刷新列表：商店详情不再停在「安装」，已更新的版本显示「最新」\n- 旧 .app 没有 LCAppInfo.plist 时不再静默继续，直接取消并提示，避免新建空容器导致数据看起来丢失\n- 应用页长按由系统菜单改为可滚动的「操作」面板（搜索/更新源/回退/分享 plist/删除），不再出现下滑复位、选不到底部项的问题\n- 日志：文件级安装/更新分别写 `Install (file-level)`、`FileUpdate` / `FileInstall`\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.6.3 (build 66) |\n| 基线 | 2.6.2 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |",
+          "minOSVersion": "17.6"
+        }
       ]
     },
     {
@@ -6221,6 +6357,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
+      ]
+    },
+    {
+      "name": "小浣熊阅读",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "开源小说阅读器",
+      "localizedDescription": "开源 iOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持搜书、书架、本地 TXT/EPUB、离线听书与漫画。应用不提供书源，书源需自行导入。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#28B85F",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.1.24",
+          "date": "2026-12-12T20:45:44Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.24/legado-ios-v0.1.24-build39-unsigned.ipa",
+          "size": 31960557,
+          "localizedDescription": "小浣熊阅读 0.1.24（构建 39），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 正文支持简繁转换。长按选中文字后，可以划线、写批注，或为本书添加净化规则。\n- 有声书可以调节播放倍速、定时关闭，也可以按书设置跳过片头和片尾的时长。\n- 在阅读统计的热力图上点选日期，可查看当天的阅读时间轴。\n- 支持用键盘、翻页器或手柄翻页。漫画可选上下滚动、从左往右或从右往左翻页。\n- 改进书源兼容性，支持通过阅读口令导入书源和净化规则。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。此版本尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "minOSVersion": "15.0",
+          "buildVersion": "39",
+          "buildNumber": "39"
+        },
+        {
+          "version": "0.1.23",
+          "date": "2026-12-12T12:12:17Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.23/legado-ios-v0.1.23-build38-unsigned.ipa",
+          "size": 30903779,
+          "localizedDescription": "小浣熊阅读 0.1.23（构建 38），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 适配 iPhone Duo（#29）。进入「外观 → 阅读布局」可选自动、单页或双页。横向半折时，上屏显示正文，下屏保留进度条和阅读工具。\n- 展开、合拢或调整窗口大小时保留阅读位置。双页适用于分页文字，空间不足时会回到单页。书架网格可按宽度自动显示 2 到 6 列，也可保留手动列数。\n- 新增多人朗读，可为不同角色分配音色。书架支持并发追更，正文加载失败时可直接换源。\n\n请下载未签名 IPA，用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已在 iPhone Duo 模拟器验证阅读流程，横折布局使用模拟折痕测试，尚未在真机上验证安装和开合。\n\n应用不提供书源或在线书库，在线阅读请自行导入书源。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.22",
+          "date": "2026-12-11T15:40:34Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.22/legado-ios-v0.1.22-build37-unsigned.ipa",
+          "size": 30550874,
+          "localizedDescription": "小浣熊阅读 0.1.22（构建 37），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读预设支持分别导入日间与夜间自定义背景图片，并可独立设置与重置文字颜色，开启外观联动后可跟随系统自动切换。\n- 修复 iOS 17 等环境下无法选定 JSON 文件导入朗读引擎的问题，增强各类编码与字段格式兼容；微软 Edge 在线朗读扩展至 14 个中文音色（含云扬 `zh-CN-YunyangNeural`）。\n- 修复快速连续点击翻页时偶发动画中断瞬跳的问题（覆盖、滑动、仿真模式）。\n- 修复 iOS 15 退出阅读后底部标签栏消失、批量测试书源崩溃及多处稳定性问题。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。",
+          "minOSVersion": "15.0"
+        }
       ]
     },
     {
