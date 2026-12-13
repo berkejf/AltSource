@@ -1,6 +1,6 @@
 # 我的软件源
 
-把多个上游软件源**去重合并**成自己的 AltStore 源，版本数据直接从各项目的官方 GitHub 仓库拉。共 **81 个应用**，全部中文简介。
+把多个上游软件源**去重合并**成自己的 AltStore 源，版本数据直接从各项目的官方 GitHub 仓库拉。共 **165 个应用**，全部中文简介，每天巡查新增热门侧载项目。
 
 因为 LiveContainer 的源列表最多只显示 50 个，所以按更新时间倒序，**每 50 个切一个源**。应用变多会自动多切一个，不用改配置。
 
@@ -12,13 +12,31 @@
 https://raw.githubusercontent.com/vaeann/AltSource/main/apps.json
 ```
 
-**热门应用源②**（31 个，次新的）
+**热门应用源②**（50 个，次新的）
 
 ```
 https://raw.githubusercontent.com/vaeann/AltSource/main/apps-2.json
 ```
 
-以后有第 3 批就是 `apps-3.json`，以此类推。
+**热门应用源③**（50 个）
+
+```
+https://raw.githubusercontent.com/vaeann/AltSource/main/apps-3.json
+```
+
+**热门应用源④**（15 个，最早更新的）
+
+```
+https://raw.githubusercontent.com/vaeann/AltSource/main/apps-4.json
+```
+
+四个都订阅就是全部 165 个。以后有第 5 批就是 `apps-5.json`，以此类推。
+
+**全量源**（165 个一口气全给，不受 50 个限制的客户端用这个）
+
+```
+https://raw.githubusercontent.com/vaeann/AltSource/main/apps-all.json
+```
 
 支持 **LiveContainer / Feather / SideStore / AltStore**。
 
@@ -53,30 +71,32 @@ Erosion-CN                          ← 应用名（客户端 16pt 粗体）
 
 所以只要作者在自己的仓库发了新版，下一次构建就是最新的。
 
-**上游源（23 个官方 + 3 个兜底）**：只用来提供上面那些静态信息，以及给少数不在 GitHub 发布的应用（如 Delta、Clip 走 `cdn.altstore.io`）提供数据。
-
-原始 133 条 → 按 bundle id 去重 99 → 按名称去重 **94**。
+**上游源（27 个官方 + 3 个兜底）**：只用来提供上面那些静态信息，以及给少数不在 GitHub 发布的应用（如 Delta、Clip 走 `cdn.altstore.io`）提供数据。手工登记的应用在 `manual/extra.json`，算一个官方源参与合并。
 
 ## 目录说明
 
 | 文件 | 作用 |
 |---|---|
-| `apps.json` | **最终产物**，客户端拉的就是这个 |
-| `sources.toml` | 上游源列表 + 源本身的信息 |
+| `apps.json` / `apps-2.json` / `apps-3.json` / `apps-4.json` | **最终产物**，每 50 个切一份，客户端拉的就是这些 |
+| `apps-all.json` | 全量版，165 个都在一个文件里 |
+| `sources.toml` | 上游源列表 + 源本身的信息 + 不收录名单 |
+| `manual/extra.json` | 手工登记的应用（没有现成源的项目） |
 | `zh.json` | bundle id → 中文简介 / 副标题 |
 | `build.py` | 合并引擎：抓取 → 去重 → 中文化 → 配主题色 |
 | `sync_repo.py` | 用各项目官方仓库的 Release 覆盖版本数据 |
+| `split.py` | 按更新时间排序，每 50 个切一个源文件 |
+| `guard.py` | 提交前守卫：应用数暴跌或版本日期大面积倒退就拦下不提交 |
 | `_incoming/` | 上游源缓存，供离线构建 |
 | `add_app.py` | 可选：单独给某个 GitHub 仓库生成配置文件（见下） |
 | `.github/workflows/update.yml` | 每 6 小时自动跑一次 |
 
 ## 自动更新怎么跑
 
-Actions **每 6 小时**跑一次：
+Actions **每 6 小时**跑一次，另外每天巡查新应用时也会主动触发一次：
 
 1. `build.py --refresh`：重新抓上游源，去重合并，保证应用清单完整；
 2. `sync_repo.py`：逐个访问每个应用的官方仓库，把版本数据换成 Release 里的真实值；
-3. 有变化才提交，没变化什么都不做。
+3. `split.py` 切分、`guard.py` 检查，有变化才提交，没变化什么都不做。
 
 想立刻更新：仓库页 → **Actions → 更新软件源 → Run workflow**。
 
@@ -95,7 +115,7 @@ tier = 0    # 0 = 官方源，1 = 聚合源（不写默认 1）
 
 **方式一：手工登记（最省事）**
 
-在 `manual/extra.json` 的 `apps` 数组里加一个对象，填好 `bundleIdentifier`、`name`、`iconURL`，版本先填一条最新的：
+在 `manual/extra.json` 的 `apps` 数组里加一个对象，填好 `bundleIdentifier`、`name`、`iconURL`，版本先填一个最新的：
 
 ```json
 {
@@ -118,6 +138,8 @@ tier = 0    # 0 = 官方源，1 = 聚合源（不写默认 1）
 ```
 
 然后在 `zh.json` 里补一条中文简介（key 就是 bundle id）。之后 `sync_repo.py` 会自动去它的仓库补齐历史版本并持续跟进更新。
+
+注意：只改 `manual/extra.json` 不会触发自动更新，要去 Actions 手动点一次 Run workflow（改 `sources.toml` / `zh.json` 会自动触发）。
 
 **方式二：自动读 bundle id（不确定包名时用）**
 
