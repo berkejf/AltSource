@@ -294,6 +294,22 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.1.10",
+          "date": "2026-12-13T14:09:45Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
+          "size": 980404,
+          "localizedDescription": "## What's New in v0.1.10\n\n- **Sandbox Token (`YangJiiii/blobswap` compatibility)**: added **About → Sandbox Token (blobswap)** so you can paste and consume sandbox-extension tokens from [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) (`hotd0g` activation helper), allowing Facet to run with any custom Bundle ID alongside other `hotd0g` tools on a single explicit-App-ID certificate.\n- Added [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) to Credits & README.\n\n### 更新内容\n- **适配 `YangJiiii/blobswap` 沙盒 Token**：新增「关于 → 沙盒 Token（blobswap）」，支持一键粘贴导入并消费 [YangJiiii/blobswap](https",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.1.9",
+          "date": "2026-12-13T10:22:09Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.9/Facet_0.1.9.ipa",
+          "size": 966982,
+          "localizedDescription": "## What's New in v0.1.9\n\n- **Control Center Widgets (iOS 18+)**: added **Clear Badges & Respring** (configurable for all apps or a single app), **Clear All App Badges**, and **Refresh SpringBoard** buttons.\n- **Shortcuts (App Intents)**: added **Clear Badges & Respring**, **Clear All App Badges**, **Clear App Badge** (pick any single app), and **Refresh SpringBoard** actions.\n- **System Tweaks**: moved **Show seconds in system time (`HH:mm:ss`)** into its own **Date & Time** section and clarified it does not affect the status bar.\n\n### 更新内容\n- **控制中心小组件（iOS 18+）**：新增「清空角标并注销」（支持留空清全部或单独指定单个 App",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.8",
           "date": "2026-12-12T18:50:49Z",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.5.ipa",
@@ -302,22 +318,6 @@
           "minOSVersion": "16.0",
           "buildVersion": "1",
           "buildNumber": "1"
-        },
-        {
-          "version": "0.1.7",
-          "date": "2026-12-12T14:17:08Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.7/Facet_0.1.7.ipa",
-          "size": 787925,
-          "localizedDescription": "### Added\n- **Status Bar (iOS 27+)**: cellular **Network type** selector (`5G`, `5GA`, `5G+`, `5G UW`, `5G UC`, `5GE`, `4G`, `LTE`, `LTE-A`, `LTE+`, `3G`, `EDGE`, `GPRS`, `1x`, `Satellite`, `None`), defaulting to `5G`.\n- **Status Bar (iOS 27+)**: **Hide Bluetooth** toggle (`STStatusBarDataBluetoothEntry`).",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.6",
-          "date": "2026-12-12T13:28:20Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.6/Facet_0.1.5.ipa",
-          "size": 752452,
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.1.6/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- **Status Bar Restore**: always remove `StatusBarOverrides.archive` and `statusBarOverrides` directly (with read-back verification) instead of writing back a potentially stale backup from a previous install/re-sign, and keep the restore button always visible.\n- **Disclaimer**: strengthened the first-run risk warning to explicitly call out device backup, Recovery Mode / bootloop risk, and user responsibility.",
-          "minOSVersion": "16.0"
         }
       ]
     },
@@ -1119,27 +1119,27 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.28",
+          "date": "2026-12-13T15:56:56Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
+          "size": 61604786,
+          "localizedDescription": "### 更新内容\n\n- **iPhone Duo 折叠屏原生 SDK 升级（iOS）**：\n  - iOS 发布构建环境由 `macos-15`（Xcode 26.3 / iOS 26.2 SDK）升级至 `xcode-27`（iOS 27.1+ SDK），并在发布校验中强制检查 `DTSDKName`，解决此前 Release IPA 在 iPhone Duo 内屏展开时以兼容黑边模式运行的问题，全面解锁原生 edge-to-edge 全屏展开布局。\n- **播放器内核锁定、4K 预判与故障切换升级（iOS，#135）**：\n  - 严格锁定模式：选择「系统播放器」或「MPVKit」后不再被 `.ffmpeg` / `.dash`、倍速 `> 2.0×` 或故障切换偷偷跨核；锁定系统播放器遇不支持的 4K 画质时自动向 1080P / 720P 降级并明确提示。\n  - 自动模式 4K 预选与会话记忆：对 VP9 / DV Profile 7 / 无硬解 AV1 / DTS / TrueHD 等编码直走 MPVKit，并记住同源同画质解码失败记录，避免后续切集反复由 AVPlayer 加载失败再切 MPVKit。\n  - 修复「有声无画」首帧检测盲区：容器头有分辨率但画面未实际出帧时快速触发 `droppedVideoTrack`，并将 401/403/404 等网络错误与解码兼",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.27",
+          "date": "2026-12-13T05:18:51Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.27-release/STV-1.0.27b28-unsigned.ipa",
+          "size": 61597025,
+          "localizedDescription": "### 更新内容\n\n- **4K 播放源与代理能力升级（iOS / Android / Desktop）**：\n  - 放行插件 `play()` 返回的公网单播 HTTPS-443 IP CDN 节点（如看剧AI `专享4K-Y`），同时严格保持对内网/回环/链路本地/CGNAT/ULA 及私网 DNS 重绑定的 SSRF 防护。\n  - 修复本地 HLS 代理对 `#EXT-X-BYTERANGE` `.png` 伪装分片吞掉 `Range:` 请求头的问题，确保 `4K海外-官方C` 等字节区间 HLS 流正常返回 `206 Partial Content`。\n- **筛选找片体验升级（iOS / Android / Desktop）**：\n  - iOS 首页支持 `filterPanel` 能力的视频插件（如「看剧AI」「看剧AI · 午夜剧场」）新增可展开内嵌「筛选」面板。\n  - 三端筛选面板的「年份 / 年代」维度升级为原生竖向可滚动下拉菜单（带已选高亮与一键清除）。\n- **插件封面解密与缓存修复（iOS / Android / Desktop）**：\n  - 新增 `xor` + `dataUrl` 封面转换支持（修复「看剧AI · 午夜剧场」异或编码 `.txt` 封面无法加载问题）。\n  - 补充黄果 `hfdqcn.cn` 与通用 `//pic.*/upl",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.26",
           "date": "2026-12-12T10:13:48Z",
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
           "size": 61537895,
           "localizedDescription": "### 更新内容\n\n- **iPhone Duo（折叠屏）与宽屏页面布局修复**：\n  - 修复 `HomeView` 横向分页 `ScrollView` 未裁剪边界导致展开态首页右侧安全区漏出下一页（「频道」页按钮与标签）的问题。\n  - 重新平衡 `ProfileView`（「我的」页）宽屏双列布局，将频道/漫画/音乐/下载/片源/插件与版本信息均分至左列，与右列外观主题、版本列表、备份迁移及维护卡片 1:1 对齐，彻底消除折叠屏及 iPad 左半屏大面积空白。\n\n---\n- **iOS**：包内版本 1.0.26 build 27（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.26-android（versionCode 126）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.24",
-          "date": "2026-12-12T08:38:34Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.24-release/STV-1.0.24b25-unsigned.ipa",
-          "size": 61539155,
-          "localizedDescription": "### 更新内容\n\n- **iOS / iPadOS 音乐页面布局全面修复**：\n  - 修复全屏播放页中 `AVRoutePickerView` 未约束尺寸导致纵向撑开 336pt、下半屏大面积空白的问题，补齐系统胶囊音量条并重排封面、进度条、播控与底部工具栏比例。\n  - 重构「音乐库」（新增 2×2 分类网格、空态引导卡片与最近听过曲目列表）、「典藏 Cover Flow」（居中对称展开、加大主唱片尺寸并新增底部缩略图联动条）及「探索」（热门榜单横向方卡 + 精选歌单双列网格），消除各子页底部大段留白。\n  - 修复浅色模式下「听歌模式」黑盒违和感、顶部吸顶栏文字半裁切、底部渐变遮罩高度不足导致卡片穿透底栏/迷你条上肩的问题，以及 iPad 热歌榜重复副标题与右侧细边残留。\n- **iOS / iPadOS 音乐同心圆角体系升级**：\n  - 引入 `CodaConcentric` 几何约束（外圆角 = 内圆角 + 内边距）并接入 iOS 26 原生 `ConcentricRectangle` 与 `.containerShape`（低版本自动回退至连续曲率圆角）。\n  - 全量统一 iPhone 胶囊迷你播放条（圆形黑胶封面与 56pt 胶囊等距同心）、iPad 停靠条、听歌模式、精选大卡、排行榜、探索榜单/歌单、音乐库分类卡、日推详情与全屏大封面的嵌套圆角。\n- **An",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.23",
-          "date": "2026-12-12T06:49:46Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.23-release/STV-1.0.23b24-unsigned.ipa",
-          "size": 61310730,
-          "localizedDescription": "### 更新内容\n\n- **音乐板块界面与多端布局升级**：融合极简动效设计与 iDuanJu 全局调色板，重构 iOS / iPadOS 与 PC 桌面端音乐首页、顶栏胶囊导航、心情分类网格及迷你/全屏播放器布局，消除 iPad / macOS 双侧边栏拥挤问题。\n- **在线歌单搜索全端接入（#130）**：在插件规范新增可选 `searchPlaylists` 能力，iOS、Android 与 PC 桌面端同步支持在线歌单搜索与歌单详情浏览。\n- **PC 桌面端 HEIC / HEIF 封面转码兼容**：本地媒体代理自动识别 HEIC / HEIF 及字节动态封面并转为 PNG 输出，解决不支持 HEIC 解码的电脑系统封面无法显示的问题。\n- **弹幕大字号、7 档速度与移动端防掉帧优化**：\n  - 全端扩展弹幕字号上限与快捷预设（iOS / iPadOS 最高 `240% / 38pt`，Android 手机/平板/TV 最高 `250% / 40sp`，PC 桌面端 `12–52px` 且解除 `280px` 弹幕区域高度硬上限），统一提供 7 档滚动速度（超慢至飞速）。\n  - Android TV 新增遥控器专属「弹幕设置」侧边面板（支持实时预览）与「我的 → 电视弹幕偏好」全局入口。\n  - iOS 重构为原生 `CADisplayLink`（60/120Hz",
           "minOSVersion": "16.0"
         }
       ],
@@ -1199,6 +1199,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.5.0",
+          "date": "2026-12-13T11:51:25Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+          "size": 30666036,
+          "localizedDescription": "- 现在追番页优先显示个人评分 (#2928) (@mority398)\r\n- 现在 windows 便携版支持自动更新 (#2437 #2744 #2881) (@liaman-li)\r\n- 新增 brotli 与 zstd 压缩流支持 (@Predidit)\r\n- 修复 Linux 平台的托盘功能 (@Predidit)\r\n- 修复倍速播放时弹幕缺失或重复的问题 (@Predidit)\r\n- 修复 Linux 平台部分视频源解析超时的问题 (@Predidit)\r\n- 修复部分使用站内代理地址的视频源无法播放的问题 (@koolcandy)",
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "2.4.9",
           "date": "2026-12-07T13:44:44Z",
           "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
@@ -1212,14 +1220,6 @@
           "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
           "size": 30473508,
           "localizedDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "2.4.7",
-          "date": "2026-11-26T05:31:42Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
-          "size": 30376353,
-          "localizedDescription": "- 修复 Linux 平台偶发的崩溃问题 (@Predidit)\r\n- 修复 windows 平台偶发的崩溃问题 (#2876) (@Predidit)\r\n- 修复部分规则来源下载只能下载到首个片段的问题 (#2886) (@wanxinlei1)\r\n- 修复桌面平台调整窗体大小时图片闪烁的问题 (@LiggMax)\r\n- 优化 windows/Linux 平台超分辨率性能 (@Predidit)",
           "minOSVersion": "13.0"
         }
       ],
@@ -1404,6 +1404,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.4.1",
+          "date": "2026-12-13T06:17:47Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
+          "size": 3333964,
+          "localizedDescription": "LaunchShield 0.4.1 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.4.1 正式版：LaunchHack 能认广告配置文件了\r\n本版重点：\r\nLaunchHack 扫描新增「疑似广告配置文件」：小 json/plist 按信号挑出来（文件名、键名、广告素材 URL、所在目录），卡片上看键名结构（值打码），认准了点标记，同步到主页素材清单处理\r\n清除配置文件改写法：json 写成 {}、plist 写成空 plist 再冻结，不再留 0 字节坏文件，应用读到的是「配置为空」而不是损坏\r\n标记的广告配置随识别数据上传（只带路径、信号、键名，不带内容），攒起来以后进名单\r\n清除清单不再列 SQLite 数据库文件：以前看得见清不掉，现在出清单就过滤\r\n授权令牌存下来复用：通道服务抽风时，已经授权过的容器照样能读，不再刚能用就翻不可用\r\n主页全扫扫描挪到守护卡下面、目标应用上面，顺手就能点\r\n-->\r\n\r\n\r\n- LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.4.0",
           "date": "2026-12-12T15:36:37Z",
           "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.0/LaunchShield-0.4.0-unsigned.ipa",
@@ -1417,14 +1425,6 @@
           "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.9/LaunchShield-0.3.9-unsigned.ipa",
           "size": 3202482,
           "localizedDescription": "LaunchShield 0.3.9 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.3.9 正式版：备份占的空间，现在能清干净了\r\n本版重点：\r\n备份删光了、系统却还报 LaunchShield 占着一大块地方：一是老版本留下的备份文件夹没了记录也没人清，二是底层通道的写前快照库只进不出（真机实测积压到 5.52 GB）\r\n现在备份为空时，备份页最上面多了一个「清理残留备份文件」：点下去两处一起清，进度条按腾出的大小走，删完弹窗告诉你删了几个、腾出多少；带冻结标志、普通删法删不掉的，会先清标志再删\r\n清理带内存闸门：逐个删、可用内存不够时自己停下报数，不会被系统杀掉；启动时也会顺手清一次过期的快照\r\n有备份的时候这个按钮不显示，现存的备份一份都不会动\r\n0.3.8 的内容都在：列表里找不到应用的三条路、日志页「导出日志」、版本号新样式\r\n-->\r\n\r\n\r\n- 新增「清理残留备份文件」：备份为空时，备份页顶部出现这个按钮，一次清两处。一是老版本留下的备份文件夹——记录删掉之后还留在磁盘上一直占地方；二是底层通道的写前快照库（Documents/Backups）：每次改文件前拍的快照本该写完就回收，但快照副本带着原件的冻结标志，回收和清理都删不动、错误还被吞掉，库只进不出，真机实测积压 5.52 GB、六万多个文件。点按钮就把两处逐个删掉：删之前先清标志，进度",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.8",
-          "date": "2026-12-07T16:33:12Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.8/LaunchShield-0.3.8-unsigned.ipa",
-          "size": 3180814,
-          "localizedDescription": "LaunchShield 0.3.8 正式版\r\n构建号：2\r\n\r\n\r\n<!-- ls-announce\r\n0.3.8 正式版：列表里找不到的应用，现在有三条路能找回来\r\n本版重点：\r\n有些应用装了却死活不出现在列表里（刚装的、侧载的、还有中国电信那类记录特殊的）：现在刷新会把三层缓存都清掉再现读系统数据库补新装的，数据库文件还会直接扫一遍把解析漏掉的路径捞全，实在还找不到的，在选应用页输 Bundle ID 就能直接定位选中\r\n手动定位到的应用会被记下来，刷新后还在列表里；以前全盘扫描存下的结果也会并进名单，扫过一次名单就齐了\r\n版本号显示改成「0.3.8(1)」这样：版本号紧跟括号里的构建号，不带「构建」两个字\r\n构建 2 小改：运行日志页中间那个按钮改叫「导出日志」（原来只写「导出」）\r\n-->\r\n\r\n\r\n- 日志页按钮改名（构建 2 新增）：运行日志页中间的按钮原来只写「导出」，现在改叫「导出日志」，点的还是原来那件事——把日志文件分享出去。\r\n- 「列表里找不到应用」整条修好：刷新时三层缓存（最外层、共享扫描、应用名目录）一起失效，再现读系统应用数据库把新装的应用补进来；解析映射只覆盖一部分容器（一台机器的日志里 1799 条路径只映射出 381 条），现在还会直接扫数据库文件把漏掉的容器路径捞全，验过存在再补进列表。\r\n- 选应用页新增 Bundle ID 定位：三种模式",
           "minOSVersion": "17.0"
         }
       ]
@@ -1480,27 +1480,27 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.76",
+          "date": "2026-12-13T19:53:10Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
+          "size": 39294017,
+          "localizedDescription": "### 新功能\n\n- 视频结束页（照官方客户端）：\n  - 半屏播完且不连播时，画面上出现结束页：推荐视频（封面、标题、UP 主、播放 / 弹幕数）、立即播放、重播、分享。点推荐视频在当前页切过去。\n  - 全屏播完不再退出全屏，直接出全屏结束页：上面是 UP 主和关注，右边是重播、点赞、不喜欢、投币、收藏、分享，下面一排推荐视频。点推荐视频在全屏里接着播，左上返回回到半屏结束页。\n  - 「播完退出全屏」因此默认改为关闭，想要原来的效果可以在 设置 › 播放器 › 详情与播放控制 里打开。\n- 合集 / 列表下一集倒计时（照官方客户端）：\n  - 半屏正在看评论区、或简介往下翻了一段时，合集的下一个视频不直接跳过去，先出「合集下一集」卡片，10 秒后自动播放；卡片上可以「取消连播」或「立即播放」。\n  - 滑动评论或简介、切到后台、点结束页上的其他按键，倒计时都会停下，卡片留着，换成 UP 主和播放量。\n  - 正在写评论、看评论大图时只出卡片，不倒计时；其他情况照旧直接连播。\n  - 稍后再看、收藏夹连播时显示「列表下一集」，这部分还没实测。\n- 主题商店改版（GitHub #45）：\n  - 分类筛选：免费、大会员专属、社区原创、官方装扮、收藏集、已安装、我发布的。\n  - 按颜色找主题，可以和分类一起用。\n  - 排序可选推荐、最多下载、最新上架、按名称。\n  - 首页按货",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.75",
+          "date": "2026-12-13T15:41:18Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.75/LiLite-1.0.75-unsigned.ipa",
+          "size": 39107232,
+          "localizedDescription": "### 新功能\n\n- 听视频迷你条：\n  - 听视频页往下滑，会缩成页面底部的迷你条，声音继续；点迷你条放大回听视频页，点 ✕ 结束收听，视频停在听到的位置。\n  - 回到首页等主页面时，iOS 26.1 及以上的迷你条在底栏上的附件位，更早的系统浮在底栏上方。\n  - 打开别的视频时，听视频暂停让出，迷你条留着。\n- 全屏转屏按钮：开着竖屏方向锁定，或全屏保持原来方向时，手机转了方向，画面左侧中间会出现转屏按钮，点一下画面转到手持方向（直播间在右侧）。\n- SDR 转 HDR（Beta，设置 › 播放器 › 画面与音轨 › 画质增强）：把普通视频提亮，白色和高光进入 HDR 亮度。只在 HDR 屏幕上、对 App 内核播放的普通视频生效，直播和 HDR 片源不变，下次播放生效。默认关闭。\n- 首页封面比例可选 4:3 / 16:9（设置 › 外观与布局）：默认 4:3 同官方，16:9 显示完整封面。\n- 播放器按钮可以加「空降标记」（设置 › 播放器按钮）：开了空降助手或 AI 空降助手时出现，点开空降标记列表；上次分析失败时带红点，点一下重新分析。\n- Agent：\n  - 对话存在本机，重启后还在，按账号分开。\n  - 长按底栏打开 Agent。\n\n### 改进\n\n- 长按倍速重做：\n  - 按住画面时左右滑动调速度（0.5 倍到 4 倍），经过常用档位时轻震。\n  - 手",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.74",
           "date": "2026-12-12T07:43:58Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
           "size": 38807774,
           "localizedDescription": "### 新功能\n\n- Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n  - 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n  - 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n  - 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n  - 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n  - 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n  - 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n- 消息提醒（设置 › 通知 › 消息推送）：\n  - iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。\n  - 提醒可能延迟，低电量模式下可能暂停；从后台划掉轻哩后要重新打开才能继续。\n  - 为了锁屏时也能查询，当前账号的 SESSDATA 会单独存一份在本机钥匙串，关闭后删除。\n\n### 改进\n\n-",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.73",
-          "date": "2026-12-11T23:51:31Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
-          "size": 38424180,
-          "localizedDescription": "### 新功能\n\n- 听视频页重做成音乐播放器的样子：\n  - 封面为主，底色取自封面；宽窗口分两栏。\n  - 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n  - 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n- 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n  - 双列卡片，正在播放的那条有标记，打开时停在它上面。\n  - 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n- 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n  - 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n  - 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n  - 竖屏和普通播放器都能用。\n- 换主题有了过渡动画：新主题从点的位置以圆形展开。\n- 主题商店：\n  - 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n  - 去掉了「只下载，先不使用」。\n- 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n### 改进\n\n- 竖屏视频上下滑动更灵敏：慢一点的竖滑不会再被吞掉。\n- 竖屏点评论，评论区立刻跟着升起，不再顿一下。\n- 主题页和主题商店滚动更流畅；商",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.72",
-          "date": "2026-12-11T14:49:54Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
-          "size": 38264595,
-          "localizedDescription": "### 新功能\n\n- CarPlay 可以听视频（#34）：\n  - 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n  - 离线缓存在车上没网也能听，进度会记回缓存。\n  - 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n- 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n  - 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n  - 只换封装、不重新编码，画质不变；有进度、可取消。\n  - 可以存到相册，也可以分享或存到「文件」。\n- 视频页返回键旁加了「回首页」按钮：\n  - 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n  - 从首页直接点开的视频不显示。\n- 内置「哔哩哔哩」应用图标，带深色和着色版本。\n- 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n- 主题商店：\n  - 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。\n  - 旧版本不认这个限制。\n\n### 改进\n\n- 进度条拖动改成官方手感：\n  - 按手指移动的距离拖，按下时进度不会跳到手指处。\n  - 半屏和全屏可以点按跳转。\n",
           "minOSVersion": "17.0"
         }
       ],
@@ -1607,29 +1607,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.7.0",
-          "date": "2026-12-12T16:50:30Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.7.0/Livebox-2.7.0-unsigned.ipa",
-          "size": 2913460,
-          "localizedDescription": "## 主要变更\n\n- 新增底部「仓库」Tab（商店左边）：搜索 GitHub 仓库，支持按应用名 / 仓库名 / 作者三种方式\n- 搜索栏右侧标签按钮：模拟器 / 音乐 / 视频 / 工具 / 游戏 / 侧载，可与名称组合搜索\n- 搜索栏下方「仅 ipa」开关：只保留 Release 里带 .ipa 资产的仓库\n- 结果按 10 条分页，最多加载 20 条；未搜索时不显示列表\n- 仓库详情：顶部头像/Star/topics，Release 与资产列表（仅 ipa 开关决定是否只显示 .ipa）；右上角「关注」「添加」\n- 搜索栏下方「我的关注」「我的仓库」：本地保存的关注列表与仓库列表\n- 从仓库下载的 ipa：新安装会绑定该仓库（出现在应用页「已绑定」），更新则把仓库加入「我的仓库」\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.7.0 (build 68) |\n| 基线 | 2.6.4 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `E768BFC21506AE6557B79A28DE9299B27A97B5820C986C2D2905376BC18E06",
-          "minOSVersion": "17.6",
-          "buildVersion": "68",
-          "buildNumber": "68"
-        },
-        {
-          "version": "2.6.4",
-          "date": "2026-12-12T15:52:17Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.6.4/Livebox-2.6.4-unsigned.ipa",
-          "size": 2826165,
-          "localizedDescription": "- 应用页长按修复：磁贴由 Button 改为点按启动 + 长按手势，长按会弹出可滚动的操作面板（上一版长按被按钮手势吞掉，弹不出来）",
+          "version": "2.7.4",
+          "date": "2026-12-13T16:34:52Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.7.4/Livebox-2.7.4-unsigned.ipa",
+          "size": 2947778,
+          "localizedDescription": "## 主要变更\n\n- 仓库下载不再自动影响「已绑定 / 我的仓库」；改由我的关注/我的仓库列表操作：右滑「移除」、左滑「绑定」，点绑定直接出现在应用页「已绑定」；原来的长按删除已去掉\n- 仓库详情下载：每个 ipa 资产现在有进度圈，下载完显示「安装」，按安装版本显示「已安装 / 更新 / 下载」；下载完成不再弹提示\n- URL收藏的内置网页下载同样不再弹完成提示（仍保留网页底部状态条）\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.7.4 (build 72) |\n| 基线 | 2.7.3 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `2C2E466DF60BAC84BF6A628E5E5F3A54566E82D911EB4EB399BCA9EEF2643B77` |",
           "minOSVersion": "17.6"
         },
         {
-          "version": "2.6.3",
-          "date": "2026-12-12T15:35:18Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.6.3/Livebox-2.6.3-unsigned.ipa",
-          "size": 2826812,
-          "localizedDescription": "## 主要变更\n\n- 安装/更新统一按多任务状态切换：多任务启用 → 交给 LiveContainer（原流程）；未启用 + 开关打开 → 文件级安装/更新（新装也直接放入 Applications）；未启用 + 开关关闭 → 提示需要多任务\n- 设置开关改名为「文件级安装更新」，仍位于「Livebox 运行状态」的多任务状态下方，多任务启用时不可打开\n- 文件级更新成功后补全安装记录并刷新列表：商店详情不再停在「安装」，已更新的版本显示「最新」\n- 旧 .app 没有 LCAppInfo.plist 时不再静默继续，直接取消并提示，避免新建空容器导致数据看起来丢失\n- 应用页长按由系统菜单改为可滚动的「操作」面板（搜索/更新源/回退/分享 plist/删除），不再出现下滑复位、选不到底部项的问题\n- 日志：文件级安装/更新分别写 `Install (file-level)`、`FileUpdate` / `FileInstall`\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.6.3 (build 66) |\n| 基线 | 2.6.2 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |",
+          "version": "2.7.3",
+          "date": "2026-12-13T15:50:21Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.7.3/Livebox-2.7.3-unsigned.ipa",
+          "size": 2937099,
+          "localizedDescription": "## 主要变更\n\n- 仓库详情：预览图放大并保持比例（不再压扁）\n- 仓库详情：每个版本的资产最多显示 3 个，超出可在框内上下滑动\n- 仓库图标：搜索列表与详情页统一使用同一来源；有 token 时从 README 取第一张图作为图标（多数 App 仓库放了 logo），否则用作者头像；取到的图标会缓存\n- 仓库搜索结果行新增 topics 标签\n- 排序菜单：勾号单独放左边、三个选项对齐\n- Livebox 启动后默认停在「仓库」页\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.7.3 (build 71) |\n| 基线 | 2.7.2 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `8071768304F13BFA8115231876ABA3B23AD62BA942F1422D33354347FCF6882F` |",
+          "minOSVersion": "17.6"
+        },
+        {
+          "version": "2.7.2",
+          "date": "2026-12-13T15:20:01Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.7.2/Livebox-2.7.2-unsigned.ipa",
+          "size": 2928708,
+          "localizedDescription": "- 仓库详情：图标从作者头像改为仓库首字母图标；新增 README 预览图（最多 3 张，README 里没有截图则不显示）\n- 我的关注 / 我的仓库：再次点击回到未选中状态，下方不再显示列表\n- 排序菜单：只有选中项左侧显示勾号，其他项不再带图标\n- 标签按钮与仅 ipa：去掉标签图标，改为文字 + 展开箭头；仅 ipa 使用绿色开关；两者字号加大、用圆角框包住并左右对齐",
           "minOSVersion": "17.6"
         }
       ]

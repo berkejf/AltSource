@@ -177,7 +177,7 @@
           "date": "2026-12-12T16:10:52Z",
           "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
           "size": 260357,
-          "localizedDescription": "## [3.0.5] - 2026-12-13\n\n### English / Improved\n- **iCloud Drive hint.** If detection fails because the carrier bookmark\n  cannot be built, the home screen now suggests opening the Files app and\n  creating any folder or file in iCloud Drive, then trying again. A standing\n  note also reminds you to make sure iCloud Drive is turned on for the\n  system Files app.\n\n---\n\n### 中文 / 优化\n- **iCloud 云盘提示。** 因 carrier bookmark 无法建立导致检测失败时，首页\n  会提示打开「文件」App，在 iCloud 云盘里随便新建一个文件夹或文件后\n  再试；下方注释常驻提醒：请确保系统「文件」App 的 iCloud 云盘处于\n  开启状态。",
+          "localizedDescription": "## [3.0.5] - 2026-12-13\n\n### English / Improved\n- **iCloud Drive hint.** If detection fails because the carrier bookmark\n  cannot be built, the home screen now suggests opening the Files app and\n  creating any folder or file in iCloud Drive, then trying again. A standing\n  note also reminds you to make sure iCloud Drive is turned on for the\n  system Files app.\n\n---\n\n### 中文 / 优化\n- **iCloud 云盘提示。** 因 carrier bookmark 无法建立导致检测失败时，首页\n  会提示打开「文件」App，在 iCloud 云盘里随便新建一个文件夹或文件后\n  再试；下方注释常驻提醒：请确保系统「文件」App 的 iCloud 云盘处于\n  开启状态。\n\n---\n\n**Requirements / 系统要求**：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / lat",
           "minOSVersion": "18.1"
         },
         {
@@ -253,6 +253,22 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.3.1",
+          "date": "2026-12-13T16:20:55Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
+          "size": 12843834,
+          "localizedDescription": "## AltLoad 2.3.1\n\nA small update to AltServer. Updating is recommended for everyone.\n\n### Changed\n- **AltServer only answers this iPhone.** Apps on this iPhone, such as AltStore, can use AltLoad's AltServer. Other devices on the same Wi-Fi can't. There's nothing to set up.",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-12-13T10:44:34Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.0/AltLoad.ipa",
+          "size": 12843797,
+          "localizedDescription": "## AltLoad 2.3.0\n\nOne tunnel for every app, deactivated apps that really free their slot, and AltStore and SideStore signed in for you.\n\n### New\n- **One tunnel for all your apps.** AltLoad now uses the same WireGuard tunnel as SideStore, so one tunnel works for both, and for apps made for LocalDevVPN.\n- **Sign in once.** AltStore and SideStore get the Apple ID you install them with, so you don't type it again. Apple may still ask for a code once. Turn off **Sign in to … too** to leave that out. No other app gets it.\n- **Pause to switch VPNs.** If you need another VPN to reach Apple, turn this ",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.2.0",
           "date": "2026-12-11T20:08:05Z",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.2.0/AltLoad.ipa",
@@ -261,22 +277,6 @@
           "minOSVersion": "17.4",
           "buildVersion": "19",
           "buildNumber": "19"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-12-05T17:07:26Z",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.1.0/AltLoad.ipa",
-          "size": 12394782,
-          "localizedDescription": "## AltLoad 2.1.0\n\nPick the version you install, nightlies show as nightlies, and pairing files that didn't work now do.\n\n### New\n- **Pick a version.** Advanced Options on the install screen lists every version of the app that runs on your iPhone. A picked version stays on refresh until you choose Latest again.\n- **Logs in Settings.** The log is a box at the bottom of Settings, with Copy, Share, Clear and Report a Problem under it.\n- **Settings › Advanced** holds Certificate Name, Background Keep-Alive and Sources, so Settings is shorter.\n- **Tool logos** in Tools.\n\n### Fixed\n- **Nightlies.** A",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-11-30T08:15:15Z",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
-          "size": 13689198,
-          "localizedDescription": "## AltLoad 2.0.0\n\nSideStore signs in again, AltLoad works with Shortcuts, and certificates are reused instead of revoked.\n\n### New\n- **Shortcuts.** 31 actions to refresh and install apps, set the location or play a route, check LocalDevVPN, place pairing files, fix SideStore's sign-in and more.\n- **Use SideStore's certificate.** When an Apple ID has no certificate left, AltLoad can sign with SideStore's instead of revoking it. For AltStore or another app, import its .p12 in Tools › Certificates.\n- **Increased Memory Limit** is added to IPAs you bring yourself. If Apple refuses it, the app is s",
-          "minOSVersion": "17.4"
         }
       ]
     },
@@ -615,6 +615,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.1.5",
+          "date": "2026-12-13T16:32:23Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
+          "size": 74804412,
+          "localizedDescription": "```js\r\n\r\n1.改进：下载页-下载任务卡片-关于脱壳内容\r\n2.修复：改动一点代码，解决一下修改导致的bug\r\n\r\n```",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "3.1.4",
           "date": "2026-12-13T00:17:10Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
@@ -628,14 +636,6 @@
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
           "size": 68742842,
           "localizedDescription": "```js\r\n\r\n1.改进：UI\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e415ea4b-8f0f-4e02-b4d0-a5fdd1cad5e7\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ab162329-63ff-4de4-8f5e-7ed04118848d\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/596bab32-60b1-467a-9da2-1731bcf00ee9\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/23fe980d-bfd0-41fd-85a5-91d85a10e5bb\" />",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "3.1.2",
-          "date": "2026-12-11T04:35:49Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
-          "size": 68500358,
-          "localizedDescription": "```js\r\n\r\n1.整体：改进底层设计，参考TG iOS源代码\r\n\r\n2.下载页：改进UI\r\n\r\n3.签名页：改进UI\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ddadba7f-8ad1-4802-a183-20004ca80ef8\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7d42dd29-9332-44c9-97e8-21deafc59af9\" />",
           "minOSVersion": "16.4"
         }
       ],
@@ -698,11 +698,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.6.1-nightly.20261212.1412",
-          "date": "2026-12-12T14:46:24Z",
+          "version": "2.6.1-nightly.20261213.0028",
+          "date": "2026-12-13T01:03:20Z",
           "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261212/ARMSX2-nightly-20261212-3587306ea1-iOS-arm64.ipa",
-          "size": 42357603,
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261213/ARMSX2-nightly-20261213-6dda8839a1-iOS-arm64.ipa",
+          "size": 42473967,
           "minOSVersion": "17.0"
         }
       ],
@@ -940,8 +940,8 @@
       "name": "BiliFast",
       "bundleIdentifier": "com.kaichuan.bilifast",
       "developerName": "KaiC",
-      "subtitle": "还是熟悉的味道，就是快了亿点点",
-      "localizedDescription": "从零写的第三方 B 站客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与哔哩哔哩无关。",
+      "subtitle": "bilibili 第三方客户端，还是熟悉的味道，就是快了亿点点",
+      "localizedDescription": "从零写的 bilibili 第三方客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与哔哩哔哩无关。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
       "tintColor": "#B96827",
       "category": "entertainment",
@@ -995,33 +995,13 @@
       "versions": [
         {
           "version": "1.3.3",
+          "buildVersion": "2",
           "date": "2026-12-13T03:33:37Z",
+          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.3+2 · Android TV 与宽屏导航 ⛵**\r\n\r\n本次汇总自 1.3.3+0 以来的更新，新增 Android TV 界面和遥控操作。宽屏导航合并到一体式顶栏，播放队列支持随机顺序，登录凭据可以自动续期，Linux 新增 DEB 安装包。\r\n\r\n**📺 Android TV**\r\n\r\n- **电视界面与遥控导航** 支持从电视桌面启动，自动识别电视布局，默认横屏。用方向键、确认和返回即可浏览首页、搜索、查看动态和个人空间，也可在「设置 → 外观 → 界面模式」手动切换回标准界面。\r\n- **电视播放与常用操作** 全屏控件适配遥控器，可定位进度、选集、调节弹幕和字幕。下载、离线播放、互动和投屏也增加了遥控操作入口。电视适配已完成部分",
           "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B2/BiliSail-1.3.3%2B2-ios-arm64-unsigned.ipa",
           "size": 48999189,
-          "buildVersion": "2",
-          "buildNumber": "2",
-          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.3+2 · Android TV 与宽屏导航 ⛵**\r\n\r\n本次汇总自 1.3.3+0 以来的更新，新增 Android TV 界面和遥控操作。宽屏导航合并到一体式顶栏，播放队列支持随机顺序，登录凭据可以自动续期，Linux 新增 DEB 安装包。\r\n\r\n**📺 Android TV**\r\n\r\n- **电视界面与遥控导航** 支持从电视桌面启动，自动识别电视布局，默认横屏。用方向键、确认和返回即可浏览首页、搜索、查看动态和个人空间，也可在「设置 → 外观 → 界面模式」手动切换回标准界面。\r\n- **电视播放与常用操作** 全屏控件适配遥控器，可定位进度、选集、调节弹幕和字幕。下载、离线播放、互动和投屏也增加了遥控操作入口。电视适配已完成部分",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.3.2",
-          "date": "2026-12-10T17:38:04Z",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B9/BiliSail-1.3.2%2B9-ios-arm64-unsigned.ipa",
-          "size": 48763168,
-          "buildVersion": "9",
-          "buildNumber": "9",
-          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.2+9 · 首页分区、稍后再看与专栏历史 ⛵**\n\n本次汇总自 1.3.2+8 以来的更新。首页分区随 B 站官网更新，稍后再看可以批量清理或按顺序观看。登录后打开专栏正文也会记录到云端历史。\n\n**🧭 分区与推荐**\n\n- **首页分区**按 B 站官网目录动态加载分区和顺序，使用新版分区推荐流，修复动物等分区曾出现的空列表，支持继续下滑加载。稿件缺少分区名时，分区关键词过滤会使用当前分区的名称。\n- **精选与上下滑推荐**桌面精选切换至官方桌面端使用的推荐接口。移动端分别按首页推荐卡片、精选页和普通视频菜单的入口传递推荐信息，并更新首批和续批请求。桌面首页与精选均省略微信安装状态字段。\n\n**📚 稍后再看与阅读历史**\n\n- **稍后再看**新增「",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.3.1",
-          "date": "2026-11-29T07:47:30Z",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.1%2B2/BiliSail-1.3.1%2B2-ios-arm64-unsigned.ipa",
-          "size": 48545663,
-          "buildVersion": "2",
-          "buildNumber": "2",
-          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **本次升级将默认界面字体从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n> \r\n> **1.3.0及以前旧版本升级后需要重新登录哔哩哔哩账号，才能正常使用APP推荐** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.1+2 · 新增精选视频流，改进播放与音频恢复 ⛵**\r\n\r\n本次汇总自 1.3.1+0 以来的更新。新增「精选」和「上下滑观看」，可按设备选择视频流来源。点播和直播在部分断流场景下可以自动恢复，Android、macOS 和 iOS 更新了音频输出，并修复部分 7.1 杜比全景声片源的识别或播放问题。\r\n\r\n**✨ 精选与推荐**\r\n\r\n- **精选视频流**从底栏或侧栏进入，一屏播放一条视频。手机可上下滑，桌面可用滚轮或 ↑／↓ 切换。当前视频播完后自动循环，切到其他页面再回来会保留当前视频、进度和暂停状态。在精选页再次点击「精选」可换一批。\r\n- **精选来源**在「设置 → 推荐流 → 精选视频流来源」选择跟随平台、桌面端精选接口或移",
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "buildNumber": "2"
         }
       ],
       "screenshots": [
@@ -1409,27 +1389,27 @@
       "category": "social",
       "versions": [
         {
-          "version": "1.1.8",
-          "date": "2026-12-12T14:01:25Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.8/Coop-1.1.8-unsigned.ipa",
-          "size": 15081648,
-          "localizedDescription": "### 新增\n\n- 「设置」里每一项前面加了图标，点进去的「实验性」「NodeImage」里也有，跟着「图标风格」换；设置项按用途重新分了组，比如「我的签名」「小尾巴」和 NodeImage 都在「发帖和回复」里。\n- 「字体」从「外观」挪到了「设置」→「实验性」：它还在测试中，遇到显示不对请摇一摇反馈；这个功能以后可能改动，也可能随时去掉。\n- 「字体」里可以把帖子的标题、正文、回复和私信调小三档或调大两档，在系统字号上加减；页面顶上的帖子预览跟着字体和字号马上变。\n\n### 修复\n\n- 导入字体：在「文件」里选好字体点「打开」后，字体导入进来，不再没有反应。\n- 等宽字体：「等宽字体」里只列出英文字母和数字等宽的字体，霞鹜文楷这类字体不再出现在这里；「阅读字体」里也不再列出等宽字体。\n- 导入同名的字体：导入的字体和已导入的同名时（比如同一款字体的单个粗细和可变字体），写明要先删掉原来的，不再说它不是 iOS 能用的字体。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 7f31f24。",
+          "version": "1.1.11",
+          "date": "2026-12-13T17:07:56Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.11/Coop-1.1.11-unsigned.ipa",
+          "size": 17162338,
+          "localizedDescription": "### 新增\n\n- 回到顶部和刷新：轻点右下角按钮或顶栏的「首页」「消息」回到顶部，再点刷新当前列表。可在「设置 → 列表操作」分别关闭。搜索结果和「我的 → 收藏」只提供回顶按钮。\n- 私信发图和 Markdown：点左侧的图片按钮选图，上传时可随时停止。点右侧的双箭头展开编辑器，写 Markdown、插入表情或预览。图片上传到 NodeImage，拿到链接的人都能查看。每个账号首次选图时会提醒。往上翻后能一键回到最新消息。\n- 帖子按钮有了文字：「回帖」「顶部」「底部」和编辑工具默认显示文字。可在「设置 → 外观」关闭。帖子里的「引用」「回复」始终显示文字。\n- 显示模式：在「设置 → 外观」选择浅色或深色，也可以继续跟随系统。\n- 按名字找表情：表情下方有了中文名。输入「点赞」就能搜遍四组表情，也可以搜「小黄鸡 点赞」或表情代码。\n\n### 修复\n\n- 字体设置统一放在「外观」：到「设置 → 外观 → 字体与字号」调节字号和行距，也可以在这里导入字体。「实验性」页面不再重复显示字体入口。\n- 横滑时标题保持原来的换行：切换板块时，当前列表和两侧列表都按所在栏的宽度排版。修复了 Duo 展开后标题仍会忽长忽短的问题。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更",
           "minOSVersion": "27.0"
         },
         {
-          "version": "1.1.7",
-          "date": "2026-12-12T10:24:50Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.7/Coop-1.1.7-unsigned.ipa",
-          "size": 14769751,
-          "localizedDescription": "### 修复\n\n- 导入字体：在「文件」里选好字体点「打开」后，「已导入」里先显示「正在导入…」，没导入成功时弹出原因；导入在后台进行，不再卡住界面；还在 iCloud 里的字体文件先下载再导入。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 096018d。",
+          "version": "1.1.10",
+          "date": "2026-12-13T10:54:47Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.10/Coop-1.1.10-unsigned.ipa",
+          "size": 17019276,
+          "localizedDescription": "### 修复\n\n- 横滑切换板块：在首页左右滑动时，帖子标题不再忽长忽短，下面的帖子也不会跟着上下跳。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 562530e8fb553cb5c86d3beb438e17ca373a6e98。",
           "minOSVersion": "27.0"
         },
         {
-          "version": "1.1.6",
-          "date": "2026-12-12T10:01:45Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.6/Coop-1.1.6-unsigned.ipa",
-          "size": 14763461,
-          "localizedDescription": "### 新增\n\n- 在「设置」→「外观」→「字体」里从「文件」导入字体（.ttf、.otf、.ttc），帖子的标题、正文、回复和私信换成它；代码块、行内代码和终端输出可以另选一款等宽字体。按钮、顶栏和胶囊仍用系统字体。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 3481c60。",
+          "version": "1.1.9",
+          "date": "2026-12-13T10:10:54Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.9/Coop-1.1.9-unsigned.ipa",
+          "size": 17016986,
+          "localizedDescription": "升级前请先另存没发出的草稿：旧版草稿没有记录作者，升级后仍留在本机，但不会自动填入编辑器。\n\n### 新增\n\n- 边读边调字号和行距：在帖子右上角的「…」里调节，或到「设置」的「字体与字号」里预览。导入字体后可以按住预览，对比系统字体。\n- 图标和表情换新：23 款 App 图标、五套界面图标和四组表情都有更新。去「我的」里的「设置」换个图标，或在回复时试试小黄鸡的新表情。\n- 顺着引用往回看：点楼层链接打开预览，再点里面的楼层可以接着看。点返回退一层，点关闭回到最初读的位置。\n- 同一条回复只提醒一次：有人回复你的帖子时也 @了你，两条通知会合在一起。点开一次，就能把两条都标为已读。\n- 草稿按账号保存：换回原账号就能继续写新帖和回复。旧版草稿没有记录作者，仍保存在本机，但不会自动填入编辑器。\n- 关于 Coop：Big Boss 和三大派系都来报到了。点一下标题，看谁又钻回了蛋里。\n\n### 修复\n\n- 字号调到边界时：按系统字号只显示还能调节的档位。恢复默认时会保留已导入的字体。\n- 从预览回到编辑：预览不再重复标题或楼号。切回编辑时保留光标和选区。上传途中可以看进度，部分图片失败时会提示已经插入了几张。\n- 发送超时有提示：回复、发帖和私信等待结果时会防止重复发送。没有收到确认时保留草稿，先看看有没有发出去，再决定要不要重试。\n- 从通知接着读：列表刷新时保留打开的帖子。找",
           "minOSVersion": "27.0"
         }
       ]
@@ -1763,27 +1743,27 @@
       "category": "developer",
       "versions": [
         {
-          "version": "1.8.2",
-          "date": "2026-12-10T17:53:03Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.2/dsh-go-1.8.2-ios-unsigned.ipa",
-          "size": 139341970,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 ",
+          "version": "1.9.2",
+          "date": "2026-12-13T19:56:03Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
+          "size": 159356049,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
           "minOSVersion": "15.0"
         },
         {
-          "version": "1.8.1",
-          "date": "2026-12-10T01:14:53Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa",
-          "size": 138661208,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 ",
+          "version": "1.9.1",
+          "date": "2026-12-13T18:09:58Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.1/dsh-go-1.9.1-ios-unsigned.ipa",
+          "size": 163956642,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
           "minOSVersion": "15.0"
         },
         {
-          "version": "1.8.0",
-          "date": "2026-12-09T17:41:43Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
-          "size": 138657614,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
+          "version": "1.9.0",
+          "date": "2026-12-13T13:04:37Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
+          "size": 163855681,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
           "minOSVersion": "15.0"
         }
       ]
