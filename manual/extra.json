@@ -497,6 +497,106 @@
           "localizedDescription": "首个版本。"
         }
       ]
+    },
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "subtitle": "原生音乐客户端",
+      "localizedDescription": "独立维护的原生音乐客户端，应用不内置音乐平台，在「设置 › 插件」安装第三方插件后接入音源，可用功能由插件决定。支持逐字歌词、歌单、下载与 iCloud 同步。IPA 未签名，需签名后安装。2026-12-07 曾因腾讯音乐侵权通知清空仓库，现已带着插件化新版回归。",
+      "iconURL": "https://raw.githubusercontent.com/Wow-CaiCai/Coda/main/docs/assets/icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.6",
+          "buildVersion": "101",
+          "date": "2026-12-12T19:46:02Z",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
+          "size": 11041413,
+          "minOSVersion": "16.0",
+          "localizedDescription": "插件化新版回归：插件源、iCloud 同步、AutoMix、听歌报告等。"
+        }
+      ]
+    },
+    {
+      "name": "小浣熊阅读",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "开源小说阅读器",
+      "localizedDescription": "开源 iOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持搜书、书架、本地 TXT/EPUB、离线听书与漫画。应用不提供书源，书源需自行导入。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.1.24",
+          "buildVersion": "39",
+          "date": "2026-12-12T20:45:44Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.24/legado-ios-v0.1.24-build39-unsigned.ipa",
+          "size": 31960557,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Lily",
+      "bundleIdentifier": "local.lily.ios",
+      "developerName": "Visxoz",
+      "subtitle": "YT Music 客户端",
+      "localizedDescription": "原生 SwiftUI 的 YouTube Music 第三方客户端（非官方、非改版注入）：无缝播放、逐字歌词、离线下载、均衡器与睡眠定时。需 iOS 26.0 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/Visxoz/Lily-ios/main/docs/icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.9",
+          "buildVersion": "1",
+          "date": "2026-12-12T01:08:03Z",
+          "downloadURL": "https://github.com/Visxoz/Lily-ios/releases/download/v1.0.9/Lily.ipa",
+          "size": 12435026,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "本机装侧载工具",
+      "localizedDescription": "在 iPhone 本机直接安装 AltStore、SideStore 等侧载工具的开源应用，不用电脑配合。需 iOS 17.4 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/site/assets/icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "19",
+          "date": "2026-12-11T20:08:05Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.2.0/AltLoad.ipa",
+          "size": 12655110,
+          "minOSVersion": "17.4",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Livebox",
+      "bundleIdentifier": "NNSAD.Livebox",
+      "developerName": "noneedtobesad7-sketch",
+      "subtitle": "LC 应用管理",
+      "localizedDescription": "在 LiveContainer 里管理侧载应用：商店源、GitHub 绑定与外链三种更新来源，下载、更新检查、IPA 归档与更新前快照。未签名 IPA，需 iOS 17.6 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/noneedtobesad7-sketch/Livebox/main/screenshots/livebox_icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.7.0",
+          "buildVersion": "68",
+          "date": "2026-12-12T16:50:30Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.7.0/Livebox-2.7.0-unsigned.ipa",
+          "size": 2913460,
+          "minOSVersion": "17.6",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []
