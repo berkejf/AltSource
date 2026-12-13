@@ -155,11 +155,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.3.1",
-          "date": "2026-11-29T11:54:38Z",
-          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3.1/NusaNX-0.3.1.ipa",
-          "size": 11600073,
-          "localizedDescription": "### Fixes & Improvements\r\n    - **Unreal Engine Shader Scanning:** Added support for\r\n    unencrypted UE4 v9 FrozenIndex `.pak` files, raised scan limits\r\n    (512 MB per member / 4 GB total), split archive vs. inline scan\r\n    budgets, and improved IoStore TOC diagnostics.\r\n    - **NVN / OpenGL & Metal Runtime:** Clamped and vertically scaled\r\n    tall 2D/buffer textures to stay within Metal's 16,384 px texture\r\n    height limit, added non-black frame & GL shader/PSO diagnostics,\r\n    and removed false `[RED]` log warnings on missing optional\r\n    pipeline prewarm seed lists.\r\n    - **Service",
+          "version": "0.4",
+          "date": "2026-12-13T03:28:35Z",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
+          "size": 12293158,
+          "localizedDescription": "On-device Nintendo Switch (`.nsp` / `.xci` / `.nup`) to native iOS/iPadOS ARM64 & Apple Metal Studio — **Public Release v0.4 (Build 40)**.\r\n\r\n## What's New in v0.4\r\n\r\n- **Multi-Program & Double-Launch Fix:** Extracts all Program NCAs in multi-game collections (e.g. *Assassin's Creed: The Rebel Collection*) with seamless `ExecuteProgram` / relaunch handoff, an in-app Sub-Game launcher, and fixed SSD digest validation.\r\n- **30 / 60 FPS Pacing & Frame Regulator:** Always-accessible **Frame rate (30 / 60 fps)** toggle in Game Settings with display pacing, plus dynamic frame regulator discovery (`h",
           "minOSVersion": "15.0"
         },
         {
@@ -167,7 +167,7 @@
           "date": "2026-11-18T15:08:38Z",
           "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/v0.1.1-beta/NusaNX.0.1.1.Beta.ipa",
           "size": 4820492,
-          "localizedDescription": "## Fixed & Improved\r\n\r\n    - Fixed a file picker bug.\r\n    - Fixed excessive texture re-uploads causing severe FPS drops in Grand Bazaar and Other Games.\r\n   \r\n    ## Experimental\r\n\r\n    - Added on-device `.nup` support, including updates and DLC.\r\n    - Some shaders and character textures may still appear black.\r\n    - Game compatibility varies; LiveContainer may require the file picker fix.\r\n\r\n    ## Requirements\r\n\r\n    **For running converted games:**\r\n    - **iPad:** Apple M1 chip or later, running iPadOS 26.0 or later.\r\n    - **iPhone:** A17 Pro chip or later, running iOS 26.0 or later.\r\n",
+          "localizedDescription": "Early beta release of **NusaNX** — on-device Nintendo Switch to native iOS/iPadOS ARM64 & Apple Metal.\r\n\r\n## Fixed & Improved\r\n\r\n- **File Picker:** Fixed a file picker bug.\r\n- **Performance & Textures:** Fixed excessive texture re-uploads causing severe FPS drops in *Story of Seasons: Grand Bazaar* and other games.\r\n\r\n## Experimental\r\n\r\n- Added on-device `.nup` support, including updates and DLC.\r\n- Some shaders and character textures may still appear black.\r\n- Game compatibility varies; LiveContainer may require the file picker fix.\r\n\r\n---\r\n\r\n## Requirements\r\n\r\n| Component | Requirement |\r\n| ",
           "minOSVersion": "15.0"
         },
         {
