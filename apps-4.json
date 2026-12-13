@@ -114,14 +114,30 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "20.21.6",
+          "date": "2026-12-12T23:21:20Z",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa5/YouTubePlus_20.21.6_6.0.1.ipa",
+          "size": 125730693,
+          "localizedDescription": "### iOS15+ Release, ENJOY!!\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support with YTUHD\r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1)\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTUHD` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n> - - -\r\n\r\n> [!WARNING]\r\n> - ⚠️ Disable Liquid Glass option in Interfa",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "21.49.5",
-          "buildVersion": "21.49.5",
-          "date": "2026-12-07T09:39:34Z",
-          "localizedDescription": "### Latest Release, ENJOY!!\r\n> [!NOTE]\r\n> - 📺Full 4KHDR support.\r\n> - 📦Downloads working partially. depending on hardware codecs. \r\n> - 🫧 Liquid Glass and iPhone Duo support.\r\n> \r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTweaks` `YouSpeed` `YouMute` `YouLoop` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa4/YouProExtra_21.49.5_1.3.4.ipa",
-          "size": 137252271,
+          "date": "2026-12-07T09:28:54Z",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa8/YouTubePlus_21.49.5_6.0.1.ipa",
+          "size": 156325581,
+          "localizedDescription": "### Latest Release, ENJOY!!\r\n\r\n> [!WARNING]\r\n> - Disable Classic video quality option to fix crash until next update or install 21.33.6\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n> - 📝 Video player bar glitch is fixed now\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `",
           "minOSVersion": "16.0",
+          "buildVersion": "21.49.5",
           "buildNumber": "21.49.5"
+        },
+        {
+          "version": "21.33.6",
+          "date": "2026-12-02T20:51:54Z",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
+          "size": 145365676,
+          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑  No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support. \r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1) \r\n> - 🆕 `YTLowContrastMode` tweak,\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]",
+          "minOSVersion": "16.0"
         }
       ],
       "screenshots": [
