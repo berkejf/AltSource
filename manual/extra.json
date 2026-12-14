@@ -597,6 +597,146 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "Getipa",
+      "bundleIdentifier": "com.sngx.getipa",
+      "developerName": "sngxpro3",
+      "subtitle": "IPA 商店客户端",
+      "localizedDescription": "中文 IPA 商店客户端：浏览 GitHub 发行里的 IPA，一键转入 LCSign 签名安装，并监控版本更新。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/sngxpro3/Getipa/main/Getipa/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "buildVersion": "7",
+          "date": "2026-12-13T23:54:15Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.6/Getipa-unsigned.ipa",
+          "size": 881665,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "SwiftPili",
+      "bundleIdentifier": "com.swiftpili.app",
+      "developerName": "haikiseven",
+      "subtitle": "哔哩哔哩客户端",
+      "localizedDescription": "原生 SwiftUI 的哔哩哔哩第三方客户端（非官方）：液态玻璃界面、AV1 硬解、4K 播放与投屏、AI 总结、弹幕交互。需 iOS 18.0 及以上，未签名 IPA 需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/haikiseven/SwiftPili/main/docs/images/app-icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-03T07:23:03Z",
+          "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.0.0/SwiftPili-v1.0.0.ipa",
+          "size": 61876850,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Blazify",
+      "bundleIdentifier": "com.rajendra.blazifyplayer",
+      "developerName": "rajendra7169",
+      "subtitle": "开源音乐播放器",
+      "localizedDescription": "免费开源的 SwiftUI 音乐播放器：串流播放、本地音乐、同步歌词与均衡器，无广告无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/rajendra7169/blazify-ios/master/Sources/Resources/blaze_logo.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "buildVersion": "6",
+          "date": "2026-12-13T15:02:41Z",
+          "downloadURL": "https://github.com/rajendra7169/blazify-ios/releases/download/v0.6.0/Blazify.ipa",
+          "size": 8574724,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "IPA Watch",
+      "bundleIdentifier": "org.ipawatch.app",
+      "developerName": "ahalotaibi",
+      "subtitle": "侧载应用更新追踪",
+      "localizedDescription": "追踪 GitHub 上侧载 iOS 应用的发行更新，在 iPhone 上查看新版提醒。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/main/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.4",
+          "buildVersion": "90",
+          "date": "2026-12-13T11:28:51Z",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
+          "size": 6591045,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Atelier",
+      "bundleIdentifier": "com.atelier.app",
+      "developerName": "atelierstore",
+      "subtitle": "本机侧载商店",
+      "localizedDescription": "本机侧载商店（alpha 版）：添加 AltStore 源或 GitHub 仓库后，在设备上下载、签名、安装与更新应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/atelierstore/Atelier/main/Atelier/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.1",
+          "buildVersion": "1195",
+          "date": "2026-11-29T18:48:58Z",
+          "downloadURL": "https://github.com/atelierstore/Atelier/releases/download/v0.8.1-alpha/Atelier-0.8.1-alpha.ipa",
+          "size": 13172648,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Kite Maps",
+      "bundleIdentifier": "app.kitemaps.ios",
+      "developerName": "MatteoFX1",
+      "subtitle": "开源离线导航",
+      "localizedDescription": "免费开源导航应用：实时路况、测速提醒与离线地图，无需账号、无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/MatteoFX1/kite-maps/main/docs/icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.10",
+          "buildVersion": "477",
+          "date": "2026-12-13T10:53:08Z",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.10/Kite.ipa",
+          "size": 25313893,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "TumoCompanion",
+      "bundleIdentifier": "com.tumoflip.unleashedcompanion",
+      "developerName": "squazaryu",
+      "subtitle": "Flipper 伴侣应用",
+      "localizedDescription": "Tumoflip 与 Flipper Zero 的原生 iOS 伴侣应用：蓝牙/USB 文件、固件与 FAP 安装、屏幕控制、NFC/Sub-GHz 等。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/squazaryu/TumoCompanion/main/icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.13.3",
+          "buildVersion": "295",
+          "date": "2026-12-13T19:10:28Z",
+          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.3/TumoCompanion-unsigned.ipa",
+          "size": 26730768,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []

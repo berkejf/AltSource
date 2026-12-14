@@ -654,5 +654,33 @@
   "NNSAD.Livebox": {
     "subtitle": "LC 应用管理",
     "description": "在 LiveContainer 里管理侧载应用：商店源、GitHub 绑定与外链三种更新来源，下载、更新检查、IPA 归档与更新前快照。未签名 IPA，需 iOS 17.6 及以上。"
+  },
+  "com.sngx.getipa": {
+    "subtitle": "IPA 商店客户端",
+    "description": "中文 IPA 商店客户端：浏览 GitHub 发行里的 IPA，一键转入 LCSign 签名安装，并监控版本更新。未签名 IPA，需签名后安装。"
+  },
+  "com.swiftpili.app": {
+    "subtitle": "哔哩哔哩客户端",
+    "description": "原生 SwiftUI 的哔哩哔哩第三方客户端（非官方）：液态玻璃界面、AV1 硬解、4K 播放与投屏、AI 总结、弹幕交互。需 iOS 18.0 及以上，未签名 IPA 需签名后安装。"
+  },
+  "com.rajendra.blazifyplayer": {
+    "subtitle": "开源音乐播放器",
+    "description": "免费开源的 SwiftUI 音乐播放器：串流播放、本地音乐、同步歌词与均衡器，无广告无追踪。未签名 IPA，需签名后安装。"
+  },
+  "org.ipawatch.app": {
+    "subtitle": "侧载应用更新追踪",
+    "description": "追踪 GitHub 上侧载 iOS 应用的发行更新，在 iPhone 上查看新版提醒。未签名 IPA，需签名后安装。"
+  },
+  "com.atelier.app": {
+    "subtitle": "本机侧载商店",
+    "description": "本机侧载商店（alpha 版）：添加 AltStore 源或 GitHub 仓库后，在设备上下载、签名、安装与更新应用。未签名 IPA，需签名后安装。"
+  },
+  "app.kitemaps.ios": {
+    "subtitle": "开源离线导航",
+    "description": "免费开源导航应用：实时路况、测速提醒与离线地图，无需账号、无追踪。未签名 IPA，需签名后安装。"
+  },
+  "com.tumoflip.unleashedcompanion": {
+    "subtitle": "Flipper 伴侣应用",
+    "description": "Tumoflip 与 Flipper Zero 的原生 iOS 伴侣应用：蓝牙/USB 文件、固件与 FAP 安装、屏幕控制、NFC/Sub-GHz 等。未签名 IPA，需签名后安装。"
   }
 }
