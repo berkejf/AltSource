@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 165 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 172 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -796,6 +796,44 @@
       ]
     },
     {
+      "name": "Atelier",
+      "bundleIdentifier": "com.atelier.app",
+      "developerName": "atelierstore",
+      "subtitle": "本机侧载商店",
+      "localizedDescription": "本机侧载商店（alpha 版）：添加 AltStore 源或 GitHub 仓库后，在设备上下载、签名、安装与更新应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/atelierstore/Atelier/main/Atelier/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#3C6CCC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.1",
+          "date": "2026-11-29T18:48:58Z",
+          "downloadURL": "https://github.com/atelierstore/Atelier/releases/download/v0.8.1-alpha/Atelier-0.8.1-alpha.ipa",
+          "size": 13172648,
+          "localizedDescription": "Share a link to an .ipa from any app and Atelier installs it, and signing in with a free Apple ID works again, after Apple started refusing Atelier's sign-ins on 20 November. Atelier says when Apple's own servers are failing, an Apple ID that gets its codes by text gets one text instead of two, and installs over LocalDevVPN check for free space first and no longer leave failed copies taking up space.\n\n## New\n\n- Atelier is in other apps' share sheets for links. Share a link to an .ipa, from a chat, Safari or any other app, and Atelier opens and asks to install it, as an install link does, then ",
+          "minOSVersion": "17.0",
+          "buildVersion": "1195",
+          "buildNumber": "1195"
+        },
+        {
+          "version": "0.8.0",
+          "date": "2026-11-24T17:33:05Z",
+          "downloadURL": "https://github.com/atelierstore/Atelier/releases/download/v0.8.0-alpha/Atelier-0.8.0-alpha.ipa",
+          "size": 12815023,
+          "localizedDescription": "Atelier now installs from the iPhone alone, with no computer: on iOS 27, its website installs it with your Apple ID, free or paid, through a Shortcut and rootshell, a free app, and Atelier opens signed in, on its welcome and then Get Ready with your Apple ID already in. The Library is easier to tap and to use with VoiceOver, its status colours are easier to read in light mode, and its filter says whose apps it shows. On an iPad, Atelier says this iPad.\n\n## New\n\n- The website installs Atelier with your Apple ID, free or paid, from the iPhone alone on iOS 27: Get Atelier's With your Apple ID ope",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.7.0",
+          "date": "2026-11-13T13:21:26Z",
+          "downloadURL": "https://github.com/atelierstore/Atelier/releases/download/v0.7.0-alpha/Atelier-0.7.0-alpha.ipa",
+          "size": 12792528,
+          "localizedDescription": "Atelier installed with a free Apple ID now renews and updates itself with that Apple ID, and after the iPhone-only installer it opens already signed in, reusing the installer's certificate. Atelier no longer keeps your Apple ID's password, only Apple's sign-in token, and asks you to Sign In Again once that ends. Apps signed with a certificate that comes with App Groups keep theirs, and the website can install Atelier with your certificate from a computer.\n\n## New\n\n- Atelier installed with a free Apple ID renews itself every week, and signs its own updates and Custom Install… with that Apple ID",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "AvPlay",
       "bundleIdentifier": "com.javdb.avplay2",
       "developerName": "anonymousjav",
@@ -1060,6 +1098,44 @@
       ]
     },
     {
+      "name": "Blazify",
+      "bundleIdentifier": "com.rajendra.blazifyplayer",
+      "developerName": "rajendra7169",
+      "subtitle": "开源音乐播放器",
+      "localizedDescription": "免费开源的 SwiftUI 音乐播放器：串流播放、本地音乐、同步歌词与均衡器，无广告无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/rajendra7169/blazify-ios/master/Sources/Resources/blaze_logo.png",
+      "tintColor": "#C22D43",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-13T15:02:41Z",
+          "downloadURL": "https://github.com/rajendra7169/blazify-ios/releases/download/v0.6.0/Blazify.ipa",
+          "size": 8574724,
+          "localizedDescription": "<div align=\"center\">\n\n### [![Download the IPA](https://img.shields.io/badge/Download_Blazify_0.6.0-FFA726?style=for-the-badge&logoColor=1A0E00&logo=apple)](https://github.com/rajendra7169/blazify-ios/releases/download/v0.6.0/Blazify.ipa)\n\n**One file, one click.** Unsigned: you sign it yourself with a free Apple ID\nusing SideStore, AltStore or Sideloadly. iPhone, iOS 17 or newer.\n\n**New to sideloading?** ▶ [Watch how to install it](https://youtu.be/H0TF7mbJVbM) · 📖 [Step-by-step guide](https://github.com/rajendra7169/blazify-ios/blob/master/docs/INSTALL.md)\n\n</div>\n\n---\n\n## Highlights\n- **Your ",
+          "minOSVersion": "17.0",
+          "buildVersion": "6",
+          "buildNumber": "6"
+        },
+        {
+          "version": "0.5.0",
+          "date": "2026-11-18T07:42:57Z",
+          "downloadURL": "https://github.com/rajendra7169/blazify-ios/releases/download/v0.5.0/Blazify.ipa",
+          "size": 6314091,
+          "localizedDescription": "<div align=\"center\">\n\n### [![Download the IPA](https://img.shields.io/badge/Download_Blazify_0.5.0-FFA726?style=for-the-badge&logoColor=1A0E00&logo=apple)](https://github.com/rajendra7169/blazify-ios/releases/download/v0.5.0/Blazify.ipa)\n\n**One file, one click.** Unsigned: you sign it yourself with a free Apple ID\nusing SideStore, AltStore or Sideloadly. iPhone, iOS 17 or newer.\n\n**New to sideloading?** ▶ [Watch how to install it](https://youtu.be/H0TF7mbJVbM) · 📖 [Step-by-step guide](https://github.com/rajendra7169/blazify-ios/blob/master/docs/INSTALL.md)\n\n</div>\n\n---\n\n## Highlights\n- **Cast ",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2026-10-30T07:33:28Z",
+          "downloadURL": "https://github.com/rajendra7169/blazify-ios/releases/download/v0.4.0/Blazify.ipa",
+          "size": 5851323,
+          "localizedDescription": "<div align=\"center\">\n\n### [![Download the IPA](https://img.shields.io/badge/Download_Blazify_0.4.0-FFA726?style=for-the-badge&logoColor=1A0E00&logo=apple)](https://github.com/rajendra7169/blazify-ios/releases/download/v0.4.0/Blazify.ipa)\n\n**One file, one click.** Unsigned: you sign it yourself with a free Apple ID\nusing SideStore, AltStore or Sideloadly. iPhone, iOS 17 or newer.\n\n</div>\n\n---\n\n## New features\n- **Speed and pitch in the player's ⋯ menu:** the speed slider, quick picks from 0.75× to 2× and Keep pitch, without leaving the song for Settings\n- **Offline, the greeting card plays what",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Breeze",
       "bundleIdentifier": "com.zephyr.breeze",
       "developerName": "deretame",
@@ -1160,6 +1236,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.1.3",
+          "date": "2026-12-14T02:38:20Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.3/CarWithin-1.1.3-unsigned.ipa",
+          "size": 6616498,
+          "localizedDescription": "# CarWithin iOS 1.1.3\n\n- 新增 7 个仪表实验档，覆盖春风 450MT、450NK、675NK、800NK Advanced，五羊本田 NWF150 智能扶手版、高金 STORR500 铁甲蛹和无极 DS625X（2026 款）。\n- 改善九号首帧等待和解码中断后的画面恢复，优化极核仪表发现和内存管理，减少浏览器投屏时的视频复制。\n- 调整钱江赛 600RS、升仕 368G、春风 500SR 和豪爵 UFR150 VVL 的保活或拉帧应答。修正贝纳利 552X（2025 款）画幅。\n- iOS 16 本机 CarPlay 启动超时会提示卡在哪一步。视频通道连通后若只收到配置，会继续请求关键帧。\n\n### 仪表连接与画幅\n\n- 春风四款新档适用于提供 Wi-Fi 热点的 MotoPlay 仪表。停车后打开仪表互联页，让 iPhone 加入仪表 Wi-Fi，退出原厂 App 投屏，再启动 CarPlay。800NK Advanced 默认预留顶部显示区。触控和车把按键仍待验证。\n- NWF150 智能扶手版使用 600×726 竖屏，高金 STORR500 使用 480×624 竖屏。2026 款 DS625X 增加仪表对时应答。新档均需按年款、仪表和固件实车复测。\n- 2025 款贝纳利 552X 的 CarPlay 画布、采集应答和编码尺寸统一为 800×3",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.2",
           "date": "2026-12-10T14:13:43Z",
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.2/CarWithin-1.1.2-unsigned.ipa",
@@ -1173,14 +1257,6 @@
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.1/CarWithin-1.1.1-unsigned.ipa",
           "size": 6526550,
           "localizedDescription": "# CarWithin iOS 1.1.1（构建 25）\n\n- **车型预设导入与更新**：可在「设置 → 车型预设」从本地 `.cwprofile` 文件、GitHub 链接或二维码添加车型。导入档位优先显示在「当前输出」顶部，支持单档与分组子菜单、左滑删除及 GitHub Release 自动检查更新（地址、端口或协议规则变更需手动确认）。\n- **声明式协议引擎**：扩展可导入协议能力，支持声明 TCP／UDP 控制报文模板、心跳、长度前缀与偏移应答匹配、UDP 视频分片（H.264／JPEG）及独立的 CarPlay 源画布尺寸。第三方预设开发规范与公开示例见 [`docs/vehicle-presets.md`](https://github.com/xmz28/CarWithin/blob/v1.1.1/docs/vehicle-presets.md) 与 [`Examples/VehiclePresets`](https://github.com/xmz28/CarWithin/tree/v1.1.1/Examples/VehiclePresets)。\n\n## 安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。\n\n已在九号 5 寸仪表上验证声明式协议预设实车出",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-12-08T03:29:35Z",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.0/CarWithin-1.1.0-unsigned.ipa",
-          "size": 6363202,
-          "localizedDescription": "# CarWithin iOS 1.1.0（构建 24）\n\n- **快捷指令**可直接选「启动本机 CarPlay」和「停止 CarPlay」。也可在「自动化」中选定车辆 Wi-Fi，连上后用当前仪表档位启动。\n- **画中画**修复关闭后，本机预览仍残留灰色图标和提示的问题。\n- **仪表适配**新增春风 800MT-X 和无极 250RR 实验档。春风 700MT-ADV 等 EasyConn 档可开启实验性自动启动，收到仪表应答后开始投屏。\n- **CarLink（实验）**新增 iPhone 直连输出。车机配对、出画和触控仍待实车验证。\n- **旧版 iOS**调整 CarPlay 握手和首帧等待，并改善由 iPhone 输出声音时的兼容性。iOS 16 与巨魔安装仍待对应设备实测。\n- **ANT BMS**改善 App 回到前台后的重连。裁剪仪表依赖以缩小安装包，并更新应用内贡献者名单。\n\n## 安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。\n\n已在 iPhone 上验证浏览器出画、触控、Wi-Fi 回连、画中画关闭及快捷指令启停。新增仪表档和 ANT 重连仍需对应设备复测。此次为 iOS 更新。",
           "minOSVersion": "16.0"
         }
       ],
@@ -1851,91 +1927,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/images/activity.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/images/game.webp"
-      ]
-    },
-    {
-      "name": "Dusklight",
-      "bundleIdentifier": "dev.twilitrealm.dusk",
-      "developerName": "Twilit Realm",
-      "subtitle": "塞尔达黄昏公主移植",
-      "localizedDescription": "Dusklight 是对《塞尔达传说：黄昏公主》的逆向重实现，原生运行在 iOS 与 Mac 上，支持高清渲染与现代手柄。需要自备游戏资源文件。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/icon.webp",
-      "tintColor": "#C32CBB",
-      "category": "games",
-      "versions": [
-        {
-          "version": "2.0.3",
-          "date": "2026-09-30T07:06:44Z",
-          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-ios-arm64.ipa",
-          "size": 37056541,
-          "localizedDescription": "**What's new:**\r\n\r\n* **Added:** New InterpService: Provides interpolation for custom model rendering. ([#2636](https://github.com/TwilitRealm/dusklight/pull/2636))\r\n* **Added:** GfxService v1.4: Provides backing textures for resolved framebuffers. ([#2643](https://github.com/TwilitRealm/dusklight/pull/2643), [Aurora #260](https://github.com/encounter/aurora/pull/260))\r\n* **Fixed:** Vulkan startup crash on Android devices with Adreno GPUs, including the Galaxy S23 and Odin 2. ([Aurora `bded88e95d`](https://github.com/encounter/aurora/commit/bded88e95d5a1a7c8b2d747843cb8cde17b39838), [#2563](htt",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-09-25T07:21:33Z",
-          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.2/Dusklight-v2.0.2-ios-arm64.ipa",
-          "size": 37085037,
-          "localizedDescription": "**What's new:**\r\n\r\n* **Added:** Save Manager can now import saves between different regions, and between GC/Wii. ([#2529](https://github.com/TwilitRealm/dusklight/pull/2529), [`97ca92a056`](https://github.com/TwilitRealm/dusklight/commit/97ca92a056d1499d4183e78f9c9e74f863e1ef2f))\r\n* **Added:** Speedrun Mode now displays enabled mods. ([`7b917f20d1`](https://github.com/TwilitRealm/dusklight/commit/7b917f20d19acaace0f0b9421d5b5115328aa9ba))\r\n* **Fixed:** Mouse buttons not working for Custom Action Bindings, such as First Person. ([`3a1b863dc6`](https://github.com/TwilitRealm/dusklight/commit/3a1",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-09-20T00:36:12Z",
-          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.1/Dusklight-v2.0.1-ios-arm64.ipa",
-          "size": 37057767,
-          "localizedDescription": "Thank you all for the incredible response to our v2 release! 24 hours later, we already have **18 mods** on our [mod site](https://twilitrealm.dev/mods/), and that number is growing steadily. As with every big release, there's some bugs that slip through the cracks, and we've done our best to knock them out quick. Enjoy!\r\n\r\n**What's new:**\r\n\r\n* **Added:** Option to change a save's region when importing `.gci` or `.dusksave` files in Save Manager. ([`422d7bb1b6`](https://github.com/TwilitRealm/dusklight/commit/422d7bb1b6c8d973cccf8b3d0b226a57ac3cc8c7))\r\n* **Fixed:** Restored \"Show Shader Compil",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/images/screenshot-01.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/images/screenshot-02.webp"
-      ]
-    },
-    {
-      "name": "Dylix",
-      "bundleIdentifier": "com.xuegao.theosmobilecompiler",
-      "developerName": "yangokok886",
-      "subtitle": "手机上的插件开发工作台",
-      "localizedDescription": "Dylix 把插件开发工作台塞进 iPhone 与 iPad：可以在设备上直接构建、编译与调试插件项目，内置 AI 开发助手、Git 管理与二进制工具。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/icon.webp",
-      "tintColor": "#C62480",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "1.1.4",
-          "date": "2026-11-22T07:30:21Z",
-          "downloadURL": "https://github.com/yangokok886/dylix/releases/download/v1.1.4/Dylix-1.1.4-build284-opensource-unsigned.ipa",
-          "size": 103764788,
-          "localizedDescription": "# Dylix 1.1.4（284）\n\n1. 优化上下文与缓存：保留稳定请求前缀，完善缓存用量统计和长会话上下文处理，减少重复读取与循环执行。\n2. 完善会话交互：区分空消息续接与普通发送，支持任务执行中补充或修正消息，改进中断后的任务衔接。\n3. 修复项目关联：普通聊天、头文件导出和分享文件会话关联项目时继续使用原会话，保留聊天、附件与任务记录。\n4. 完善协议适配：调整 Anthropic 缓存标记及流式用量处理，保留原始会话证据，区分本地估算与服务商计费用量。\n5. 更新构建与启动配置：使用 Xcode 自带 iOS 27.2 SDK，修复新 SDK 下的场景启动配置，统一版本为 1.1.4（284）。\n\n配套 FLEX 插件版本保持 1.0.3。开源版不包含私有提示词上传服务、后端或个人凭据。\n\n验证范围与结果见 [1.1.4 发布验证](RELEASE_1.1.4_VALIDATION.md)。IPA 为待证书重签名安装包。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.1.3",
-          "date": "2026-11-12T05:54:45Z",
-          "downloadURL": "https://github.com/yangokok886/dylix/releases/download/v1.1.3/Dylix-1.1.3-build272-opensource-unsigned.ipa",
-          "size": 103780553,
-          "localizedDescription": "# Dylix 1.1.3 · Build272\n\n1. 会话导出支持选择“仅会话”或“会话与附件”，纯会话保留聊天、思考和工具执行记录，无需打包附件。\n2. 改进工作上下文保留：按文件版本合并已读源码与相邻范围，保留当前提案、已执行结果和任务进度，减少重复发现与无效历史回读。\n3. 历史读取支持文本字段、行范围和可调片段大小；预算紧张时优先保留用户明确指定的函数或符号附近源码，原始记录仍可恢复。\n4. 加强重复观察与自然语言重复控制：先补齐必要证据并局部纠偏，持续无进展才有限停止；保留正常分页、变化查询、修改后验证及长任务。\n5. 优化简洁、标准、详细三种回答风格；用户明确格式优先，并准确区分上下文保护的 KiB 字节大小与模型 token 窗口。\n6. 上下文诊断和会话导出记录策略版本、构建信息和纠偏事实；增加多档预算压力、原文恢复、协议和真实 API 对照测试。\n7. 主应用、分享扩展和实时活动版本统一为 1.1.3（272）；使用 iOS 26 SDK 构建，最低 iOS 15，FLEX 配套版本保持 1.0.3。\n\n测试范围与限制：真实 API 对照使用代理提供的模型标识及 Chat Completions 接口；接口错误单独记录，不把离线通过、模拟恢复或未出现暂停当成生产零循环保证。部分正常任务会因保留更多证据增加 token，未测真实渠道扣费。IPA 需要按设备安装方",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.1.2",
-          "date": "2026-11-11T07:20:47Z",
-          "downloadURL": "https://github.com/yangokok886/dylix/releases/download/v1.1.2/Dylix-1.1.2-build265-opensource-unsigned.ipa",
-          "size": 103734632,
-          "localizedDescription": "1. 终端工具改为全局持久安装，所有 AI 与终端共用；自动迁移旧环境，显示会话、项目及实时目录，区分复用 Shell 与新建任务。\n2. 工具与 iOS 26 SDK 改为按需下载，安装包由约 301 MiB 缩至约 99 MiB；支持单项/全部安装、状态进度、卸载及实际 SDK 检测。\n3. 完善终端快捷键、项目入口和权限联动；补充 Mach-O、deb、签名工具，支持 Linux 环境快照、恢复、版本切换与镜像管理。\n4. 重做模型图片、工具和深度思考适配，支持自动识别与手动调整；未知能力可直接尝试，测试失败不再强制禁用，FLEX 同步会话思考设置。\n5. 加强重复执行防循环、关键结果保留和上下文按需加载；支持运行中补充文字、独立停止及后台中断后续接，新增回答风格与可选提示缓存。\n6. 完善文件夹挂载、持久授权及 AI/终端读取链路，会话可从挂载目录添加附件；签名标识不匹配时提示并支持复制正确 Bundle ID，移除排查日志。\n7. 修复单文件分享被误识别为地址文本的问题，支持目录归档导入和当前会话 IPA 解压；附件气泡精简展示，文件按用途分类并使用易读名称。\n8. 新增分类加密备份、选择恢复和单会话 ZIP 导入导出；显示大小、耗时及进度，离开页面继续备份，支持终止、记住密码及独立本机备份页。\n9. 优化存储统计与清理速度，后台删除保持界面可操作，细分 Linux、缓存",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/projects.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/editor.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/chat.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/files.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/artifacts.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/git.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/settings.webp"
       ]
     }
   ],

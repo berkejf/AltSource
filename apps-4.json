@@ -1,19 +1,295 @@
 {
   "name": "热门应用源④",
   "subtitle": "第 4 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 165 个，按更新频率分成 4 个源，这里是第 4 个（15 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 172 个，按更新频率分成 4 个源，这里是第 4 个（22 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.4",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
-    "com.huami.wclab",
-    "cz.kolbi.wqfiles",
-    "com.wqguard.app",
-    "mumu.pduola.WQManager",
-    "com.zhangfuhao.wqtoolkit"
+    "com.utmapp.UTM",
+    "com.utmapp.UTM-SE",
+    "com.utsuro.app",
+    "com.github.wgh136.venera.prime",
+    "com.github.cyrilpeng.veneranext"
   ],
   "apps": [
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "osy",
+      "subtitle": "iOS 虚拟机",
+      "localizedDescription": "功能完整的 iOS 虚拟机宿主，可以在 iPhone 与 iPad 上运行 Windows、Android 等系统。这个版本需要 AltJIT 配合；不想折腾 JIT 可以改用 UTM SE。",
+      "iconURL": "https://alt.getutm.app/icon.png",
+      "tintColor": "#D82B42",
+      "category": "other",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T09:03:04Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-HV.ipa",
+          "size": 150730267,
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "localizedDescription": "## Highlights\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Vi",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "5.0.8",
+          "date": "2026-10-17T02:44:56Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM-HV.ipa",
+          "size": 150556668,
+          "localizedDescription": "## Highlights\r\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\r\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\r\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "4.7.5",
+          "date": "2026-01-03T17:51:54Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v4.7.5/UTM-HV.ipa",
+          "size": 130058653,
+          "localizedDescription": "## Highlights\r\n* **QEMU v10.0.2**: The backend has been updated to the latest upstream QEMU which brings with it a variety of bug fixes and performance improvements.\r\n* **Liquid Glass**: UTM adopts the Liquid Glass design on *OS 26.\r\n* **App Intents**: New support for automation with Shortcuts.\r\n* **Keyboard Shortcuts**: Define custom key combinations (such as Ctrl+Alt+Del) that can be sent to the VM from the new Keyboard menu.\r\n* **Improved Wizard**: Simplify the creation of emulated machines by selecting from a list of well-supported configurations. The updated wizard can create more working",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "UTM SE",
+      "bundleIdentifier": "com.utmapp.UTM-SE",
+      "developerName": "osy",
+      "subtitle": "免 JIT 的虚拟机",
+      "localizedDescription": "UTM 的无 JIT 版本，在所有 iOS 设备上都能运行，速度比完整版慢一些，但不需要开启 JIT 也不需要连接电脑。可运行 Windows、Android 等系统。",
+      "iconURL": "https://alt.getutm.app/icon.png",
+      "tintColor": "#2CB34C",
+      "category": "other",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T09:03:04Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-HV.ipa",
+          "size": 150730267,
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "localizedDescription": "## Highlights\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Vi",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "5.0.8",
+          "date": "2026-10-17T02:44:56Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM-HV.ipa",
+          "size": 150556668,
+          "localizedDescription": "## Highlights\r\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\r\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\r\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "4.7.5",
+          "date": "2026-01-03T17:51:54Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v4.7.5/UTM-HV.ipa",
+          "size": 130058653,
+          "localizedDescription": "## Highlights\r\n* **QEMU v10.0.2**: The backend has been updated to the latest upstream QEMU which brings with it a variety of bug fixes and performance improvements.\r\n* **Liquid Glass**: UTM adopts the Liquid Glass design on *OS 26.\r\n* **App Intents**: New support for automation with Shortcuts.\r\n* **Keyboard Shortcuts**: Define custom key combinations (such as Ctrl+Alt+Del) that can be sent to the VM from the new Keyboard menu.\r\n* **Improved Wizard**: Simplify the creation of emulated machines by selecting from a list of well-supported configurations. The updated wizard can create more working",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Utsuro",
+      "bundleIdentifier": "com.utsuro.app",
+      "developerName": "Leviidev",
+      "subtitle": "Xbox One 模拟器（早期测试）",
+      "localizedDescription": "在 iOS 与 iPadOS 上运行 Xbox One 游戏。目前处于 alpha 阶段：Minecraft Xbox One 版、火箭联盟与索尼克狂欢已验证可启动，其余游戏兼容性差异较大，需要自备游戏文件。",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Utsuro/main/ios/Utsuro/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "tintColor": "#2C9CBE",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-11-01T18:28:08Z",
+          "downloadURL": "https://github.com/Leviidev/Utsuro/releases/download/0.1.0/Utsuro.ipa",
+          "size": 5423119,
+          "localizedDescription": "## Running Games:\nMinecraft: Xbox One Edition - 60 FPS\nRocket League - 60 FPS\nSonic Mania - 60 FPS\n\nThese are all confirmed to be running games, everything else is unconfirmed\n\n## Installation\nSideload Utsuro.ipa and open the app. Import your Xbox One Dump, enable JIT and get to playing!\n\n## Issues\nIf any bugs / issues occur, report it to the GitHub or in my Discord Server.\n\nLinks:\nDiscord Server: https://itslevii.dev/discord\nEmail: hello@itslevii.dev",
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "Venera Prime",
+      "bundleIdentifier": "com.github.wgh136.venera.prime",
+      "developerName": "venera-app",
+      "subtitle": "Venera 次世代重写版",
+      "localizedDescription": "原版 Venera 的重写版本，Flutter 与 Rust 构建。支持本地漫画与网络图源、用 JavaScript 编写自定义漫画源、收藏管理、下载、评论与标签查看，中文标签翻译来自 EhTagTranslation 项目。",
+      "iconURL": "https://raw.githubusercontent.com/venera-app/venera-prime/v2.8.5/assets/app_icon.png",
+      "tintColor": "#84C52F",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.8.5",
+          "date": "2026-12-13T05:14:44Z",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.5/venera-prime-ios-2.8.5%2B285.ipa",
+          "size": 16769594,
+          "buildVersion": "285",
+          "buildNumber": "285",
+          "localizedDescription": "# Venera Prime 2.8.5\n\n## 本次更新\n\n- **批量检测漫画源 #77**（@meaninglesslyy）：在漫画源管理页选择「检测全部漫画源」，勾选要检查的源。应用会逐个尝试读取样例章节和图片，可在当前源完成后停止。检测可能消耗阅读额度。\n- **自选聚合搜索源 #76**（@suppermanzero）：聚合搜索可以单独保存常用源，支持全选和取消全选。普通搜索的选择不受影响。\n- **按漫画跳过首尾页 #75**（@Placidh）：在阅读设置中打开「本漫画跳过首尾页」，分别填写开头和结尾的页数。瀑布流也会应用此设置。短章节若会被全部跳过，仍会完整显示。两项都设为 0 即可恢复。\n- **章节拖选 #71**（@JieZhiF）：在漫画详情页的下载选章窗口，长按后拖动即可连续选择章节，拖到列表边缘会自动滚动。\n- **多选批量下载 #56**（@Cid0110）：在历史记录中多选漫画后可批量下载。历史记录和本地收藏夹都会先去重，再将任务批量加入队列。\n- **收藏夹标题 #68**（@suppermanzero）：总览页的文件夹名称最多显示两行，卡片高度会随文字缩放调整。\n- **刷新本地库 #73**（@JieZhiF）：合并重复的目录扫描，异步读取文件，减少大型漫画库刷新时的界面卡顿。\n- **Android 自定义目录丢失 #69**（@JieZh",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.8.4",
+          "date": "2026-12-05T13:40:56Z",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.4/venera-prime-ios-2.8.4%2B284.ipa",
+          "size": 16744578,
+          "buildVersion": "284",
+          "buildNumber": "284",
+          "localizedDescription": "# Venera Prime 2.8.4\n\n## 本次更新\n\n- **本地收藏夹标题与重命名 #66**（@suppermanzero）：简洁模式的漫画标题可显示两行。进入收藏夹后，顶栏也能显示两行，长按可查看完整名称。重命名时会选中原名，便于直接替换。\n- **备份下载漫画 #65**（@suppermanzero）：在「设置 → 应用 → 导出应用数据」可选择仅导出账号与配置，或同时备份由应用管理的下载漫画。导入后可继续离线阅读，已有同一来源、同一编号的漫画会跳过。WebDAV 同步仍只传配置及用户数据。\n- **阅读时点击截停 #64**（@suppermanzero）：惯性滑动中点一下只截停，停稳后再点中央才打开工具栏。请特别复查翻页模式和章节边缘。\n- **Android 在线下载写盘 #63**（@JieZhiF）：下载到系统文件选择器授权的目录（SAF）时，在新建漫画目录写入普通页面可复用章节目录句柄，并发保存，减少逐页查找文件。实际速度取决于设备与存储提供方。\n- **Android 下载目录迁移 #62**（@JieZhiF）：迁移到 SAF 目录时并发复制文件，可查看进度、切到后台或取消。复制成功后才切换目录。感谢 @JieZhiF 提供实现。\n- **Windows 下载目录保护 #61**（@libai4hao）：恢复下载队列后，即使任务路径和目录列表使用不",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.8.3",
+          "date": "2026-12-05T11:40:58Z",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.3/venera-prime-ios-2.8.3%2B283.ipa",
+          "size": 16739226,
+          "buildVersion": "283",
+          "buildNumber": "283",
+          "localizedDescription": "# Venera Prime 2.8.3\r\n\r\n库迁移测试包，重新重置库了，各位大佬有fork过分支的请删除一下～\r\n\r\n欢迎大家重新star仓库+加入telegram群～",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "VeneraNext",
+      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+      "developerName": "CyrilPeng",
+      "subtitle": "Venera 分支，跨平台漫画",
+      "localizedDescription": "Venera 的 fork，Flutter 跨平台漫画阅读器，覆盖 iOS、Android、Windows、Linux 与 macOS。长篇作品可用瀑布流跨章节连续阅读，支持收藏、追更、离线下载与 WebDAV 多设备同步。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
+      "tintColor": "#257ABF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.20.0",
+          "date": "2026-12-11T13:01:07Z",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0%2B257.ipa",
+          "size": 22098051,
+          "buildVersion": "257",
+          "buildNumber": "257",
+          "localizedDescription": "### 新增\n\n- 升级后新增「更新完成」提示，可查看本次更新、进入赞助页、打开 GitHub 或反馈问题。跳转返回后保留提示，主动关闭后本版本不再自动显示；首次安装和同版本重装不会提示。\n- 评论支持源定义的图文顺序、折叠剧透和图片放大，详情评论与阅读器章节评论使用相同的展示方式（#232）。\n- 漫画源可为缩略图提供加载失败恢复配置，在下载失败或空响应时切换地址进行有限重试（#220）。\n- 单源搜索结果支持多选已加载且未被屏蔽的漫画，并一次加入同一本地收藏夹。分页模式下可选择当前页的作品（#163）。\n- 应用、官网和项目说明同时提供爱发电、Ko-fi 赞助入口。\n- 单独鸣谢合并当前与历史记录，用分隔线区分置顶与普通名单；各组按最近赞助时间排序，续费后更新顺序，保留已有鸣谢权益。\n\n### 改进\n\n- 从升级提示打开更新日志时直接选中当前安装版本，离线也能查看；若该版本没有附带说明，会明确提示。\n- 安装包与分发信息中的作者统一显示为「Cyril Peng」；Windows 升级继续沿用原来的数据和缓存目录。\n- 支持源提供有序章节列表，保留章节与分组顺序（#232）。\n- 归档列表可先显示最近获取的名单并后台刷新，刷新失败时保留已有列表，减少反复进入大目录时的等待（#238）。\n- 探索和分类支持「下拉列表／横向标签」两种切换方式，分别记住本机选择；可按页面名或源名快速查",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.19.0",
+          "date": "2026-12-03T05:31:37Z",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0%2B256.ipa",
+          "size": 22073920,
+          "buildVersion": "256",
+          "buildNumber": "256",
+          "localizedDescription": "### 新增\n\n- 支持在应用内下载新版本安装包，按平台、架构和手机／TV 版本选择。安装包下载遇到连接问题时自动使用公益 CDN，并用官方摘要验证文件。Android 可进入系统覆盖安装流程，Windows 安装版会先保存数据并退出，再启动安装程序。\n- 每次启动检查新版本，自动提醒默认开启，每个本地日历日最多提醒一次。可在「设置 → 关于」关闭自动提醒，手动检查随时可用。\n- 更新弹窗显示目标版本的更新内容，默认折叠；展开后可滚动查看，安装和取消按钮保持可见。\n- 连续与瀑布流阅读支持按本书手动裁剪左右白边，也可隔页交换两侧裁剪量，适配白边严格交替的扫描件。升级后停用旧自动裁剪设置（#139）。\n- 官网提供《春日车票》大窗试读，展示瀑布流、连续、画廊和跨页拆分，支持五种语言及示例漫画下载。\n\n### 改进\n\n- 应用和官网的赞助名单统一为「单独鸣谢」「集体鸣谢」，只显示昵称，去掉金额和皇冠。保留加粗与当前置顶权益，按首次赞助时间排序；集体鸣谢支持昵称搜索，改名、续费和小额赞助继续沿用同一账号的鸣谢记录。\n- 完善赞助者改名和爱心档同步，赞助名单通过 GitHub Pages 更新；应用、官网及项目说明统一采用自愿赞助口径。\n- 官网完善手机排版、安装说明和滚动转场，支持系统的「减少动态效果」偏好。\n\n### 修复\n\n- 修复详情页封面被首张正文图片或源站默认图标替换的问题，从",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.18.6",
+          "date": "2026-11-29T15:55:36Z",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.6/VeneraNext-ios-1.18.6%2B255.ipa",
+          "size": 21983825,
+          "buildVersion": "255",
+          "buildNumber": "255",
+          "localizedDescription": "- 章节升序和降序统一在漫画详情页切换，应用记住最近一次选择，适用于所有漫画。升级沿用已保存的顺序。\n- 探索页面、分类页面、网络收藏页面和搜索源改从各自的功能页面管理。设置列表末尾的「赞助项目」横幅取代「关于」里的赞助者入口。\n- 公开鸣谢直接使用爱发电账号昵称，订单备注可留空。同名赞助者可以同时显示，达到金额门槛的一次性赞助在本人同意后列入历史鸣谢。\n- 首页默认在同一行显示「赞助项目」和「首页布局」。关闭布局入口后，赞助按钮紧接最后一个可见模块，随首页内容滚动。设置列表末尾提供「赞助项目」横幅，和赞助页一同说明项目免费开源、靠自愿赞助维持更新。赞助页主推 ¥30/月档，爱发电按钮可在赞助名单加载中或加载失败时使用。\n- 「当前赞助者」和「历史赞助者」之间新增「¥10/月爱心赞助」入口，打开后按需渲染名单，停止赞助后仍保留昵称。公开数据兼容旧版应用，GitHub 赞助名单也提供独立的爱心档区块。\n- 四种语言的 README 移除版本沿革，按当前功能和安装要求编写，简化鸿蒙下载说明。\n- 网络漫画详情、追更检查和历史信息刷新只记录待校验的封面地址，等新图解码并缓存后再更新收藏和历史；新版首次遇到乱码、错误页或下载失败时，重开仍可使用旧版已有的封面缓存。\n- 网络漫画封面按独立的 24 小时校验期限更新，仅对当前可见作品发起有并发限制的后台请求；复用源的请求配置和 HTTP 条件",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/explorer.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/search.webp"
+      ]
+    },
+    {
+      "name": "VeneraX",
+      "bundleIdentifier": "io.github.kyosee.venera",
+      "developerName": "Kyosee",
+      "subtitle": "Venera 个人增强分支",
+      "localizedDescription": "原版 Venera 的个人维护增强分支，通过插件接入多种漫画图源，提供本地收藏与阅读进度同步。",
+      "iconURL": "https://raw.githubusercontent.com/Kyosee/VeneraX/v3.0.5/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#D55A2E",
+      "category": "books",
+      "versions": [
+        {
+          "version": "3.0.5",
+          "date": "2026-12-12T13:01:43Z",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.5/VeneraX-ios-3.0.5%2B271.ipa",
+          "size": 41342090,
+          "buildVersion": "271",
+          "buildNumber": "271",
+          "localizedDescription": "## 下载安装 / Downloads\n\n**手动安装或更新请从下表选择完整安装包。** 不确定 Android 架构时请选择通用 APK。\n**For manual installs or updates, choose a full package below.** Use the universal APK if unsure of your Android architecture.\n\n> `.patch` 和 `update-manifest.json` 仅供应用自动更新使用，无法直接安装，无需手动下载。\n> `.patch` files and `update-manifest.json` are for in-app updates only. They cannot be installed manually.\n\n| 平台 / Platform | 安装包 / Package | 其他版本 / Alternatives |\n| --- | --- | --- |\n| Android | [通用 APK / Universal](https://github.com/Kyosee/VeneraX/releases/download/v3.0.5/VeneraX-3.0.5.apk) | [ARM64](https://github.com/Kyosee/VeneraX",
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.4",
+          "date": "2026-12-04T09:31:52Z",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.4/VeneraX-ios-3.0.4%2B270.ipa",
+          "size": 41036114,
+          "buildVersion": "270",
+          "buildNumber": "270",
+          "localizedDescription": "## 下载安装 / Downloads\n\n**手动安装或更新请从下表选择完整安装包。** 不确定 Android 架构时请选择通用 APK。\n**For manual installs or updates, choose a full package below.** Use the universal APK if unsure of your Android architecture.\n\n> `.patch` 和 `update-manifest.json` 仅供应用自动更新使用，无法直接安装，无需手动下载。\n> `.patch` files and `update-manifest.json` are for in-app updates only. They cannot be installed manually.\n\n| 平台 / Platform | 安装包 / Package | 其他版本 / Alternatives |\n| --- | --- | --- |\n| Android | [通用 APK / Universal](https://github.com/Kyosee/VeneraX/releases/download/v3.0.4/VeneraX-3.0.4.apk) | [ARM64](https://github.com/Kyosee/VeneraX",
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "3.0.3",
+          "date": "2026-11-28T03:46:39Z",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.3/VeneraX-ios-3.0.3%2B267.ipa",
+          "size": 40925901,
+          "buildVersion": "267",
+          "buildNumber": "267",
+          "localizedDescription": "## 下载安装 / Downloads\n\n**手动安装或更新请从下表选择完整安装包。** 不确定 Android 架构时请选择通用 APK。\n**For manual installs or updates, choose a full package below.** Use the universal APK if unsure of your Android architecture.\n\n> `.patch` 和 `update-manifest.json` 仅供应用自动更新使用，无法直接安装，无需手动下载。\n> `.patch` files and `update-manifest.json` are for in-app updates only. They cannot be installed manually.\n\n| 平台 / Platform | 安装包 / Package | 其他版本 / Alternatives |\n| --- | --- | --- |\n| Android | [通用 APK / Universal](https://github.com/Kyosee/VeneraX/releases/download/v3.0.3/VeneraX-3.0.3.apk) | [ARM64](https://github.com/Kyosee/VeneraX",
+          "minOSVersion": "15.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "VRCM",
+      "bundleIdentifier": "io.github.vrcmteam.vrcm",
+      "developerName": "vrcm-team",
+      "subtitle": "VRChat 社交助手",
+      "localizedDescription": "跨平台的 VRChat 伴侣应用，围绕社交关系与便利性设计：浏览社交圈、记录一起玩过的时间，从分享链接顺畅跳到世界、互动与线下聚会。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/icon.webp",
+      "tintColor": "#3875CB",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-11-16T13:50:14Z",
+          "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.6/VRCM-v1.1.6.ipa",
+          "size": 23232985,
+          "localizedDescription": "## 新增\n\n- Android 和 iOS 支持通过相机或相册扫描 VRChat 链接，图片包含多个二维码时可选择识别结果。\n- 支持扫码审批 VRChat 设备登录，展示请求时间和来源地区；Android 新增扫一扫桌面快捷方式。\n- 新增独立“我的二维码”页面，支持个人主页码、样式切换和分享卡片。\n- 统计数据支持 SQLite 导入导出，可导入 VRCM 或 VRCX 数据库，预览导入内容并去重合并。\n- 设置按账号安全、外观、通知、隐私与数据等分类，集中管理已保存账号的切换和登出。\n- 好友动态新增名字和模型变更记录，并提供独立的模型筛选分类。\n\n## 优化\n\n- 群组房间支持邀请自己，世界详情加载来源房间，展开的房间卡片可打开房主主页。\n- 资料编辑适配 VRChat 新接口，保存简介、社交链接和语言后同步刷新状态。\n\n## 修复\n\n- 后台登录会话失效时自动恢复，避免好友与动态更新长期中断。\n- 修复玩家批量清理在列表刚加载完时点击无响应，以及登录续期后剩余请求中断的问题；避免迟到的续期通知覆盖已成功的语音开关状态。\n- 修复 Android 大型统计快照读取、系统文件选择器导入和导出文件句柄释放问题。\n- 应用内更新遇到包名或签名不匹配的 APK 时停止更新，避免继续换源重试。\n- 修复 Windows 渐进背景模糊导致的卡死、群组代表状态跨资料页不同步，以及模型列",
+          "minOSVersion": "15.3"
+        },
+        {
+          "version": "1.1.4",
+          "date": "2026-09-25T15:37:24Z",
+          "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.4/VRCM-v1.1.4.ipa",
+          "size": 24907308,
+          "localizedDescription": "## 新增\n\n- 全新的 Apple HIG 风格界面覆盖主页、好友、收藏、搜索、通知、资料、群组、世界和模型页面，手机与桌面窗口都能使用一致的导航。\n- 好友网络现在包含独立好友目录、好友动态时间线、邀请消息槽和图片邀请，通知中心可以直接处理常见操作。\n- 世界和模型详情页增加了更多管理入口，包括自有世界的封面、预览图、元数据、发布状态、Home World 和实例操作，以及模型 Gallery、标签、样式和 Impostor 管理。\n- 个人资料中加入玩家屏蔽、聊天框与语音静音、举报和 Boop 隐私设置，库存页也提供 VRChat Credits 和奖励码入口。\n- GitHub Android 渠道支持在应用内下载并启动安装器，iOS GitHub 版本支持检查 GitHub Release；本次提供 Android APK、macOS DMG 和 iOS IPA。\n\n## 优化\n\n- 玻璃效果、列表行、底部导航、侧栏和详情页布局统一，宽窗口与窄窗口的内容层级更清晰。\n- 下拉刷新、分页切换、弹层滚动、长文本显示和大字体布局更加稳定，桌面端也支持更自然的键盘与鼠标操作。\n- 账号切换、好友动态、收藏、通知和世界详情的加载结果会按当前账号和页面保留，打开页面时更快看到已有内容。\n- 图片、头像、群组成员和世界平台信息的展示更加完整，空图片地址和资源 URL 异常不会再触发无效",
+          "minOSVersion": "15.3"
+        },
+        {
+          "version": "1.1.3",
+          "date": "2026-09-16T13:33:09Z",
+          "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.3/VRCM-v1.1.3.ipa",
+          "size": 21043985,
+          "localizedDescription": "## 新增\n- 兼容 VRChat 最新的用户资料字段，个人资料和好友资料可以继续显示简介、头像、显示名称和代称等信息\n\n## 优化\n- 打开个人资料时，资料信息和头像显示更加完整；已登录账号也会自动补齐资料页中缺少的公开信息\n- 好友列表、好友动态和资料页对不同版本的 VRChat 返回数据兼容性更好，资料字段缺失时仍能尽量保留已有内容\n\n## 修复\n- 修复 VRChat 调整用户资料接口后，部分用户资料字段无法显示或头像为空的问题\n- 修复资料刷新后可能用不完整信息覆盖已有资料的问题\n\n****************\n\n## New Features\n- VRCM now supports VRChat’s latest user-profile fields, so bios, avatars, display names, pronouns, and other profile information can continue to appear in user and friend profiles\n\n## Optimizations\n- Personal profiles now show more complete information and avatars; signed-in accounts also fill in public profile det",
+          "minOSVersion": "15.3"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/images/Feature-Friend-Network.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/images/Feature-Gallery-Mobile.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/images/Feature-Meetup-Card.webp"
+      ]
+    },
     {
       "name": "WCLab",
       "bundleIdentifier": "com.huami.wclab",

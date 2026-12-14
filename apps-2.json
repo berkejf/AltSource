@@ -1,19 +1,104 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 165 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 172 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "dev.twilitrealm.dusk",
+    "com.xuegao.theosmobilecompiler",
     "com.spotify.client",
     "app.ehpanda",
-    "io.github.emupc.EmuPC",
-    "com.jbdotparty.Erosion",
-    "com.ipaside.escapeos"
+    "io.github.emupc.EmuPC"
   ],
   "apps": [
+    {
+      "name": "Dusklight",
+      "bundleIdentifier": "dev.twilitrealm.dusk",
+      "developerName": "Twilit Realm",
+      "subtitle": "塞尔达黄昏公主移植",
+      "localizedDescription": "Dusklight 是对《塞尔达传说：黄昏公主》的逆向重实现，原生运行在 iOS 与 Mac 上，支持高清渲染与现代手柄。需要自备游戏资源文件。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/icon.webp",
+      "tintColor": "#C32CBB",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-09-30T07:06:44Z",
+          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-ios-arm64.ipa",
+          "size": 37056541,
+          "localizedDescription": "**What's new:**\r\n\r\n* **Added:** New InterpService: Provides interpolation for custom model rendering. ([#2636](https://github.com/TwilitRealm/dusklight/pull/2636))\r\n* **Added:** GfxService v1.4: Provides backing textures for resolved framebuffers. ([#2643](https://github.com/TwilitRealm/dusklight/pull/2643), [Aurora #260](https://github.com/encounter/aurora/pull/260))\r\n* **Fixed:** Vulkan startup crash on Android devices with Adreno GPUs, including the Galaxy S23 and Odin 2. ([Aurora `bded88e95d`](https://github.com/encounter/aurora/commit/bded88e95d5a1a7c8b2d747843cb8cde17b39838), [#2563](htt",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-09-25T07:21:33Z",
+          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.2/Dusklight-v2.0.2-ios-arm64.ipa",
+          "size": 37085037,
+          "localizedDescription": "**What's new:**\r\n\r\n* **Added:** Save Manager can now import saves between different regions, and between GC/Wii. ([#2529](https://github.com/TwilitRealm/dusklight/pull/2529), [`97ca92a056`](https://github.com/TwilitRealm/dusklight/commit/97ca92a056d1499d4183e78f9c9e74f863e1ef2f))\r\n* **Added:** Speedrun Mode now displays enabled mods. ([`7b917f20d1`](https://github.com/TwilitRealm/dusklight/commit/7b917f20d19acaace0f0b9421d5b5115328aa9ba))\r\n* **Fixed:** Mouse buttons not working for Custom Action Bindings, such as First Person. ([`3a1b863dc6`](https://github.com/TwilitRealm/dusklight/commit/3a1",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-09-20T00:36:12Z",
+          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.1/Dusklight-v2.0.1-ios-arm64.ipa",
+          "size": 37057767,
+          "localizedDescription": "Thank you all for the incredible response to our v2 release! 24 hours later, we already have **18 mods** on our [mod site](https://twilitrealm.dev/mods/), and that number is growing steadily. As with every big release, there's some bugs that slip through the cracks, and we've done our best to knock them out quick. Enjoy!\r\n\r\n**What's new:**\r\n\r\n* **Added:** Option to change a save's region when importing `.gci` or `.dusksave` files in Save Manager. ([`422d7bb1b6`](https://github.com/TwilitRealm/dusklight/commit/422d7bb1b6c8d973cccf8b3d0b226a57ac3cc8c7))\r\n* **Fixed:** Restored \"Show Shader Compil",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/images/screenshot-01.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/images/screenshot-02.webp"
+      ]
+    },
+    {
+      "name": "Dylix",
+      "bundleIdentifier": "com.xuegao.theosmobilecompiler",
+      "developerName": "yangokok886",
+      "subtitle": "手机上的插件开发工作台",
+      "localizedDescription": "Dylix 把插件开发工作台塞进 iPhone 与 iPad：可以在设备上直接构建、编译与调试插件项目，内置 AI 开发助手、Git 管理与二进制工具。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/icon.webp",
+      "tintColor": "#C62480",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.1.4",
+          "date": "2026-11-22T07:30:21Z",
+          "downloadURL": "https://github.com/yangokok886/dylix/releases/download/v1.1.4/Dylix-1.1.4-build284-opensource-unsigned.ipa",
+          "size": 103764788,
+          "localizedDescription": "# Dylix 1.1.4（284）\n\n1. 优化上下文与缓存：保留稳定请求前缀，完善缓存用量统计和长会话上下文处理，减少重复读取与循环执行。\n2. 完善会话交互：区分空消息续接与普通发送，支持任务执行中补充或修正消息，改进中断后的任务衔接。\n3. 修复项目关联：普通聊天、头文件导出和分享文件会话关联项目时继续使用原会话，保留聊天、附件与任务记录。\n4. 完善协议适配：调整 Anthropic 缓存标记及流式用量处理，保留原始会话证据，区分本地估算与服务商计费用量。\n5. 更新构建与启动配置：使用 Xcode 自带 iOS 27.2 SDK，修复新 SDK 下的场景启动配置，统一版本为 1.1.4（284）。\n\n配套 FLEX 插件版本保持 1.0.3。开源版不包含私有提示词上传服务、后端或个人凭据。\n\n验证范围与结果见 [1.1.4 发布验证](RELEASE_1.1.4_VALIDATION.md)。IPA 为待证书重签名安装包。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.3",
+          "date": "2026-11-12T05:54:45Z",
+          "downloadURL": "https://github.com/yangokok886/dylix/releases/download/v1.1.3/Dylix-1.1.3-build272-opensource-unsigned.ipa",
+          "size": 103780553,
+          "localizedDescription": "# Dylix 1.1.3 · Build272\n\n1. 会话导出支持选择“仅会话”或“会话与附件”，纯会话保留聊天、思考和工具执行记录，无需打包附件。\n2. 改进工作上下文保留：按文件版本合并已读源码与相邻范围，保留当前提案、已执行结果和任务进度，减少重复发现与无效历史回读。\n3. 历史读取支持文本字段、行范围和可调片段大小；预算紧张时优先保留用户明确指定的函数或符号附近源码，原始记录仍可恢复。\n4. 加强重复观察与自然语言重复控制：先补齐必要证据并局部纠偏，持续无进展才有限停止；保留正常分页、变化查询、修改后验证及长任务。\n5. 优化简洁、标准、详细三种回答风格；用户明确格式优先，并准确区分上下文保护的 KiB 字节大小与模型 token 窗口。\n6. 上下文诊断和会话导出记录策略版本、构建信息和纠偏事实；增加多档预算压力、原文恢复、协议和真实 API 对照测试。\n7. 主应用、分享扩展和实时活动版本统一为 1.1.3（272）；使用 iOS 26 SDK 构建，最低 iOS 15，FLEX 配套版本保持 1.0.3。\n\n测试范围与限制：真实 API 对照使用代理提供的模型标识及 Chat Completions 接口；接口错误单独记录，不把离线通过、模拟恢复或未出现暂停当成生产零循环保证。部分正常任务会因保留更多证据增加 token，未测真实渠道扣费。IPA 需要按设备安装方",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.2",
+          "date": "2026-11-11T07:20:47Z",
+          "downloadURL": "https://github.com/yangokok886/dylix/releases/download/v1.1.2/Dylix-1.1.2-build265-opensource-unsigned.ipa",
+          "size": 103734632,
+          "localizedDescription": "1. 终端工具改为全局持久安装，所有 AI 与终端共用；自动迁移旧环境，显示会话、项目及实时目录，区分复用 Shell 与新建任务。\n2. 工具与 iOS 26 SDK 改为按需下载，安装包由约 301 MiB 缩至约 99 MiB；支持单项/全部安装、状态进度、卸载及实际 SDK 检测。\n3. 完善终端快捷键、项目入口和权限联动；补充 Mach-O、deb、签名工具，支持 Linux 环境快照、恢复、版本切换与镜像管理。\n4. 重做模型图片、工具和深度思考适配，支持自动识别与手动调整；未知能力可直接尝试，测试失败不再强制禁用，FLEX 同步会话思考设置。\n5. 加强重复执行防循环、关键结果保留和上下文按需加载；支持运行中补充文字、独立停止及后台中断后续接，新增回答风格与可选提示缓存。\n6. 完善文件夹挂载、持久授权及 AI/终端读取链路，会话可从挂载目录添加附件；签名标识不匹配时提示并支持复制正确 Bundle ID，移除排查日志。\n7. 修复单文件分享被误识别为地址文本的问题，支持目录归档导入和当前会话 IPA 解压；附件气泡精简展示，文件按用途分类并使用易读名称。\n8. 新增分类加密备份、选择恢复和单会话 ZIP 导入导出；显示大小、耗时及进度，离开页面继续备份，支持终止、记住密码及独立本机备份页。\n9. 优化存储统计与清理速度，后台删除保持界面可操作，细分 Linux、缓存",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/projects.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/editor.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/chat.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/files.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/artifacts.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/git.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/settings.webp"
+      ]
+    },
     {
       "name": "EeveeSpotify",
       "bundleIdentifier": "com.spotify.client",
@@ -459,6 +544,44 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/images/home.webp"
+      ]
+    },
+    {
+      "name": "Getipa",
+      "bundleIdentifier": "com.sngx.getipa",
+      "developerName": "sngxpro3",
+      "subtitle": "IPA 商店客户端",
+      "localizedDescription": "中文 IPA 商店客户端：浏览 GitHub 发行里的 IPA，一键转入 LCSign 签名安装，并监控版本更新。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/sngxpro3/Getipa/main/Getipa/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#315DCD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-13T23:54:15Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.6/Getipa-unsigned.ipa",
+          "size": 881665,
+          "localizedDescription": "Getipa v1.0.6 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0",
+          "buildVersion": "7",
+          "buildNumber": "7"
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-12-13T12:04:55Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.5/Getipa-unsigned.ipa",
+          "size": 794245,
+          "localizedDescription": "Getipa v1.0.5 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-12-13T09:40:46Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.4/Getipa-unsigned.ipa",
+          "size": 786149,
+          "localizedDescription": "Getipa v1.0.4 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        }
       ]
     },
     {
@@ -942,6 +1065,44 @@
       }
     },
     {
+      "name": "IPA Watch",
+      "bundleIdentifier": "org.ipawatch.app",
+      "developerName": "ahalotaibi",
+      "subtitle": "侧载应用更新追踪",
+      "localizedDescription": "追踪 GitHub 上侧载 iOS 应用的发行更新，在 iPhone 上查看新版提醒。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/main/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#2934CB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.4",
+          "date": "2026-12-13T11:28:51Z",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
+          "size": 6591045,
+          "localizedDescription": "- **Your Photo:** use a picture from your library as the backdrop, with light or dark glass. Pictures stay on your device.\n- Glass counters and My Apps/Sources in every theme. Aurora color choices now recolor the scene, and Lighthouse is the starting theme for new installs.\n- A clearer theme chooser and a floating Add menu that keeps search and results in place.\n- Check All shows progress and verified completion, and highlights newly found updates.\n\nThe IPA is unsigned and must be signed before installation. To keep your tracked apps and settings, install over your existing copy using the same",
+          "minOSVersion": "16.0",
+          "buildVersion": "90",
+          "buildNumber": "90"
+        },
+        {
+          "version": "1.3.3",
+          "date": "2026-12-12T11:13:45Z",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.3/IPA-Watch-1.3.3-unsigned.ipa",
+          "size": 6633185,
+          "localizedDescription": "- Fixed update checks for redirected GitLab downloads, including VyseTV.\n- Added KeyReach to Featured Apps so you can track its updates from the official GitHub releases.\n\nThe IPA is unsigned and requires signing before installation.",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-12-12T04:56:10Z",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.2/IPA-Watch-1.3.2-unsigned.ipa",
+          "size": 5402134,
+          "localizedDescription": "- Fixed Mark as Installed so confirmed updates save correctly.\n- Matching versions with no build number are shown as a note, not a failed check.\n- Removed duplicate source results. Your current source stays in place if no verified alternative is found.\n- Optional AI Search now supports your own key for OpenRouter, Gemini, or a custom provider. Regular search works without it.\n\nThe IPA is unsigned and requires signing before installation.",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "iPadn",
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
@@ -1271,6 +1432,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/01-recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/02-detail.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/03-player.webp"
+      ]
+    },
+    {
+      "name": "Kite Maps",
+      "bundleIdentifier": "app.kitemaps.ios",
+      "developerName": "MatteoFX1",
+      "subtitle": "开源离线导航",
+      "localizedDescription": "免费开源导航应用：实时路况、测速提醒与离线地图，无需账号、无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/MatteoFX1/kite-maps/main/docs/icon.png",
+      "tintColor": "#2F44CF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.10",
+          "date": "2026-12-13T10:53:08Z",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.10/Kite.ipa",
+          "size": 25313893,
+          "localizedDescription": "## What's new in 0.8.10\n\n\n- **Offline maps can be much bigger:** the area you choose can now be as big as the whole UK\n  (about 3 GB). Kite fetches a big area in pieces behind the scenes, skips the open sea, checks\n  there is room first, shows one progress bar and tries again by itself if the connection drops.\n- **Downloads keep going in the background:** with the phone locked or another app open. On\n  iPhone (iOS 26) iOS shows the progress itself; on Android a quiet progress line shows.\n- **A Smart button in the search bar:** Smart search now has its own teal button next to the\n  microphone. ",
+          "minOSVersion": "16.0",
+          "buildVersion": "477",
+          "buildNumber": "477"
+        },
+        {
+          "version": "0.8.9",
+          "date": "2026-12-12T21:12:52Z",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.9/Kite.ipa",
+          "size": 25264757,
+          "localizedDescription": "## What's new in 0.8.9\n\n\nA full check and a safety pass before telling more people about Kite. Nothing looks different.\n\n- **Fixed: \"Save a backup file\" did nothing on Android.** It now opens the share sheet.\n- **Your Google key is locked away:** the Smart search key now sits in the phone's protected\n  store (Keychain on iPhone, Keystore on Android) instead of with the ordinary settings, and is\n  moved there by itself the first time.\n- **Phone backups leave out the private parts (Android):** the key, the road alerts sign-in and\n  the downloaded maps are no longer copied into Google's or a new ",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.8.7",
+          "date": "2026-12-12T15:09:00Z",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.7/Kite.ipa",
+          "size": 24953414,
+          "localizedDescription": "## What's new in 0.8.7\n\n\nCameras, after checking every UK camera Kite knows against the official lists for London, Wales\nand Kent.\n\n- **Everyone gets all the cameras:** Waze's map of fixed cameras now loads for every user from the\n  first launch. Before, it only loaded while Road alerts were switched on, and anyone who had\n  said \"Not now\" to Road alerts had about a third of the cameras. The Road alerts switch now only controls live reports. Kite\n  without Google still leaves Waze's cameras out.\n- **Red light cameras:** about 600 across the UK, with their own red marker on the map and a red\n  ",
+          "minOSVersion": "16.0"
+        }
       ]
     },
     {
@@ -1930,201 +2129,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/images/player.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/images/lyrics.webp"
       ]
-    },
-    {
-      "name": "MetricMeasurement",
-      "bundleIdentifier": "com.research.metricmeasurement-poc",
-      "developerName": "abooodix0",
-      "subtitle": "CocoaTop-inspired iOS process monitor",
-      "localizedDescription": "A CocoaTop-inspired process monitor for iPhone, showing live device-wide CPU and RAM usage alongside process snapshots from performance traces. Inspect memory, CPU time, thread states, and I/O counters, and share the latest trace; requires iOS 26.0 or later.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/icon.webp",
-      "tintColor": "#39CF8C",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-12-06T01:48:29Z",
-          "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
-          "size": 1333733,
-          "localizedDescription": "## Changes\n\n- Show live device-wide used RAM and CPU usage in the process list.\n- Add an app icon and refine the process monitor interface.\n\nThe IPA targets iOS 26.0 or later and requires signing before installation.",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/images/main.webp"
-      ]
-    },
-    {
-      "name": "MiniWatts",
-      "bundleIdentifier": "org.zhaohe.MiniWatts",
-      "developerName": "ResistanceTo",
-      "subtitle": "充电功率与温度监控",
-      "localizedDescription": "基于 Apple 私有接口的电池与充电监控工具：显示充电器的实际瓦数、真正进入电池的部分、其余转成热量的比例，以及机身每一个温度传感器。全程不联网。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp",
-      "tintColor": "#C5349C",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.7.1",
-          "date": "2026-12-06T05:02:49Z",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-          "size": 3381818,
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 修复\n\n- **电池能量可以直接输入。** 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\n---\n\n## Fixes\n\n- **The battery energy can be typed.** Settings → Battery energy is a number field now, to two decimals (for example 36.59 Wh), applied when you tap Done above the keyboard; the +/− buttons are still there for small adjustments. The range is 1–100 Wh, so an iPad's battery fits too. It us",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.7.0",
-          "date": "2026-11-07T08:08:32Z",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
-          "size": 3374224,
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **温度可以显示为华氏度。** 设置 → 单位 里可选\"自动 / °C / °F\"。\"自动\"跟随系统地区，以及\"设置 › 通用 › 语言与地区\"里的\"温度\"选项，所以地区使用华氏度的用户升级后会直接看到 °F。App 各页、图表、热力图、悬浮读数、实时活动和小组件都按所选单位显示；原始数据仍显示传感器给出的 °C。(#25)\n- **充电预估。** 充电时，功率页会显示充到 80% 和充到 100% 还要多久，以及大约几点。时间根据电量实际上升的速度推算，不依赖电池能量设置；要等电量变化两次才会出现，通常需要几分钟。80% 以后按典型充电曲线估算，只是近似值。(#27)\n- **显示版本号。** 设置 → 关于 里显示当前版本，原始数据导出的第一行也带上了版本号。(#27)\n- **iPad 布局。** iPad 横屏和 13 英寸竖屏时，各页分成两栏；窄屏时仍是一栏。历史记录里单次充电的详情页在 iPad 上不再横向铺满。(#22)\n- **iPad 热力图。** 在 iPad 上，发热页画的是 iPad 的轮廓，各区域按 iPa",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.6.0",
-          "date": "2026-10-27T03:11:13Z",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.6.0/MiniWatts-unsigned.ipa",
-          "size": 3332420,
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **iPhone 18 Pro 高功率充电时会提示读数可能只有一半。** 在 iPhone 18 Pro 系列上用有线充电、协商功率超过 30 W 时，表盘旁会显示\"可能只读到一半\"，功率页和适配器页也会说明原因：这种情况下输入和电芯两侧的传感器都可能只测到一半功率。数值本身不做修正。\n- **新增\"电量核对\"。** 充电时，App 会把电量上升的速度换算成功率，和电芯传感器在同一段时间里测到的功率对比。如果电量涨得明显比传感器测到的快（1.6 倍以上），表盘旁会显示\"读数偏低\"，并给出两边的数值；如果两边一致，会显示核对通过，上面那条\"可能只读到一半\"的提示也会隐藏。电量要上涨至少 3% 才能给出结果，通常需要几分钟。\n- **传感器按 SMC key 识别，重复的读数会合并。** iOS 27 上每个传感器都会出现两份，以前只取第一份，现在取两份的平均值；发热页的列表里每个传感器也只出现一次。发热页和原始数据会在传感器名旁边标出 key（比如电池温度偏高的那个是 `TG0B`）。\n- **电池能量按机型给默认值。** iPhon",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/images/power.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/images/thermal.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/images/adapter.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/images/history.webp"
-      ]
-    },
-    {
-      "name": "Mori",
-      "bundleIdentifier": "com.mori.downloader",
-      "developerName": "coflyn",
-      "subtitle": "16 平台媒体下载器",
-      "localizedDescription": "Mori 支持从 16 个平台保存视频、图片与音频，去掉水印，不需要登录也不做追踪，全部在本机完成，内置常用的媒体处理工具。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/icon.webp",
-      "tintColor": "#27C26A",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "4.8.0",
-          "date": "2026-12-04T23:22:24Z",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
-          "size": 2289238,
-          "localizedDescription": "# What's New in Mori 4.8.0\r\n\r\n### New Features & Enhancements\r\n\r\n* **Redesigned Home Screen**: Left-aligned header with quick Settings (top left) and History (top right) buttons, loading spinner next to the Mori title, outlined \"Media link\" input, and a bottom-left menu with a dropup for Gallery, Tools, and the Downloads bubble (red dot while downloads are active).\r\n* **Split Paste / Analyze FAB**: A single 52px Paste button when the input is empty; once a link is entered, Paste shrinks into a 40px compact button above the Analyze button.\r\n* **Rename Title (#36)**: Pencil button next to Copy C",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "4.7.0",
-          "date": "2026-11-28T23:53:24Z",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
-          "size": 2257092,
-          "localizedDescription": "# What's New in Mori 4.7.0\r\n\r\n### New Features & Enhancements\r\n\r\n* **Multi-Link Destination Resolver**: Upgraded resolver into universal Link Resolver supporting Safelinku (`sfl.gl`, `sfl.ink`), Move2Link (`move2link.co`, `move2link.com`), Boost.ink, and generic `.ink` shortlinks with instant direct extraction and client-side base64 decoding.\r\n* **Images to PDF Tool (`img2pdf`)**: Combine multiple photos (JPG, PNG, WebP) into a single PDF with Fit (Original) and A4 presets via `pdf-lib`.\r\n* **PDF to Images Tool (`pdf2img`)**: Render PDF document pages into high-resolution JPG or PNG images wit",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "4.6.1",
-          "date": "2026-11-20T23:42:35Z",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.1/Mori-v4.6.1-iOS-Unsigned.ipa",
-          "size": 2214932,
-          "localizedDescription": "# What's New in Mori 4.6.1\r\n\r\n### New Features & Enhancements\r\n\r\n* **Direct iOS Camera Roll Save (#27)**: Added native Photos framework integration (`saveToCameraRoll`) in AppDelegate to save downloaded videos and photos directly to iOS Camera Roll without third-party dialogs.\r\n* **Full Spanish (es) Localization (#30)**: Added complete Spanish language translation across app UI, tools, settings, and documentation.\r\n* **Chinese Share Link Extraction (#26)**: Added parser preserving extraction codes from Chinese cloud drive and media share captions (Quark, UC, Baidu, 115, Lanzou).\r\n* **Multiling",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/images/1.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/images/2.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/images/3.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/images/4.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/images/5.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/images/6.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/images/7.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/images/8.webp"
-      ]
-    },
-    {
-      "name": "Mornye",
-      "bundleIdentifier": "com.zarz.mornye",
-      "developerName": "zarzet",
-      "subtitle": "高解析音乐播放器",
-      "localizedDescription": "Flutter 与 Rust 编写的音乐应用，带全屏播放器、高解析与 bit-perfect 输出、逐字同步歌词，以及可安装的元数据与音源扩展。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
-      "tintColor": "#2742C8",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "5.5.1",
-          "date": "2026-12-05T19:55:03Z",
-          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.1/Mornye-v5.5.1-ios-unsigned.ipa",
-          "size": 36222344,
-          "localizedDescription": "## What's New\n\n### Added\n\n- **Direct USB volume on Android**: The phone's volume buttons can now adjust a compatible USB DAC while keeping playback bit-perfect.\n- **Back up your listening history and recommendations**: A backup can now include your listening statistics and what personalized autoplay, mixes and recommendations learned from your listening. Restore it on a new phone or after reinstalling and they carry on where you left off. Turn off *Listening history and recommendations* on the Backup page to leave them out.\n- **Artist pictures in your Library**: Artists in the Library can show",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "5.5.0",
-          "date": "2026-12-01T09:08:10Z",
-          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.0/Mornye-v5.5.0-ios-unsigned.ipa",
-          "size": 35990172,
-          "localizedDescription": "## What's New\n\n### Added\n\n- **Live Radio, Podcasts and Audiobooks**: A new *Radio* tab plays live stations, follows podcasts with new episodes on Home, and plays audiobooks from your folders with chapters and bookmarks. Turn it on in *Settings > Podcasts and audiobooks*.\n- **Flatpak for Linux**: Install Mornye from the release bundle and open it from the application menu.\n- **Dolby Atmos on Windows**: Dolby Digital Plus and AC-4 songs play through Windows' own Dolby decoders. Thanks @xCrypti.\n- **CUE Sheets Play Directly**: An album kept as one file with a `.cue` sheet plays track by track fro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "5.4.5",
-          "date": "2026-11-24T16:54:31Z",
-          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.4.5/Mornye-v5.4.5-ios-unsigned.ipa",
-          "size": 34972605,
-          "localizedDescription": "## What's New\n\n### Added\n\n- **Parametric Equalizer**: Switch between Graphic and Parametric modes with up to 20 custom filters (peak, low shelf, and high shelf; 20 Hz to 20 kHz, +/-24 dB, Q 0.1 to 20), exact numeric entry, and import/export of plain-text AutoEQ-style filter lists (`Preamp` and `Filter` lines). Supported on Desktop, iOS, and Android (via the new playback engine DSP).\n- **Personal Home & Dedicated Search Tab**: Home is now always your personal page in both Material and Mornye styles, while Search becomes its own tab/destination opening directly on the extension feed (*Search fee",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/nowplaying.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/lyrics.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/devices.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/settings.webp"
-      ]
-    },
-    {
-      "name": "MoviePilot",
-      "bundleIdentifier": "com.moviepilot.app",
-      "developerName": "jxxghp",
-      "subtitle": "影音娱乐 · 上游 jxxghp",
-      "localizedDescription": "MoviePilot 的 iOS 客户端。使用系统原生导航、搜索和快捷面板，业务页面、弹窗内容和插件界面继续复用 MoviePilot-Frontend。\n\n上游项目：https://github.com/jxxghp/MoviePilot-App\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
-      "iconURL": "https://github.com/jxxghp.png?size=460",
-      "tintColor": "#B7C525",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.1.3",
-          "date": "2026-12-07T22:46:34Z",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.3/MoviePilot-2.1.3-ios-unsigned.ipa",
-          "size": 53865640,
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.3`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **三端多分卷播放**：媒体服务器详情支持选择版本、音轨与字幕，按分卷顺序自动连播并累计显示进度；所选 `media_source_id` 完整透传至起播接口。\n- **iPad 与 iOS 播放体验修复**：修复 iPad 主导航构建时的栈溢出，补充系统菜单辅助功能标签及原生播放章节验收覆盖。\n- **Android 仪表盘与更新体验优化**：修复插件仪表盘图片显示，实时刷新可见 CPU/内存资源，并将手动检查更新置于自动检查和代理配置之前。\n- **HarmonyOS 与三端设置界面同步**：规范 Android/Harmony 设置与内联表单，补齐鸿蒙核心界面及媒体播放能力。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS** | `2.1.3` | `MoviePilot-2.1.3-ios-unsigned.ipa` | 需要 **iOS 16+**（小组",
-          "minOSVersion": "16.0",
-          "buildVersion": "49",
-          "buildNumber": "49"
-        },
-        {
-          "version": "2.1.2",
-          "date": "2026-12-06T09:23:56Z",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.2/MoviePilot-2.1.2-ios-unsigned.ipa",
-          "size": 53453287,
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.2`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **三端播前多版本选择与起播透传**：iOS、Android 与 HarmonyOS 均支持在媒体服务器电影与剧集详情页播前切换版本、音轨与字幕；点击多版本分集未预先确认版本时自动弹出版本选择，并将所选 `media_source_id` 完整透传至起播接口。\n- **修复 iPad 登录成功或重启应用后闪退**：修复自适应侧栏构建时的主线程栈溢出，补充 iPadOS 27 登录、横竖屏与会话恢复回归验证；同时包含发现页布局、悬浮助手窗口挂载和社区 3D 勋章纹理兼容性修复。\n- **Android 插件自动刷新与登录体验优化**：插件配置保存及自定义动作执行成功后自动刷新原生详情与数据页；规范登录验证码输入并明确多因素认证错误提示。\n- **三端设置与服务器更新页重构**：将「服务器更新」统一归入「服务与账号」分组，服务器更新页收敛为单张聚合卡片与统一检测按钮，主程序与站点资源均有更新时支持同时下载并在一次重启中合并安装。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-12-05T23:12:45Z",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa",
-          "size": 53676485,
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.1`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **订阅卡片更简洁**：三端统一收起卡片底部按钮，搜索、文件、详情、编辑、暂停或恢复、取消订阅均可通过长按菜单操作。\n- **订阅上线时间一目了然**：显示电影上映日期或当前首个缺集的播出日期，区分即将上线、今天、已过和待定；支持剧集组、跳集和洗版进度，下拉刷新同步更新排期。\n- **三端文件管理补齐**：支持新建文件夹、文件识别、刮削、整理、批量智能重命名和删除，完善多实例隔离与操作反馈。\n- **Android 插件管理完善**：补齐原生管理菜单，修复多行配置保存和草稿丢失；插件仪表盘与自定义「我的」模块整合，移除四项展示限制。\n- **播放与电视操作修复**：修复 Android / iOS MPV 跳转、Android 章节缩略图和电视详情页遥控器焦点问题，以及鸿蒙章节缩略图鉴权续期。\n- **设置与模块布局同步**：三端遵循服务端全局功能策略，鸿蒙持久化「发现」与「我的」模块编排；修复 iOS Access OAuth 请求头和 Android 前台更新检查。\n\n### 安装包说明\n\n",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
     }
   ],
   "news": []

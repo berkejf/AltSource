@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，165 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，172 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -796,6 +796,44 @@
       ]
     },
     {
+      "name": "Atelier",
+      "bundleIdentifier": "com.atelier.app",
+      "developerName": "atelierstore",
+      "subtitle": "本机侧载商店",
+      "localizedDescription": "本机侧载商店（alpha 版）：添加 AltStore 源或 GitHub 仓库后，在设备上下载、签名、安装与更新应用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/atelierstore/Atelier/main/Atelier/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#3C6CCC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.1",
+          "date": "2026-11-29T18:48:58Z",
+          "downloadURL": "https://github.com/atelierstore/Atelier/releases/download/v0.8.1-alpha/Atelier-0.8.1-alpha.ipa",
+          "size": 13172648,
+          "localizedDescription": "Share a link to an .ipa from any app and Atelier installs it, and signing in with a free Apple ID works again, after Apple started refusing Atelier's sign-ins on 20 November. Atelier says when Apple's own servers are failing, an Apple ID that gets its codes by text gets one text instead of two, and installs over LocalDevVPN check for free space first and no longer leave failed copies taking up space.\n\n## New\n\n- Atelier is in other apps' share sheets for links. Share a link to an .ipa, from a chat, Safari or any other app, and Atelier opens and asks to install it, as an install link does, then ",
+          "minOSVersion": "17.0",
+          "buildVersion": "1195",
+          "buildNumber": "1195"
+        },
+        {
+          "version": "0.8.0",
+          "date": "2026-11-24T17:33:05Z",
+          "downloadURL": "https://github.com/atelierstore/Atelier/releases/download/v0.8.0-alpha/Atelier-0.8.0-alpha.ipa",
+          "size": 12815023,
+          "localizedDescription": "Atelier now installs from the iPhone alone, with no computer: on iOS 27, its website installs it with your Apple ID, free or paid, through a Shortcut and rootshell, a free app, and Atelier opens signed in, on its welcome and then Get Ready with your Apple ID already in. The Library is easier to tap and to use with VoiceOver, its status colours are easier to read in light mode, and its filter says whose apps it shows. On an iPad, Atelier says this iPad.\n\n## New\n\n- The website installs Atelier with your Apple ID, free or paid, from the iPhone alone on iOS 27: Get Atelier's With your Apple ID ope",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.7.0",
+          "date": "2026-11-13T13:21:26Z",
+          "downloadURL": "https://github.com/atelierstore/Atelier/releases/download/v0.7.0-alpha/Atelier-0.7.0-alpha.ipa",
+          "size": 12792528,
+          "localizedDescription": "Atelier installed with a free Apple ID now renews and updates itself with that Apple ID, and after the iPhone-only installer it opens already signed in, reusing the installer's certificate. Atelier no longer keeps your Apple ID's password, only Apple's sign-in token, and asks you to Sign In Again once that ends. Apps signed with a certificate that comes with App Groups keep theirs, and the website can install Atelier with your certificate from a computer.\n\n## New\n\n- Atelier installed with a free Apple ID renews itself every week, and signs its own updates and Custom Install… with that Apple ID",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "AvPlay",
       "bundleIdentifier": "com.javdb.avplay2",
       "developerName": "anonymousjav",
@@ -1060,6 +1098,44 @@
       ]
     },
     {
+      "name": "Blazify",
+      "bundleIdentifier": "com.rajendra.blazifyplayer",
+      "developerName": "rajendra7169",
+      "subtitle": "开源音乐播放器",
+      "localizedDescription": "免费开源的 SwiftUI 音乐播放器：串流播放、本地音乐、同步歌词与均衡器，无广告无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/rajendra7169/blazify-ios/master/Sources/Resources/blaze_logo.png",
+      "tintColor": "#C22D43",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-13T15:02:41Z",
+          "downloadURL": "https://github.com/rajendra7169/blazify-ios/releases/download/v0.6.0/Blazify.ipa",
+          "size": 8574724,
+          "localizedDescription": "<div align=\"center\">\n\n### [![Download the IPA](https://img.shields.io/badge/Download_Blazify_0.6.0-FFA726?style=for-the-badge&logoColor=1A0E00&logo=apple)](https://github.com/rajendra7169/blazify-ios/releases/download/v0.6.0/Blazify.ipa)\n\n**One file, one click.** Unsigned: you sign it yourself with a free Apple ID\nusing SideStore, AltStore or Sideloadly. iPhone, iOS 17 or newer.\n\n**New to sideloading?** ▶ [Watch how to install it](https://youtu.be/H0TF7mbJVbM) · 📖 [Step-by-step guide](https://github.com/rajendra7169/blazify-ios/blob/master/docs/INSTALL.md)\n\n</div>\n\n---\n\n## Highlights\n- **Your ",
+          "minOSVersion": "17.0",
+          "buildVersion": "6",
+          "buildNumber": "6"
+        },
+        {
+          "version": "0.5.0",
+          "date": "2026-11-18T07:42:57Z",
+          "downloadURL": "https://github.com/rajendra7169/blazify-ios/releases/download/v0.5.0/Blazify.ipa",
+          "size": 6314091,
+          "localizedDescription": "<div align=\"center\">\n\n### [![Download the IPA](https://img.shields.io/badge/Download_Blazify_0.5.0-FFA726?style=for-the-badge&logoColor=1A0E00&logo=apple)](https://github.com/rajendra7169/blazify-ios/releases/download/v0.5.0/Blazify.ipa)\n\n**One file, one click.** Unsigned: you sign it yourself with a free Apple ID\nusing SideStore, AltStore or Sideloadly. iPhone, iOS 17 or newer.\n\n**New to sideloading?** ▶ [Watch how to install it](https://youtu.be/H0TF7mbJVbM) · 📖 [Step-by-step guide](https://github.com/rajendra7169/blazify-ios/blob/master/docs/INSTALL.md)\n\n</div>\n\n---\n\n## Highlights\n- **Cast ",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2026-10-30T07:33:28Z",
+          "downloadURL": "https://github.com/rajendra7169/blazify-ios/releases/download/v0.4.0/Blazify.ipa",
+          "size": 5851323,
+          "localizedDescription": "<div align=\"center\">\n\n### [![Download the IPA](https://img.shields.io/badge/Download_Blazify_0.4.0-FFA726?style=for-the-badge&logoColor=1A0E00&logo=apple)](https://github.com/rajendra7169/blazify-ios/releases/download/v0.4.0/Blazify.ipa)\n\n**One file, one click.** Unsigned: you sign it yourself with a free Apple ID\nusing SideStore, AltStore or Sideloadly. iPhone, iOS 17 or newer.\n\n</div>\n\n---\n\n## New features\n- **Speed and pitch in the player's ⋯ menu:** the speed slider, quick picks from 0.75× to 2× and Keep pitch, without leaving the song for Settings\n- **Offline, the greeting card plays what",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Breeze",
       "bundleIdentifier": "com.zephyr.breeze",
       "developerName": "deretame",
@@ -1160,6 +1236,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.1.3",
+          "date": "2026-12-14T02:38:20Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.3/CarWithin-1.1.3-unsigned.ipa",
+          "size": 6616498,
+          "localizedDescription": "# CarWithin iOS 1.1.3\n\n- 新增 7 个仪表实验档，覆盖春风 450MT、450NK、675NK、800NK Advanced，五羊本田 NWF150 智能扶手版、高金 STORR500 铁甲蛹和无极 DS625X（2026 款）。\n- 改善九号首帧等待和解码中断后的画面恢复，优化极核仪表发现和内存管理，减少浏览器投屏时的视频复制。\n- 调整钱江赛 600RS、升仕 368G、春风 500SR 和豪爵 UFR150 VVL 的保活或拉帧应答。修正贝纳利 552X（2025 款）画幅。\n- iOS 16 本机 CarPlay 启动超时会提示卡在哪一步。视频通道连通后若只收到配置，会继续请求关键帧。\n\n### 仪表连接与画幅\n\n- 春风四款新档适用于提供 Wi-Fi 热点的 MotoPlay 仪表。停车后打开仪表互联页，让 iPhone 加入仪表 Wi-Fi，退出原厂 App 投屏，再启动 CarPlay。800NK Advanced 默认预留顶部显示区。触控和车把按键仍待验证。\n- NWF150 智能扶手版使用 600×726 竖屏，高金 STORR500 使用 480×624 竖屏。2026 款 DS625X 增加仪表对时应答。新档均需按年款、仪表和固件实车复测。\n- 2025 款贝纳利 552X 的 CarPlay 画布、采集应答和编码尺寸统一为 800×3",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.2",
           "date": "2026-12-10T14:13:43Z",
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.2/CarWithin-1.1.2-unsigned.ipa",
@@ -1173,14 +1257,6 @@
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.1/CarWithin-1.1.1-unsigned.ipa",
           "size": 6526550,
           "localizedDescription": "# CarWithin iOS 1.1.1（构建 25）\n\n- **车型预设导入与更新**：可在「设置 → 车型预设」从本地 `.cwprofile` 文件、GitHub 链接或二维码添加车型。导入档位优先显示在「当前输出」顶部，支持单档与分组子菜单、左滑删除及 GitHub Release 自动检查更新（地址、端口或协议规则变更需手动确认）。\n- **声明式协议引擎**：扩展可导入协议能力，支持声明 TCP／UDP 控制报文模板、心跳、长度前缀与偏移应答匹配、UDP 视频分片（H.264／JPEG）及独立的 CarPlay 源画布尺寸。第三方预设开发规范与公开示例见 [`docs/vehicle-presets.md`](https://github.com/xmz28/CarWithin/blob/v1.1.1/docs/vehicle-presets.md) 与 [`Examples/VehiclePresets`](https://github.com/xmz28/CarWithin/tree/v1.1.1/Examples/VehiclePresets)。\n\n## 安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。\n\n已在九号 5 寸仪表上验证声明式协议预设实车出",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-12-08T03:29:35Z",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.0/CarWithin-1.1.0-unsigned.ipa",
-          "size": 6363202,
-          "localizedDescription": "# CarWithin iOS 1.1.0（构建 24）\n\n- **快捷指令**可直接选「启动本机 CarPlay」和「停止 CarPlay」。也可在「自动化」中选定车辆 Wi-Fi，连上后用当前仪表档位启动。\n- **画中画**修复关闭后，本机预览仍残留灰色图标和提示的问题。\n- **仪表适配**新增春风 800MT-X 和无极 250RR 实验档。春风 700MT-ADV 等 EasyConn 档可开启实验性自动启动，收到仪表应答后开始投屏。\n- **CarLink（实验）**新增 iPhone 直连输出。车机配对、出画和触控仍待实车验证。\n- **旧版 iOS**调整 CarPlay 握手和首帧等待，并改善由 iPhone 输出声音时的兼容性。iOS 16 与巨魔安装仍待对应设备实测。\n- **ANT BMS**改善 App 回到前台后的重连。裁剪仪表依赖以缩小安装包，并更新应用内贡献者名单。\n\n## 安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。\n\n已在 iPhone 上验证浏览器出画、触控、Wi-Fi 回连、画中画关闭及快捷指令启停。新增仪表档和 ANT 重连仍需对应设备复测。此次为 iOS 更新。",
           "minOSVersion": "16.0"
         }
       ],
@@ -2386,6 +2462,44 @@
       ]
     },
     {
+      "name": "Getipa",
+      "bundleIdentifier": "com.sngx.getipa",
+      "developerName": "sngxpro3",
+      "subtitle": "IPA 商店客户端",
+      "localizedDescription": "中文 IPA 商店客户端：浏览 GitHub 发行里的 IPA，一键转入 LCSign 签名安装，并监控版本更新。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/sngxpro3/Getipa/main/Getipa/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#315DCD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-13T23:54:15Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.6/Getipa-unsigned.ipa",
+          "size": 881665,
+          "localizedDescription": "Getipa v1.0.6 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0",
+          "buildVersion": "7",
+          "buildNumber": "7"
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-12-13T12:04:55Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.5/Getipa-unsigned.ipa",
+          "size": 794245,
+          "localizedDescription": "Getipa v1.0.5 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-12-13T09:40:46Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.4/Getipa-unsigned.ipa",
+          "size": 786149,
+          "localizedDescription": "Getipa v1.0.4 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Ghost Remote",
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "developerName": "OwnGoal Studio",
@@ -2866,6 +2980,44 @@
       }
     },
     {
+      "name": "IPA Watch",
+      "bundleIdentifier": "org.ipawatch.app",
+      "developerName": "ahalotaibi",
+      "subtitle": "侧载应用更新追踪",
+      "localizedDescription": "追踪 GitHub 上侧载 iOS 应用的发行更新，在 iPhone 上查看新版提醒。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/main/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#2934CB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.4",
+          "date": "2026-12-13T11:28:51Z",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
+          "size": 6591045,
+          "localizedDescription": "- **Your Photo:** use a picture from your library as the backdrop, with light or dark glass. Pictures stay on your device.\n- Glass counters and My Apps/Sources in every theme. Aurora color choices now recolor the scene, and Lighthouse is the starting theme for new installs.\n- A clearer theme chooser and a floating Add menu that keeps search and results in place.\n- Check All shows progress and verified completion, and highlights newly found updates.\n\nThe IPA is unsigned and must be signed before installation. To keep your tracked apps and settings, install over your existing copy using the same",
+          "minOSVersion": "16.0",
+          "buildVersion": "90",
+          "buildNumber": "90"
+        },
+        {
+          "version": "1.3.3",
+          "date": "2026-12-12T11:13:45Z",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.3/IPA-Watch-1.3.3-unsigned.ipa",
+          "size": 6633185,
+          "localizedDescription": "- Fixed update checks for redirected GitLab downloads, including VyseTV.\n- Added KeyReach to Featured Apps so you can track its updates from the official GitHub releases.\n\nThe IPA is unsigned and requires signing before installation.",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-12-12T04:56:10Z",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.2/IPA-Watch-1.3.2-unsigned.ipa",
+          "size": 5402134,
+          "localizedDescription": "- Fixed Mark as Installed so confirmed updates save correctly.\n- Matching versions with no build number are shown as a note, not a failed check.\n- Removed duplicate source results. Your current source stays in place if no verified alternative is found.\n- Optional AI Search now supports your own key for OpenRouter, Gemini, or a custom provider. Regular search works without it.\n\nThe IPA is unsigned and requires signing before installation.",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "iPadn",
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
@@ -3195,6 +3347,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/01-recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/02-detail.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/03-player.webp"
+      ]
+    },
+    {
+      "name": "Kite Maps",
+      "bundleIdentifier": "app.kitemaps.ios",
+      "developerName": "MatteoFX1",
+      "subtitle": "开源离线导航",
+      "localizedDescription": "免费开源导航应用：实时路况、测速提醒与离线地图，无需账号、无追踪。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/MatteoFX1/kite-maps/main/docs/icon.png",
+      "tintColor": "#2F44CF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.10",
+          "date": "2026-12-13T10:53:08Z",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.10/Kite.ipa",
+          "size": 25313893,
+          "localizedDescription": "## What's new in 0.8.10\n\n\n- **Offline maps can be much bigger:** the area you choose can now be as big as the whole UK\n  (about 3 GB). Kite fetches a big area in pieces behind the scenes, skips the open sea, checks\n  there is room first, shows one progress bar and tries again by itself if the connection drops.\n- **Downloads keep going in the background:** with the phone locked or another app open. On\n  iPhone (iOS 26) iOS shows the progress itself; on Android a quiet progress line shows.\n- **A Smart button in the search bar:** Smart search now has its own teal button next to the\n  microphone. ",
+          "minOSVersion": "16.0",
+          "buildVersion": "477",
+          "buildNumber": "477"
+        },
+        {
+          "version": "0.8.9",
+          "date": "2026-12-12T21:12:52Z",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.9/Kite.ipa",
+          "size": 25264757,
+          "localizedDescription": "## What's new in 0.8.9\n\n\nA full check and a safety pass before telling more people about Kite. Nothing looks different.\n\n- **Fixed: \"Save a backup file\" did nothing on Android.** It now opens the share sheet.\n- **Your Google key is locked away:** the Smart search key now sits in the phone's protected\n  store (Keychain on iPhone, Keystore on Android) instead of with the ordinary settings, and is\n  moved there by itself the first time.\n- **Phone backups leave out the private parts (Android):** the key, the road alerts sign-in and\n  the downloaded maps are no longer copied into Google's or a new ",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.8.7",
+          "date": "2026-12-12T15:09:00Z",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.7/Kite.ipa",
+          "size": 24953414,
+          "localizedDescription": "## What's new in 0.8.7\n\n\nCameras, after checking every UK camera Kite knows against the official lists for London, Wales\nand Kent.\n\n- **Everyone gets all the cameras:** Waze's map of fixed cameras now loads for every user from the\n  first launch. Before, it only loaded while Road alerts were switched on, and anyone who had\n  said \"Not now\" to Road alerts had about a third of the cameras. The Road alerts switch now only controls live reports. Kite\n  without Google still leaves Waze's cameras out.\n- **Red light cameras:** about 600 across the UK, with their own red marker on the map and a red\n  ",
+          "minOSVersion": "16.0"
+        }
       ]
     },
     {
@@ -5486,6 +5676,28 @@
       ]
     },
     {
+      "name": "SwiftPili",
+      "bundleIdentifier": "com.swiftpili.app",
+      "developerName": "haikiseven",
+      "subtitle": "哔哩哔哩客户端",
+      "localizedDescription": "原生 SwiftUI 的哔哩哔哩第三方客户端（非官方）：液态玻璃界面、AV1 硬解、4K 播放与投屏、AI 总结、弹幕交互。需 iOS 18.0 及以上，未签名 IPA 需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/haikiseven/SwiftPili/main/docs/images/app-icon.png",
+      "tintColor": "#3BCEA1",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-03T07:23:03Z",
+          "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.0.0/SwiftPili-v1.0.0.ipa",
+          "size": 61876850,
+          "localizedDescription": "### Build Info\n- **Version**: `1.0.0`\n- **Configuration**: `Release`\n- **Commit**: `228df1c` (`228df1c234becc87c2c8f5a4520464de935029bc`)\n- **Built at**: `2026-12-03T07:22:48Z`\n- **Toolchain**: `Xcode 27.0 Build version 27A5194q`\n- **Size**: `80M`\n- **SHA-256** (`SwiftPili-v1.0.0.ipa`): `b6ae054dbfa07cbdd3ed640a4676f28ff7554fbd3ec74d3a7d20557ee44a88aa`\n\n> Unsigned Release IPA for sideloading (TrollStore, SideStore, AltStore, Feather, Sideloadly).\n\n### Recent Commits\n- `228df1c` feat(ui,ecosystem): polish UI continuity, keyboard composers, widgets, and system integrations\n- `bf9c792` fix(player",
+          "minOSVersion": "18.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "Swipt",
       "bundleIdentifier": "io.nekohasekai.swipt",
       "developerName": "nekohasekai",
@@ -5631,6 +5843,44 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/images/list.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/images/update.webp"
+      ]
+    },
+    {
+      "name": "TumoCompanion",
+      "bundleIdentifier": "com.tumoflip.unleashedcompanion",
+      "developerName": "squazaryu",
+      "subtitle": "Flipper 伴侣应用",
+      "localizedDescription": "Tumoflip 与 Flipper Zero 的原生 iOS 伴侣应用：蓝牙/USB 文件、固件与 FAP 安装、屏幕控制、NFC/Sub-GHz 等。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/squazaryu/TumoCompanion/main/icon.png",
+      "tintColor": "#C72DA8",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.13.3",
+          "date": "2026-12-13T19:10:28Z",
+          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.3/TumoCompanion-unsigned.ipa",
+          "size": 26730768,
+          "localizedDescription": "# TumoCompanion 1.13.3 — Stale BLE recovery\n\n- **Settings → Connectivity → Saved Flipper:** new **Forget saved Flipper and scan** action. It removes the cached `lastFlipperID` used for automatic reconnection, drops the stale GATT link and starts a fresh BLE scan.\n- Automatic recovery now stops retrying a cached peripheral after two ready timeouts or three connect failures, clears the saved identifier and scans instead of looping on a dead link. This covers Flipper BLE key resets, replaced devices and stale iOS bonds.\n- No firmware, App Bridge protocol or file-format change. Existing Tumoflip f",
+          "minOSVersion": "17.0",
+          "buildVersion": "295",
+          "buildNumber": "295"
+        },
+        {
+          "version": "1.13.2",
+          "date": "2026-12-03T12:59:07Z",
+          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.2/TumoCompanion-unsigned.ipa",
+          "size": 27001778,
+          "localizedDescription": "# TumoCompanion 1.13.2 (294)\n\n- Исправлены неоднозначные названия в Firmware → Firmware releases: теперь **Dev 012-001** и **Stable 012** различимы даже при единственной сборке в списке.\n- В группах Dev сохраняется полный номер каждой сборки, включая старые трёхкомпонентные форматы. Группы также подписаны явно как Dev или Stable.\n- Верхняя карточка по-прежнему показывает фактически установленный идентификатор Flipper. Эта подпись не подменяется выбранным каналом каталога.\n\nИзменено только отображение. Теги/файлы прошивки, группировка, скачивание, подготовка установки, выбранный канал и совмест",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.13.1",
+          "date": "2026-12-03T10:12:07Z",
+          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.1/TumoCompanion-unsigned.ipa",
+          "size": 27001881,
+          "localizedDescription": "# TumoCompanion 1.13.1 (293)\n\n- Потягивание страницы теперь перепроверяет сервер в Community Apps, Firmware и FW Packages, а не ограничивается свежим локальным кэшем. То же исправление применяется к повторной проверке после ошибки и открытию списка Community-релизов.\n- Auto Community Pack выбирает самый новый опубликованный полный пакет, включая `p2`/`p3`, а не полагается только на метку GitHub Latest. Черновики, prerelease и незавершённые загрузки пропускаются. Явно выбранный релиз, канал и ревизия не переключаются в Auto самовольно.\n- При отсутствии сети или лимите GitHub старый каталог оста",
+          "minOSVersion": "17.0"
+        }
       ]
     },
     {
