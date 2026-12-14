@@ -173,6 +173,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.0.6",
+          "date": "2026-12-14T01:34:10Z",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.6/airbeep-v3.0.6-unsigned.ipa",
+          "size": 255855,
+          "localizedDescription": "## [3.0.6] - 2026-12-14\n\n### English / Changed\n- **System requirement raised to iOS/iPadOS 26.0.** Supported range is now\n  iOS/iPadOS 26.0–27.3 RC; later versions are untested but not blocked.\n  Versions below 26.0 cannot install or run the app.\n\n---\n\n### 中文 / 变更\n- **系统要求提高到 iOS/iPadOS 26.0。** 支持范围改为\n  iOS/iPadOS 26.0–27.3 RC，之后的版本未经测试但不拦截。\n  低于 26.0 的版本无法安装或运行。",
+          "minOSVersion": "18.1"
+        },
+        {
           "version": "3.0.5",
           "date": "2026-12-12T16:10:52Z",
           "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
@@ -186,14 +194,6 @@
           "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.4/airbeep-v3.0.4-unsigned.ipa",
           "size": 259932,
           "localizedDescription": "## [3.0.4] - 2026-12-12\n\n### English / Improved\n- **Much smaller app.** Switched to a traditional light/dark icon set; the\n  download shrinks from about 5.3 MB to about 260 KB.\n- **Clearer home screen.** The lock switch is now **Lock cache**, with\n  preventing system write-back explained in its subtitle, and a note to\n  always unlock the cache before uninstalling the app.\n- **Detection failures now explain themselves.** If the current tone state\n  cannot be detected, the home screen shows why the switches are unavailable\n  and links straight to the log.\n- Built with the iOS 27.1 SDK.\n\n---\n\n###",
-          "minOSVersion": "18.1"
-        },
-        {
-          "version": "3.0.3",
-          "date": "2026-12-12T10:41:59Z",
-          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.3/airbeep-v3.0.3-unsigned.ipa",
-          "size": 5274656,
-          "localizedDescription": "## [3.0.3] - 2026-12-12\n\n### English / Added\n- **Dark app icon.** The icon now follows the system appearance, with a\n  redesigned glyph.\n- Open-source acknowledgements now include WCLab.\n\n### English / Improved\n- **No Siri entitlement needed, any certificate works, including\n  self-signed.** Connection attempts are retried with the known combinations\n  before reporting failure.\n\n---\n\n### 中文 / 新增\n- **深色图标。** 图标跟随系统外观，并重新设计了图形。\n- 开源项目致谢新增 WCLab。\n\n### 中文 / 优化\n- **不再需要 Siri 权限，不挑证书，自签也能用。** 连接失败时先按已知\n  组合自动重试，仍失败才报错。",
           "minOSVersion": "18.1"
         }
       ],
@@ -536,7 +536,7 @@
       ]
     },
     {
-      "name": "Apollo for Reddit",
+      "name": "Apollo Reborn",
       "bundleIdentifier": "com.christianselig.Apollo",
       "developerName": "Christian Selig (& Apollo-Reborn contributors)",
       "subtitle": "Apollo 社区重生版",
@@ -545,6 +545,15 @@
       "tintColor": "#2871D6",
       "category": "social",
       "versions": [
+        {
+          "version": "4.2.1",
+          "date": "2026-12-14T01:12:11Z",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1-NOEXTENSIONS.ipa",
+          "size": 125751994,
+          "localizedDescription": "### Features\n\n- Ship **two IPAs**, **Apollo Reborn** and **Apollo Reborn No Extensions**, in place of six: they're the former GLASS builds under new names and install on the same iOS versions as before (#1878: @IllIIllIllIllII)\n  - Every source you already use, including Standard, No Extensions and GLASS Icons, now installs the matching build and updates it in place\n  - Updating from the Standard build on iOS 26 or 27 turns Liquid Glass on; switch back to the classic look under Settings → Apollo Reborn → Interface → Appearance. Below iOS 26 nothing changes, and the iPhone Duo always uses Liqui",
+          "buildVersion": "306",
+          "buildNumber": "306"
+        },
         {
           "version": "4.2.0",
           "date": "2026-12-04T21:05:49Z",
@@ -562,15 +571,6 @@
           "localizedDescription": "### Features\n\n- Add a **Subreddit Switcher** choice of **Classic** or **Modern** under Interface → Display & Navigation: Classic brings back Apollo's original Favorites popup for title taps and Posts tab holds, and Modern keeps the search sheet (#1604: @IllIIllIllIllII)\n  - Classic is the default on regular iPhones, so updating from 4.0.x brings the popup back; Modern is the default on iPhone Duo\n  - Modern now opens with the keyboard up and starts loading your pick right away, and on the iPhone Duo holding the Posts tab opens the switcher from the side rail and when unfolded\n- Add **Jump Butt",
           "buildVersion": "304",
           "buildNumber": "304"
-        },
-        {
-          "version": "4.0.1",
-          "date": "2026-10-30T01:24:25Z",
-          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.0.1/Apollo-Reborn-4.0.1-GLASS-NOEXTENSIONS.ipa",
-          "size": 118945807,
-          "localizedDescription": "### Performance\n\n- Send fewer Reddit requests on **API-Key-Free** accounts by not repeating link preview lookups for sites that block previews and by briefly reusing the Inbox's reply lookups, so ordinary reading reaches Reddit's rate limit later (#1579: @icpryde)\n  - New replies, and anything you post or edit, still refresh right away\n\n### Fixes\n\n- Fix **multi-photo posts** showing a reddit.com link and 0 photos since Reddit began marking their photos as failed, so the gallery, feed carousel, media viewer, Save All and Gallery View show them again (#1589: @icpryde)\n  - Covers galleries posted",
-          "buildVersion": "303",
-          "buildNumber": "303"
         }
       ],
       "appPermissions": {
@@ -615,6 +615,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.1.6",
+          "date": "2026-12-14T01:11:36Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
+          "size": 74832004,
+          "localizedDescription": "```js\r\n\r\n1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\r\n2.修改：一些细节\r\n\r\n```",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "3.1.5",
           "date": "2026-12-13T16:32:23Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
@@ -628,14 +636,6 @@
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
           "size": 74743214,
           "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.新增：下载页-下载任务-脱壳- iOS26特征包（比如：Google APP）\r\n2.改进：UI背景、渲染、合成，导致的掉帧和卡顿\r\n3.下载：继续完善 多线程 下载\r\n\r\n```\r\n<img width=\"1320\" height=\"717\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a9c35776-3c9e-44ec-969d-914b4983aab8\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/572dbd5e-8aed-48e2-9611-4ddece554556\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ca118e8-3b21-473f-b897-1401b89753ab\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://g",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "3.1.3",
-          "date": "2026-12-11T09:14:34Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
-          "size": 68742842,
-          "localizedDescription": "```js\r\n\r\n1.改进：UI\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e415ea4b-8f0f-4e02-b4d0-a5fdd1cad5e7\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ab162329-63ff-4de4-8f5e-7ed04118848d\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/596bab32-60b1-467a-9da2-1731bcf00ee9\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/23fe980d-bfd0-41fd-85a5-91d85a10e5bb\" />",
           "minOSVersion": "16.4"
         }
       ],
@@ -2090,6 +2090,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.0.18",
+          "date": "2026-12-14T00:36:18Z",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.18/EmuPC-2.0.18.ipa",
+          "size": 182873184,
+          "localizedDescription": "## EmuPC 2.0.18\n\nEmuPC has a new look, and it brings together every fix from the 2.0.10 to 2.0.17 betas plus a new round of game fixes.\n\n### A fresh new look\n- **New home screen.** Your last game fills the top with its art, with a big **Play** button to pick up where you left off and a **Played recently** row below.\n- **Controller home.** Big game covers sit in a sliding row, and the name and details change as you move. A Store banner shows your friends' most-played game and a pick for you.\n- **Simpler game page.** It shows the art, the cover, Play and the key facts, sized to fit its content. ",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.0.9",
           "date": "2026-12-08T04:19:51Z",
           "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.9/EmuPC-2.0.9.ipa",
@@ -2103,14 +2111,6 @@
           "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.8/EmuPC-2.0.8.ipa",
           "size": 180713213,
           "localizedDescription": "## New in 2.0.8\n\n- **Amazon Games (Prime Gaming):** sign in with your Amazon account in Settings › Amazon Games, then download, update, repair and start your Amazon games, including Prime Gaming claims. EmuPC gives each game what the Amazon Games app normally would, so there's no Amazon launcher to install. This is new: if a game doesn't download or start, please open an issue with the log.\n- **Controllers in SDL games (such as Hades):** SDL2 and SDL3 games now see your controller. SDL's raw-input mode was skipping EmuPC's pads (#3). If a game needs the old behaviour, add `env.SDL_JOYSTICK_RAW",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.7",
-          "date": "2026-12-06T03:04:52Z",
-          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.7/EmuPC-2.0.7.ipa",
-          "size": 180406763,
-          "localizedDescription": "32-bit controller fix and Steam Families labels.\n\n### New\n- **Steam Families labels** in **Download games**: games lent by a family member show a **Family** badge on their card, and their page explains Steam's family rules (one person plays a shared game at a time).\n\n### Fixed\n- **Controllers missing in 32-bit `XInput1_4` games such as Hades (#3)**: rebuilt the 32-bit `XInput` DLLs (`xinput1_4.dll`, `xinput1_1.dll`, `xinput1_2.dll`, `xinputuap.dll`) and `arm64ec` `xinputuap.dll` with EmuPC's iOS controller bridge. 32-bit games that load `XInput1_4.dll` now detect controllers out of the box wit",
           "minOSVersion": "17.0"
         }
       ],
@@ -4269,6 +4269,26 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.1",
+          "date": "2026-12-14T01:15:03Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.1-28/One-unsigned.ipa",
+          "size": 1671867,
+          "buildVersion": "28",
+          "buildNumber": "28",
+          "localizedDescription": "## 2.1.1 (build 28)\n\n- 修复：个别游客账号首页提示「已经在其他设备上使用本帐号登录」、点重试没用，现在会自动换一个新账号\n- 改进：登录了自己的账号、视频却只有预览片时，也会像游客一样取完整视频\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-12-13T22:25:32Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.0-27/One-unsigned.ipa",
+          "size": 1667902,
+          "buildVersion": "27",
+          "buildNumber": "27",
+          "localizedDescription": "## 2.1.0 (build 27)\n\n- 新增：首页新样式，背景跟着当天主图换色并虚化，主卡片改成毛玻璃；首页右上角「按日期查看」菜单里的「背景跟随主图」可以关掉\n- 改进：最低系统从 iOS 16 降到 iOS 15（iOS 15 上个别动画和排版会简化）\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.0.2",
           "date": "2026-12-13T17:15:25Z",
           "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.2-26/One-unsigned.ipa",
@@ -4276,26 +4296,6 @@
           "buildVersion": "26",
           "buildNumber": "26",
           "localizedDescription": "## 2.0.2 (build 26)\n\n- 改进：视频地址改由新的服务提供，详情页的下载按钮会显示文件大小\n- 改进：不再检测抓包，用代理或抓包工具时不会再弹出提示\n- 改进：「我的 → 账号」去掉了会员信息栏，登录账号自己的会员到期仍会显示\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-12-10T03:11:36Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.1-25/One-unsigned.ipa",
-          "size": 1736669,
-          "buildVersion": "25",
-          "buildNumber": "25",
-          "localizedDescription": "## 2.0.1 (build 25)\n\n- 改进：去掉直播入口\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-12-07T21:33:52Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.0-24/One-unsigned.ipa",
-          "size": 1743406,
-          "buildVersion": "24",
-          "buildNumber": "24",
-          "localizedDescription": "## 2.0.0 (build 24)\n\n- 新增：「我的 → 账号」的会员信息里显示会员到期日，过期了会标红\n- 改进：「立即刷新」线上配置时直接读最新内容，改了配置不用再等几分钟\n- 改进：图片域名不通时更快换到备用域名，缓存过的封面滑回来立刻显示，同一张图不再重复下载和解码\n- 改进：下载更稳，服务器限流时更有耐心；续传时服务器上的文件换了会自动重来；在「文件」App 里删掉下载的视频后，回到 One 会自动清掉记录；删除下载任务前先确认\n- 修复：电台和视频不再同时出声；视频起播时没取到地址，现在会出现「重试」，不用退出页面重进；mp4 或本地文件播到一半失败也会给出提示和「重试」\n- 修复：下拉刷新失败后不再清空已有的列表；搜索按时间筛选时翻页中途出错不再丢结果；演员主页和评论刷新失败后能继续往下翻\n- 修复：本机收藏、关注、播放进度里有一条数据损坏时，不再连累整份数据\n- 修复：隐私模式下，口令答对后立刻退到后台不再绕过上锁；口令页还盖着时不再弹截图反馈\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
           "minOSVersion": "16.0"
         }
       ],
@@ -6248,6 +6248,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "20.21.6",
+          "date": "2026-12-13T22:32:54Z",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa0/YTKACE_20.21.6_1.2.2.ipa",
+          "size": 110065206,
+          "localizedDescription": "### iOS15+ Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.2 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.2)\r\n> - 📺 Functional YT Cast.\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode`\r\n> - `DontEatMyCo",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "21.50.4",
           "date": "2026-12-13T21:41:18Z",
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.50.4_1.2.2.ipa",
@@ -6262,18 +6270,10 @@
           "date": "2026-12-13T21:41:09Z",
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa1/YTKACE_21.33.6_1.2.2.ipa",
           "size": 129760248,
-          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.2 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.2)\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 📺 Functional YT Cast \r\n> - 🆕 `YTLowContrastMode` tweak\r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTL",
+          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.2 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.2)\r\n> - 📺 Functional YT Cast.\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode`\r\n> - `DontEatMyCo",
           "minOSVersion": "16.0",
           "buildVersion": "21.33.6",
           "buildNumber": "21.33.6"
-        },
-        {
-          "version": "21.49.5",
-          "date": "2026-12-07T09:28:54Z",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa8/YouTubePlus_21.49.5_6.0.1.ipa",
-          "size": 156325581,
-          "localizedDescription": "### Latest Release, ENJOY!!\r\n\r\n> [!WARNING]\r\n> - Disable Classic video quality option to fix crash until next update or install 21.33.6\r\n\r\n**Cracked by** [@Spy_G](https://t.me/spyg_vault)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.1 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.1)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n> - 📝 Video player bar glitch is fixed now\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {

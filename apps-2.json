@@ -166,6 +166,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.0.18",
+          "date": "2026-12-14T00:36:18Z",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.18/EmuPC-2.0.18.ipa",
+          "size": 182873184,
+          "localizedDescription": "## EmuPC 2.0.18\n\nEmuPC has a new look, and it brings together every fix from the 2.0.10 to 2.0.17 betas plus a new round of game fixes.\n\n### A fresh new look\n- **New home screen.** Your last game fills the top with its art, with a big **Play** button to pick up where you left off and a **Played recently** row below.\n- **Controller home.** Big game covers sit in a sliding row, and the name and details change as you move. A Store banner shows your friends' most-played game and a pick for you.\n- **Simpler game page.** It shows the art, the cover, Play and the key facts, sized to fit its content. ",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.0.9",
           "date": "2026-12-08T04:19:51Z",
           "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.9/EmuPC-2.0.9.ipa",
@@ -179,14 +187,6 @@
           "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.8/EmuPC-2.0.8.ipa",
           "size": 180713213,
           "localizedDescription": "## New in 2.0.8\n\n- **Amazon Games (Prime Gaming):** sign in with your Amazon account in Settings › Amazon Games, then download, update, repair and start your Amazon games, including Prime Gaming claims. EmuPC gives each game what the Amazon Games app normally would, so there's no Amazon launcher to install. This is new: if a game doesn't download or start, please open an issue with the log.\n- **Controllers in SDL games (such as Hades):** SDL2 and SDL3 games now see your controller. SDL's raw-input mode was skipping EmuPC's pads (#3). If a game needs the old behaviour, add `env.SDL_JOYSTICK_RAW",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.7",
-          "date": "2026-12-06T03:04:52Z",
-          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.7/EmuPC-2.0.7.ipa",
-          "size": 180406763,
-          "localizedDescription": "32-bit controller fix and Steam Families labels.\n\n### New\n- **Steam Families labels** in **Download games**: games lent by a family member show a **Family** badge on their card, and their page explains Steam's family rules (one person plays a shared game at a time).\n\n### Fixed\n- **Controllers missing in 32-bit `XInput1_4` games such as Hades (#3)**: rebuilt the 32-bit `XInput` DLLs (`xinput1_4.dll`, `xinput1_1.dll`, `xinput1_2.dll`, `xinputuap.dll`) and `arm64ec` `xinputuap.dll` with EmuPC's iOS controller bridge. 32-bit games that load `XInput1_4.dll` now detect controllers out of the box wit",
           "minOSVersion": "17.0"
         }
       ],

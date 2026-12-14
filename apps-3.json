@@ -233,6 +233,26 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.1",
+          "date": "2026-12-14T01:15:03Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.1-28/One-unsigned.ipa",
+          "size": 1671867,
+          "buildVersion": "28",
+          "buildNumber": "28",
+          "localizedDescription": "## 2.1.1 (build 28)\n\n- 修复：个别游客账号首页提示「已经在其他设备上使用本帐号登录」、点重试没用，现在会自动换一个新账号\n- 改进：登录了自己的账号、视频却只有预览片时，也会像游客一样取完整视频\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-12-13T22:25:32Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.0-27/One-unsigned.ipa",
+          "size": 1667902,
+          "buildVersion": "27",
+          "buildNumber": "27",
+          "localizedDescription": "## 2.1.0 (build 27)\n\n- 新增：首页新样式，背景跟着当天主图换色并虚化，主卡片改成毛玻璃；首页右上角「按日期查看」菜单里的「背景跟随主图」可以关掉\n- 改进：最低系统从 iOS 16 降到 iOS 15（iOS 15 上个别动画和排版会简化）\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.0.2",
           "date": "2026-12-13T17:15:25Z",
           "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.2-26/One-unsigned.ipa",
@@ -240,26 +260,6 @@
           "buildVersion": "26",
           "buildNumber": "26",
           "localizedDescription": "## 2.0.2 (build 26)\n\n- 改进：视频地址改由新的服务提供，详情页的下载按钮会显示文件大小\n- 改进：不再检测抓包，用代理或抓包工具时不会再弹出提示\n- 改进：「我的 → 账号」去掉了会员信息栏，登录账号自己的会员到期仍会显示\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-12-10T03:11:36Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.1-25/One-unsigned.ipa",
-          "size": 1736669,
-          "buildVersion": "25",
-          "buildNumber": "25",
-          "localizedDescription": "## 2.0.1 (build 25)\n\n- 改进：去掉直播入口\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-12-07T21:33:52Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.0-24/One-unsigned.ipa",
-          "size": 1743406,
-          "buildVersion": "24",
-          "buildNumber": "24",
-          "localizedDescription": "## 2.0.0 (build 24)\n\n- 新增：「我的 → 账号」的会员信息里显示会员到期日，过期了会标红\n- 改进：「立即刷新」线上配置时直接读最新内容，改了配置不用再等几分钟\n- 改进：图片域名不通时更快换到备用域名，缓存过的封面滑回来立刻显示，同一张图不再重复下载和解码\n- 改进：下载更稳，服务器限流时更有耐心；续传时服务器上的文件换了会自动重来；在「文件」App 里删掉下载的视频后，回到 One 会自动清掉记录；删除下载任务前先确认\n- 修复：电台和视频不再同时出声；视频起播时没取到地址，现在会出现「重试」，不用退出页面重进；mp4 或本地文件播到一半失败也会给出提示和「重试」\n- 修复：下拉刷新失败后不再清空已有的列表；搜索按时间筛选时翻页中途出错不再丢结果；演员主页和评论刷新失败后能继续往下翻\n- 修复：本机收藏、关注、播放进度里有一条数据损坏时，不再连累整份数据\n- 修复：隐私模式下，口令答对后立刻退到后台不再绕过上锁；口令页还盖着时不再弹截图反馈\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
           "minOSVersion": "16.0"
         }
       ],
