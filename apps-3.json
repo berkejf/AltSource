@@ -1,19 +1,103 @@
 {
   "name": "热门应用源③",
   "subtitle": "第 3 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 172 个，按更新频率分成 4 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 175 个，按更新频率分成 4 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.3",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "dev.melee.melee-pc.KMT3995P5V",
+    "moye.MeloX",
     "com.research.metricmeasurement-poc",
     "org.zhaohe.MiniWatts",
-    "com.mori.downloader",
-    "com.zarz.mornye",
-    "com.moviepilot.app"
+    "com.mori.downloader"
   ],
   "apps": [
+    {
+      "name": "Melee-PC",
+      "bundleIdentifier": "dev.melee.melee-pc.KMT3995P5V",
+      "developerName": "999sian",
+      "subtitle": "任天堂大乱斗移植",
+      "localizedDescription": "melee-pc 是《任天堂明星大乱斗 Melee》的原生移植版，目前处于 Beta 阶段，回滚网络对战尚未实现。需要自备游戏文件。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/icon.webp",
+      "tintColor": "#88BE2C",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.4.2",
+          "date": "2026-10-21T00:08:51Z",
+          "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.4.2/Melee-iOS-arm64.ipa",
+          "size": 10181174,
+          "localizedDescription": "**Beta, for testing only.** Expect crashes and missing features.\n\nYou need your own Super Smash Bros. Melee disc image. **No game data ships in\nthese artifacts** — the port reads everything, including its font atlases, from\nthe image you supply at runtime.\n\n**USA revision 2 (NTSC-U 1.02, GALE01)** is the supported disc. A Europe (PAL,\nGALP01) image boots experimentally, running the USA game code on PAL data with\nEnglish (UK) text.\n\n<!-- Published verbatim by the release job (gh release create --notes-file).\n     Per release: replace Highlights and Fixes, refresh Known issues and\n     Requireme",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.4.1",
+          "date": "2026-10-20T07:01:46Z",
+          "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.4.1/Melee-iOS-arm64.ipa",
+          "size": 10181209,
+          "localizedDescription": "**Beta, for testing only.** Expect crashes and missing features.\r\n\r\nYou need your own Super Smash Bros. Melee disc image. **No game data ships in\r\nthese artifacts** — the port reads everything, including its font atlases, from\r\nthe image you supply at runtime.\r\n\r\n**USA revision 2 (NTSC-U 1.02, GALE01)** is the supported disc. A Europe (PAL,\r\nGALP01) image boots experimentally, running the USA game code on PAL data with\r\nEnglish (UK) text.\r\n\r\n<!-- Published verbatim by the release job (gh release create --notes-file).\r\n     Per release: replace Highlights and Fixes, refresh Known issues and\r\n  ",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2026-10-19T23:54:49Z",
+          "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.4.0-beta/Melee-iOS-arm64.ipa",
+          "size": 10171054,
+          "localizedDescription": "**Beta, for testing only.** Expect crashes and missing features.\r\n\r\nYou need your own Super Smash Bros. Melee disc image. **No game data ships in\r\nthese artifacts** — the port reads everything, including its font atlases, from\r\nthe image you supply at runtime.\r\n\r\n**USA revision 2 (NTSC-U 1.02, GALE01)** is the supported disc. A Europe (PAL,\r\nGALP01) image boots experimentally, running the USA game code on PAL data with\r\nEnglish (UK) text.\r\n\r\n<!-- Published verbatim by the release job (gh release create --notes-file).\r\n     Per release: replace Highlights and Fixes, refresh Known issues and\r\n  ",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/images/title.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/images/character-select.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/images/gameplay-4p.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/images/launcher.webp"
+      ]
+    },
+    {
+      "name": "MeloX",
+      "bundleIdentifier": "moye.MeloX",
+      "developerName": "youshen2",
+      "subtitle": "网易云第三方客户端",
+      "localizedDescription": "面向 iPhone、iPad 与 Apple Watch 的原生网易云音乐客户端，SwiftUI 构建，参考 Apple Music 的液态玻璃设计，支持逐字歌词、文字 PV 歌词与全屏天际歌词。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/icon.webp",
+      "tintColor": "#28D6D0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.6.1",
+          "date": "2026-12-12T07:52:42Z",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-no-watch-unsigned.ipa",
+          "size": 29975508,
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.1`\n- Commit: `0b5ee73a9d0adfc4e35620059c90db033efa0460`\n- Build: `199`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-12-05T12:37:23Z",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-no-watch-unsigned.ipa",
+          "size": 29832862,
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.0`\n- Commit: `8dc1142308582a4e26e11598bd0d26e6418365a9`\n- Build: `188`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-11-28T15:34:29Z",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.5.0/MeloX-iOS-unsigned.ipa",
+          "size": 31272636,
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Download\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n\n### Installation\n\nThe IPA is unsigned and must be signed before installation.\n\n### Build Information\n\n- Version: `v1.5.0`\n- Commit: `4934cc9e7d1fff4961278070e6ac4eb3b6b91e55`\n- Build: `178`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melo",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/images/library.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/images/player.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/images/lyrics.webp"
+      ]
+    },
     {
       "name": "MetricMeasurement",
       "bundleIdentifier": "com.research.metricmeasurement-poc",
@@ -428,6 +512,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.2",
+          "date": "2026-12-14T03:28:49Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.2-29/One-unsigned.ipa",
+          "size": 1667780,
+          "buildVersion": "29",
+          "buildNumber": "29",
+          "localizedDescription": "## 2.1.2 (build 29)\n\n- 改进：电台、影视打开更快，不再多等几秒\n- 改进：只有点播才会去取完整视频，图文、电台、影视这些不再多发请求\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.1.1",
           "date": "2026-12-14T01:15:03Z",
           "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.1-28/One-unsigned.ipa",
@@ -446,16 +540,6 @@
           "buildNumber": "27",
           "localizedDescription": "## 2.1.0 (build 27)\n\n- 新增：首页新样式，背景跟着当天主图换色并虚化，主卡片改成毛玻璃；首页右上角「按日期查看」菜单里的「背景跟随主图」可以关掉\n- 改进：最低系统从 iOS 16 降到 iOS 15（iOS 15 上个别动画和排版会简化）\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-12-13T17:15:25Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.2-26/One-unsigned.ipa",
-          "size": 1585141,
-          "buildVersion": "26",
-          "buildNumber": "26",
-          "localizedDescription": "## 2.0.2 (build 26)\n\n- 改进：视频地址改由新的服务提供，详情页的下载按钮会显示文件大小\n- 改进：不再检测抓包，用代理或抓包工具时不会再弹出提示\n- 改进：「我的 → 账号」去掉了会员信息栏，登录账号自己的会员到期仍会显示\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
@@ -817,21 +901,27 @@
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
       "developerName": "Duke486",
-      "subtitle": "插画 · 上游 Duke486",
-      "localizedDescription": "纯 Swift 编写的原生 Pixiv 客户端，支持插画、漫画、动图、轻小说双语阅读与 Pixivision 专栏。\n\n开源协议：GPL-3.0　·　上游项目：https://github.com/Duke486/PixAP\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
-      "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/main/docs/posters/pixap-logo.png",
+      "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端",
+      "localizedDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
       "tintColor": "#B94C31",
-      "category": "books",
+      "category": "entertainment",
       "versions": [
+        {
+          "version": "2.4.1",
+          "date": "2026-12-14T13:43:36Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
+          "size": 16942510,
+          "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n小版本修复与流畅度优化。\n\n- 修复历史记录收藏状态在重启或刷新后可能不同步的问题，并完善多账号切换隔离。\n- 修复从历史记录等入口进入作品详情页时偶尔不在页顶的问题。\n- 优化网络请求、动图播放与图片加载的稳定性及整体流畅度。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or r",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "2.4.0",
           "date": "2026-12-13T17:14:43Z",
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.0/PixAP-iOS.ipa",
           "size": 16526416,
           "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n**重要更新**：全面升级小说阅读、统一历史记录与底层流畅度。\n\n- **小说全新体验**：小说详情、连载目录与搜索界面焕新，自动记住每部连载读到哪一话，翻页和双语翻译更顺手。\n- **历史记录统一与上锁**：插画和小说历史合二为一，可按类型单独清空；新增「历史与统计锁」和「过滤历史记录」，隐私更安心。\n- **看图与搜索更顺手**：大图底栏直接点击翻译图片，详情页一键保存全部、长按单图单独保存；搜索栏常驻顶部，下翻出现一键回顶按钮。\n- **大幅提速与更稳**：长漫画滑动、动图播放、列表加载与缓存管理全面提速，长时间浏览更流畅稳定。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://",
-          "minOSVersion": "26.0",
-          "buildVersion": "572",
-          "buildNumber": "572"
+          "minOSVersion": "26.0"
         },
         {
           "version": "2.3.9",
@@ -840,20 +930,17 @@
           "size": 15834359,
           "localizedDescription": "## 简体中文\n\n> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### 更新内容\n\n- **作品详情滑动切换与边缘返回**：从任意列表打开作品后，可在中间区域顺滑左右切换相邻作品并在接近末尾时自动续载；「允许从右侧滑动返回」与滑动切换自然共存，左右边缘均支持即时响应与平滑缩放返回。\n- **大图查看器翻页优化**：提升未缩放及放大状态下的左右翻页灵敏度，保留放大浏览的顺滑惯性并优化触边翻页体验，切换页面后自动重置缩放。\n- **体验与稳定性提升**：加固版本升级时的偏好设置迁移与引导状态保留，优化多图详情页引导响应，并进一步精简设置与界面文案。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/D",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.7",
-          "date": "2026-12-11T02:49:16Z",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.7/PixAP-iOS.ipa",
-          "size": 15831948,
-          "localizedDescription": "## 简体中文\n\n> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### 更新内容\n\n- **图片翻译正式版**：从实验性全面升级为正式版本——大幅提升文字识别定位与画面重绘还原度，支持倾斜文字与局部彩色字样，点击译文即可随时对照原图；新增**滑图自动翻译**与 **1–5 页后台预翻译**（可在 AI 翻译设置中自由开关与调节页数），连续看漫画流畅不等待；特定内容自动切换本机离线翻译，兼顾隐私与可用性。\n- **多语言更新日志与近期历史**：更新内容支持按当前应用语言自动呈现（简体中文、繁體中文、English、日本語、한국어），切换语言即刻生效；「关于」页新增「更新日志」入口，更新弹窗下方也同步展示最近 5 个版本记录。\n- **轻小说单段落菜单**：长按单个段落即可呼出原生操作菜单，顺滑跟手，不再误触翻页或切换顶栏。\n- **小组件与界面打磨**：修复桌面小组件在透明 / 色调主屏幕模式下的遮罩显示与图片内存占用；稳定画师主页在 iPhone / iPad 上的布局宽度，优化评论翻译展开动效，并精简多处设置文案。\n\n### 近期回顾（含 v2.3.6）",
-          "minOSVersion": "26.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-01-home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-02-detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-03-search.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-04-ranking.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-05-profile.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-06-novel-bilingual.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-07-stats.webp"
+      ]
     },
     {
       "name": "Pixiv-SwiftUI",
@@ -1061,6 +1148,49 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/area.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/auth.webp"
       ]
+    },
+    {
+      "name": "ReelFlow",
+      "bundleIdentifier": "com.reelflow.app",
+      "developerName": "Darklessing",
+      "subtitle": "影音娱乐 · 上游 Darklessing",
+      "localizedDescription": "reelflow player\n\n上游项目：https://github.com/Darklessing/ReelFlow\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://github.com/Darklessing.png?size=460",
+      "tintColor": "#2CB883",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "5.2.2",
+          "date": "2026-12-13T15:09:13Z",
+          "downloadURL": "https://github.com/Darklessing/ReelFlow/releases/download/v5.2.2%2B261213/ReelFlow-v5.2.2%2B261213-ios-unsigned.ipa",
+          "size": 64368162,
+          "buildVersion": "261213",
+          "buildNumber": "261213",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "5.2.1",
+          "date": "2026-12-10T17:49:31Z",
+          "downloadURL": "https://github.com/Darklessing/ReelFlow/releases/download/v5.2.1%2B261211/ReelFlow-v5.2.1%2B261211-ios-unsigned.ipa",
+          "size": 64266421,
+          "buildVersion": "261211",
+          "buildNumber": "261211",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-08T12:46:37Z",
+          "downloadURL": "https://github.com/Darklessing/ReelFlow/releases/download/v1.10%2B10/ReelFlow-v1.1.0%2B10-ios-unsigned.ipa",
+          "size": 63984731,
+          "buildVersion": "10",
+          "buildNumber": "10",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "RepoPocket",
@@ -1812,112 +1942,6 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/images/list.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/images/update.webp"
-      ]
-    },
-    {
-      "name": "TumoCompanion",
-      "bundleIdentifier": "com.tumoflip.unleashedcompanion",
-      "developerName": "squazaryu",
-      "subtitle": "Flipper 伴侣应用",
-      "localizedDescription": "Tumoflip 与 Flipper Zero 的原生 iOS 伴侣应用：蓝牙/USB 文件、固件与 FAP 安装、屏幕控制、NFC/Sub-GHz 等。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/squazaryu/TumoCompanion/main/icon.png",
-      "tintColor": "#C72DA8",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.13.3",
-          "date": "2026-12-13T19:10:28Z",
-          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.3/TumoCompanion-unsigned.ipa",
-          "size": 26730768,
-          "localizedDescription": "# TumoCompanion 1.13.3 — Stale BLE recovery\n\n- **Settings → Connectivity → Saved Flipper:** new **Forget saved Flipper and scan** action. It removes the cached `lastFlipperID` used for automatic reconnection, drops the stale GATT link and starts a fresh BLE scan.\n- Automatic recovery now stops retrying a cached peripheral after two ready timeouts or three connect failures, clears the saved identifier and scans instead of looping on a dead link. This covers Flipper BLE key resets, replaced devices and stale iOS bonds.\n- No firmware, App Bridge protocol or file-format change. Existing Tumoflip f",
-          "minOSVersion": "17.0",
-          "buildVersion": "295",
-          "buildNumber": "295"
-        },
-        {
-          "version": "1.13.2",
-          "date": "2026-12-03T12:59:07Z",
-          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.2/TumoCompanion-unsigned.ipa",
-          "size": 27001778,
-          "localizedDescription": "# TumoCompanion 1.13.2 (294)\n\n- Исправлены неоднозначные названия в Firmware → Firmware releases: теперь **Dev 012-001** и **Stable 012** различимы даже при единственной сборке в списке.\n- В группах Dev сохраняется полный номер каждой сборки, включая старые трёхкомпонентные форматы. Группы также подписаны явно как Dev или Stable.\n- Верхняя карточка по-прежнему показывает фактически установленный идентификатор Flipper. Эта подпись не подменяется выбранным каналом каталога.\n\nИзменено только отображение. Теги/файлы прошивки, группировка, скачивание, подготовка установки, выбранный канал и совмест",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.13.1",
-          "date": "2026-12-03T10:12:07Z",
-          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.1/TumoCompanion-unsigned.ipa",
-          "size": 27001881,
-          "localizedDescription": "# TumoCompanion 1.13.1 (293)\n\n- Потягивание страницы теперь перепроверяет сервер в Community Apps, Firmware и FW Packages, а не ограничивается свежим локальным кэшем. То же исправление применяется к повторной проверке после ошибки и открытию списка Community-релизов.\n- Auto Community Pack выбирает самый новый опубликованный полный пакет, включая `p2`/`p3`, а не полагается только на метку GitHub Latest. Черновики, prerelease и незавершённые загрузки пропускаются. Явно выбранный релиз, канал и ревизия не переключаются в Auto самовольно.\n- При отсутствии сети или лимите GitHub старый каталог оста",
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "TwinDesk",
-      "bundleIdentifier": "com.twindesk.ios",
-      "developerName": "Inuka Asith",
-      "subtitle": "手机与电脑共用键鼠",
-      "localizedDescription": "TwinDesk 让一套鼠标键盘同时控制多台电脑和 iPhone，屏幕、文件、剪贴板、通知、摄像头与短信互通。开源免费，不需要账号也不经过云端。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
-      "tintColor": "#B1BB2A",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.3.4",
-          "date": "2026-12-08T04:06:06Z",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
-          "size": 4414945,
-          "localizedDescription": "## TwinDesk 3.3.4: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\nTwinDesk 3.3 rebuilds **Multi-device** around what each device can do: drag any screen onto any monitor, jump the pointer to a monitor with a shortcut, let one computer manage the others, and unlock them with your phone's fingerprint. The **File Shelf** holds files on their way somewhere, the **Deck** turns into a desk dashboard with coding agents, usage and build status, and **controllers**, **photos** and the **phone's internet** can now be shared too. iPhones connect over a USB cable, and **TwinDesk TV**",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.3",
-          "date": "2026-12-04T01:47:23Z",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
-          "size": 4315769,
-          "localizedDescription": "## TwinDesk 3.3.3: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\nTwinDesk 3.3 rebuilds **Multi-device** around what each device can do: drag any screen onto any monitor, jump the pointer to a monitor with a shortcut, let one computer manage the others, and unlock them with your phone's fingerprint. The **File Shelf** holds files on their way somewhere, the **Deck** turns into a desk dashboard with coding agents, usage and build status, and **controllers**, **photos** and the **phone's internet** can now be shared too. iPhones connect over a USB cable, and **TwinDesk TV**",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.1",
-          "date": "2026-11-15T04:43:39Z",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
-          "size": 3706522,
-          "localizedDescription": "## TwinDesk 3.2.1: TwinDesk pop-ups, a richer Messages, and Photos albums\r\n\r\n3.2.1 adds what's under **New in 3.2.1** below; everything after it is what 3.2 brought.\r\n\r\nhttps://twin-desk.vercel.app\r\n\r\n![TwinDesk 3.2](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v32-banner.jpg)\r\n\r\nThe first release since 3.0. Your phone becomes a **Deck** of buttons for the computer, with a window space that arranges your windows. **TwinDesk Drive** keeps one folder the same on all your computers, with no cloud. **Multi-device is out of beta**, with every device's monitors on **one ",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-1.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-2.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-3.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-4.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-6.webp"
-      ]
-    },
-    {
-      "name": "Unbound",
-      "bundleIdentifier": "com.hammerandchisel.discord",
-      "developerName": "Unbound Team",
-      "subtitle": "A client modification for Discord on mobile.",
-      "localizedDescription": "A client modification for the official Discord mobile app. Install plugins, themes, fonts, and icon packs on Discord without patching the app manually.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/icon.webp",
-      "tintColor": "#D0BE33",
-      "category": "social",
-      "versions": [
-        {
-          "version": "355.0_1.13.2",
-          "date": "2026-11-26T19:39:30Z",
-          "localizedDescription": "The most recent stable loader, currently discord-355.0-ios and discord-355.10-android-loader-1.13.0.",
-          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
-          "size": 85561973,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/images/icons.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/images/plugins.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/images/themes.webp"
       ]
     }
   ],

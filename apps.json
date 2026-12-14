@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 172 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 175 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -173,11 +173,19 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.0.7",
+          "date": "2026-12-14T07:24:35Z",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
+          "size": 256987,
+          "localizedDescription": "## [3.0.7] - 2026-12-14\r\n\r\n### English / Added\r\n- **Signature warning.** If the signed application-identifier does not match\r\n  the app's bundle id, a one-time alert says the two disagree and the app may\r\n  not work.\r\n\r\n### English / Fixed\r\n- **Works without iCloud Drive.** When the iCloud Drive carrier bookmark could\r\n  not be built, every operation failed. It now falls back to the app's own\r\n  container as the carrier, so iCloud Drive is no longer required.\r\n\r\n### English / Removed\r\n- The iCloud Drive hints on the home screen and in the notes below the\r\n  switches, which are no longer needed",
+          "minOSVersion": "18.1"
+        },
+        {
           "version": "3.0.6",
           "date": "2026-12-14T01:34:10Z",
           "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.6/airbeep-v3.0.6-unsigned.ipa",
           "size": 255855,
-          "localizedDescription": "## [3.0.6] - 2026-12-14\n\n### English / Changed\n- **System requirement raised to iOS/iPadOS 26.0.** Supported range is now\n  iOS/iPadOS 26.0–27.3 RC; later versions are untested but not blocked.\n  Versions below 26.0 cannot install or run the app.\n\n---\n\n### 中文 / 变更\n- **系统要求提高到 iOS/iPadOS 26.0。** 支持范围改为\n  iOS/iPadOS 26.0–27.3 RC，之后的版本未经测试但不拦截。\n  低于 26.0 的版本无法安装或运行。",
+          "localizedDescription": "### English / Changed\n- **System requirement raised to iOS/iPadOS 26.0.** Supported range is now\n  iOS/iPadOS 26.0–27.3 RC; later versions are untested but not blocked.\n  Versions below 26.0 cannot install or run the app. The hotd0g\n  vulnerability cannot access `/private/var/mobile/Library` on iOS 18;\n  on iOS 18.1–18.7, use the old airlift-based\n  [v2.5.2](https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2) instead.\n\n---\n\n### 中文 / 变更\n- **系统要求提高到 iOS/iPadOS 26.0。** 支持范围改为\n  iOS/iPadOS 26.0–27.3 RC，之后的版本未经测试但不拦截。\n  低于 26.0 的版本无法安装或运行。hotd0g 漏洞在 iOS 18 上不支持\n  访问 `/private/var/mobile/Lib",
           "minOSVersion": "18.1"
         },
         {
@@ -186,14 +194,6 @@
           "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
           "size": 260357,
           "localizedDescription": "## [3.0.5] - 2026-12-13\n\n### English / Improved\n- **iCloud Drive hint.** If detection fails because the carrier bookmark\n  cannot be built, the home screen now suggests opening the Files app and\n  creating any folder or file in iCloud Drive, then trying again. A standing\n  note also reminds you to make sure iCloud Drive is turned on for the\n  system Files app.\n\n---\n\n### 中文 / 优化\n- **iCloud 云盘提示。** 因 carrier bookmark 无法建立导致检测失败时，首页\n  会提示打开「文件」App，在 iCloud 云盘里随便新建一个文件夹或文件后\n  再试；下方注释常驻提醒：请确保系统「文件」App 的 iCloud 云盘处于\n  开启状态。\n\n---\n\n**Requirements / 系统要求**：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / lat",
-          "minOSVersion": "18.1"
-        },
-        {
-          "version": "3.0.4",
-          "date": "2026-12-12T12:26:58Z",
-          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.4/airbeep-v3.0.4-unsigned.ipa",
-          "size": 259932,
-          "localizedDescription": "## [3.0.4] - 2026-12-12\n\n### English / Improved\n- **Much smaller app.** Switched to a traditional light/dark icon set; the\n  download shrinks from about 5.3 MB to about 260 KB.\n- **Clearer home screen.** The lock switch is now **Lock cache**, with\n  preventing system write-back explained in its subtitle, and a note to\n  always unlock the cache before uninstalling the app.\n- **Detection failures now explain themselves.** If the current tone state\n  cannot be detected, the home screen shows why the switches are unavailable\n  and links straight to the log.\n- Built with the iOS 27.1 SDK.\n\n---\n\n###",
           "minOSVersion": "18.1"
         }
       ],
@@ -468,7 +468,7 @@
           "date": "2026-12-11T15:18:56Z",
           "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
           "size": 40010764,
-          "localizedDescription": "## 更新内容\n\n# 2.8.0 更新\n\n## 新增\n\n- 新增弹幕人物避让，通过ai识别人物位置实现避让(不支持mdk播放器内核)\n- android需要连续返回两次才会退出应用\n- 番剧详情页标题、简介、详情信息可以选择复制 #140\n\n## 优化\n\n- 重构播放器的实时网速展示通过让dart直接调用原生平台api方式获取数据优化性能\n- 统一应用缓存文件存放位置，更新后自动迁移 #141\n- 移除android设备使用经典导航的背景色\n- 缩小壁纸页面局部刷新范围避免滑动加载更多时返回顶部按钮闪烁\n\n## 修复\n\n- 修复番剧详情页未登录时的收藏按钮样式问题\n- 修复多个页面安全边距问题，避免页面内容被刘海或导航遮挡\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
+          "localizedDescription": "## 更新内容\r\n\r\n# 2.8.0 更新\r\n\r\n## 新增\r\n\r\n- 新增弹幕人物避让，通过ai识别人物位置实现避让(不支持mdk播放器内核)\r\n- android需要连续返回两次才会退出应用\r\n- 番剧详情页标题、简介、详情信息可以选择复制 #140\r\n- 社区页面在线人数变化时添加动画效果\r\n\r\n## 优化\r\n\r\n- 重构播放器的实时网速展示通过让dart直接调用原生平台api方式获取数据优化性能\r\n- 统一应用缓存文件存放位置，更新后自动迁移 #141\r\n- 移除android设备使用经典导航的背景色\r\n- 缩小壁纸页面局部刷新范围避免滑动加载更多时返回顶部按钮闪烁\r\n\r\n## 修复\r\n\r\n- 修复番剧详情页未登录时的收藏按钮样式问题\r\n- 修复多个页面安全边距问题，避免页面内容被刘海或导航遮挡\r\n\r\n---\r\n\r\n## 下载\r\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\r\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\r\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
           "minOSVersion": "15.0"
         },
         {
@@ -698,11 +698,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.6.1-nightly.20261213.0028",
-          "date": "2026-12-13T01:03:20Z",
+          "version": "2.6.1-nightly.20261214.0451",
+          "date": "2026-12-14T05:15:01Z",
           "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261213/ARMSX2-nightly-20261213-6dda8839a1-iOS-arm64.ipa",
-          "size": 42473967,
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261214/ARMSX2-nightly-20261214-2eb73a3455-iOS-arm64.ipa",
+          "size": 42483616,
           "minOSVersion": "17.0"
         }
       ],
@@ -903,19 +903,27 @@
       "developerName": "thebcd69",
       "subtitle": "Windows 游戏启动器",
       "localizedDescription": "面向手柄优化的快速启动器，在 iOS 与 iPadOS 上通过 Wine、FEX 与 Metal（DXMT）运行 Windows 游戏，内置 Steam 与 GOG 支持。",
-      "iconURL": "https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.1009/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.1012/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#30CEAC",
       "category": "games",
       "versions": [
+        {
+          "version": "0.1.1012",
+          "date": "2026-12-14T12:09:20Z",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
+          "size": 240217760,
+          "localizedDescription": "# BCD 0.1.1012 (Beta)\n\n## ⚠️ IMPORTANT: Read Before Downloading — LocalDevVPN Users Do NOT Need This Update\n\n**This release is ONLY for users who do not have access to LocalDevVPN** (following its removal from the App Store) and need the new opt-in **WireGuard loopback** alternative.\n\n- **There are NO game fixes, engine changes, or performance improvements in 0.1.1012 compared to 0.1.1009.**\n- **If you already have LocalDevVPN installed and working, you do NOT need to download or install this update — stay on 0.1.1009.**\n- **LocalDevVPN remains the #1 recommended method** and continues to work",
+          "minOSVersion": "18.0",
+          "buildVersion": "1012",
+          "buildNumber": "1012"
+        },
         {
           "version": "0.1.1009",
           "date": "2026-12-10T19:28:06Z",
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1009/BCD.ipa",
           "size": 239668237,
           "localizedDescription": "# BCD 0.1.1009 (Beta)\n\nBCD 0.1.1009 restores full **Rockstar Games Launcher (`2.4.0.319`)** support and smooth JIT code-buffer performance across Rockstar titles (Red Dead Redemption 2, GTA V Enhanced/Legacy, Max Payne 3, GTA IV, and Red Dead Redemption), ships a **bundled, auto-refreshing Community Compatibility Catalog (rev 3)**, adds **Dynamic Thumbstick**, **Mouse-Look Cursor** modes, **Movable Desktop Icons**, lower-latency touch controls with haptics, and delivers broad D3D12, D3D9, Wine, runtime, Auto-Tune, and recommended-settings (`v101`) improvements based on beta reports and Discord",
-          "minOSVersion": "18.0",
-          "buildVersion": "1009",
-          "buildNumber": "1009"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.1.1005",
@@ -923,14 +931,6 @@
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1005/BCD.ipa",
           "size": 239422382,
           "localizedDescription": "# BCD 0.1.1005 (Beta)\n\nBCD 0.1.1005 brings opt-in single-pass **Native Metal Post-FX + `.cube` 3D LUT** color grading across Direct3D, OpenGL/Zink and Vulkan, real **Steam achievement icons**, **1 GiB / 4 GiB streaming local mod imports** for texture mods, a clearer **Performance HUD battery percentage (`Batt XX%`)**, fast permanent folder deletion inside `drive_c`, customizable Windows Desktop entries, smoother Steam downloads, iOS 27 external display support, and engine, Auto-Tune and recommended-settings fixes based on 0.1.1000 beta reports.\n\n## Visual effects, Achievements, Mods & HUD\n\n- *",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.1000",
-          "date": "2026-12-04T04:32:18Z",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1000/BCD.ipa",
-          "size": 239041250,
-          "localizedDescription": "# BCD 0.1.1000 (Beta)\n\nBCD moves from alpha to beta with a new Arcade interface, a Store catalog, Steam achievements, local mod management, compatibility reports and additional game compatibility improvements. This release includes all changes since BCD 0.1.724.\n\n## Store, achievements and mods\n\n- Browse games from connected stores in Arcade’s **Store** tab. Filter by provider, search your catalog, sort by title and open a game’s existing details and install flow.\n- Open a Steam game’s **Achievements** to see icons and descriptions. Account progress is shown when Steam provides it.\n- **Mods** ",
           "minOSVersion": "18.0"
         }
       ],
@@ -1146,6 +1146,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.1.4",
+          "date": "2026-12-14T03:13:46Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+          "size": 29177806,
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.4]\n\n### 功能更新\n\n- 新增「搜索订阅」功能：可在搜索结果页右下角菜单中点击「订阅此搜索」，并在追更页的「搜索订阅」标签页中统一管理与检测更新，支持更新通知与云同步；也可在外观设置中通过「显示搜索订阅」开关随时隐藏或开启\n- 追更、搜索订阅、下载任务与搜索书签页新增列表内搜索功能，方便快速查找条目 by [wCSnDb](https://github.com/wCSnDb)\n- 下载任务页新增已完成记录保留、按漫画分组查看、排序与清理功能，并可在内容与网络设置中通过「保留下载历史」开关控制是否在下载完成后自动清理记录 by [wCSnDb](https://github.com/wCSnDb)\n- 阅读设置新增「图片解码模式」，提供「智能高清」「屏幕像素」「原图分辨率」三种选择；默认的「智能高清」会在放大图片时自动切换为原图分辨率，兼顾清晰度与内存占用\n- 阅读设置新增「条漫滑动」限速选项，支持开启「限制条漫滑动速度」并调节滑动惯性强度（仅本机生效）\n- 外观设置新增「使用旧版底部导航栏」开关，开启后可恢复原有的贴底导航栏样式\n- 漫画编辑（本地与已下载漫画）支持从系统相册选取图片、删除章节以及弹窗编辑标题 by [wCSnDb](https://github.com/wCSnDb)\n- 鸿蒙端新增后台持续下载支持（支持在实况窗显示下载",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.1.3",
           "date": "2026-12-06T05:42:29Z",
           "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
@@ -1159,14 +1167,6 @@
           "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
           "size": 27840901,
           "localizedDescription": "## 📝 更新日志\n## [v3.1.2]\n\n### 功能更新\n\n- 手机端书架筛选新增「网格列数」设置，支持选择自动或固定每行 2 / 3 / 4 / 5 列\n- 阅读器章节选择弹窗支持点击遮罩关闭，手机端支持下滑关闭\n\n### 修复\n\n- 修复开启插件同步后导致同步失败的问题\n- 修复搜索图源选择与聚合搜索中仍显示已禁用插件的问题\n- 修复阅读器顶栏返回按钮缺失的问题\n- 修复平板端侧边导航栏未避开顶部状态栏安全区的问题\n- 修复底部安全区重复留白及插件商店、评论区底部背景未铺到底的问题\n- 修复漫画详情页元数据标签胶囊与可点击标签高度未对齐的问题\n\n### 优化\n\n- 移动端界面接入按屏幕尺寸自适应的字号、图标与控件尺度，改善观感与触控体验\n\n### ui调整\n\n- 统一首页、云收藏与书架的顶栏及下划线标签栏样式，并对调发现页顶部搜索与排序按钮位置\n\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.2.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/windows-installer-v3.1.2.exe) |\n| **macOS** | [Breez",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.1.1",
-          "date": "2026-11-30T09:52:33Z",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa",
-          "size": 27816907,
-          "localizedDescription": "## 📝 更新日志\n## [v3.1.1]\n\n### 功能更新\n\n- 书架文件夹支持显示封面，默认使用最新加入的漫画封面，也可手动从文件夹内挑选封面\n- 书架筛选新增「不显示文件夹」开关，开启后可直接平铺展示所有漫画\n- 搜索历史支持按当前输入内容实时模糊过滤（支持忽略大小写与简繁匹配）\n- 新增评论区屏蔽词功能，可在设置中添加关键词，自动过滤包含屏蔽词的评论与楼中楼回复\n- 完善云同步功能：\n  - 优化设置同步逻辑\n  - 支持自定义同步密钥，并在密钥不匹配时给出提示与手动覆盖确认\n  - 调整手上上传下载逻辑，调整为与自动同步逻辑一致\n  - 已读章节状态纳入云同步\n\n### 修复\n\n- 修复部分 32 位安卓设备无法正常使用的问题\n- 修复移动端滚动条无法直接拖动的问题\n- 修复进入书架子文件夹后返回上级目录时滚动位置重置的问题\n- 修复书架文件夹未将子文件夹内的漫画计入总数的问题\n- 修复部分情况下自动同步触发异常报错的问题\n\n### 优化\n\n- 优化性能\n- 优化首页与云收藏页切换漫画源的交互体验（窄屏支持右下角浮空胶囊滑动快切与自动隐藏，宽屏顶栏展示漫画源图标）\n- 优化搜索历史、弹出菜单、悬浮操作按钮与插件卡片的交互细节与多端适配\n\n### ui调整\n\n- 修改ui样式\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n|",
           "minOSVersion": "15.0"
         }
       ],
@@ -1402,11 +1402,19 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.1.7",
+          "date": "2026-12-14T03:56:52Z",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+          "size": 11253583,
+          "localizedDescription": "### 新增\r\n\r\n- 登录窗口支持「短信验证码」与「网页登录」。\r\n- 新增实验性功能「动态封面」（仅 iPhone竖屏，默认关闭，在设置 ›「通用」中开启）：按歌名、歌手与专辑名在 Apple Music 网页匹配动态封面。\r\n\r\n### 改进\r\n\r\n- Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。\r\n- iOS 18 以上统一迷你播放栏与打开播放页的缩放转场。\r\n\r\n### 修复\r\n\r\n- 修复 Mac 切换输出设备问题。\r\n- 修复 iOS 18 上音乐库快捷入口反复重新布局，导致应用持续占满 CPU 的问题。\r\n- 修复 iOS 18 竖屏打开或收起播放页时，从屏幕中央而不是迷你播放栏缩放的问题。\r\n- 修复 iOS 26 横屏收起播放页时，迷你播放栏先闪现白色底的问题。\r\n- 修复 iPhone 横屏启动时底部标签栏可能没有隐藏的问题。\r\n- 修复歌手页、专辑页等横向货架中，标题为两行的卡片上下被裁切的问题。\r\n- 修复 Mac 上鼠标悬停首页卡片时，放大的封面上下边缘被切平的问题。",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.6",
           "date": "2026-12-12T19:46:02Z",
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
           "size": 11041413,
-          "localizedDescription": "### 新增\n\n- 新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。\n- iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\n- iOS 与 iPadOS 支持 AutoMix，与 Mac 使用同一套 MeloX AutoMix：可选智能混音或固定交叉淡化，并可设置过渡长度、淡化曲线、速度匹配、跳过安静的开头与分析失败时的处理方式等；交接期间进度条下方显示「混音中」与过渡进度。\n- 新增「期望音质」：Wi-Fi 与蜂窝网络（Mac 为常规网络与个人热点、低数据模式）各设一档，可选标准、较高、极高、无损、Hi-Res、母带或最高，按当前网络生效；音源达不到时使用能找到的最高音质，并可开启「优先全景声」。\n- 「音源优选」改为按歌曲逐项列出官方音源的各档音质与各自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间）；新增「本地」分区，列出已下载与已缓存的文件，可直接切换并从当前位置继续播放，无需联网。\n- 支持自定义音源返回的加密音频，完整下载并解密后播放；加密音频与逐字歌词由应用的统一解密入口处理，对所有插件开放。\n- 新增「听歌报告」：按周、月、年或全部时间统计听歌时长、最常听的歌曲与歌手、听歌趋势、听歌时段与最长连续听歌天数，可生成分享卡片并存储到照片；记录保存在本机，无需登录，可在",
+          "localizedDescription": "### 新增\r\n\r\n- 新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。\r\n- iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\r\n- iOS 与 iPadOS 支持 AutoMix，与 Mac 使用同一套 MeloX AutoMix：可选智能混音或固定交叉淡化，并可设置过渡长度、淡化曲线、速度匹配、跳过安静的开头与分析失败时的处理方式等；交接期间进度条下方显示「混音中」与过渡进度。\r\n- 新增「期望音质」：Wi-Fi 与蜂窝网络（Mac 为常规网络与个人热点、低数据模式）各设一档，可选标准、较高、极高、无损、Hi-Res、母带或最高，按当前网络生效；音源达不到时使用能找到的最高音质，并可开启「优先全景声」。\r\n- 「音源优选」改为按歌曲逐项列出官方音源的各档音质与各自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间）；新增「本地」分区，列出已下载与已缓存的文件，可直接切换并从当前位置继续播放，无需联网。\r\n- 支持自定义音源返回的加密音频，完整下载并解密后播放；加密音频与逐字歌词由应用的统一解密入口处理，对所有插件开放。\r\n- 新增「听歌报告」：按周、月、年或全部时间统计听歌时长、最常听的歌曲与歌手、听歌趋势、听歌时段与最长连续听歌天数，可生成分享卡片并存储到照片；记录保存在本机",
           "minOSVersion": "16.0",
           "buildVersion": "101",
           "buildNumber": "101"
@@ -1465,30 +1473,72 @@
       "category": "social",
       "versions": [
         {
+          "version": "1.1.13",
+          "date": "2026-12-14T13:12:43Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.13/Coop-1.1.13-unsigned.ipa",
+          "size": 17498838,
+          "localizedDescription": "### 新增\n\n- 长引用先收起：回复和 Markdown 私信开头的长引用先显示最多三行，方便直接看到新内容。轻点「展开引用」可查看完整图文。\n- 高亮定位到的回复：从通知、回复列表或链接跳到某一楼，或从对话回到原楼时，左侧的橙色竖线和高亮楼号会标出这条回复。\n- 回复树：在「设置 → 抢先体验 → 实验性」里打开后，轻点楼层下的回复数查看对话，首楼较长时可展开全文。也可以在「更多」里切到树形模式。两者默认向后预加载 3 页，可调整页数或关闭预加载。\n- 查看 NQ 和 TQ 测评：轻点 NodeQuality 或 TcpQuality 的报告链接，分项查看测评。可以复制当前分项的文字，也可以打开原网页。\n- 实验性功能：在「设置 → 抢先体验 → 实验性」里设置回复树和测评预览，或为「猜你想搜」开启端侧模型。导入外部字体也从「字体与字号」移到了这里，已导入的字体仍在「字体与字号」里选用。\n\n### 修复\n\n- 从通知打开帖子：修复了在内屏打开通知后，靠近帖尾的回复会反复上下跳动的问题。\n- 同步回复数：读到帖尾或发出回复后，列表会同步回复数、最后回复人和时间。先前开始的刷新不会把这些信息改回去。\n- 树形模式下编辑和回帖：编辑预加载的回复后能看到新内容。从对话点楼号会回到原楼。翻页时发出回复，仍能读到期间新增的楼层。\n- 在预览里查看测评：在编辑器的预览里轻点 NQ 或 TQ ",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.1.12",
+          "date": "2026-12-14T04:57:03Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.12/Coop-1.1.12-unsigned.ipa",
+          "size": 17241527,
+          "localizedDescription": "### 新增\n\n- 可下载的字体：在「设置 → 外观 → 字体与字号」轻点字体即可下载，下载期间改选别的字体会保留你的新选择。宋体、楷体和圆体由 iOS 下载和保管，Menlo 随系统提供。霞鹜文楷、Geist、JetBrains Mono 和 Geist Mono 下载后可以左滑删除，已导入的同名字体会显示在对应的那一行。\n- 帖子列表也能调间距：在「设置 → 外观 → 字体与字号」调整阅读间距。选「紧凑」能在一屏看到更多帖子，选「宽松」让每条帖子之间多留些空白。\n- 预览小尾巴：在「设置 → 发帖和回复」里填好小尾巴，点开关左侧的眼睛就能预览它接在正文后的样子。点铅笔继续编辑。\n\n### 修复\n\n- 打开私信时显示最新消息：修复了打开对话后消息区变空白，要滑动一下才能看到消息的问题。\n- 未读标题字重减轻：帖子列表里的未读标题由半粗体改为中等字重，已读标题仍用灰色常规体。\n- 浅色头像也看得见：头像加了一圈细边。纯白或很浅的头像在白色背景上不再消失。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 fde70b2179ffc75d8c786b8b74158bfc6ace0cf1。",
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.1.11",
           "date": "2026-12-13T17:07:56Z",
           "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.11/Coop-1.1.11-unsigned.ipa",
           "size": 17162338,
           "localizedDescription": "### 新增\n\n- 回到顶部和刷新：轻点右下角按钮或顶栏的「首页」「消息」回到顶部，再点刷新当前列表。可在「设置 → 列表操作」分别关闭。搜索结果和「我的 → 收藏」只提供回顶按钮。\n- 私信发图和 Markdown：点左侧的图片按钮选图，上传时可随时停止。点右侧的双箭头展开编辑器，写 Markdown、插入表情或预览。图片上传到 NodeImage，拿到链接的人都能查看。每个账号首次选图时会提醒。往上翻后能一键回到最新消息。\n- 帖子按钮有了文字：「回帖」「顶部」「底部」和编辑工具默认显示文字。可在「设置 → 外观」关闭。帖子里的「引用」「回复」始终显示文字。\n- 显示模式：在「设置 → 外观」选择浅色或深色，也可以继续跟随系统。\n- 按名字找表情：表情下方有了中文名。输入「点赞」就能搜遍四组表情，也可以搜「小黄鸡 点赞」或表情代码。\n\n### 修复\n\n- 字体设置统一放在「外观」：到「设置 → 外观 → 字体与字号」调节字号和行距，也可以在这里导入字体。「实验性」页面不再重复显示字体入口。\n- 横滑时标题保持原来的换行：切换板块时，当前列表和两侧列表都按所在栏的宽度排版。修复了 Duo 展开后标题仍会忽长忽短的问题。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更",
           "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.1.10",
-          "date": "2026-12-13T10:54:47Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.10/Coop-1.1.10-unsigned.ipa",
-          "size": 17019276,
-          "localizedDescription": "### 修复\n\n- 横滑切换板块：在首页左右滑动时，帖子标题不再忽长忽短，下面的帖子也不会跟着上下跳。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 562530e8fb553cb5c86d3beb438e17ca373a6e98。",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.1.9",
-          "date": "2026-12-13T10:10:54Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.9/Coop-1.1.9-unsigned.ipa",
-          "size": 17016986,
-          "localizedDescription": "升级前请先另存没发出的草稿：旧版草稿没有记录作者，升级后仍留在本机，但不会自动填入编辑器。\n\n### 新增\n\n- 边读边调字号和行距：在帖子右上角的「…」里调节，或到「设置」的「字体与字号」里预览。导入字体后可以按住预览，对比系统字体。\n- 图标和表情换新：23 款 App 图标、五套界面图标和四组表情都有更新。去「我的」里的「设置」换个图标，或在回复时试试小黄鸡的新表情。\n- 顺着引用往回看：点楼层链接打开预览，再点里面的楼层可以接着看。点返回退一层，点关闭回到最初读的位置。\n- 同一条回复只提醒一次：有人回复你的帖子时也 @了你，两条通知会合在一起。点开一次，就能把两条都标为已读。\n- 草稿按账号保存：换回原账号就能继续写新帖和回复。旧版草稿没有记录作者，仍保存在本机，但不会自动填入编辑器。\n- 关于 Coop：Big Boss 和三大派系都来报到了。点一下标题，看谁又钻回了蛋里。\n\n### 修复\n\n- 字号调到边界时：按系统字号只显示还能调节的档位。恢复默认时会保留已导入的字体。\n- 从预览回到编辑：预览不再重复标题或楼号。切回编辑时保留光标和选区。上传途中可以看进度，部分图片失败时会提示已经插入了几张。\n- 发送超时有提示：回复、发帖和私信等待结果时会防止重复发送。没有收到确认时保留草稿，先看看有没有发出去，再决定要不要重试。\n- 从通知接着读：列表刷新时保留打开的帖子。找",
-          "minOSVersion": "27.0"
         }
       ]
+    },
+    {
+      "name": "CupO-X",
+      "bundleIdentifier": "com.cupo.x",
+      "developerName": "kbykb",
+      "subtitle": "影音娱乐 · 上游 kbykb",
+      "localizedDescription": "跨平台影视与直播播放器，支持导入自定义影视订阅及 M3U、TXT 直播列表，并提供多音轨、字幕和断点续播。公开版不内置影视或直播源\n\n上游项目：https://github.com/kbykb/CupO-X\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://raw.githubusercontent.com/kbykb/CupO-X/v1.0.20/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "tintColor": "#2AACC9",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.20",
+          "date": "2026-12-12T08:46:44Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.20/CupO-X-v1.0.20-ios-unsigned.ipa",
+          "size": 16440812,
+          "localizedDescription": "## CupO-X v1.0.20\n\n### 核心功能与体验升级\n\n1. **TV 直播 OSD 遥控器全可达 & 高对比焦框**\n   - 重构电视端直播播放页 OSD 焦点链路，遥控器方向键 / 确认键可完整触达全部控制项并配以高对比度焦点框，大屏盲操清晰顺手。\n\n2. **直播多线路 12s 看门狗自动切备用源**\n   - 直播起播与播放中断接入 12 秒看门狗自动检测，主线路超时或异常时自动平滑切换备用线路，并做好换台与故障切换防串扰保护。\n\n3. **原生全量 GBK / GB18030 直播源与 8MB 大源后台解析**\n   - 原生支持国产 TXT / M3U 直播源全量 GBK / GB18030 编码自动解码，支持每条线路独立自定义 HTTP Header（如 User-Agent / Referer），8MB 超大直播源走后台 Isolate 异步解析不卡 UI。\n\n4. **国内高速镜像更新体验优化**\n   - 应用内更新镜像优先启用高速节点 `hk.gh-proxy.org`，下载安装时自动防息屏并在完成后清理历史旧安装包缓存。\n   - 设置页检测到新版本时置顶提示更新卡片且保持遥控器/键盘焦点不丢失。\n   - > **升级提示**：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。\n\n5. **0 源空态一键扫码导",
+          "minOSVersion": "15.0",
+          "buildVersion": "21",
+          "buildNumber": "21"
+        },
+        {
+          "version": "1.0.19",
+          "date": "2026-12-12T07:27:18Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.19/CupO-X-v1.0.19-ios-unsigned.ipa",
+          "size": 16402380,
+          "localizedDescription": "## CupO-X v1.0.19\n\n### 核心修复与体验升级\n\n1. **修复播放页画面比例循环切换异常**\n   - 根治播放页画面比例切换一圈后无法恢复原始 16:9 的底层参数 Bug，同步校正 Apple EDR 原生层填充比例行为，确保各比例模式精准还原。\n\n2. **Android 永久正式签名 & 应用内一键检查更新**\n   - Android / TV 端全面切用永久固定正式签名，支持未来版本无缝直接覆盖安装。\n   - 新增「设置 → 检查更新」功能，支持国内多镜像加速拉取版本清单与安装包、内置 SHA-256 完整性校验及应用内一键下载安装。\n   - > **升级提示**：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。\n\n3. **直播自动续播 & TV 侧栏零误触**\n   - 点击进入「直播」页自动续播上次观看频道，并对 TV 侧栏导航路过场景做好防护，杜绝焦点经过时误触起播。\n\n4. **TV 直播遥控器 180ms 防抖秒换台**\n   - 直播播放页支持遥控器上下键与频道加减键快速换台，接入 180ms 防抖机制，连按顺滑选台、松手即切不卡顿。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码配置。\n\n- **",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.18",
+          "date": "2026-12-12T05:42:30Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.18/CupO-X-v1.0.18-ios-unsigned.ipa",
+          "size": 16379480,
+          "localizedDescription": "## CupO-X v1.0.18\n\n### 核心功能与体验升级\n\n1. **TV 端网飞风遥控器搜片键盘 & 实时联想**\n   - 新增网飞风 6×6 A–Z / 0–9 内置遥控器首字母虚拟键盘，适配大屏 D-Pad 全向焦点导航，告别繁琐的系统输入法切换。\n   - 接入 350ms 防抖实时联想与自动搜片，遥控器逐键输入即实时呈现片名联想与多源聚合结果。\n\n2. **手机 / 平板原生亮度与音量滑动手势**\n   - 点播与直播播放器统一支持左侧上下滑动调节屏幕亮度、右侧上下滑动调节系统音量，带实时 HUD 反馈。\n   - 完善 Android / iOS 亮度生命周期闭环：退后台、切应用或退出播放页自动恢复系统原始亮度，修复 iOS 首次滑动基线采样与异步恢复竞态。\n\n3. **局域网扫码推送支持直播源导入与持久化**\n   - 手机扫码局域网推送页新增「直播源」导入入口，支持远程直播源 URL 及直接粘贴 M3U / TXT 文本内容。\n   - 推送导入的自定义直播源独立持久化存储，抗版本升级覆盖失效，自动清理孤立缓存文件并过滤无效频道条目。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码配置。\n\n- **macOS (Apple Silicon)**：`CupO",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "D2R Mobile",
@@ -1855,19 +1905,19 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.7.4",
+          "date": "2026-12-14T08:48:45Z",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.4/DSMgr-1.7.4.ipa",
+          "size": 16075006,
+          "localizedDescription": "### 安装包瘦身与构建优化\n- **Android 正式版启用 R8 Full Mode 裁剪与资源压缩**：开启 `isMinifyEnabled = true`、`isShrinkResources = true` 并接入 `proguard-android-optimize.txt` 与精简应用侧规则 `composeApp/proguard-rules.pro`（复用各依赖库 Consumer Rules、保留可还原行号堆栈），Android Release APK 体积大幅缩减至约 **2.6 MB**，同时提升运行时性能。\n- **iOS 正式版启用符号剥离与死代码裁剪**：在 `iosApp/project.yml` Release 配置中显式开启 `DEAD_CODE_STRIPPING`、`DEPLOYMENT_POSTPROCESSING` 与 `STRIP_INSTALLED_PRODUCT`，进一步精简未签名 IPA 二进制体积。",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.7.3",
           "date": "2026-12-09T02:31:58Z",
           "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.3/DSMgr-1.7.3.ipa",
           "size": 18289779,
           "localizedDescription": "### 稳定性加固与相册细节修复\n- **全站 `BindPagerTabSync` 极端时序竞态消除**：引入 `PagerSyncTracker` 同步标记外部点击目标与来自 Pager 的回写来源，彻底消除惯性停稳瞬间点击 Tab 被弹回旧页、以及打断跨页动画继续拖拽时被反向抢占手势的问题；同步补齐 `LaunchedEffect(pagerState, selectedPage)` 与 `selectedPage >= 0` 保护。\n- **相册交互与状态一致性打磨**：\n  - **右侧时间轴滑块加固**：`TimelineEdgeScrubber` 改为 `.pointerInput(Unit)` + `try/finally` 复位 `isDragging`，避免拖动中容器高度变化导致气泡常驻；空闲态移除 26dp 单击拦截，解决 7–9 列高密度模式下最右列照片点击被误吞问题；\n  - **保留个人/共享空间各自滚动位置**：切回已缓存空间时不再强制滚回顶部，未命中缓存时在加载前调用非挂起 `requestScrollToItem(0)`，避免网络返回后打断用户滚动；\n  - **批量删除防串台与空态可下拉刷新**：批量删除期间禁止切换 Tab 并通过 `reloadSeq` 校验结果落盘；相册 3 处空态统一接入 `DsmgrEmptyState` 支持下拉刷新。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.7.1",
-          "date": "2026-12-08T11:46:48Z",
-          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.1/DSMgr-1.7.1.ipa",
-          "size": 18288841,
-          "localizedDescription": "### 终端引擎升级与 AI 运维协同\n- **全新纯 KMP 2D VT100/xterm 终端引擎**：全面升级容器与宿主机终端渲染核心，完整支持备用屏缓冲区（`CSI ?1049h/l`、`?1047h/l`、`?47h/l`）、光标绝对/相对定位、滚动区域（`DECSTBM`）、行内编辑、反显（`7m/27m`）及 16/256/24-bit 真彩色。\n  - 运行 `top` / `htop` / `watch` / `less` / `vim` / `nano` 等全屏实时刷新程序时原地平滑刷新，不再刷屏堆积，退出后自动恢复主屏历史记录。\n  - 备用屏采用无折行固定网格并支持双向滚动，视口缩放自动防抖同步 PTY 尺寸（`SIGWINCH`），底部快捷栏新增 `q` 键方便移动端一键退出 `top` / `less`。\n- **终端一键 AI 接管**：终端顶部栏新增「AI 接管」入口，点击输入问题（或留空自动分析）即可抓取最近终端命令与纯净输出，并自动明确告知 AI 运维助手当前环境为 **NAS 宿主机终端（`exec_host_shell`）** 或指定 **Docker 容器（`exec_container_shell`）**，无缝发起排查与修复会话；宿主机终端转交 AI 时自动跳过退出停机，避免与 AI 后续命令执行冲突。",
           "minOSVersion": "15.0"
         },
         {
@@ -1886,47 +1936,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/07_docker.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/09_opshub.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/14_storage.webp"
-      ]
-    },
-    {
-      "name": "DukeX",
-      "bundleIdentifier": "com.mafty.dukex",
-      "developerName": "Manic EMU Development Team",
-      "subtitle": "Xbox 模拟器前端",
-      "localizedDescription": "面向 iOS 的 xemu 实验性前端，把 xemu 内核嵌进原生 Swift 外壳，通过 MoltenVK 与原生 Metal 呈现 Vulkan 渲染。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/icon.webp",
-      "tintColor": "#D42FB3",
-      "category": "games",
-      "versions": [
-        {
-          "version": "1.0.2",
-          "date": "2026-06-30T12:21:27Z",
-          "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.2/DukeX.v1.0.2.ipa",
-          "size": 20345841,
-          "localizedDescription": "# DukeX v1.0.2 - Expanding the Xbox Experience\n\nDukeX v1.0.2 is our biggest step yet toward preserving the full original Xbox\nexperience, not just the games. This release introduces the first native macOS\nbuild, expands XB.Live integration, and brings richer community features to both\niOS and macOS.\n\n## What's New\n\n- Native macOS release: DukeX is now available as a Mac Catalyst desktop build\n  packaged with a nested Xemu fork, pairing desktop Xemu compatibility with the\n  DukeX interface.\n- XB.Live Rich Presence and playtime tracking: friends can see what you are\n  playing while DukeX tracks ",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.1",
-          "date": "2026-06-08T03:25:57Z",
-          "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.1/DukeX.v1.0.1.ipa",
-          "size": 31683375,
-          "localizedDescription": "DukeX v1.0.1 brings Xbox Live profile groundwork, improved rendering stability, Touch Controls, AirPlay, personalization, cover art scraping, and native URL scheme support.\n\nWhat's New:\n- Partnership with XB.Live introduces profile integration for achievements, friends, messages, community events, and cloud sync support.\n- Core rendering and performance handling have been improved for better stability across more titles.\n- Touch Controls now support .manicskin layouts, .deltaskin and .gammaskin imports, haptic feedback, and the official DukeX Default skin.\n- AirPlay support lets compatible dev",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.0",
-          "date": "2026-05-18T17:04:44Z",
-          "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.0/DukeX.v1.0.0.ipa",
-          "size": 14406551,
-          "localizedDescription": "DukeX v1.0.0 is the first release build prepared for wider sideload testing.\r\n\r\n## Highlights\r\n\r\n- Native SwiftUI game library, profile, and settings interface.\r\n- Game-library sorting by Favorites, Title, Live support, and Recent.\r\n- Per-game favorite toggles from the long-press menu.\r\n- Portrait and landscape library column controls.\r\n- Insignia-oriented NAT defaults and live indicators for supported titles.\r\n- User-accessible BIOS, ROMs, Covers, GameConfigs, and ShaderCaches folders.\r\n- Per-game cover art, custom config import, shader-cache clearing, and dashboard launch.\r\n- Built-in FPS/sy",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/images/library.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/images/activity.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/images/game.webp"
       ]
     }
   ],

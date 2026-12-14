@@ -1,19 +1,125 @@
 {
   "name": "热门应用源④",
   "subtitle": "第 4 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 172 个，按更新频率分成 4 个源，这里是第 4 个（22 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 175 个，按更新频率分成 4 个源，这里是第 4 个（25 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.4",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.tumoflip.unleashedcompanion",
+    "com.twindesk.ios",
+    "com.hammerandchisel.discord",
     "com.utmapp.UTM",
-    "com.utmapp.UTM-SE",
-    "com.utsuro.app",
-    "com.github.wgh136.venera.prime",
-    "com.github.cyrilpeng.veneranext"
+    "com.utmapp.UTM-SE"
   ],
   "apps": [
+    {
+      "name": "TumoCompanion",
+      "bundleIdentifier": "com.tumoflip.unleashedcompanion",
+      "developerName": "squazaryu",
+      "subtitle": "Flipper 伴侣应用",
+      "localizedDescription": "Tumoflip 与 Flipper Zero 的原生 iOS 伴侣应用：蓝牙/USB 文件、固件与 FAP 安装、屏幕控制、NFC/Sub-GHz 等。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/squazaryu/TumoCompanion/main/icon.png",
+      "tintColor": "#C72DA8",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.13.4",
+          "date": "2026-12-14T11:01:42Z",
+          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.4/TumoCompanion-unsigned.ipa",
+          "size": 26728088,
+          "localizedDescription": "# TumoCompanion 1.13.4 — Community transfer chunking\n\n- Storage writes now use **4 KiB** RPC frames instead of 512-byte frames. The\n  firmware drains its 1 KiB RPC stream while decoding a frame, so a 4 KiB\n  Storage frame is safe while cutting the per-file round-trip count by 8×.\n- The final-response stall allowance for a storage write is now 120 s. A large\n  FAP can reach 100% locally while the Flipper is still flushing its last block\n  to SD; the previous 60 s window turned that into a retry.\n- This targets large Community Pack installs, where 512-byte frames made a\n  multi-megabyte app tens",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.13.3",
+          "date": "2026-12-13T19:10:28Z",
+          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.3/TumoCompanion-unsigned.ipa",
+          "size": 26730768,
+          "localizedDescription": "# TumoCompanion 1.13.3 — Stale BLE recovery\n\n- **Settings → Connectivity → Saved Flipper:** new **Forget saved Flipper and scan** action. It removes the cached `lastFlipperID` used for automatic reconnection, drops the stale GATT link and starts a fresh BLE scan.\n- Automatic recovery now stops retrying a cached peripheral after two ready timeouts or three connect failures, clears the saved identifier and scans instead of looping on a dead link. This covers Flipper BLE key resets, replaced devices and stale iOS bonds.\n- No firmware, App Bridge protocol or file-format change. Existing Tumoflip f",
+          "minOSVersion": "17.0",
+          "buildVersion": "295",
+          "buildNumber": "295"
+        },
+        {
+          "version": "1.13.2",
+          "date": "2026-12-03T12:59:07Z",
+          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.2/TumoCompanion-unsigned.ipa",
+          "size": 27001778,
+          "localizedDescription": "# TumoCompanion 1.13.2 (294)\n\n- Исправлены неоднозначные названия в Firmware → Firmware releases: теперь **Dev 012-001** и **Stable 012** различимы даже при единственной сборке в списке.\n- В группах Dev сохраняется полный номер каждой сборки, включая старые трёхкомпонентные форматы. Группы также подписаны явно как Dev или Stable.\n- Верхняя карточка по-прежнему показывает фактически установленный идентификатор Flipper. Эта подпись не подменяется выбранным каналом каталога.\n\nИзменено только отображение. Теги/файлы прошивки, группировка, скачивание, подготовка установки, выбранный канал и совмест",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "Inuka Asith",
+      "subtitle": "手机与电脑共用键鼠",
+      "localizedDescription": "TwinDesk 让一套鼠标键盘同时控制多台电脑和 iPhone，屏幕、文件、剪贴板、通知、摄像头与短信互通。开源免费，不需要账号也不经过云端。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
+      "tintColor": "#B1BB2A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.3.4",
+          "date": "2026-12-08T04:06:06Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+          "size": 4414945,
+          "localizedDescription": "## TwinDesk 3.3.4: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\nTwinDesk 3.3 rebuilds **Multi-device** around what each device can do: drag any screen onto any monitor, jump the pointer to a monitor with a shortcut, let one computer manage the others, and unlock them with your phone's fingerprint. The **File Shelf** holds files on their way somewhere, the **Deck** turns into a desk dashboard with coding agents, usage and build status, and **controllers**, **photos** and the **phone's internet** can now be shared too. iPhones connect over a USB cable, and **TwinDesk TV**",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.3",
+          "date": "2026-12-04T01:47:23Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+          "size": 4315769,
+          "localizedDescription": "## TwinDesk 3.3.3: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\nTwinDesk 3.3 rebuilds **Multi-device** around what each device can do: drag any screen onto any monitor, jump the pointer to a monitor with a shortcut, let one computer manage the others, and unlock them with your phone's fingerprint. The **File Shelf** holds files on their way somewhere, the **Deck** turns into a desk dashboard with coding agents, usage and build status, and **controllers**, **photos** and the **phone's internet** can now be shared too. iPhones connect over a USB cable, and **TwinDesk TV**",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-11-15T04:43:39Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
+          "size": 3706522,
+          "localizedDescription": "## TwinDesk 3.2.1: TwinDesk pop-ups, a richer Messages, and Photos albums\r\n\r\n3.2.1 adds what's under **New in 3.2.1** below; everything after it is what 3.2 brought.\r\n\r\nhttps://twin-desk.vercel.app\r\n\r\n![TwinDesk 3.2](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v32-banner.jpg)\r\n\r\nThe first release since 3.0. Your phone becomes a **Deck** of buttons for the computer, with a window space that arranges your windows. **TwinDesk Drive** keeps one folder the same on all your computers, with no cloud. **Multi-device is out of beta**, with every device's monitors on **one ",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-3.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-4.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-6.webp"
+      ]
+    },
+    {
+      "name": "Unbound",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "Unbound Team",
+      "subtitle": "A client modification for Discord on mobile.",
+      "localizedDescription": "A client modification for the official Discord mobile app. Install plugins, themes, fonts, and icon packs on Discord without patching the app manually.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/icon.webp",
+      "tintColor": "#D0BE33",
+      "category": "social",
+      "versions": [
+        {
+          "version": "355.0_1.13.2",
+          "date": "2026-11-26T19:39:30Z",
+          "localizedDescription": "The most recent stable loader, currently discord-355.0-ios and discord-355.10-android-loader-1.13.0.",
+          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+          "size": 85561973,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/images/icons.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/images/plugins.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/images/themes.webp"
+      ]
+    },
     {
       "name": "UTM",
       "bundleIdentifier": "com.utmapp.UTM",
@@ -336,19 +442,25 @@
       "developerName": "kolbicz",
       "subtitle": "文件浏览器与 App 数据管理器",
       "localizedDescription": "面向 iOS 26 与 27 的文件浏览器、应用数据管理器与缓存清理工具，基于 worse_query 沙盒技术实现，无需越狱也无需内核漏洞。可浏览每个应用的数据容器、App Group、扩展与守护进程目录。",
-      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "tintColor": "#27D7D7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.72",
+          "date": "2026-12-14T12:59:46Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "size": 3983302,
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nThe Cache Clea",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.9.71",
           "date": "2026-12-13T16:35:50Z",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
           "size": 3893984,
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nFixes hotd0g o",
-          "minOSVersion": "15.0",
-          "buildVersion": "137",
-          "buildNumber": "137"
+          "minOSVersion": "26.0"
         },
         {
           "version": "0.9.70",
@@ -356,27 +468,12 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.70/WQFiles.ipa",
           "size": 3890990,
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\nhotd0g no longe",
-          "minOSVersion": "15.0",
-          "buildVersion": "136",
-          "buildNumber": "136"
-        },
-        {
-          "version": "0.9.63",
-          "date": "2026-12-12T20:11:37Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
-          "size": 3775340,
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.63\n\nClearer help when the Siri Shortcuts service behind hotd0g stops working, a selection toolbar that fits in every language, a",
-          "minOSVersion": "15.0",
-          "buildVersion": "135",
-          "buildNumber": "135"
+          "minOSVersion": "26.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/images/home.webp"
+      ]
     },
     {
       "name": "WQGuard",
@@ -388,6 +485,14 @@
       "tintColor": "#264ED3",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.3.7",
+          "date": "2026-12-14T06:27:38Z",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+          "size": 2790172,
+          "localizedDescription": "## WQGuard v1.3.7 (Build 28)\n\n### Highlights / 更新摘要\n\n#### 1. Fix Preinstalled Official Apple `iTunes Store` & Stock App Registry False Positive (Issue #3)\nResolved a false positive reported in [Issue #3](https://github.com/Kianuni/WQGuard/issues/3) on unmodified HK iPhone 17 `pymobiledevice3 apps list` JSON exports where Apple's preinstalled removable **iTunes Store** (`com.apple.MobileStore`) was flagged as high risk, while further strengthening spoofing defenses against third-party `com.apple.*` impersonation:\n- **Canonical Removable Apple Stock Inventory Expansion**: Added `com.apple.Mobile",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.3.6",
           "date": "2026-11-20T07:45:40Z",
@@ -402,14 +507,6 @@
           "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.5/WQGuard_v1.3.5.ipa",
           "size": 2773064,
           "localizedDescription": "## WQGuard v1.3.5 (Build 26)\n\n全面推进 **CMS 签名链 / 双槽权限 / Mach-O / ZIP64 / 代理防 Brotli 护盾全链路安全加固**，并针对 **iOS 26 / iOS 27 真机系统注册表特性与内部服务容器组** 完成零误报精细校准；全量 **50 个 XCTest 测试套件（1,019 项测试）**在 Swift 严格并发模式下 100% 通过，且完成 `WQGuard_v1.3.5.ipa` 真机实测验证。\n\n---\n\n### 中文更新说明\n\n* **全栈密码学签名与双槽权限防伪加固（`CSBlobParser` / `ChannelClassifier` / `IPAPackageScanner`）**：\n  * 升级 CMS PKCS#7 证书链时间窗口、叶子扩展（EKU / BasicConstraints）与签名属性绑定校验，强化 `CodeResources` 哈希密封与 Mach-O 全切片一致性核验，封堵双槽 XML/DER 权限遮蔽、离线伪造 TestFlight 与嵌套 `.appex` / `.xpc` / 版本化 `.framework` 越权跳板。\n* **Mach-O / ZIP64 / 容器取证深度防绕过与 DoS 防护（`MachOParser` / `MachOScanner` / `Co",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.3.4",
-          "date": "2026-11-19T05:42:51Z",
-          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.4/WQGuard_v1.3.4.ipa",
-          "size": 2376779,
-          "localizedDescription": "## WQGuard v1.3.4 (Build 25)\n\n全面消除 iOS 26 / iOS 27 真机预装系统应用、团队自域钥匙串通配符、TestFlight 测试版应用及 `/private/var` 临时路径解包误报，打通企业签 / 侧载重签后的 `WQGuard` 宿主自白名单闭环，并保留全套密码学签名链验真、Mach-O / ZIP64 全链路防绕过解析、2026 最新漏洞特征库、ARM64 `svc #0x80` 直接系统调用扫描与 13 项固件 CVE 暴露雷达。\n\n---\n\n### 中文更新说明\n\n- **iOS 26 / 27 官方预装与第一方应用零误报加固（`InstalledAppRegistryScanner`）**：\n  - 完整覆盖驻留于 `/private/var/containers/Bundle/Application/<UUID>/` 且在 CoreTrust 静态缓存中省略 `SignerIdentity` 的 120+ 款 Apple 原厂预装可卸载应用与系统 UI 服务（如设置、Siri、信息、健康、App Store、快捷指令、文件、时钟、日历、备忘录、提醒事项、翻译、遥控器、聚焦、库乐队、Swift Playgrounds 等）及官方非 `com.apple.*` 应用（如 App Store 签名的 `Shazam`）。\n  - 完",
           "minOSVersion": "16.0"
         }
       ],
@@ -553,10 +650,10 @@
     {
       "name": "YouProEXTRA",
       "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "mrdrvt99",
+      "developerName": "alibusut",
       "subtitle": "YouTube 增强版",
       "localizedDescription": "YouTube 的 YouPro 修改版，包含去广告、后台播放、下载、iSponsorBlock、画中画，以及大量可自定义的选项。",
-      "iconURL": "https://github.com/mrdrvt99.png?size=460",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp",
       "tintColor": "#49CF34",
       "category": "entertainment",
       "versions": [
@@ -566,7 +663,7 @@
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa0/YTKACE_20.21.6_1.2.2.ipa",
           "size": 110065206,
           "localizedDescription": "### iOS15+ Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.2 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.2)\r\n> - 📺 Functional YT Cast.\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode`\r\n> - `DontEatMyCo",
-          "minOSVersion": "17.0"
+          "minOSVersion": "16.0"
         },
         {
           "version": "21.50.4",
@@ -574,7 +671,7 @@
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.50.4_1.2.2.ipa",
           "size": 141557838,
           "localizedDescription": "### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.2 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.2)\r\n> - 📺 Functional YT Cast \r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode` \r\n> -  `DontEa",
-          "minOSVersion": "17.0",
+          "minOSVersion": "16.0",
           "buildVersion": "21.50.4",
           "buildNumber": "21.50.4"
         },
@@ -584,15 +681,13 @@
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa1/YTKACE_21.33.6_1.2.2.ipa",
           "size": 129760248,
           "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.2 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.2)\r\n> - 📺 Functional YT Cast.\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode`\r\n> - `DontEatMyCo",
-          "minOSVersion": "16.0",
-          "buildVersion": "21.33.6",
-          "buildNumber": "21.33.6"
+          "minOSVersion": "16.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/list.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/play.webp"
+      ]
     },
     {
       "name": "YT Music Ultimate",
