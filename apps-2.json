@@ -292,6 +292,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.0.19",
+          "date": "2026-12-14T23:26:36Z",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.19/EmuPC-2.0.19.ipa",
+          "size": 183622458,
+          "localizedDescription": "## EmuPC 2.0.19\n\nControllers and on-screen controls work together better, and this release fixes a round of game issues.\n\n### Controls\n- **On-screen controller for controller games.** A game that plays with a controller (Steam lists controller support, or the game uses XInput or SDL) starts with the on-screen Xbox controller instead of keyboard keys.\n- **On-screen controls follow your real controller.** Connect a controller during a game and the on-screen controls hide. Disconnect it and they come back, so you can keep playing by touch. `env.MADEIRA_TOUCH_HIDE_WITH_PAD = 0` keeps the old behav",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.0.18",
           "date": "2026-12-14T00:36:18Z",
           "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.18/EmuPC-2.0.18.ipa",
@@ -305,14 +313,6 @@
           "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.9/EmuPC-2.0.9.ipa",
           "size": 181372560,
           "localizedDescription": "## New in 2.0.9\n\n- **Mods:** a new **Mods** tab finds mods for the games in your library on Thunderstore, the Hollow Knight community's mod list and Steam Workshop. **Get** adds a mod and everything it needs, such as BepInEx. Turn mods on and off or remove them, and the game's own files come back. Adult and outdated mods are hidden, and Hollow Knight files are checked against the list's checksums.\n- **Your own mod files:** add a .zip, .7z, .dll or folder to any game (Game details › Mods, or the Mods tab). EmuPC puts it in the right folder and keeps any file it replaces.\n- **Play with friends:*",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.8",
-          "date": "2026-12-07T21:33:01Z",
-          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.8/EmuPC-2.0.8.ipa",
-          "size": 180713213,
-          "localizedDescription": "## New in 2.0.8\n\n- **Amazon Games (Prime Gaming):** sign in with your Amazon account in Settings › Amazon Games, then download, update, repair and start your Amazon games, including Prime Gaming claims. EmuPC gives each game what the Amazon Games app normally would, so there's no Amazon launcher to install. This is new: if a game doesn't download or start, please open an issue with the log.\n- **Controllers in SDL games (such as Hades):** SDL2 and SDL3 games now see your controller. SDL's raw-input mode was skipping EmuPC's pads (#3). If a game needs the old behaviour, add `env.SDL_JOYSTICK_RAW",
           "minOSVersion": "17.0"
         }
       ],
@@ -1326,27 +1326,27 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.32",
+          "date": "2026-12-14T18:45:46Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
+          "size": 62514322,
+          "localizedDescription": "### 更新内容\n\n- **iOS 16 首页顶栏点击失灵与分页卡顿修复**：\n  - 修复 iOS 16 `TabView(.page)` 切换来源时因缺少 `visited` 记录与重建整树导致的吞点击和反复卸载重绘卡顿问题。\n  - iOS 16 下移除顶栏横向 `ScrollView` 内按钮的 `.contextMenu` 竞争手势与多余隐式动画，恢复轻点秒切。\n- **全 App 顶栏去模糊渐变与平滑滚动收起（iOS）**：\n  - 移除顶栏丑陋的 `.ultraThinMaterial` 模糊渐变雾与 `.scrollEdgeEffectStyle(.soft)` 雾化边缘，改为干净利落的实底 + 0.5pt 细边线；详情页等沉浸式头部保持大封面完整铺满至状态栏。\n  - 为首页、音乐、TVBox、漫画、小说及搜索结果页统一接入跟手平滑收起/展开顶栏（下滑自动收起、上滑/回顶平滑展开，状态栏保持纯底不穿字，零跳帧闪烁）；二级导航页保持干净固定实底。\n  - 移除首页动态源列表右下角常驻悬浮刷新按钮（保留下拉刷新、重复点击 Tab 回顶及下滑后按需出现的返回顶部按钮）。\n- **二级页面进出底部 Tab Bar 瞬时丝滑过渡（iOS）**：\n  - 移除会误改栈顶首页 `hidesBottomBarWhenPushed` 的 `HideBottomBarHelper` ",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.31",
+          "date": "2026-12-14T14:34:02Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
+          "size": 62518426,
+          "localizedDescription": "### 更新内容\n\n- **iOS 26/27 首页底部 Tab Bar 滚动收起/展开深度修复（#139）**：\n  - 将 `HomeTabBarScrollBinder` 下沉至当前激活来源页，利用页面几何边界与祖先关系 100% 排除外层横向分页器与相邻预加载页，精准绑定当前纵向 `UIScrollView`。\n  - 增加有限次渐进重试、来源/分类切换重绑、Tab 往返校验，以及基于 `ScrollViewDetachProbe` 与 `isHidden` KVO 的零轮询生命周期监听，骨架屏切列表或子页替换滚动视图后自动无感重绑。\n- **插件批量更新提速与去 SHA/签名拦截（三端）**：\n  - iOS 订阅页批量安装/更新与 `checkUpdates()` 改为 6 路并发并实时展示 `X/N` 进度，单请求超时缩短至 `10s / 15s`。\n  - 系统开启代理（机场/HTTP/SOCKS/PAC）时跳过阻塞式本地 `getaddrinfo` DNS 校验，彻底消除批量更新卡在校验的问题。\n  - 三端移除插件安装/加载时的 SHA-256 声明与签名拦截。\n- **iPhone Duo / 宽屏原生自适应与全屏模式（iOS）**：\n  - 显式开启 `UIRequiresFullScreen: false`，移除 Duo 外屏手动底栏侧边偏移，并让 iOS",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.30",
           "date": "2026-12-14T08:49:56Z",
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
           "size": 61753884,
           "localizedDescription": "### 更新内容\n\n- **iOS 26 / 27 原生大液态玻璃底栏体验修复（iOS）**：\n  - 修复进入详情页/播放器/设置等二级页面时原生底部导航栏不隐藏的问题（移除根视图强制 `.visible` 并新增 UIKit `HideBottomBarHelper` 同步 `hidesBottomBarWhenPushed`）。\n  - 首页新增 `HomeTabBarScrollBinder`，将当前可见片源页的纵向 `UIScrollView` 绑定为 `contentScrollView(for: .bottom)`，使首页下滑同样触发系统原生 `.tabBarMinimizeBehavior(.onScrollDown)` 自动收起底栏。\n  - 在液态玻璃模式下关闭顶部 `AmbientGlow` 扩散光晕，消除顶部色雾干扰。\n- **三端全套图文 + 内嵌点击播放视频/音频播放器**：\n  - 详情页 `blocks` 自动合并连续同封面多线路视频块（如 HLS / H265 / MP4）为单个带线路切换的 16:9 内嵌播放器，默认展示封面、点击封面后原地起播，支持播放/暂停、进度条拖动、静音、切换线路与一键全屏衔接（iOS 接入 `LocalHLSProxy` 修复 HLS/Referer 播放；Android 使用 Media3 `ExoPlayer`；De",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.29",
-          "date": "2026-12-14T04:52:58Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.29-release/STV-1.0.29b30-unsigned.ipa",
-          "size": 61634994,
-          "localizedDescription": "### 更新内容\n\n- **插件级代理策略声明与国内源直连（三端 + 红果插件 v2.0.22）**：\n  - `idj1` 插件规范新增可选字段 `permissions.proxy`（支持 `\"system\"` 默认跟随系统/手动代理，或 `\"direct\"` 强制直连绕过代理），同时作用于插件脚本 HTTP 请求、封面/图片加载及音视频播放流；单次 `host.http.request({ direct })` 仍可按请求覆盖。\n  - **iOS**：`PluginRuntime`、`PluginMedia`（`idjimg://` 封面/图片）、`LocalHLSProxy`、`EpisodePlaybackLoader` 与内置 `HongguoClient` 全面支持直连 `URLSession`（禁用 HTTP/HTTPS/SOCKS 代理）。\n  - **Android**：`PluginHost`、`PluginImageHttp` 与 `PluginImageFetcher` 支持 `Proxy.NO_PROXY` 直连客户端。\n  - **Desktop**：Rust `plugin_runtime` 与本地 `ProxyServer`（`ProxyTicket.direct`）在开启系统或手动代理时自动通过 `direct_client` 直连封面与播放流",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.28",
-          "date": "2026-12-13T15:56:56Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
-          "size": 61604786,
-          "localizedDescription": "### 更新内容\n\n- **iPhone Duo 折叠屏原生 SDK 升级（iOS）**：\n  - iOS 发布构建环境由 `macos-15`（Xcode 26.3 / iOS 26.2 SDK）升级至 `xcode-27`（iOS 27.1+ SDK），并在发布校验中强制检查 `DTSDKName`，解决此前 Release IPA 在 iPhone Duo 内屏展开时以兼容黑边模式运行的问题，全面解锁原生 edge-to-edge 全屏展开布局。\n- **播放器内核锁定、4K 预判与故障切换升级（iOS，#135）**：\n  - 严格锁定模式：选择「系统播放器」或「MPVKit」后不再被 `.ffmpeg` / `.dash`、倍速 `> 2.0×` 或故障切换偷偷跨核；锁定系统播放器遇不支持的 4K 画质时自动向 1080P / 720P 降级并明确提示。\n  - 自动模式 4K 预选与会话记忆：对 VP9 / DV Profile 7 / 无硬解 AV1 / DTS / TrueHD 等编码直走 MPVKit，并记住同源同画质解码失败记录，避免后续切集反复由 AVPlayer 加载失败再切 MPVKit。\n  - 修复「有声无画」首帧检测盲区：容器头有分辨率但画面未实际出帧时快速触发 `droppedVideoTrack`，并将 401/403/404 等网络错误与解码兼",
           "minOSVersion": "16.0"
         }
       ],
@@ -1370,11 +1370,18 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.8.2",
+          "date": "2026-12-14T20:34:17Z",
+          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.8.2/jasmine-v1.8.2-nosign.ipa",
+          "size": 18103532,
+          "localizedDescription": "## 这次是强制更新, 因为通信协议变了, 不更新就无法使用。如果是从较旧的版本升级上来, 安装后请更换或者刷新一下分流。\r\n\r\n更新内容: \r\n1. 升级了通信协议, 解决了不能登录的问题\r\n2. 增加了发电方式\r\n3. 图片超分\r\n4. 修复了删除单个浏览记录之后不能再次进入该漫画的问题\r\n5. 修复了软件体积越用越大\r\n\r\n分流都不行可以试试 手动输入分流 www.cdnhth.net  本不支持中日韩地区使用\r\n\r\n<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车, 显示不出来图片 分流用cdnhth 之后换别的漫画重试\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在",
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "1.8.1",
           "date": "2026-12-14T09:28:21Z",
           "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.8.1/jasmine-v1.8.1-nosign.ipa",
           "size": 18102704,
-          "localizedDescription": "## 这次是强制更新, 因为通信协议变了, 不更新就无法使用。如果是从较旧的版本升级上来, 安装后请更换或者刷新一下分流。\r\n\r\n更新内容: \r\n1. 升级了通信协议, 解决了不能登录的问题\r\n2. 增加了发电方式\r\n3. 图片超分\r\n4. 修复了删除单个浏览记录之后不能再次进入该漫画的问题\r\n5. 修复了软件体积越用越大\r\n\r\n<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车, 显示不出来图片 分流用cdnhth 之后换别的漫画重试\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?co",
           "minOSVersion": "13.0"
         },
         {
@@ -1385,13 +1392,6 @@
           "minOSVersion": "13.0",
           "buildVersion": "54",
           "buildNumber": "54"
-        },
-        {
-          "version": "1.7.26",
-          "date": "2026-11-25T02:37:51Z",
-          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.7.26/jasmine-v1.7.26-nosign.ipa",
-          "size": 15434967,
-          "minOSVersion": "13.0"
         }
       ]
     },
@@ -1491,6 +1491,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.8.13",
+          "date": "2026-12-14T17:31:47Z",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.13/Kite.ipa",
+          "size": 25288351,
+          "localizedDescription": "## What's new in 0.8.13\n\n\n- **No more black screen while the map starts:** with a big offline map (like the whole UK) on\n  the phone, the map engine takes a few seconds to open its store when Kite starts. Kite now\n  shows the map's own colour with a faint Kite logo during that time, and it fades into the map.\n- **No signal: routes say so instead of loading for ever.** Kite plans routes online, so with\n  no signal it now says that at once, and looks again by itself when the signal is back.\n- **The map starts from the saved style straight away,** instead of waiting for a fresh copy\n  from the in",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.8.12",
           "date": "2026-12-14T09:29:58Z",
           "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.12/Kite.ipa",
@@ -1505,16 +1513,6 @@
           "size": 25323465,
           "localizedDescription": "## What's new in 0.8.11\n\n\n- **Fixed: Kite crashed when starting a big offline download on iPhone,** and then on every\n  launch after. Asking iOS to keep the download going in the background was done in a way iOS\n  refuses. It is now asked the right way, and if iOS ever refuses again Kite just carries on\n  without it instead of closing.\n- **A big download cut short while starting now finishes itself:** any missing pieces are added\n  the next time Kite opens, so the whole area really ends up on the phone.\n\n\n---\nUnsigned app for sideloading. Download **Kite.ipa** below and install it with AltStor",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.8.10",
-          "date": "2026-12-13T10:53:08Z",
-          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.10/Kite.ipa",
-          "size": 25313893,
-          "localizedDescription": "## What's new in 0.8.10\n\n\n- **Offline maps can be much bigger:** the area you choose can now be as big as the whole UK\n  (about 3 GB). Kite fetches a big area in pieces behind the scenes, skips the open sea, checks\n  there is room first, shows one progress bar and tries again by itself if the connection drops.\n- **Downloads keep going in the background:** with the phone locked or another app open. On\n  iPhone (iOS 26) iOS shows the progress itself; on Android a quiet progress line shows.\n- **A Smart button in the search bar:** Smart search now has its own teal button next to the\n  microphone. ",
-          "minOSVersion": "16.0",
-          "buildVersion": "477",
-          "buildNumber": "477"
         }
       ]
     },
@@ -1649,27 +1647,27 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.4.3",
+          "date": "2026-12-14T20:29:13Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
+          "size": 3335519,
+          "localizedDescription": "LaunchShield 0.4.3 正式版\n构建号：2\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worse_query / bad_query → hotd0g → kernel\n【/公告】\n\n- hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。\n- 界面上的通道可用性判断同步放开（不再把 27.3 之后的 hotd0g 选项置灰），提示文案同步改为「需要 iOS 15.0 及以上」。\n- 「自动」优先级不变：worse_query / bad_query → hotd0g → kernel，kernel 排最后，仅作 iOS 17/18 的",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.2",
+          "date": "2026-12-14T15:56:36Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
+          "size": 3334694,
+          "localizedDescription": "LaunchShield 0.4.2 正式版\n构建号：1\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n\n- 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n- 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。\n- 「选择应用」页不再每次强制全量刷新：以前每次打开都会清掉容器缓存、应用名目录和共享扫描槽，把整轮枚举重走一遍。现在 2 分钟内刷新过就直接复用列表；刚装的应用要立刻看到时，用主页的「刷新」按钮强制刷新。\n- 临时内",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.4.1",
           "date": "2026-12-13T06:17:47Z",
           "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
           "size": 3333964,
           "localizedDescription": "LaunchShield 0.4.1 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.4.1 正式版：LaunchHack 能认广告配置文件了\r\n本版重点：\r\nLaunchHack 扫描新增「疑似广告配置文件」：小 json/plist 按信号挑出来（文件名、键名、广告素材 URL、所在目录），卡片上看键名结构（值打码），认准了点标记，同步到主页素材清单处理\r\n清除配置文件改写法：json 写成 {}、plist 写成空 plist 再冻结，不再留 0 字节坏文件，应用读到的是「配置为空」而不是损坏\r\n标记的广告配置随识别数据上传（只带路径、信号、键名，不带内容），攒起来以后进名单\r\n清除清单不再列 SQLite 数据库文件：以前看得见清不掉，现在出清单就过滤\r\n授权令牌存下来复用：通道服务抽风时，已经授权过的容器照样能读，不再刚能用就翻不可用\r\n主页全扫扫描挪到守护卡下面、目标应用上面，顺手就能点\r\n-->\r\n\r\n\r\n- LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.0",
-          "date": "2026-12-12T15:36:37Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.0/LaunchShield-0.4.0-unsigned.ipa",
-          "size": 3285562,
-          "localizedDescription": "LaunchShield 0.4.0 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.4.0 正式版：四条通道合进一个包，自己选、真诊断\r\n本版重点：\r\n主页教程入口下方新增通道卡：四条通道（bad、worse、hotd0g、内核）都在这一个包里，点选切换，选择会被记住\r\n内核通道并进来了：iOS 17/18 不再需要单独的内核专用版，也不用再打开「内核专用更新」去下载，直接选内核通道用\r\n通道好没好不再靠猜：卡上有「运行诊断」，真把所选通道跑一遍验证（内核通道另有「启动内核」按钮）；诊断没通过之前，状态显示「通道尚未就绪」，除应用更新和日志外功能先禁用，通过后显示「通道就绪」\r\nhotd0g 是新加入的通道，不需要 App Group\r\n-->\r\n\r\n\r\n- 四条通道合一：bad、worse 两条查询通道照旧；新增 hotd0g 通道（不需要 App Group，探测带节流窗口）；内核通道从内核专用版整套并入，iOS 17/18 不再需要单独版本，旧的「要用内核专用版」提示和「内核专用更新」开关全部取消。主页教程入口下方新增通道卡，四条通道点选切换，选择持久保存，下次打开还是上次选的那条。\r\n- 通道可用性真诊断：通道卡带「运行诊断」按钮，诊断是真的把所选通道用一遍（查询通道读一个别家容器、hotd0g 跑连接探针、内核看启动状态），只有诊断通过才算就绪，",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.9",
-          "date": "2026-12-09T04:26:14Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.9/LaunchShield-0.3.9-unsigned.ipa",
-          "size": 3202482,
-          "localizedDescription": "LaunchShield 0.3.9 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.3.9 正式版：备份占的空间，现在能清干净了\r\n本版重点：\r\n备份删光了、系统却还报 LaunchShield 占着一大块地方：一是老版本留下的备份文件夹没了记录也没人清，二是底层通道的写前快照库只进不出（真机实测积压到 5.52 GB）\r\n现在备份为空时，备份页最上面多了一个「清理残留备份文件」：点下去两处一起清，进度条按腾出的大小走，删完弹窗告诉你删了几个、腾出多少；带冻结标志、普通删法删不掉的，会先清标志再删\r\n清理带内存闸门：逐个删、可用内存不够时自己停下报数，不会被系统杀掉；启动时也会顺手清一次过期的快照\r\n有备份的时候这个按钮不显示，现存的备份一份都不会动\r\n0.3.8 的内容都在：列表里找不到应用的三条路、日志页「导出日志」、版本号新样式\r\n-->\r\n\r\n\r\n- 新增「清理残留备份文件」：备份为空时，备份页顶部出现这个按钮，一次清两处。一是老版本留下的备份文件夹——记录删掉之后还留在磁盘上一直占地方；二是底层通道的写前快照库（Documents/Backups）：每次改文件前拍的快照本该写完就回收，但快照副本带着原件的冻结标志，回收和清理都删不动、错误还被吞掉，库只进不出，真机实测积压 5.52 GB、六万多个文件。点按钮就把两处逐个删掉：删之前先清标志，进度",
           "minOSVersion": "17.0"
         }
       ]
@@ -1725,6 +1723,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.78",
+          "date": "2026-12-14T16:46:20Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
+          "size": 39962599,
+          "localizedDescription": "### 新功能\n\n- 补帧（Beta，默认关）：在 设置 › 画面与音轨 › 画质增强 里打开，iOS 26 起才有这个开关。\n  - 24、25、30 帧的视频补到 48–60 帧，App 内核和系统内核都能用。\n  - 直播、HDR、超过 1080P 或 30 帧的视频、倍速、画中画、隔空播放、低电量模式和手机过热时自动不补，原因写在「播放信息」的「补帧」一行。\n  - 更耗电、更容易发热；用 App 内核时，画面和声音会一起晚约 1.5 帧。隔空播放还没实测。\n- 竖屏模式照官方：\n  - 竖着的视频在视频页点全屏，会进入竖屏模式，可以上下滑看更多视频。设置 › 详情与播放控制 › 竖屏模式 里可以关掉「竖屏视频全屏用竖屏模式播放」。\n  - 竖屏模式有自己的「播放方式」，和视频页的「播放顺序」分开。默认自动循环，和官方一样；选「自动连播」时，播完会像上滑一样翻到下一条。\n\n### 改进\n\n- 「播放顺序」默认照官方改成自动连播：合集、分 P 接着播下一个，单个视频播完出结束页（原来默认播完暂停）。自己选过的不受影响。\n- 离线缓存：下载中进度条下面显示下载速度和「已下载 / 总大小」，暂停时也显示已下载多少。\n- 空降助手接上 BilibiliSponsorBlock 的服务器列表，打开就能用（GitHub #50）：\n  - 默认「自动」，官方服务器连不上时依次换镜像。\n",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.77",
           "date": "2026-12-14T04:53:17Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
@@ -1738,14 +1744,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
           "size": 39294017,
           "localizedDescription": "### 新功能\n\n- 视频结束页（照官方客户端）：\n  - 半屏播完且不连播时，画面上出现结束页：推荐视频（封面、标题、UP 主、播放 / 弹幕数）、立即播放、重播、分享。点推荐视频在当前页切过去。\n  - 全屏播完不再退出全屏，直接出全屏结束页：上面是 UP 主和关注，右边是重播、点赞、不喜欢、投币、收藏、分享，下面一排推荐视频。点推荐视频在全屏里接着播，左上返回回到半屏结束页。\n  - 「播完退出全屏」因此默认改为关闭，想要原来的效果可以在 设置 › 播放器 › 详情与播放控制 里打开。\n- 合集 / 列表下一集倒计时（照官方客户端）：\n  - 半屏正在看评论区、或简介往下翻了一段时，合集的下一个视频不直接跳过去，先出「合集下一集」卡片，10 秒后自动播放；卡片上可以「取消连播」或「立即播放」。\n  - 滑动评论或简介、切到后台、点结束页上的其他按键，倒计时都会停下，卡片留着，换成 UP 主和播放量。\n  - 正在写评论、看评论大图时只出卡片，不倒计时；其他情况照旧直接连播。\n  - 稍后再看、收藏夹连播时显示「列表下一集」，这部分还没实测。\n- 主题商店改版（GitHub #45）：\n  - 分类筛选：免费、大会员专属、社区原创、官方装扮、收藏集、已安装、我发布的。\n  - 按颜色找主题，可以和分类一起用。\n  - 排序可选推荐、最多下载、最新上架、按名称。\n  - 首页按货",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.75",
-          "date": "2026-12-13T15:41:18Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.75/LiLite-1.0.75-unsigned.ipa",
-          "size": 39107232,
-          "localizedDescription": "### 新功能\n\n- 听视频迷你条：\n  - 听视频页往下滑，会缩成页面底部的迷你条，声音继续；点迷你条放大回听视频页，点 ✕ 结束收听，视频停在听到的位置。\n  - 回到首页等主页面时，iOS 26.1 及以上的迷你条在底栏上的附件位，更早的系统浮在底栏上方。\n  - 打开别的视频时，听视频暂停让出，迷你条留着。\n- 全屏转屏按钮：开着竖屏方向锁定，或全屏保持原来方向时，手机转了方向，画面左侧中间会出现转屏按钮，点一下画面转到手持方向（直播间在右侧）。\n- SDR 转 HDR（Beta，设置 › 播放器 › 画面与音轨 › 画质增强）：把普通视频提亮，白色和高光进入 HDR 亮度。只在 HDR 屏幕上、对 App 内核播放的普通视频生效，直播和 HDR 片源不变，下次播放生效。默认关闭。\n- 首页封面比例可选 4:3 / 16:9（设置 › 外观与布局）：默认 4:3 同官方，16:9 显示完整封面。\n- 播放器按钮可以加「空降标记」（设置 › 播放器按钮）：开了空降助手或 AI 空降助手时出现，点开空降标记列表；上次分析失败时带红点，点一下重新分析。\n- Agent：\n  - 对话存在本机，重启后还在，按账号分开。\n  - 长按底栏打开 Agent。\n\n### 改进\n\n- 长按倍速重做：\n  - 按住画面时左右滑动调速度（0.5 倍到 4 倍），经过常用档位时轻震。\n  - 手",
           "minOSVersion": "17.0"
         }
       ],
@@ -1852,27 +1850,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.7.4",
-          "date": "2026-12-13T16:34:52Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.7.4/Livebox-2.7.4-unsigned.ipa",
-          "size": 2947778,
-          "localizedDescription": "## 主要变更\n\n- 仓库下载不再自动影响「已绑定 / 我的仓库」；改由我的关注/我的仓库列表操作：右滑「移除」、左滑「绑定」，点绑定直接出现在应用页「已绑定」；原来的长按删除已去掉\n- 仓库详情下载：每个 ipa 资产现在有进度圈，下载完显示「安装」，按安装版本显示「已安装 / 更新 / 下载」；下载完成不再弹提示\n- URL收藏的内置网页下载同样不再弹完成提示（仍保留网页底部状态条）\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.7.4 (build 72) |\n| 基线 | 2.7.3 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `2C2E466DF60BAC84BF6A628E5E5F3A54566E82D911EB4EB399BCA9EEF2643B77` |",
+          "version": "2.8.2",
+          "date": "2026-12-14T17:18:50Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.2/Livebox-2.8.2-unsigned.ipa",
+          "size": 2984812,
+          "localizedDescription": "## 主要变更\n\n- 商店行左滑直接进入详情页（去掉「详情」按钮），右滑仍为绑定\n- 我的仓库标签：6 个固定标签只按仓库 topic 匹配，用户标签单独匹配；「移除标签」只移除用户添加的标签，不影响 6 个基础分组\n- 恢复我的仓库行长按「移除仓库」\n- 修复 设置 › 管理源 外链图标的回退链（Google → DuckDuckGo → 站点 /favicon.ico）\n- 商店/仓库 详情页简介新增「翻译」按钮，使用系统离线翻译（Apple Translation 框架，跟随应用语言；译文本地缓存）\n- 底部 Tab 再点一次可让 仓库/商店/应用 回到初始状态（同下载/设置）\n- 设置 › 关于 上方新增「缓存」一栏，显示当前缓存大小并可清理（图标/翻译/网页缓存）\n- 日志新增翻译失败与缓存清理记录\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.2 (build 75) |\n| 基线 | 2.8.1 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `7BF5159A8FDD6B5242B69A6CDBAB93A7CF6028DF0F274A707F",
           "minOSVersion": "17.6"
         },
         {
-          "version": "2.7.3",
-          "date": "2026-12-13T15:50:21Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.7.3/Livebox-2.7.3-unsigned.ipa",
-          "size": 2937099,
-          "localizedDescription": "## 主要变更\n\n- 仓库详情：预览图放大并保持比例（不再压扁）\n- 仓库详情：每个版本的资产最多显示 3 个，超出可在框内上下滑动\n- 仓库图标：搜索列表与详情页统一使用同一来源；有 token 时从 README 取第一张图作为图标（多数 App 仓库放了 logo），否则用作者头像；取到的图标会缓存\n- 仓库搜索结果行新增 topics 标签\n- 排序菜单：勾号单独放左边、三个选项对齐\n- Livebox 启动后默认停在「仓库」页\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.7.3 (build 71) |\n| 基线 | 2.7.2 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `8071768304F13BFA8115231876ABA3B23AD62BA942F1422D33354347FCF6882F` |",
+          "version": "2.8.1",
+          "date": "2026-12-14T15:26:34Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.1/Livebox-2.8.1-unsigned.ipa",
+          "size": 2960157,
+          "localizedDescription": "## 主要变更\n\n- 仓库页「我的仓库」标签：改为固定 6 个标签（模拟器/音乐/视频/工具/游戏/侧载，中英文）+ 用户自己添加的标签\n- 我的仓库行：已绑定时右滑为「解绑」，未绑定右滑为「绑定」；左滑未打标签为「添加标签」，已打标签为「移除标签」；长按出现「移除仓库」\n- 仓库详情右上角改为「添加 / 移除」按钮（不再用星号/勾号）\n- 商店页「全部」按钮固定，「全部」右侧的来源按钮点一次显示该源、再点一次回到全部\n- 商店行左滑出现「详情」并可左侧滑进入详情页\n- 下载管理：外链收藏（原 URL收藏）长按可选单条操作（修复长按无反应）；标题改名；行内显示站点图标\n- 应用页已绑定列表：右滑出现「解绑」\n- 设置里的开关改名「实验性文件级安装更新」\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.1 (build 74) |\n| 基线 | 2.8.0 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `C97845D0B11F3742D5CAE3CC998B696CDB6E8D6FE5FB7DE09140501FF2A12E16` |",
           "minOSVersion": "17.6"
         },
         {
-          "version": "2.7.2",
-          "date": "2026-12-13T15:20:01Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.7.2/Livebox-2.7.2-unsigned.ipa",
-          "size": 2928708,
-          "localizedDescription": "- 仓库详情：图标从作者头像改为仓库首字母图标；新增 README 预览图（最多 3 张，README 里没有截图则不显示）\n- 我的关注 / 我的仓库：再次点击回到未选中状态，下方不再显示列表\n- 排序菜单：只有选中项左侧显示勾号，其他项不再带图标\n- 标签按钮与仅 ipa：去掉标签图标，改为文字 + 展开箭头；仅 ipa 使用绿色开关；两者字号加大、用圆角框包住并左右对齐",
+          "version": "2.8.0",
+          "date": "2026-12-14T14:50:19Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.0/Livebox-2.8.0-unsigned.ipa",
+          "size": 2953872,
+          "localizedDescription": "## 主要变更\n\n- 应用页：只保留「已绑定 / 未绑定」两栏；已绑定优先级最高（有确认绑定就归已绑定），源文件与外链不再参与分类\n- 未绑定手动绑定弹窗去掉「外部 IPA 直链」选项，只保留 GitHub 链接\n- 商店页：去掉「外链」「我的绑定」按钮；源选择改成横向滑动的来源按钮（全部 + 各来源），外面加框\n- 商店页 App 行：右滑「绑定」（未安装时提示先安装），已绑定的 App 显示「已绑定」标识\n- 仓库页：「我的关注」合并为「我的仓库」一个按钮，右侧横向标签按钮（仓库自带 topic + 用户标签），只影响我的仓库筛选；我的仓库与标签按钮加框\n- 仓库页我的仓库列表：右滑「绑定」、左滑「标签 / 移除」；行内显示「已绑定」\n- 仓库详情：未绑定时也能按名称匹配已安装 App，显示 已安装 / 更新 / 下载 / 安装\n- 设置 › 管理源 › 我的外链：改为每行显示链接本身 + 站点图标\n- 下载管理 URL收藏：长按改为单条操作（删除确认），不再把三条收藏当成一块\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.0 (build 73) |\n| 基线 | 2.7.4 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17",
           "minOSVersion": "17.6"
         }
       ]
@@ -2054,14 +2052,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.8.13",
+          "date": "2026-12-14T18:46:14Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.13/MarcoMovie-0.8.13-ios-iphone-ipad-unsigned.ipa",
+          "size": 62665047,
+          "localizedDescription": "# Marco Movie iOS / iPadOS 0.8.13（构建号 120）\n\n发布日期：2026-12-14。\n\n## 主要优化与修复\n\n- **首页沉浸式推荐三大评分铭牌与完整分类展示**：\n  - 首页沉浸式推荐剧集新增**豆瓣**、**TMDB**、**烂番茄**三个独立评分指数及对应品牌铭牌，并支持零延迟并发聚合豆瓣、TMDB 及免代理评分桥接回填。\n  - 同步在沉浸式推荐区清晰展示剧集对应的**剧集类别**（电影 / 剧集 / 动漫 / 综艺 / 纪录片 / 短剧）、**国家地区**与**剧集类型**毛玻璃标签，并在窄屏与 iPad 横竖屏间自适应换行防截断。\n- **自动识别并独立承接订阅源配置中心**：\n  - 自动识别各订阅源自带的配置中心（`配置中心`、`csp_Config`、`csp_Wexconfig`、`csp_MyDrive`、`csp_PanConfig`、CatPaw `/api/baseset`、Python/JS 配置脚本等），将其从播放线路、快捷换源与搜索线路池中彻底分离，不再误当作影视剧集进入详情页。\n  - 在源管理弹窗顶部、首页菜单及配置中心内提供独立的「源配置中心」入口，支持分别进入每个订阅源的专属配置中心，直观核验 11 大网盘 Cookie 是否已同步至该源（含沙盒文件与 `ext` 参数实况核验及一键同步）。\n- **",
+          "minOSVersion": "15.0",
+          "buildVersion": "120",
+          "buildNumber": "120"
+        },
+        {
           "version": "0.8.12",
           "date": "2026-12-14T08:33:33Z",
           "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-iphone-ipad-unsigned.ipa",
           "size": 62500967,
           "localizedDescription": "# Marco Movie iOS / iPadOS 0.8.12（构建号 119）\n\n发布日期：2026-12-14。\n\n## 主要优化与修复\n\n- **播放拉起 HUD 零掉帧优化**：\n  - 消除底栏玻璃容器（`bottomBarSurface`）内部 12+ 个工具栏按钮的嵌套 `UIGlassEffect` 叠层，改为轻量半透明胶囊，仅保留独立悬浮按钮的 Liquid Glass 效果。\n  - 将 `isHudVisible` / `isScreenLocked` 从舞台布局签名中剥离，彻底消除拉起或隐藏 HUD 时约 40 个 Auto Layout 约束的反复拆装。\n  - 关闭 `hudContainerView` 全屏离屏组透明度（`allowsGroupOpacity = false`），淡出结束后同步隐藏玻璃与悬浮控件暂停后台采样，改用 CoreGraphics 文字阴影并对进度条做可见性门控与差量刷新。\n  - libmpv 渲染管线升级三缓冲 IOSurface 环（`kMpvRingSlots = 3`）与 `QOS_CLASS_USER_INTERACTIVE` 渲染队列，Metal 视图启用最新帧合并与周期性纹理缓存清理，并在 C++ 事件线程先限频/去重再派发主线程。\n- **开启中文字幕卡顿根治**：\n  - 默认设置 `sub-fonts-",
-          "minOSVersion": "15.0",
-          "buildVersion": "119",
-          "buildNumber": "119"
+          "minOSVersion": "15.0"
         },
         {
           "version": "0.2.1",
@@ -2069,14 +2075,6 @@
           "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.1/MarcoMovie-0.2.1-appletv-unsigned.ipa",
           "size": 4901180,
           "localizedDescription": "# Marco Movie Apple TV 0.2.1\r\n\r\n2026 年 12 月 13 日 · 构建号 7 · 适用于 tvOS 16.0 及以上版本\r\n\r\n## 本次更新\r\n\r\n- 直播断流或线路失效时，在同一频道内有限重试或切换备用线路，不会跳到其他频道。自动重连期间可按播放/暂停键取消。\r\n- 连续按上下键换台时，频道选择会立即更新，停止按键后只解析最后选中的频道。退出播放器时保留当前频道和分组；更换直播源后不再误播旧列表中的频道。\r\n- 改进 M3U、TXT 直播列表兼容性。直接导入 HLS 时按一路直播处理，不再把不同码率或视频分片列成多个频道。\r\n\r\n## 安装与更新\r\n\r\n下载 `MarcoMovie-0.2.1-tvos-appletv-unsigned.ipa` 和对应的 `.sha256` 校验文件。兼容文件名 `MarcoMovie-0.2.1-appletv-unsigned.ipa` 与前者内容相同，任选一个即可。安装包使用临时签名，需自行签名安装。覆盖更新请沿用原有的 Bundle ID 和签名身份。应用不提供片源。\r\n\r\n## 构建与验证\r\n\r\n- [构建源码](https://github.com/Pilipala9919/MarcoMovie/tree/c08aae72cc372160883297b6d16a5730d9ab81fe) · [",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.8.11",
-          "date": "2026-12-10T01:24:30Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.11/MarcoMovie-0.8.11-ios-iphone-ipad-unsigned.ipa",
-          "size": 62473227,
-          "localizedDescription": "# Marco Movie iOS / iPadOS 0.8.11（构建号 118）\n\n发布日期：2026-12-10。\n\n## iPhone Duo 兼容性\n\n- 主包使用 Xcode 27.2 和 iOS 27.2 SDK 构建，修复 0.8.10 安装后可能以直板 iPhone 兼容窗口显示的问题。\n- 构建和发布时校验主程序 Mach-O 实际链接的 SDK。主包最低支持 iOS 15.0，iOS 14 设备可使用单独的兼容包。\n\n## 下载\n\n- iOS 15.0 及以上选择 `MarcoMovie-0.8.11-ios-iphone-ipad-unsigned.ipa`。\n- iOS 14 选择 `MarcoMovie-0.8.11-ios14-unsigned.ipa`。\n\n## 验证范围\n\n构建提交为 [a062fc08](https://github.com/Pilipala9919/MarcoMovie/commit/a062fc087f0a570e96c5c70c62b7b7b8ebae1007)。主包通过 26 项 Duo 姿态与旋转测试，主包和兼容包均通过 Mach-O 验包。Duo 的外屏、展开内屏和横屏显示仍待物理设备复测。[CI 记录](https://github.com/Pilipala9919/MarcoMovie/actions/runs/4",
           "minOSVersion": "15.0"
         }
       ],
