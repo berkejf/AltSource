@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 175 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 184 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -531,6 +531,28 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/subject-details.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/episode.webp"
+      ]
+    },
+    {
+      "name": "ApexDrama",
+      "bundleIdentifier": "com.apex.apexduanju",
+      "developerName": "Sxuan-Coder",
+      "subtitle": "水果短剧客户端",
+      "localizedDescription": "水果短剧第三方客户端（非官方）：免登录、免广告，支持真人剧与漫剧播放。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Sxuan-Coder/open-apex-drama/master/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#BF8F2F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.9.2",
+          "buildVersion": "192",
+          "date": "2026-12-14T14:57:32Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.9.2/ApexDrama-1.9.2_ios_unsigned.ipa",
+          "size": 20784224,
+          "minOSVersion": "15.0",
+          "buildNumber": "192"
+        }
       ]
     },
     {
@@ -1857,83 +1879,41 @@
       ]
     },
     {
-      "name": "dsh-Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "subtitle": "DeepSeek Harness 手机版",
-      "localizedDescription": "dsh-go 把 DeepSeek Harness（DSH）装进手机：既能在本机直接运行，也能远程连接并遥控电脑上的 DSH 会话。支持任务进度查看、会话切换、分享扩展与小组件。Flutter 开发，同时提供 Android、iOS 与鸿蒙版本。注意：iOS 版仍在持续开发中，遇到问题请反馈给作者。",
-      "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#2B96B4",
-      "category": "developer",
+      "name": "Dramora 果幕",
+      "bundleIdentifier": "com.guomu.huangguo",
+      "developerName": "DearLicy",
+      "subtitle": "黄果短剧第三方",
+      "localizedDescription": "果幕（Dramora）：黄果短剧第三方 Flutter 客户端（非官方），支持离线缓存与远程公告。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/DearLicy/Dramora/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#3DC62E",
+      "category": "entertainment",
       "versions": [
         {
-          "version": "1.9.2",
-          "date": "2026-12-13T19:56:03Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
-          "size": 159356049,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
+          "version": "1.4.40",
+          "date": "2026-12-14T19:10:15Z",
+          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.40/Dramora-1.4.40-unsigned.ipa",
+          "size": 11206171,
+          "localizedDescription": "# 果幕 · Dramora v1.4.40\n\n## 封面恢复显示\n\n- 修复首页轮播、剧场、榜单和观看历史中封面不显示的问题。升级后无需清理缓存或删除旧记录。\n- 果幕会随数据源同步最新封面地址，当前线路超时时自动尝试备用线路。已经下载到本机的封面仍可离线查看。\n\n## 吃瓜视频可以正常退出横屏\n\n- 横屏观看后将手机转回竖直方向，即可回到文章。也可以点击左上角返回、右下角退出全屏，或使用系统返回。\n- 全屏和文章内播放共用同一个播放器，返回后保留播放进度和倍速。\n- 修复同一篇文章里多个视频互相影响、重复显示，以及没有视频地址时一直加载的问题。",
+          "minOSVersion": "15.0",
+          "buildVersion": "46",
+          "buildNumber": "46"
+        },
+        {
+          "version": "1.4.39",
+          "date": "2026-11-27T12:20:45Z",
+          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.39/Dramora-1.4.39-unsigned.ipa",
+          "size": 11202132,
+          "localizedDescription": "# 果幕 · Dramora v1.4.39 更新说明\n\n## 已缓存视频可以真正离线播放\n\n- HLS 缓存通过设备本机回环媒体服务加载，支持分片读取、拖动进度和断网观看。\n- 缓存直链 MP4 同样支持本机播放与分段读取，不会再被误判为损坏的播放列表。\n- 缓存文件缺失或损坏时会自动回退网络播放，并重新获取有效播放地址。\n- 已缓存短剧可从下载页进入离线详情，手动选择集数播放。\n\n## 播放页重新排版\n\n- 短剧标题移近播放操作区，点击标题可直接进入短剧详情。\n- 移除画面中部重复的集数与更新信息。\n- 底部选集栏改为贴底全宽，统一显示“全 X 集 · 当前第 X 集”。\n- 缩小标题、进度条和选集栏之间的空白，保留更大的滑动进度条触控区域。\n\n## 入口与缓存体验\n\n- 榜单、专题、追剧、历史、下载页和深链统一先进入详情页，再由用户手动点击播放。\n- 详情页仍是缓存入口，离线状态下也能展示已缓存短剧并继续播放。\n- Android 与 iOS 增加本机回环媒体访问配置，不依赖短时签名播放地址。\n\n## 修复\n\n- 修复缓存视频播放时提示“视频源加载失败，请检查网络后重试”的问题。\n- 修复 HLS 分片缺失时缓存仍被标记为可播放的问题。\n- 修复本机缓存播放启动失败后不能自动回退网络播放的问题。\n\n版本：`1.4.39` · 构建号：`45`",
           "minOSVersion": "15.0"
         },
         {
-          "version": "1.9.1",
-          "date": "2026-12-13T18:09:58Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.1/dsh-go-1.9.1-ios-unsigned.ipa",
-          "size": 163956642,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.9.0",
-          "date": "2026-12-13T13:04:37Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
-          "size": 163855681,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
+          "version": "1.4.38",
+          "date": "2026-11-26T21:07:36Z",
+          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.38/Dramora-1.4.38-unsigned.ipa",
+          "size": 11179622,
+          "localizedDescription": "# 果幕 · Dramora v1.4.38 更新说明\n\n## 新增功能\n\n- 新增 GitHub 远程公告中心，用于发布新版本、新项目、活动与维护通知。\n- 公告阅读后可选择“今日不再提醒”或“下次再通知我”；选择后者后，只有发布新公告才会再次提醒。\n- 设置页新增“公告与活动通知”开关和公告中心，可查看未读、已读、今日稍后与历史公告。\n- 点击公告系统通知可直接打开对应公告。\n\n## 体验优化\n\n- 公告在应用启动、回到前台和系统允许的后台任务中检查，不阻塞首屏，也不影响播放。\n- 每轮只展示最新一条未处理公告，并与版本更新、版本记录和数据源恢复面板互斥。\n- 公告通过 GitHub API、jsDelivr、Raw GitHub 和内置资源多级回退，网络失败时保留上次有效内容。\n- 项目英文品牌与 GitHub 仓库名统一为 Dramora，中文产品名继续使用果幕；应用包标识保持不变，保证覆盖升级与签名配置兼容。\n\n## 修复\n\n- 修复公告网络异常时可能丢失上次有效记录的问题。\n- 修复公告可能在播放页面或已有全局面板上方重复弹出的问题。\n\n## 平台说明\n\n- GitHub Actions 负责发布公告 JSON，客户端通过用户网络主动检查；不依赖果幕业务服务端。\n- Android 与 iOS 的系统后台调度由操作系统决定，不承诺应用被强制结束后仍能即时收到公告通知。\n",
           "minOSVersion": "15.0"
         }
-      ]
-    },
-    {
-      "name": "DSMgr",
-      "bundleIdentifier": "com.iky.dsmgr",
-      "developerName": "kuroyukihime0",
-      "subtitle": "面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4",
-      "localizedDescription": "DSMgr 是一款基于 Kotlin Multiplatform 与 Compose Multiplatform 构建的 Synology NAS 管理客户端，支持 Android、iOS、macOS、Windows 和 Linux，并针对 DSM 7.3 / 7.4 适配。它集中管理文件、Synology Photos、Docker 容器、下载任务、存储、套件与虚拟机，并内置 AI 运维助手。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
-      "tintColor": "#BF2D25",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.7.4",
-          "date": "2026-12-14T08:48:45Z",
-          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.4/DSMgr-1.7.4.ipa",
-          "size": 16075006,
-          "localizedDescription": "### 安装包瘦身与构建优化\n- **Android 正式版启用 R8 Full Mode 裁剪与资源压缩**：开启 `isMinifyEnabled = true`、`isShrinkResources = true` 并接入 `proguard-android-optimize.txt` 与精简应用侧规则 `composeApp/proguard-rules.pro`（复用各依赖库 Consumer Rules、保留可还原行号堆栈），Android Release APK 体积大幅缩减至约 **2.6 MB**，同时提升运行时性能。\n- **iOS 正式版启用符号剥离与死代码裁剪**：在 `iosApp/project.yml` Release 配置中显式开启 `DEAD_CODE_STRIPPING`、`DEPLOYMENT_POSTPROCESSING` 与 `STRIP_INSTALLED_PRODUCT`，进一步精简未签名 IPA 二进制体积。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.7.3",
-          "date": "2026-12-09T02:31:58Z",
-          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.3/DSMgr-1.7.3.ipa",
-          "size": 18289779,
-          "localizedDescription": "### 稳定性加固与相册细节修复\n- **全站 `BindPagerTabSync` 极端时序竞态消除**：引入 `PagerSyncTracker` 同步标记外部点击目标与来自 Pager 的回写来源，彻底消除惯性停稳瞬间点击 Tab 被弹回旧页、以及打断跨页动画继续拖拽时被反向抢占手势的问题；同步补齐 `LaunchedEffect(pagerState, selectedPage)` 与 `selectedPage >= 0` 保护。\n- **相册交互与状态一致性打磨**：\n  - **右侧时间轴滑块加固**：`TimelineEdgeScrubber` 改为 `.pointerInput(Unit)` + `try/finally` 复位 `isDragging`，避免拖动中容器高度变化导致气泡常驻；空闲态移除 26dp 单击拦截，解决 7–9 列高密度模式下最右列照片点击被误吞问题；\n  - **保留个人/共享空间各自滚动位置**：切回已缓存空间时不再强制滚回顶部，未命中缓存时在加载前调用非挂起 `requestScrollToItem(0)`，避免网络返回后打断用户滚动；\n  - **批量删除防串台与空态可下拉刷新**：批量删除期间禁止切换 Tab 并通过 `reloadSeq` 校验结果落盘；相册 3 处空态统一接入 `DsmgrEmptyState` 支持下拉刷新。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.7.2",
-          "date": "2026-12-08T11:46:32Z",
-          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.2/DSMgr-1.7.2.ipa",
-          "size": 18288450,
-          "localizedDescription": "### 问题修复\n- **彻底修复相册滑动切换个人空间 / 共享空间后无法点击照片与无法滚动列表**：\n  - 将 `PhotosScreen` 的 `allPhotosGridState` 与 `foldersGridState` 拆分为各 Tab 独立实例，彻底消除 `HorizontalPager` 滑动切换时同一 `LazyGridState` 在相邻活跃页面间迁移导致的滚动与点击异常；\n  - `PhotosScreen.switchTab` 改为基于实时 `MutableState`（`activeTabName`）判重，消除快速往返滑动在重组前丢失切回回调的问题。\n- **全站 `HorizontalPager` 滑动同步可靠性加固（`BindPagerTabSync`）**：\n  - 通过原子快照（`PagerSyncSnapshot`）同步监听 `currentPage`、`settledPage`、`isScrollInProgress` 与 `programmaticTargetPage`，滑动中实时响应、静止后强制按 `settledPage` 兜底对齐，防止相册卡在不可交互的 `PhotosTabPeekPlaceholder`，并同步加固首页根 Tab、控制面板、Docker、下载中心、日志中心与套件中心共 7 个滑动分页页面。",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/01_auth_light.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/02_dashboard_light.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/05_files.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/07_docker.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/09_opshub.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/14_storage.webp"
       ]
     }
   ],

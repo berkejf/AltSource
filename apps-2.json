@@ -1,19 +1,99 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 175 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 184 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "io.github.ccch1mneyyy.dshgo",
+    "com.iky.dsmgr",
     "com.mafty.dukex",
     "dev.twilitrealm.dusk",
-    "com.xuegao.theosmobilecompiler",
-    "com.spotify.client",
-    "app.ehpanda"
+    "com.xuegao.theosmobilecompiler"
   ],
   "apps": [
+    {
+      "name": "dsh-Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "subtitle": "DeepSeek Harness 手机版",
+      "localizedDescription": "dsh-go 把 DeepSeek Harness（DSH）装进手机：既能在本机直接运行，也能远程连接并遥控电脑上的 DSH 会话。支持任务进度查看、会话切换、分享扩展与小组件。Flutter 开发，同时提供 Android、iOS 与鸿蒙版本。注意：iOS 版仍在持续开发中，遇到问题请反馈给作者。",
+      "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#2B96B4",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.9.2",
+          "date": "2026-12-13T19:56:03Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
+          "size": 159356049,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.9.1",
+          "date": "2026-12-13T18:09:58Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.1/dsh-go-1.9.1-ios-unsigned.ipa",
+          "size": 163956642,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.9.0",
+          "date": "2026-12-13T13:04:37Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
+          "size": 163855681,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "DSMgr",
+      "bundleIdentifier": "com.iky.dsmgr",
+      "developerName": "kuroyukihime0",
+      "subtitle": "面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4",
+      "localizedDescription": "DSMgr 是一款基于 Kotlin Multiplatform 与 Compose Multiplatform 构建的 Synology NAS 管理客户端，支持 Android、iOS、macOS、Windows 和 Linux，并针对 DSM 7.3 / 7.4 适配。它集中管理文件、Synology Photos、Docker 容器、下载任务、存储、套件与虚拟机，并内置 AI 运维助手。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
+      "tintColor": "#BF2D25",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.4",
+          "date": "2026-12-14T08:48:45Z",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.4/DSMgr-1.7.4.ipa",
+          "size": 16075006,
+          "localizedDescription": "### 安装包瘦身与构建优化\n- **Android 正式版启用 R8 Full Mode 裁剪与资源压缩**：开启 `isMinifyEnabled = true`、`isShrinkResources = true` 并接入 `proguard-android-optimize.txt` 与精简应用侧规则 `composeApp/proguard-rules.pro`（复用各依赖库 Consumer Rules、保留可还原行号堆栈），Android Release APK 体积大幅缩减至约 **2.6 MB**，同时提升运行时性能。\n- **iOS 正式版启用符号剥离与死代码裁剪**：在 `iosApp/project.yml` Release 配置中显式开启 `DEAD_CODE_STRIPPING`、`DEPLOYMENT_POSTPROCESSING` 与 `STRIP_INSTALLED_PRODUCT`，进一步精简未签名 IPA 二进制体积。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.7.3",
+          "date": "2026-12-09T02:31:58Z",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.3/DSMgr-1.7.3.ipa",
+          "size": 18289779,
+          "localizedDescription": "### 稳定性加固与相册细节修复\n- **全站 `BindPagerTabSync` 极端时序竞态消除**：引入 `PagerSyncTracker` 同步标记外部点击目标与来自 Pager 的回写来源，彻底消除惯性停稳瞬间点击 Tab 被弹回旧页、以及打断跨页动画继续拖拽时被反向抢占手势的问题；同步补齐 `LaunchedEffect(pagerState, selectedPage)` 与 `selectedPage >= 0` 保护。\n- **相册交互与状态一致性打磨**：\n  - **右侧时间轴滑块加固**：`TimelineEdgeScrubber` 改为 `.pointerInput(Unit)` + `try/finally` 复位 `isDragging`，避免拖动中容器高度变化导致气泡常驻；空闲态移除 26dp 单击拦截，解决 7–9 列高密度模式下最右列照片点击被误吞问题；\n  - **保留个人/共享空间各自滚动位置**：切回已缓存空间时不再强制滚回顶部，未命中缓存时在加载前调用非挂起 `requestScrollToItem(0)`，避免网络返回后打断用户滚动；\n  - **批量删除防串台与空态可下拉刷新**：批量删除期间禁止切换 Tab 并通过 `reloadSeq` 校验结果落盘；相册 3 处空态统一接入 `DsmgrEmptyState` 支持下拉刷新。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.7.2",
+          "date": "2026-12-08T11:46:32Z",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.2/DSMgr-1.7.2.ipa",
+          "size": 18288450,
+          "localizedDescription": "### 问题修复\n- **彻底修复相册滑动切换个人空间 / 共享空间后无法点击照片与无法滚动列表**：\n  - 将 `PhotosScreen` 的 `allPhotosGridState` 与 `foldersGridState` 拆分为各 Tab 独立实例，彻底消除 `HorizontalPager` 滑动切换时同一 `LazyGridState` 在相邻活跃页面间迁移导致的滚动与点击异常；\n  - `PhotosScreen.switchTab` 改为基于实时 `MutableState`（`activeTabName`）判重，消除快速往返滑动在重组前丢失切回回调的问题。\n- **全站 `HorizontalPager` 滑动同步可靠性加固（`BindPagerTabSync`）**：\n  - 通过原子快照（`PagerSyncSnapshot`）同步监听 `currentPage`、`settledPage`、`isScrollInProgress` 与 `programmaticTargetPage`，滑动中实时响应、静止后强制按 `settledPage` 兜底对齐，防止相册卡在不可交互的 `PhotosTabPeekPlaceholder`，并同步加固首页根 Tab、控制面板、Docker、下载中心、日志中心与套件中心共 7 个滑动分页页面。",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/01_auth_light.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/02_dashboard_light.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/05_files.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/07_docker.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/09_opshub.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/14_storage.webp"
+      ]
+    },
     {
       "name": "DukeX",
       "bundleIdentifier": "com.mafty.dukex",
@@ -319,6 +399,44 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/home-phone-r.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/game-card-phone-r.webp"
+      ]
+    },
+    {
+      "name": "Enji",
+      "bundleIdentifier": "com.mcdfsteve.enji",
+      "developerName": "MCDFsteve",
+      "subtitle": "网易云音乐第三方",
+      "localizedDescription": "网易云音乐第三方客户端（非官方）：小巧顺手，本地歌曲自动配歌词与封面，支持 iPhone/iPad。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/MCDFsteve/Enji/main/assets/icon/enji.png",
+      "tintColor": "#C7512D",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-10T04:42:28Z",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.6.0/Enji-0.6.0-ios.ipa",
+          "size": 13526930,
+          "localizedDescription": "## 本次更新\n\n- 新增歌词外观调节与播放页宽屏布局优化：播放页新增「Aa」浮层，支持 5 档歌词字号与左 / 中 / 右 3 档水平对齐切换，并优化宽屏下的居中舞台展示（#52）。\n- 歌单页支持一键定位当前正在播放的歌曲位置（#51）。\n- 修复 Windows 非 ASCII 用户名下扫码登录二维码无法显示的问题（#48）。\n- 修复 Android 登录弹窗内容被横向挤压的问题。\n- 底层框架升级至 Bern 0.5.2：内置脚本引擎切换至 QuickJS-NG 并开启发布包体积优化（SwiftUI `-Osize` / WinUI 3 `/GR-`），补齐 tvOS 滚动锚点能力支持，同步修复 macOS 弹层深浅色背景错位、iOS 整窗滑入转场安全区边界、Web 弹层滚动塌缩与全局快捷键重复触发及竖向分隔线撑高等问题。\n\n## What's new\n\n- Added lyrics appearance controls and widescreen player stage layout: new \"Aa\" popover on the player page with 5 lyrics font size presets, left / center / right horizontal alignment, and a centered widescreen st",
+          "minOSVersion": "16.0",
+          "buildVersion": "0.6.0",
+          "buildNumber": "0.6.0"
+        },
+        {
+          "version": "0.5.0",
+          "date": "2026-12-06T04:33:30Z",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.5.0/Enji-0.5.0-ios.ipa",
+          "size": 16215371,
+          "localizedDescription": "## 本次更新\n\n- 修复桌面端（macOS / Windows / Linux）切换系统音频输出设备时声音停留在旧设备的问题：实时跟随系统默认输出设备无缝切换，并支持设备拔出断连与全部拔空后的自动挂起恢复（#44）。\n- 修复桌面端侧边栏调整宽度重启后不记忆的问题，并同步支持 Linux（GTK 4）原生侧边栏边缘拖拽调宽与重启恢复（#37）。\n- 新增自定义字体设置：支持分别自定义「界面字体」「歌词字体（含播放页、Mini 窗口与桌面歌词浮层）」「歌曲与作者字体」，支持搜索选择系统已安装字体、导入外部 `.ttf` / `.otf` / `.ttc` 字体文件及删除回退默认（#38）。\n- 新增「搜索用户」分类与独立用户主页：展示用户基本信息、创建的歌单、收藏的歌单与公开听歌排行，并支持点击歌单创建者直接跳转用户主页（#39）。\n- 设置页底部版本卡片新增「检查更新」与「GitHub」入口，手动检查新版本并弹出更新日志与下载跳转（#40）。\n- 全平台统一支持在本地音乐的长按 / 右键菜单中直接删除 Enji 下载到本地的歌曲（同步清理音频、同名 `.lrc` 歌词与下载索引，含二次确认与播放中句柄释放）（#43）。\n- 新增本地音乐自动扫描：Android 支持全盘授权扫描本机共享存储，桌面端首次自动纳入系统音乐目录并提供一键扫描用户目录（内置系统/缓存噪点目录排除与短音频过",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2026-12-03T05:08:15Z",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.4.0/Enji-0.4.0-ios.ipa",
+          "size": 15815248,
+          "localizedDescription": "## 本次更新\n\n- 新增 macOS、Windows（Win11 WinUI 3 与 Win10 XAML Islands 毛玻璃）与 Linux 三大桌面端原生 Mini 播放窗口：支持紧凑无边框置顶主条、鼠标悬停平滑拉出上方实时歌词与下方歌曲信息穿透条、内联音量条与滚轮调音、10 行播放列表抽屉、左右水平拉伸及位置宽度记忆，以及设置页的外观、毛玻璃与文字效果独立配置（感谢 `@hsbbcjaknwi` 在 #46 中的视觉与交互设计）。\n- 修复 Windows 10 与 Windows 11 设置页开关未贴右的问题，消除多余右侧留白，使开关与同卡片内的按钮、分段选择器及下拉框右边缘严格对齐。\n- 底层框架升级至 Bern 0.3.7（包含跨三端无边框置顶浮窗、附着穿透悬停条、独立窗口深浅色与毛玻璃支持等多项底层增强与修复）。\n\n## What's new\n\n- Added native desktop Mini Player windows for macOS, Windows (Win11 WinUI 3 and Win10 XAML Islands frosted glass), and Linux: features a compact borderless always-on-top bar, smooth hover expansion for an upper ",
+          "minOSVersion": "16.0"
+        }
       ]
     },
     {
@@ -1206,6 +1324,28 @@
       ]
     },
     {
+      "name": "iPlay5",
+      "bundleIdentifier": "io.github.reefbarman.iplay5",
+      "developerName": "reefbarman",
+      "subtitle": "PS5 远程游玩",
+      "localizedDescription": "PS5 Remote Play 开源客户端（基于 chiaki-ng）：局域网串流 PS5 到 iPhone，支持 DualSense 等手柄、HEVC/HDR、最高 1080p60。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/reefbarman/iPlay5/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#7F2EC0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.14.6",
+          "buildVersion": "30",
+          "date": "2026-11-27T07:18:20Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/reefbarman/iPlay5/releases/download/v0.14.6/iPlay5.ipa",
+          "size": 6127358,
+          "minOSVersion": "17.0",
+          "buildNumber": "30"
+        }
+      ]
+    },
+    {
       "name": "iRAM+",
       "bundleIdentifier": "novadev.iram-plus",
       "developerName": "NexSideloading",
@@ -1957,179 +2097,6 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/images/settings.webp"
-      ]
-    },
-    {
-      "name": "Madeira",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "Will Faust",
-      "subtitle": "沙盒内跑 Windows 游戏",
-      "localizedDescription": "在单个受沙盒限制的 iOS 应用里运行未经修改的 x86-64 Windows 游戏：FEX-Emu 负责指令翻译，Wine 11.4 for ARM64EC 提供 Windows 环境，DXMT 负责 Direct3D 转换。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
-      "tintColor": "#CE3830",
-      "category": "games",
-      "versions": [
-        {
-          "version": "0.2.0",
-          "date": "2026-11-04T03:29:04Z",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
-          "size": 186400561,
-          "localizedDescription": "### New\n- **More stores.** Madeira has a new **GOG** section: sign in with GOG's own login page, see your library, download and update games with the DLC you own, verify and repair them, and play with Galaxy achievements and stats (Madeira stands in for GOG Galaxy). A new **EA app** section: sign in, see your library and download games without the EA app. A new **itch.io** store shows your itch.io games and free games, and downloads and installs them, .7z archives included. **Epic Games** now handles game downloads and cloud saves together.\n- **Store tabs.** With more than one store on the lib",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.3",
-          "date": "2026-10-03T16:49:54Z",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.3/Madeira-0.1.3.ipa",
-          "size": 145554426,
-          "localizedDescription": "### New\n- **In-app JIT: no StikDebug needed.** Madeira can enable JIT by itself through a bundled helper built on StikJIT. On iOS 27 it pairs with the iPhone it runs on: in Settings › Privacy & Security › Developer Mode, tap **Pair with Madeira** and enter the PIN Madeira shows. No computer needed. On iOS 26, import a pairing file instead. The pairing is kept in the Keychain. StikDebug still works. (#127)\n- **Play turns JIT on for you.** If JIT is off, Play enables it and then starts the game. The button reads **Starting JIT** meanwhile.\n- **Madeira JIT shortcut (iOS 27, optional).** LocalDevV",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.2",
-          "date": "2026-10-03T05:43:06Z",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.2/Madeira-0.1.2.ipa",
-          "size": 142471753,
-          "localizedDescription": "### Fixed\n- **Direct3D 9 and Direct3D 11 games run on iOS 26 again.** The graphics layer's built-in shader library was compiled for the newest Metal version (4.1), which only iOS 27 understands, so on iOS 26 every 64-bit D3D11 game and every 32-bit D3D9 and D3D11 game failed at start-up (\"This library is using language version 4.1 which is not supported on this OS\"). The library now targets Metal 3.1, which every supported iOS accepts. Affects v0.1.0 and v0.1.1. (#129)\n\n### Install\n- Requires **iOS 26 or later**.\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, i",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/images/introduction.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/images/main.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/images/settings.webp"
-      ]
-    },
-    {
-      "name": "ManicEMU",
-      "bundleIdentifier": "com.aoshuang.manicemu",
-      "developerName": "Manic EMU Development Team",
-      "subtitle": "全能复古模拟器",
-      "localizedDescription": "把主机、街机、电脑与手机 Java 游戏整合到一个应用里，支持即时存档、金手指、自定义皮肤与 RetroAchievements 成就。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/icon.webp",
-      "tintColor": "#31B965",
-      "category": "games",
-      "versions": [
-        {
-          "version": "2.0.2",
-          "date": "2026-11-02T08:03:58Z",
-          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
-          "size": 293317769,
-          "localizedDescription": "- Improved 3DS performance\r\n- Nimbus in Artic Base now supports the latest Pretendo\r\n- Improved Home Menu performance on the Azahar core\r\n- Fixed Wii pointer behavior for affected users\r\n- Added MeloCafe Link support\r\n- iPad now supports windowed apps\r\n- Redesigned the SNES skin\r\n- Added skin fallback: iPad can use iPhone skins\r\n- Support for iPhone Duo\r\n- Fixed AirPlay not working on iOS 27 or later\r\n- Added BitBop, a new sister app to Manic EMU for retro game music\r\n- Other bug fixes and improvements",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-09-18T09:29:42Z",
-          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.1/ManicEMU.v2.0.1.SideloadJIT.ipa",
-          "size": 288525117,
-          "localizedDescription": "- Added WonderSwan support\r\n- Added NAOMI, Atomiswave, and System SP arcade support\r\n- Added Flash support\r\n  · Skin button binding\r\n  · Hardware keyboard input\r\n  · Software keyboard input\r\n  · Touch input\r\n- Built-in, self-contained JIT — no external debugger required\r\n- Added Slow Motion\r\n- Improved GameCube and Wii performance\r\n- GameCube now supports multi-disc games\r\n- Improved Wii motion controls\r\n- Simulate the Wii IR pointer by touch\r\n- Add games from other emulators via a link\r\n- Fixed some arcade systems that wouldn’t run\r\n- Fixed Dreamcast games running too fast\r\n- Fixed PSP crashe",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-09-03T10:06:18Z",
-          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.0/ManicEMU.v2.0.0.SideloadJIT.ipa",
-          "size": 273393210,
-          "localizedDescription": "> [!NOTE]\r\n> Starting from version 2.0.0, we no longer provide builds of TrollStore JIT. You can package it yourself by following the [guide](https://github.com/Rednick16/TrollStoreJITEnabler).\r\n\r\nThis is a major release focused on a redesigned interface, expanded platform support, and advanced features. Landscape browsing, library management, and external controller navigation have been rebuilt. It also adds several new systems and brings Netplay to eligible Libretro cores.\r\n\r\n\r\n### Before You Update\r\n\r\n- Dreamcast (Flycast): Existing save states will no longer work as of 2.0.0. Convert impor",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/library.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/landscape.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/achievements.webp"
-      ]
-    },
-    {
-      "name": "MarcoMovie",
-      "bundleIdentifier": "com.pilipala.marcoMovie",
-      "developerName": "Pilipala9919",
-      "subtitle": "影音娱乐 · 上游 Pilipala9919",
-      "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取\n\n上游项目：https://github.com/Pilipala9919/MarcoMovie\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
-      "iconURL": "https://github.com/Pilipala9919.png?size=460",
-      "tintColor": "#C529AE",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.8.13",
-          "date": "2026-12-14T18:46:14Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.13/MarcoMovie-0.8.13-ios-iphone-ipad-unsigned.ipa",
-          "size": 62665047,
-          "localizedDescription": "# Marco Movie iOS / iPadOS 0.8.13（构建号 120）\n\n发布日期：2026-12-14。\n\n## 主要优化与修复\n\n- **首页沉浸式推荐三大评分铭牌与完整分类展示**：\n  - 首页沉浸式推荐剧集新增**豆瓣**、**TMDB**、**烂番茄**三个独立评分指数及对应品牌铭牌，并支持零延迟并发聚合豆瓣、TMDB 及免代理评分桥接回填。\n  - 同步在沉浸式推荐区清晰展示剧集对应的**剧集类别**（电影 / 剧集 / 动漫 / 综艺 / 纪录片 / 短剧）、**国家地区**与**剧集类型**毛玻璃标签，并在窄屏与 iPad 横竖屏间自适应换行防截断。\n- **自动识别并独立承接订阅源配置中心**：\n  - 自动识别各订阅源自带的配置中心（`配置中心`、`csp_Config`、`csp_Wexconfig`、`csp_MyDrive`、`csp_PanConfig`、CatPaw `/api/baseset`、Python/JS 配置脚本等），将其从播放线路、快捷换源与搜索线路池中彻底分离，不再误当作影视剧集进入详情页。\n  - 在源管理弹窗顶部、首页菜单及配置中心内提供独立的「源配置中心」入口，支持分别进入每个订阅源的专属配置中心，直观核验 11 大网盘 Cookie 是否已同步至该源（含沙盒文件与 `ext` 参数实况核验及一键同步）。\n- **",
-          "minOSVersion": "15.0",
-          "buildVersion": "120",
-          "buildNumber": "120"
-        },
-        {
-          "version": "0.8.12",
-          "date": "2026-12-14T08:33:33Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-iphone-ipad-unsigned.ipa",
-          "size": 62500967,
-          "localizedDescription": "# Marco Movie iOS / iPadOS 0.8.12（构建号 119）\n\n发布日期：2026-12-14。\n\n## 主要优化与修复\n\n- **播放拉起 HUD 零掉帧优化**：\n  - 消除底栏玻璃容器（`bottomBarSurface`）内部 12+ 个工具栏按钮的嵌套 `UIGlassEffect` 叠层，改为轻量半透明胶囊，仅保留独立悬浮按钮的 Liquid Glass 效果。\n  - 将 `isHudVisible` / `isScreenLocked` 从舞台布局签名中剥离，彻底消除拉起或隐藏 HUD 时约 40 个 Auto Layout 约束的反复拆装。\n  - 关闭 `hudContainerView` 全屏离屏组透明度（`allowsGroupOpacity = false`），淡出结束后同步隐藏玻璃与悬浮控件暂停后台采样，改用 CoreGraphics 文字阴影并对进度条做可见性门控与差量刷新。\n  - libmpv 渲染管线升级三缓冲 IOSurface 环（`kMpvRingSlots = 3`）与 `QOS_CLASS_USER_INTERACTIVE` 渲染队列，Metal 视图启用最新帧合并与周期性纹理缓存清理，并在 C++ 事件线程先限频/去重再派发主线程。\n- **开启中文字幕卡顿根治**：\n  - 默认设置 `sub-fonts-",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.2.1",
-          "date": "2026-12-13T01:35:22Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.1/MarcoMovie-0.2.1-appletv-unsigned.ipa",
-          "size": 4901180,
-          "localizedDescription": "# Marco Movie Apple TV 0.2.1\r\n\r\n2026 年 12 月 13 日 · 构建号 7 · 适用于 tvOS 16.0 及以上版本\r\n\r\n## 本次更新\r\n\r\n- 直播断流或线路失效时，在同一频道内有限重试或切换备用线路，不会跳到其他频道。自动重连期间可按播放/暂停键取消。\r\n- 连续按上下键换台时，频道选择会立即更新，停止按键后只解析最后选中的频道。退出播放器时保留当前频道和分组；更换直播源后不再误播旧列表中的频道。\r\n- 改进 M3U、TXT 直播列表兼容性。直接导入 HLS 时按一路直播处理，不再把不同码率或视频分片列成多个频道。\r\n\r\n## 安装与更新\r\n\r\n下载 `MarcoMovie-0.2.1-tvos-appletv-unsigned.ipa` 和对应的 `.sha256` 校验文件。兼容文件名 `MarcoMovie-0.2.1-appletv-unsigned.ipa` 与前者内容相同，任选一个即可。安装包使用临时签名，需自行签名安装。覆盖更新请沿用原有的 Bundle ID 和签名身份。应用不提供片源。\r\n\r\n## 构建与验证\r\n\r\n- [构建源码](https://github.com/Pilipala9919/MarcoMovie/tree/c08aae72cc372160883297b6d16a5730d9ab81fe) · [",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
-      "name": "MD3Music",
-      "bundleIdentifier": "com.md3music.md3music",
-      "developerName": "EPXiaohua",
-      "subtitle": "Material 3 音乐播放器",
-      "localizedDescription": "MD3Music 是用 Flutter 与 Rust 写的 Material 3 风格音乐播放器，界面参考 Apple Music。内置酷狗音乐接口，支持搜索、歌单、歌词与无损音质播放。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/icon.webp",
-      "tintColor": "#BF256D",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "6.2.0",
-          "date": "2026-11-09T08:34:00Z",
-          "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0%2B53/MD3Music-3D-unsigned.ipa",
-          "size": 59561466,
-          "buildVersion": "53",
-          "buildNumber": "53",
-          "localizedDescription": "## 已知问题\n\n- **切歌无声 / 上一首残留问题仍存在**：本版已尝试根治（原生层播放/暂停去早退、切歌意图确立后立即静音旧源、挂起后死亡播放器自愈），真机实测概率性仍可复现——后续版本继续排查\n\n## 上游 6.2.0 移植\n\n- 版本号与上游对齐（6.2.0+53），全量同步上游 md3Music 6.2.0：播放链路重构（本地 API 服务器新增响度参数与预热、媒体会话收敛）、依赖更新（m3_expressive、ort_dart、image、sqflite_common_ffi 等）、桌面小组件服务调整与全部上游修复\n- just_audio 播放内核同步至上游版本，iOS fork 补丁（音频焦点中断转发、均衡器挂载、辅助播放器）全部保留并适配新接口\n\n## iOS 修复\n\n- **iOS 26 桌面小组件按钮全部无响应修复**：iOS 26 弃用了在 extension 中设置 `openAppWhenRun` 的行为（点击 intent 根本不执行）；按钮 intent 改为双 target 共享 + 新 `supportedModes` 属性。播放控制类按钮（播放/暂停、上下曲、FM 控制等）现走系统后台执行协议——**点组件直接切歌，不再跳转打开 app**\n- **短暂挂起回前台后播放不了修复**：挂起会触发系统媒体服务重置，播放器实例死亡但应用状态未更新",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "6.0.6",
-          "date": "2026-10-20T01:54:48Z",
-          "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.0.6%2B50/MD3Music-3D-unsigned.ipa",
-          "size": 58237317,
-          "buildVersion": "50",
-          "buildNumber": "50",
-          "localizedDescription": "## 本版亮点\n\n- **iOS 开放文件系统**：开启文件共享（File Sharing）与原地打开——「文件」App 中出现 MD3Music 目录，可随时查看/管理此前「导入」功能拷入应用目录的音乐（本版起导入已由文件夹授权取代，旧导入文件仍会被正常扫描播放）\n- **iOS 本地音乐改为文件夹授权**：移除「导入」，改用系统「文件」App 授权文件夹——授权后书签持久化（冷启动自动恢复访问）、原位扫描原位播放不占双份空间；界面与 Android 同一套（曲目/专辑/艺术家/文件夹/收藏，扫描菜单、排除文件夹一致），未扫描时空状态按钮为「授权文件夹」，加号菜单「扫描音乐」与 Android 一致为纯重扫\n- **iOS 均衡器体验修复**：调节滑杆不再有「咔哒」噪声（系数改为逐样本平滑逼近，不复位滤波器状态）；修复调节后效果时有时无、需要反复调的问题（回归稳定的 activeBands 架构）\n- **iOS 画中画悬浮歌词修复**：背景不再闪烁、歌词不再有残影、边缘不再有黑色羽化/黑边（高斯模糊改为外扩渲染裁中心区，杜绝边缘污染与半透明带）\n\n## 其它\n\n- README 构建说明澄清：Rust 服务器为后期引入组件，Android 产物已入库、**iOS 产物（libkugou_server.a）未入库，本地构建 iOS 前必须先执行 `build_ios.sh` 交叉",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "6.0.5",
-          "date": "2026-10-17T00:55:32Z",
-          "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.0.5%2B49/MD3Music-3D-unsigned.ipa",
-          "size": 58230397,
-          "buildVersion": "49",
-          "buildNumber": "49",
-          "localizedDescription": "## 本版亮点\n\n- **iOS 长按保存图片修复**：新增原生相册写入插件（PHPhotoLibrary，仅需「添加到相册」权限），保存至「MD3Music」相册并自动建簿；此前长按保存必然失败（channel 未注册）\n- **iOS 切歌无声 / 上一首残留修复**：切歌起播改走 AVPlayer `play()`（自动激活音频会话，直接设 rate 不会激活——中断结束后会话处于停用态就表现为「播放中、频谱动但无声」）；新源装载时无条件暂停旧音频，Dart 侧状态漂移也不再留下上一首的残留声\n- **iOS 自定义背景返回主界面消失修复**：iOS 路由过渡对齐 Android 的「页面自带背景」策略（Cupertino 动效 + 内嵌背景层），返回主界面后背景随页面自身渲染，不再依赖全局单层背景（A11 + Impeller 偶发渲染失效）\n- **iOS 音频导入彻底修复**：文件选择器去掉 `.audio` 伞类型，只放行白名单格式（mp3/flac/m4a/aac/ogg/opus/wav/aiff/ape/wma/aif），`.mid` 等冷门容器在**选择器里直接置灰不可选**；拷贝源头另有白名单兜底。此前「什么文件都能选进来、选了又不显示」的问题根治\n- **iOS 长按快捷方式补图标**：9 张模板图标（收藏/识曲/搜索/发现/本地音乐/私人FM/封面流/排",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/images/player.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/images/fm.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/images/comment.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/images/settings.webp"
       ]
     }
   ],

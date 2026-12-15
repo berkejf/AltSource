@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，175 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，184 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -531,6 +531,28 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/subject-details.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/episode.webp"
+      ]
+    },
+    {
+      "name": "ApexDrama",
+      "bundleIdentifier": "com.apex.apexduanju",
+      "developerName": "Sxuan-Coder",
+      "subtitle": "水果短剧客户端",
+      "localizedDescription": "水果短剧第三方客户端（非官方）：免登录、免广告，支持真人剧与漫剧播放。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Sxuan-Coder/open-apex-drama/master/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#BF8F2F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.9.2",
+          "buildVersion": "192",
+          "date": "2026-12-14T14:57:32Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.9.2/ApexDrama-1.9.2_ios_unsigned.ipa",
+          "size": 20784224,
+          "minOSVersion": "15.0",
+          "buildNumber": "192"
+        }
       ]
     },
     {
@@ -1857,6 +1879,44 @@
       ]
     },
     {
+      "name": "Dramora 果幕",
+      "bundleIdentifier": "com.guomu.huangguo",
+      "developerName": "DearLicy",
+      "subtitle": "黄果短剧第三方",
+      "localizedDescription": "果幕（Dramora）：黄果短剧第三方 Flutter 客户端（非官方），支持离线缓存与远程公告。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/DearLicy/Dramora/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#3DC62E",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.40",
+          "date": "2026-12-14T19:10:15Z",
+          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.40/Dramora-1.4.40-unsigned.ipa",
+          "size": 11206171,
+          "localizedDescription": "# 果幕 · Dramora v1.4.40\n\n## 封面恢复显示\n\n- 修复首页轮播、剧场、榜单和观看历史中封面不显示的问题。升级后无需清理缓存或删除旧记录。\n- 果幕会随数据源同步最新封面地址，当前线路超时时自动尝试备用线路。已经下载到本机的封面仍可离线查看。\n\n## 吃瓜视频可以正常退出横屏\n\n- 横屏观看后将手机转回竖直方向，即可回到文章。也可以点击左上角返回、右下角退出全屏，或使用系统返回。\n- 全屏和文章内播放共用同一个播放器，返回后保留播放进度和倍速。\n- 修复同一篇文章里多个视频互相影响、重复显示，以及没有视频地址时一直加载的问题。",
+          "minOSVersion": "15.0",
+          "buildVersion": "46",
+          "buildNumber": "46"
+        },
+        {
+          "version": "1.4.39",
+          "date": "2026-11-27T12:20:45Z",
+          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.39/Dramora-1.4.39-unsigned.ipa",
+          "size": 11202132,
+          "localizedDescription": "# 果幕 · Dramora v1.4.39 更新说明\n\n## 已缓存视频可以真正离线播放\n\n- HLS 缓存通过设备本机回环媒体服务加载，支持分片读取、拖动进度和断网观看。\n- 缓存直链 MP4 同样支持本机播放与分段读取，不会再被误判为损坏的播放列表。\n- 缓存文件缺失或损坏时会自动回退网络播放，并重新获取有效播放地址。\n- 已缓存短剧可从下载页进入离线详情，手动选择集数播放。\n\n## 播放页重新排版\n\n- 短剧标题移近播放操作区，点击标题可直接进入短剧详情。\n- 移除画面中部重复的集数与更新信息。\n- 底部选集栏改为贴底全宽，统一显示“全 X 集 · 当前第 X 集”。\n- 缩小标题、进度条和选集栏之间的空白，保留更大的滑动进度条触控区域。\n\n## 入口与缓存体验\n\n- 榜单、专题、追剧、历史、下载页和深链统一先进入详情页，再由用户手动点击播放。\n- 详情页仍是缓存入口，离线状态下也能展示已缓存短剧并继续播放。\n- Android 与 iOS 增加本机回环媒体访问配置，不依赖短时签名播放地址。\n\n## 修复\n\n- 修复缓存视频播放时提示“视频源加载失败，请检查网络后重试”的问题。\n- 修复 HLS 分片缺失时缓存仍被标记为可播放的问题。\n- 修复本机缓存播放启动失败后不能自动回退网络播放的问题。\n\n版本：`1.4.39` · 构建号：`45`",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.4.38",
+          "date": "2026-11-26T21:07:36Z",
+          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.38/Dramora-1.4.38-unsigned.ipa",
+          "size": 11179622,
+          "localizedDescription": "# 果幕 · Dramora v1.4.38 更新说明\n\n## 新增功能\n\n- 新增 GitHub 远程公告中心，用于发布新版本、新项目、活动与维护通知。\n- 公告阅读后可选择“今日不再提醒”或“下次再通知我”；选择后者后，只有发布新公告才会再次提醒。\n- 设置页新增“公告与活动通知”开关和公告中心，可查看未读、已读、今日稍后与历史公告。\n- 点击公告系统通知可直接打开对应公告。\n\n## 体验优化\n\n- 公告在应用启动、回到前台和系统允许的后台任务中检查，不阻塞首屏，也不影响播放。\n- 每轮只展示最新一条未处理公告，并与版本更新、版本记录和数据源恢复面板互斥。\n- 公告通过 GitHub API、jsDelivr、Raw GitHub 和内置资源多级回退，网络失败时保留上次有效内容。\n- 项目英文品牌与 GitHub 仓库名统一为 Dramora，中文产品名继续使用果幕；应用包标识保持不变，保证覆盖升级与签名配置兼容。\n\n## 修复\n\n- 修复公告网络异常时可能丢失上次有效记录的问题。\n- 修复公告可能在播放页面或已有全局面板上方重复弹出的问题。\n\n## 平台说明\n\n- GitHub Actions 负责发布公告 JSON，客户端通过用户网络主动检查；不依赖果幕业务服务端。\n- Android 与 iOS 的系统后台调度由操作系统决定，不承诺应用被强制结束后仍能即时收到公告通知。\n",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
@@ -2241,6 +2301,44 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/home-phone-r.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/game-card-phone-r.webp"
+      ]
+    },
+    {
+      "name": "Enji",
+      "bundleIdentifier": "com.mcdfsteve.enji",
+      "developerName": "MCDFsteve",
+      "subtitle": "网易云音乐第三方",
+      "localizedDescription": "网易云音乐第三方客户端（非官方）：小巧顺手，本地歌曲自动配歌词与封面，支持 iPhone/iPad。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/MCDFsteve/Enji/main/assets/icon/enji.png",
+      "tintColor": "#C7512D",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-10T04:42:28Z",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.6.0/Enji-0.6.0-ios.ipa",
+          "size": 13526930,
+          "localizedDescription": "## 本次更新\n\n- 新增歌词外观调节与播放页宽屏布局优化：播放页新增「Aa」浮层，支持 5 档歌词字号与左 / 中 / 右 3 档水平对齐切换，并优化宽屏下的居中舞台展示（#52）。\n- 歌单页支持一键定位当前正在播放的歌曲位置（#51）。\n- 修复 Windows 非 ASCII 用户名下扫码登录二维码无法显示的问题（#48）。\n- 修复 Android 登录弹窗内容被横向挤压的问题。\n- 底层框架升级至 Bern 0.5.2：内置脚本引擎切换至 QuickJS-NG 并开启发布包体积优化（SwiftUI `-Osize` / WinUI 3 `/GR-`），补齐 tvOS 滚动锚点能力支持，同步修复 macOS 弹层深浅色背景错位、iOS 整窗滑入转场安全区边界、Web 弹层滚动塌缩与全局快捷键重复触发及竖向分隔线撑高等问题。\n\n## What's new\n\n- Added lyrics appearance controls and widescreen player stage layout: new \"Aa\" popover on the player page with 5 lyrics font size presets, left / center / right horizontal alignment, and a centered widescreen st",
+          "minOSVersion": "16.0",
+          "buildVersion": "0.6.0",
+          "buildNumber": "0.6.0"
+        },
+        {
+          "version": "0.5.0",
+          "date": "2026-12-06T04:33:30Z",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.5.0/Enji-0.5.0-ios.ipa",
+          "size": 16215371,
+          "localizedDescription": "## 本次更新\n\n- 修复桌面端（macOS / Windows / Linux）切换系统音频输出设备时声音停留在旧设备的问题：实时跟随系统默认输出设备无缝切换，并支持设备拔出断连与全部拔空后的自动挂起恢复（#44）。\n- 修复桌面端侧边栏调整宽度重启后不记忆的问题，并同步支持 Linux（GTK 4）原生侧边栏边缘拖拽调宽与重启恢复（#37）。\n- 新增自定义字体设置：支持分别自定义「界面字体」「歌词字体（含播放页、Mini 窗口与桌面歌词浮层）」「歌曲与作者字体」，支持搜索选择系统已安装字体、导入外部 `.ttf` / `.otf` / `.ttc` 字体文件及删除回退默认（#38）。\n- 新增「搜索用户」分类与独立用户主页：展示用户基本信息、创建的歌单、收藏的歌单与公开听歌排行，并支持点击歌单创建者直接跳转用户主页（#39）。\n- 设置页底部版本卡片新增「检查更新」与「GitHub」入口，手动检查新版本并弹出更新日志与下载跳转（#40）。\n- 全平台统一支持在本地音乐的长按 / 右键菜单中直接删除 Enji 下载到本地的歌曲（同步清理音频、同名 `.lrc` 歌词与下载索引，含二次确认与播放中句柄释放）（#43）。\n- 新增本地音乐自动扫描：Android 支持全盘授权扫描本机共享存储，桌面端首次自动纳入系统音乐目录并提供一键扫描用户目录（内置系统/缓存噪点目录排除与短音频过",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2026-12-03T05:08:15Z",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.4.0/Enji-0.4.0-ios.ipa",
+          "size": 15815248,
+          "localizedDescription": "## 本次更新\n\n- 新增 macOS、Windows（Win11 WinUI 3 与 Win10 XAML Islands 毛玻璃）与 Linux 三大桌面端原生 Mini 播放窗口：支持紧凑无边框置顶主条、鼠标悬停平滑拉出上方实时歌词与下方歌曲信息穿透条、内联音量条与滚轮调音、10 行播放列表抽屉、左右水平拉伸及位置宽度记忆，以及设置页的外观、毛玻璃与文字效果独立配置（感谢 `@hsbbcjaknwi` 在 #46 中的视觉与交互设计）。\n- 修复 Windows 10 与 Windows 11 设置页开关未贴右的问题，消除多余右侧留白，使开关与同卡片内的按钮、分段选择器及下拉框右边缘严格对齐。\n- 底层框架升级至 Bern 0.3.7（包含跨三端无边框置顶浮窗、附着穿透悬停条、独立窗口深浅色与毛玻璃支持等多项底层增强与修复）。\n\n## What's new\n\n- Added native desktop Mini Player windows for macOS, Windows (Win11 WinUI 3 and Win10 XAML Islands frosted glass), and Linux: features a compact borderless always-on-top bar, smooth hover expansion for an upper ",
+          "minOSVersion": "16.0"
+        }
       ]
     },
     {
@@ -3125,6 +3223,28 @@
         "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/05-downloads.jpg",
         "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/06-purchased.jpg",
         "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/07-native-install.jpg"
+      ]
+    },
+    {
+      "name": "iPlay5",
+      "bundleIdentifier": "io.github.reefbarman.iplay5",
+      "developerName": "reefbarman",
+      "subtitle": "PS5 远程游玩",
+      "localizedDescription": "PS5 Remote Play 开源客户端（基于 chiaki-ng）：局域网串流 PS5 到 iPhone，支持 DualSense 等手柄、HEVC/HDR、最高 1080p60。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/reefbarman/iPlay5/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#7F2EC0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.14.6",
+          "buildVersion": "30",
+          "date": "2026-11-27T07:18:20Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/reefbarman/iPlay5/releases/download/v0.14.6/iPlay5.ipa",
+          "size": 6127358,
+          "minOSVersion": "17.0",
+          "buildNumber": "30"
+        }
       ]
     },
     {
@@ -4773,6 +4893,44 @@
       ]
     },
     {
+      "name": "Ouro",
+      "bundleIdentifier": "app.ouro.host",
+      "developerName": "mengangs",
+      "subtitle": "本机签名与容器",
+      "localizedDescription": "原生 iOS 本机签名与隔离应用容器工具（iOS 18+ 定位，包内最低 17.0），与 iPadn/Cloudn 同作者。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/mengangs/Ouro/main/docs/images/icon-moon.png",
+      "tintColor": "#39CFB6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-15T01:12:27Z",
+          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.0/OuroApp.ipa",
+          "size": 14017669,
+          "localizedDescription": "## Ouro v0.3.0 (Build 5)\n\n### 中文更新说明\n- **持久化应用工作区与全量精细改包**：支持仅保存为工作区并随时无损更换新版底包，完整保留备注、置顶、手动排序、图标、扩展插件与全部改包开关；新增多选批量重签/导出/删除、移除应用跳转、修复白色与深色图标、游戏模式开关、最低系统版本/Build 号编辑、自定义配置键值、独立移除 Watch 伴侣包、内置扩展逐项勾选、仅修包导出 IPA/TIPA、压缩级别与自定义输出文件名模板。\n- **证书全量权限体检与安装包深度体检**：证书库支持一键查看 X.509 摘要指纹、全量 30+ 项核心能力对照（已具备 / 未包含筛选）与本机设备授权高亮，支持从文件夹导入、导出标准 `.zip` 证书包及端到端离线加密存取码跨设备恢复；导入页与工作区一键深度体检安装包架构、加密态、内置扩展、内嵌框架与证书权限差异。\n- **多目标插件注入、防闪退中控与依赖编辑**：支持将插件定向注入主程序、内置框架、应用扩展或托管至运行时插件加载中控（内置 3 秒闪退自动安全恢复与三指长按控制面板）；支持一键提取应用内第三方动态库、`.deb` 自动匹配关联应用、`.framework`/`.zip` 插件入库、越狱绝对路径自动重映射，以及可视化无损移除/修改主程序动态库依赖。\n- **内置文件工作台、专业编辑器与无线传输**：新增内置文",
+          "minOSVersion": "17.0",
+          "buildVersion": "5",
+          "buildNumber": "5"
+        },
+        {
+          "version": "0.2.2",
+          "date": "2026-12-14T09:12:47Z",
+          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.2.2/OuroApp.ipa",
+          "size": 10731300,
+          "localizedDescription": "## Ouro v0.2.2 (Build 4)\n\n### 中文更新说明\n- **彻底修通外部「分享到 Ouro」直接导入安装**：修复自签/证书签环境下从 Telegram、微信、Safari、系统「文件」分享 `.ipa` 跳转到 Ouro 后无反应的问题，冷启动与热启动均秒弹导入页；同时支持直接分享 `.zip` / `.p12` / `.mobileprovision` 证书包自动预填并识别口令，并自动识别被重命名为 `.zip` 的安装包。\n- **修复内嵌框架应用签名校验失败**：为第三方安装包内的 `.framework` 组件补全完整的资源与配置摘要封签，并自动清理脱壳包残留的商店校验文件，解决含内嵌框架的 `.ipa` 安装时报「系统未通过应用签名校验」的问题。\n- **优化商业单应用分发证书的标识策略**：支持保留原应用标识直接覆盖更新，也可自由切换「独立多开」并存多个分身，不再将不同应用强制改写为同一个标识。\n- **导入页视觉打磨**：未开始安装/还原前隐藏空白灰色进度条与步骤点，失败态错误提示更清晰贴合当前签名模式。\n\n### English Release Notes\n- **Fixed External \"Share to Ouro\" Direct Import & Install**: Resolved silent drops when shari",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.2.1",
+          "date": "2026-12-09T03:55:31Z",
+          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.2.1/OuroApp.ipa",
+          "size": 10704144,
+          "localizedDescription": "### 中文更新说明\n- **全站自研 120Hz 流畅圆角左滑引擎**：所有列表支持逐个滑出圆钮（1 → 2 → 3）、多行 0 缝隙邻行联动圆角、点击任意区域防误触自动收回与高精度阻尼回弹，消除直角跳变与频闪抖动。\n- **彻底分离「重签」与「安装」**：证书模式下行内主按钮直装已签安装包、不重复签名；左滑或菜单执行「重签」仅更新本机签名包，完成后展示明确状态并提供「立即安装 / 导出安装包 / 稍后再说」自主选择。\n- **证书直装与安装状态全面修正**：接入本机加密直装真实传输回传，消除通道未连上却误报安装完成的问题；优化覆盖安装与原应用标识保留策略，新增预置证书包首次启动自动导入，并修复检测域名 / 证书体检偶发转圈超时。\n- **软件源与容器导入增强**：新增直接订阅 GitHub Releases 仓库与个人访问令牌支持、优化源动态标题与排版，并修复真机下载安装容器应用时误报「安装包主程序路径越界」的问题。\n\n### English Release Notes\n- **Clean-room 120Hz Fluid Rounded Swipe Engine**: Sequential one-by-one circular buttons (1 → 2 → 3), zero-gap multi-row neighbor corner morphing, tap-anyw",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Photos Backup",
       "bundleIdentifier": "com.g8row.photosbackup",
       "developerName": "g8row",
@@ -4935,6 +5093,48 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/bangumi.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/dynamic.webp"
+      ]
+    },
+    {
+      "name": "PiliPod",
+      "bundleIdentifier": "cn.bptpw.PiliPod",
+      "developerName": "BPTPW",
+      "subtitle": "哔哩哔哩第三方",
+      "localizedDescription": "哔哩哔哩第三方客户端（非官方，Swift 开发，需 iOS 26）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/BPTPW/PiliPod/main/PiliPod/AppIcon.icon/Assets/%E4%BA%AE%E8%89%B2icon.png",
+      "tintColor": "#CFA22F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-11-04T10:35:30Z",
+          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.4.0/PiliPod.0.4.0%2B441.ipa",
+          "size": 8753055,
+          "buildVersion": "441",
+          "buildNumber": "441",
+          "localizedDescription": "### ✨ 新功能\n- feat(本地化): 补充完整遗漏的本地化内容\n- feat(应用设置): 增加直播进度同步的设置项\n- feat: 增加直播进度同步功能\n- feat: 首页在应用启动加载首屏时增加占位卡片\n- feat: 增加收藏夹搜索功能\n- feat: 增加收藏夹的视频列表\n- feat: 增加收藏夹列表展示\n\n### 🐛 问题修复\n- fix: 修复调试日志可能输出登录凭据与完整请求 URL\n- fix: 优化关注列表搜索框的样式\n- fix: 视频与直播切换到后台时的小窗播放，在应用切换回前台时自动关闭\n- fix(视频播放页): 视频播放启动时，有播放记录的视频将不再从头开始加载来加快打开速度\n- fix: unblock detail tab paging and exercise native gestures in UI tests\n- fix: let like button holds yield to edge navigation and scrolling\n- fix: attach UIKit tab recognizer through supported SwiftUI gesture API\n- fix: coordinate video detail tab pan with native back navigation",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.7",
+          "date": "2026-09-23T06:18:40Z",
+          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.3.7/PiliPod.0.3.7%2B418.ipa",
+          "size": 20304724,
+          "buildVersion": "418",
+          "buildNumber": "418",
+          "localizedDescription": "### ✨ 新功能\n- feat: 私信对话界面\n- feat: 增加私信列表\n- feat: 听视频页面背景随音乐节奏闪烁功能以及相关设置项添加\n- feat: 听视频界面基础的流动背景效果\n- feat: 增加基础的“听视频“页面\n- feat: 增加回复/at/收到喜欢的详情列表\n- feat: 增加消息页面\n\n### 🐛 问题修复\n- fix: 视频播放页面与直播播放页面增加应用级方向掩码控制，并配合 requestGeometryUpdate 更新窗口场景。\n- fix: 固定听视频界面配色方案\n- fix: 优化听视频界面动画效果\n- fix: 优化听视频页面显示效果",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.6",
+          "date": "2026-08-26T16:55:04Z",
+          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.3.6/PiliPod.0.3.6%2B403.ipa",
+          "size": 19998342,
+          "buildVersion": "403",
+          "buildNumber": "403",
+          "localizedDescription": "### ✨ 新功能\n- feat: 增加关注up主动态页面\n- feat: 增加基础动态详情展示\n- feat(用户空间): 增加用户空间用户动态的展示\n\n### 🐛 问题修复\n- fix: 动态单图可能横向超出显示范围的问题\n- fix: 优化视频播放界面返回可能造成的上级页面无法点击的问题，修改用户空间页面样式\n- fix: 优化动态详情样式\n- fix: 优化动态显示效果，支持动态富文本内容显示\n- fix: 优化全屏图片预览界面样式\n- fix: 优化用户动态样式\n- fix: 修复部分资源链接没有替换为https协议导致的部分图片无法显示的问题\n- fix: 修复导出视频缓存包后取消可能不会自动清理缓存的问题\n- fix: 清理缓存时不会将离线缓存视频一并清除\n- fix: 修复导出视频缓存包会导致应用占用不断变大的问题\n- fix(视频播放页): 修改正在观看人数的数据源，增加定时刷新功能\n\n### ⚡ 性能优化与重构\n- refactor: 修改DynamicCardView名字\n- refactor: 修改退出登录/登录按钮的位置与逻辑",
+          "minOSVersion": "26.0"
+        }
       ]
     },
     {
@@ -5730,6 +5930,44 @@
       }
     },
     {
+      "name": "SteveCFDNS",
+      "bundleIdentifier": "com.surgeee.stevecfdns",
+      "developerName": "zxfccmm4",
+      "subtitle": "Cloudflare 管理",
+      "localizedDescription": "原生 iOS/iPadOS Cloudflare 管理客户端（非官方）：DNS、SSL/TLS、规则、流量分析与小组件。未签名 IPA，需签名后安装；图标暂用作者头像。",
+      "iconURL": "https://github.com/zxfccmm4.png?size=256",
+      "tintColor": "#7A2CC3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-12T02:41:55Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.0/SteveCFDNS_v1.2.0.ipa",
+          "size": 20767733,
+          "localizedDescription": "## SteveCFDNS v1.2.0\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.3.0`（同步升级 `MarkdownView 4.9.1` 与 `Litext 3.8.1`）**：\n  - **Apple `FoundationModels` 统一工具桥接**：移除旧版 8 个端侧只读工具，统一通过 `AssistantFoundationModelsToolProxy` 将全部 25 个 Cloudflare 读写工具、Skills 与外部 MCP 工具无重复桥接至 Apple Intelligence 与 Private Cloud Compute，完整保留域名范围过滤、写操作内联审批与活动轨迹卡片。\n  - **iOS 半屏上下文助手与双端代码块动作**：为 iOS 域名详情页与开发者平台主页新增 `AssistantIOSCopilotSheet` 半屏 AI 诊断入口（自动锁定当前域名/账户、一键附带实时快照与专属快捷诊断卡片）；双端统一支持 Markdown 代码块中的 Wirefilter 一键建 WAF 规则、SQL 复制/跳转与「引用追问」。\n  - **Cloudflare Dashboard 引用解析、外部 MCP 治理与 macOS 检查器遥测**：所有 Cloudflare 只读工具自动注册官方",
+          "minOSVersion": "17.0",
+          "buildVersion": "9",
+          "buildNumber": "9"
+        },
+        {
+          "version": "1.1.1",
+          "date": "2026-12-08T12:03:38Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.1/SteveCFDNS_v1.1.1_b8.ipa",
+          "size": 20049755,
+          "localizedDescription": "## SteveCFDNS v1.1.1 (Build 8)\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.2.0`**：macOS 输入框切换为原生 AppKit `NSTextView` 多行编辑器，彻底修复中文 IME 组合态误提交、发送后草稿残留与 `⌘ + Return` 换行问题，支持自定义 `Return` / `⌘ + Return` 发送快捷键、剪贴板图片/文件粘贴与长文本自动转附件；新增 4 套 Cloudflare 运维对话模板、双端原生 `Speech` 语音输入（含 5 语种麦克风与语音识别权限说明）、macOS 助手偏好设置内置 HTTP/SSE MCP 客户端、ImageIO 图片归一化与 EXIF/GPS 隐私脱敏、PDF 导入、iOS `PhotosPicker`、按会话持久化草稿附件、非视觉模型发图护栏、15 分钟长推理流式超时、单条回复与整段对话 PNG 图片导出、macOS 快捷操作（`⌘N` / `⌘K` / `⌘.` / `⌘⇧C`），并修复 macOS Private Cloud Compute 权限检测。\n- **全项目 5 语种完整本地化（简体中文 · 繁體中文 · English · 日本語 · 한국어）**：将 iOS、macOS、桌面小组件、快捷指令、云平台工作区、告警中心、",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-07T01:54:54Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.0/SteveCFDNS_v1.1.0_b7.ipa",
+          "size": 19769294,
+          "localizedDescription": "## SteveCFDNS v1.1.0 (Build 7)\n\n### 更新内容 / What's New\n- **Cloudflare 开发者平台工作区（iOS & macOS）**：双端新增「云平台」入口，覆盖账户免费额度仪表盘（Workers / D1 / Durable Objects 20:1 WebSocket 计费核算）、Workers 完整详情管理（Bindings / Cron / Custom Domains / Routes / 部署历史 / 实时 Tail / 删除）、D1 SQL 控制台、Workers KV 前缀搜索与键值编辑、R2 存储桶、Durable Objects、Cloudflare Pages（重试与回滚）、WAE SQL 控制台、Turnstile 与 Zero Trust Access。\n- **AI 运维助手升级**：工具扩展至 14 个只读工具 + 11 个内联审批写工具、3 个端侧 `FoundationModels` 工具及第 9 套内置 Skill（账户免费额度与平台资源巡检）；新增实时工作区上下文感知、作用域优先跨会话记忆、输入栏 `+` 一键附带域名快照/最近错误日志分析、1 小时免审批实时徽章与收回、Cloudflare 专属改写动作及 Markdown 代码块直达操作（`wirefilter` / `sql` / `wa",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
@@ -5901,6 +6139,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_02_home_shared_drives.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_03_account_folder.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_04_account_drives.webp"
+      ]
+    },
+    {
+      "name": "TiebaArc",
+      "bundleIdentifier": "com.tieba.arc",
+      "developerName": "Tesget512",
+      "subtitle": "贴吧第三方客户端",
+      "localizedDescription": "百度贴吧 iOS/iPadOS 原生第三方客户端（非官方，SwiftUI+UIKit）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Tesget512/TiebaArc/main/assets/branding/source/tiebaarc-reference.png",
+      "tintColor": "#37D1B8",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.9",
+          "date": "2026-12-10T03:52:02Z",
+          "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.9/TiebaArc-1.1.9-adhoc.ipa",
+          "size": 9621903,
+          "localizedDescription": "# TiebaArc 1.1.9 Release Note\n\n本次合并发布 1.1.6、1.1.7、1.1.8 与 1.1.9 的更新内容，重点改善楼层排版、表情显示、更新日志可读性与列表浏览体验。\n\n## 新功能\n\n### 首页与阅读\n\n- 新增“吧名层级显示”开关，可在设置向导、设置页与首页菜单中控制；开启后使用吧图标、吧名和统计作为主视觉，不再显示作者与时间等次级信息。\n\n### 更新日志\n\n- 完整 Release Note 支持 Markdown 标题、列表、引用、分隔线、代码块与行内链接，长内容阅读更清晰。\n\n## 修复\n\n### 楼层与图片\n\n- 修复贴吧图片表情与正文基线不一致、显示上浮的问题；原生 Emoji 保持系统标准排版。\n- 修复楼层作者用户名、等级和点赞信息与头像中轴不对齐的问题。\n- 压缩带楼中楼回复的楼层间距，减少正文、回复预览与楼层底栏之间的多余留白。\n- 修复紧凑缩略图和多图网格在窄宽度下被横向裁切，以及帖子滚动后图片异常缩小。\n\n### 吧内浏览与导航\n\n- 修复“按发帖时间”排序可能被旧帖插入的问题，列表时间现在与当前排序方式一致。\n- 恢复吧页系统原生下拉刷新，并在右下角提供可随滚动自动隐藏的 Liquid Glass 刷新按钮；点击后会先回到顶部再刷新。\n- 重按“发现”可从子页面返回首页；即使首页仍在惯性滚动，也会立即回顶或刷新。\n\n#",
+          "minOSVersion": "17.0",
+          "buildVersion": "19",
+          "buildNumber": "19"
+        },
+        {
+          "version": "1.1.8",
+          "date": "2026-12-10T02:14:01Z",
+          "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.8/TiebaArc-1.1.8-adhoc.ipa",
+          "size": 9620643,
+          "localizedDescription": "# TiebaArc 1.1.8 Release Note\n\n本次合并发布 1.1.6、1.1.7 与 1.1.8 的更新内容，重点改善楼层排版、更新日志可读性与列表浏览体验。\n\n## 新功能\n\n### 首页与阅读\n\n- 新增“吧名层级显示”开关，可在设置向导、设置页与首页菜单中控制；开启后使用吧图标、吧名和统计作为主视觉，不再显示作者与时间等次级信息。\n\n### 更新日志\n\n- 完整 Release Note 支持 Markdown 标题、列表、引用、分隔线、代码块与行内链接，长内容阅读更清晰。\n\n## 修复\n\n### 楼层与图片\n\n- 修复楼层作者用户名、等级和点赞信息与头像中轴不对齐的问题。\n- 压缩带楼中楼回复的楼层间距，减少正文、回复预览与楼层底栏之间的多余留白。\n- 修复紧凑缩略图和多图网格在窄宽度下被横向裁切，以及帖子滚动后图片异常缩小。\n\n### 吧内浏览与导航\n\n- 修复“按发帖时间”排序可能被旧帖插入的问题，列表时间现在与当前排序方式一致。\n- 恢复吧页系统原生下拉刷新，并在右下角提供可随滚动自动隐藏的 Liquid Glass 刷新按钮；点击后会先回到顶部再刷新。\n- 重按“发现”可从子页面返回首页；即使首页仍在惯性滚动，也会立即回顶或刷新。\n\n### iPad\n\n- 改善 iPadOS 17/18 和窄分屏下的导航与卡片宽度适配。\n\n## 构建与分发\n\n- ",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1.7",
+          "date": "2026-12-10T01:39:17Z",
+          "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.7/TiebaArc-1.1.7-adhoc.ipa",
+          "size": 9608552,
+          "localizedDescription": "# TiebaArc 1.1.7 Release Note\n\n本次合并发布 1.1.6 与 1.1.7 的更新内容，重点改善吧内阅读密度、列表交互与大屏布局。\n\n## 新功能\n\n### 首页与阅读\n\n- 新增“吧名层级显示”开关，可在设置向导、设置页与首页菜单中控制；开启后使用吧图标、吧名和统计作为主视觉，不再显示作者与时间等次级信息。\n\n## 修复\n\n### 楼层与图片\n\n- 进一步压缩楼层间距，尤其是带楼中楼回复的楼层，减少正文、回复预览与楼层底栏之间的多余留白。\n- 修复紧凑缩略图和多图网格在窄宽度下被横向裁切，以及帖子滚动后图片异常缩小。\n- 修复带楼中楼回复时，正文、回复预览与楼层信息间距不一致的问题。\n\n### 吧内浏览与导航\n\n- 修复“按发帖时间”排序可能被旧帖插入的问题，列表时间现在与当前排序方式一致。\n- 恢复吧页系统原生下拉刷新，并在右下角提供可随滚动自动隐藏的 Liquid Glass 刷新按钮；点击后会先回到顶部再刷新。\n- 重按“发现”可从子页面返回首页；即使首页仍在惯性滚动，也会立即回顶或刷新。\n\n### iPad\n\n- 改善 iPadOS 17/18 和窄分屏下的导航与卡片宽度适配。",
+          "minOSVersion": "17.0"
+        }
       ]
     },
     {
@@ -6720,6 +6996,36 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
+      ]
+    },
+    {
+      "name": "再漫画X",
+      "bundleIdentifier": "io.github.funkeyyou.zaix",
+      "developerName": "funkeyyou",
+      "subtitle": "再漫画第三方",
+      "localizedDescription": "再漫画（zaimanhua.com）第三方客户端（非官方）：漫画与轻小说阅读，支持 AI 搜索。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/funkeyyou/zaimanhua/zaimanhua/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2FCABD",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.6.1",
+          "date": "2026-11-17T08:58:09Z",
+          "downloadURL": "https://github.com/funkeyyou/zaimanhua/releases/download/v2.6.1/ZAI-X-ios-unsigned.ipa",
+          "size": 27540045,
+          "localizedDescription": "・上下滑动模式支持双指缩放功能＆连续阅读功能（[issue#7](https://github.com/funkeyyou/zaimanhua/issues/7)）",
+          "minOSVersion": "15.0",
+          "buildVersion": "26100",
+          "buildNumber": "26100"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-11-16T18:24:28Z",
+          "downloadURL": "https://github.com/funkeyyou/zaimanhua/releases/download/v2.5.0/ZAI-X-ios-unsigned.ipa",
+          "size": 27528605,
+          "localizedDescription": "照顾一下折叠机用户看条漫的体验。",
+          "minOSVersion": "15.0"
+        }
       ]
     },
     {
