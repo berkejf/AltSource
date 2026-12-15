@@ -1,7 +1,7 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 184 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 183 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -412,6 +412,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.7.1",
+          "date": "2026-12-15T09:09:42Z",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.1/Enji-0.7.1-ios.ipa",
+          "size": 13744146,
+          "localizedDescription": "## 本次更新\n\n- 升级底层框架至 Bern 0.6.2，修复 Windows `.msi` 安装包在双击覆盖安装时偶发 Windows Installer Error 2349 安装失败的问题，并移除安装过程约 40 秒的系统还原点卡顿。\n- 全面支持使用新版 `.msi` 直接原地覆盖升级旧版单文件 `-setup.exe` 与历史 `.msi` 安装：自动校验文件版本与哈希替换新版主程序及运行库，并自动清理旧版遗留的 `uninstall.exe` 与系统“设置 > 应用”重复卸载项。\n- 修复 Windows 端嵌套通顶覆盖层被外层标题栏下推及窗口失活时标题栏图标异常半透明的问题。\n\n## What's new\n\n- Upgraded the underlying framework to Bern 0.6.2, fixing Windows Installer Error 2349 failures during interactive `.msi` installations and removing the 40-second System Restore Point stall.\n- Enabled seamless in-place `.msi` upgrades over both legacy single-file `-setup.exe` install",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.7.0",
+          "date": "2026-12-15T03:10:58Z",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.0/Enji-0.7.0-ios.ipa",
+          "size": 13744752,
+          "localizedDescription": "## 本次更新\n\n- 新增歌曲与歌词复制菜单：所有歌曲右键菜单（列表、播放记录、听歌排行、播放队列等）新增「复制歌曲名」与「复制歌手名」；歌词页面支持右键或长按任意一句歌词，快速「复制歌词原文」或「复制歌词翻译」（当该句包含翻译时显示）。\n- 支持多账号切换、个人资料与歌单编辑，以及动态头像与动态歌单封面（全六端原生动态 WebP 播放与直传）（#53）。\n- 新增全平台与移动端定时关闭功能（#56）。\n- 外观设置新增封面光效开关并覆盖全部封面视图（#57）。\n- 修复 iPad 播放页顶栏按钮落入安全区与点击热区偏小的问题（#55）。\n- 修复切歌时歌词滚动索引与浏览态未同步复位的问题，并修复安卓端歌词列表初始定位死锁（#49）。\n- 修复响度归一化缓存复用、时长校验、192kHz 采样率处理与峰值软限幅问题（#54）。\n- 底层框架升级至 Bern 0.6.1：Windows 默认安装包切换为标准免 UAC 用户级 `.msi`（动态 CRT + App-Local 微软官方运行库 + 完整 PE 元数据），显著降低 Windows 安全中心误报；同步包含 Apple ImageIO 动态 WebP 帧游标修复、WinUI 3 浮层顶栏/工具栏对齐与多端稳定性优化。\n\n## What's new\n\n- Added copy context menus for songs an",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.6.0",
           "date": "2026-12-10T04:42:28Z",
           "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.6.0/Enji-0.6.0-ios.ipa",
@@ -420,22 +436,6 @@
           "minOSVersion": "16.0",
           "buildVersion": "0.6.0",
           "buildNumber": "0.6.0"
-        },
-        {
-          "version": "0.5.0",
-          "date": "2026-12-06T04:33:30Z",
-          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.5.0/Enji-0.5.0-ios.ipa",
-          "size": 16215371,
-          "localizedDescription": "## 本次更新\n\n- 修复桌面端（macOS / Windows / Linux）切换系统音频输出设备时声音停留在旧设备的问题：实时跟随系统默认输出设备无缝切换，并支持设备拔出断连与全部拔空后的自动挂起恢复（#44）。\n- 修复桌面端侧边栏调整宽度重启后不记忆的问题，并同步支持 Linux（GTK 4）原生侧边栏边缘拖拽调宽与重启恢复（#37）。\n- 新增自定义字体设置：支持分别自定义「界面字体」「歌词字体（含播放页、Mini 窗口与桌面歌词浮层）」「歌曲与作者字体」，支持搜索选择系统已安装字体、导入外部 `.ttf` / `.otf` / `.ttc` 字体文件及删除回退默认（#38）。\n- 新增「搜索用户」分类与独立用户主页：展示用户基本信息、创建的歌单、收藏的歌单与公开听歌排行，并支持点击歌单创建者直接跳转用户主页（#39）。\n- 设置页底部版本卡片新增「检查更新」与「GitHub」入口，手动检查新版本并弹出更新日志与下载跳转（#40）。\n- 全平台统一支持在本地音乐的长按 / 右键菜单中直接删除 Enji 下载到本地的歌曲（同步清理音频、同名 `.lrc` 歌词与下载索引，含二次确认与播放中句柄释放）（#43）。\n- 新增本地音乐自动扫描：Android 支持全盘授权扫描本机共享存储，桌面端首次自动纳入系统音乐目录并提供一键扫描用户目录（内置系统/缓存噪点目录排除与短音频过",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.4.0",
-          "date": "2026-12-03T05:08:15Z",
-          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.4.0/Enji-0.4.0-ios.ipa",
-          "size": 15815248,
-          "localizedDescription": "## 本次更新\n\n- 新增 macOS、Windows（Win11 WinUI 3 与 Win10 XAML Islands 毛玻璃）与 Linux 三大桌面端原生 Mini 播放窗口：支持紧凑无边框置顶主条、鼠标悬停平滑拉出上方实时歌词与下方歌曲信息穿透条、内联音量条与滚轮调音、10 行播放列表抽屉、左右水平拉伸及位置宽度记忆，以及设置页的外观、毛玻璃与文字效果独立配置（感谢 `@hsbbcjaknwi` 在 #46 中的视觉与交互设计）。\n- 修复 Windows 10 与 Windows 11 设置页开关未贴右的问题，消除多余右侧留白，使开关与同卡片内的按钮、分段选择器及下拉框右边缘严格对齐。\n- 底层框架升级至 Bern 0.3.7（包含跨三端无边框置顶浮窗、附着穿透悬停条、独立窗口深浅色与毛玻璃支持等多项底层增强与修复）。\n\n## What's new\n\n- Added native desktop Mini Player windows for macOS, Windows (Win11 WinUI 3 and Win10 XAML Islands frosted glass), and Linux: features a compact borderless always-on-top bar, smooth hover expansion for an upper ",
-          "minOSVersion": "16.0"
         }
       ]
     },
@@ -449,6 +449,16 @@
       "tintColor": "#D54133",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.10",
+          "date": "2026-12-15T08:44:23Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+          "size": 7106333,
+          "localizedDescription": "## Erosion-CN v1.0.10 (Build 35)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issue",
+          "minOSVersion": "26.0",
+          "buildVersion": "35",
+          "buildNumber": "35"
+        },
         {
           "version": "1.0.9",
           "date": "2026-12-12T13:21:44Z",
@@ -468,16 +478,6 @@
           "minOSVersion": "26.0",
           "buildVersion": "33",
           "buildNumber": "33"
-        },
-        {
-          "version": "1.0.7",
-          "date": "2026-11-25T03:13:04Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.7/Erosion_v1.0.7_Bilingual.ipa",
-          "size": 6948364,
-          "localizedDescription": "## Erosion-CN v1.0.7 (Build 32)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Expanded Built-In Splash Ad Blocker Paths (`AdCacheBlockerView`) / 扩充主流应用内置开屏广告路径识别** *(Thanks to [@oooasis](https://github.com/oooasis) and [@itmubai](https://github.com/itmubai) for testing and sharing in [#58](https://github.c",
-          "minOSVersion": "26.0",
-          "buildVersion": "32",
-          "buildNumber": "32"
         }
       ],
       "appPermissions": {
@@ -714,29 +714,27 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.9",
+          "date": "2026-12-15T07:01:50Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.9/Getipa-unsigned.ipa",
+          "size": 1287251,
+          "localizedDescription": "Getipa v1.0.9 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.8",
+          "date": "2026-12-15T03:45:53Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.8/Getipa-unsigned.ipa",
+          "size": 1082737,
+          "localizedDescription": "Getipa v1.0.8 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.7",
           "date": "2026-12-14T03:39:29Z",
           "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.7/Getipa-unsigned.ipa",
           "size": 966564,
           "localizedDescription": "Getipa v1.0.7 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.6",
-          "date": "2026-12-13T23:54:15Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.6/Getipa-unsigned.ipa",
-          "size": 881665,
-          "localizedDescription": "Getipa v1.0.6 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0",
-          "buildVersion": "7",
-          "buildNumber": "7"
-        },
-        {
-          "version": "1.0.5",
-          "date": "2026-12-13T12:04:55Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.5/Getipa-unsigned.ipa",
-          "size": 794245,
-          "localizedDescription": "Getipa v1.0.5 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
           "minOSVersion": "16.0"
         }
       ]
@@ -929,50 +927,43 @@
     {
       "name": "HentaiPark",
       "bundleIdentifier": "com.hentaipark.hentaiPark",
-      "developerName": "twobirdsfly",
+      "developerName": "drdon1234",
       "subtitle": "图集与视频聚合客户端",
       "localizedDescription": "跨平台内容聚合客户端，把图集、视频、音声、小说等资源集中到一处，支持聚合搜索、排行榜、订阅追更与离线下载。内容面向成年人，请自行确认所在地法律法规与年龄限制。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/twobirdsfly/Hentai-Park@main/assets/branding/app_icon.png",
+      "iconURL": "https://github.com/twobirdsfly.png?size=460",
       "tintColor": "#38AFD0",
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.17.0",
-          "buildVersion": "91",
-          "date": "2026-12-14",
-          "localizedDescription": "## 中文\r\n\r\n### 新功能\r\n\r\n- 新增 Linux 桌面预览版，可在 Ubuntu 26.04 x86_64 上安装。\r\n- Android 可直接阅读 EhViewer 等应用的漫画文件夹，自动读取 ComicInfo.xml，原文件保持只读。\r\n- iOS 和 macOS 可浏览 E-Hentai 原站收藏夹，收藏作品时可指定目标夹。\r\n- Android、iOS、macOS 和 Windows 支持检查和更新第三方站点，也可批量启停、分类、排序和卸载站点。\r\n- 新增睡时游戏站，支持搜索、标签筛选和查看资源更新。\r\n\r\n### 改进\r\n\r\n- Android 发现页将搜索和筛选收进工具栏，选中的筛选项会显示勾选标记。\r\n- 直链视频下载遇到短暂断流时会自动重试，服务器支持续传时可从断点继续。\r\n- Web 支持在可信局域网内通过 HTTP 访问，并可通过 Docker Compose 单文件部署。\r\n- 备份可用密码加密，恢复时仍可导入旧版明文备份。\r\n\r\n### 修复\r\n\r\n- 修复 E-Hentai 部分原图无法加载，以及旧备份中部分站点的 Cookie 索引不完整导致恢复失败的问题。\r\n- 修复 Windows 标题栏可拖动区域过小，以及使用 mihomo 默认 IPv6 虚拟地址时站点连接失败的问题。\r\n- 修复 Android 设置带用户名和密码的代理后，",
-          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.0/HentaiPark-0.17.0-91-ios-arm64-unsigned.ipa",
-          "size": 19292845,
+          "version": "0.17.1",
+          "date": "2026-12-15T05:45:09Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.1/HentaiPark-0.17.1-92-ios-arm64-unsigned.ipa",
+          "size": 19565475,
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- Windows 支持最小化到系统托盘、订阅更新系统通知，以及酒馆模型列表获取、消息分支和回滚。\n- Linux 新增浅色与深色主题切换、系统媒体控制（MPRIS）以及站点首页推荐视图。\n- Web 新增系统媒体控制，支持通过浏览器或系统媒体控件控制播放。\n\n### 改进\n\n- Android 发现页支持首屏快照预加载与有序刷新，统一作品卡片排版并将续看进度集中显示在继续看卡片内。\n- Android、iOS、macOS、Windows、Linux 和 Web 优化了设置页分组、封面网格排版、无限滚动和筛选交互。\n- 改进各平台站点访问验证与挑战重试处理，减少需要手动验证的次数。\n\n### 修复\n\n- 修复部分站点分页链接重复导致的循环加载问题，以及无痕模式下发现页缓存未隔离的问题。\n- 修复部分场景下站点验证超时或误判导致的内容无法加载问题。\n\n## English\n\n### New\n\n- Windows adds minimize to system tray, subscription update notifications, and Tavern model list loading, message branching and rollback.\n- Linux adds light and dark theme switching, ",
           "minOSVersion": "15.0",
-          "buildNumber": "91"
+          "buildVersion": "92",
+          "buildNumber": "92"
         },
         {
-          "version": "0.16.1",
-          "buildVersion": "90",
-          "date": "2026-12-07",
-          "localizedDescription": "## 中文\r\n\r\n### 新功能\r\n\r\n- 每个站点都可以单独设置 User-Agent、添加 HTTPS 请求头和手动导入 Cookie。\r\n\r\n### 修复\r\n\r\n- 修复 iOS 打开 91 视频等站点时，完成原站验证后仍无法重新读取内容的问题。\r\n- 修复 SWAG 短视频在原生播放器中可能一直停在首帧或无法起播的问题。\r\n\r\n## English\r\n\r\n### New\r\n\r\n- Each site now has settings for a custom User-Agent, HTTPS request headers, and manual cookie import.\r\n\r\n### Fixes\r\n\r\n- Fixed an issue on iOS where content from sites such as 91porn could still fail to load after completing site verification.\r\n- Fixed SWAG short videos getting stuck on the first frame or failing to start in the native player.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
-          "size": 15545295,
-          "minOSVersion": "15.0",
-          "buildNumber": "90"
+          "version": "0.15.6",
+          "date": "2026-12-05T19:42:57Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
+          "size": 18053575,
+          "localizedDescription": "## 中文\r\n\r\n### 新功能\r\n- Android 可以从 Pornhub 作者页按原站顺序播放全部视频，也可以从书架继续上次的队列和进度。无痕播放时，队列位置仅保留在当前会话中。\r\n\r\n### 修复\r\n- 修复查看开源许可证后界面意外变成英文的问题。跟随系统语言时，世界书术语也会随语言切换。\r\n- 修复应用检查更新时提示“软件版本信息无效”的问题。\r\n- 修复 Windows 上部分 AI 短剧无法获取播放地址，以及站点请求失败时看不到原始错误提示的问题。\r\n- 修复 Windows 打开站点后关闭窗口可能卡在“应用正在关闭”的问题。\r\n- Windows 快捷方式、任务栏、标题栏和安装程序现在显示应用图标。\r\n\r\n### 插件更新\r\n- Pornhub 0.0.14 支持逐页浏览作者的完整视频列表。\r\n\r\n### 注意事项\r\n- 如果旧版应用提示“软件版本信息无效”，请从本次 GitHub 发布页下载适合设备的安装包并覆盖安装。\r\n\r\n## English\r\n\r\n### New\r\n- On Android, play all videos from a Pornhub creator in their original order, or resume the queue and playback position from your library. In incogni",
+          "minOSVersion": "15.0"
         },
         {
-          "version": "0.16.0",
-          "buildVersion": "89",
-          "date": "2026-12-07",
-          "localizedDescription": "## 中文\r\n\r\n### 新功能\r\n- iPhone、iPad 与 macOS 提供原生客户端。可使用书库、收藏、阅读、播放与站点插件。\r\n\r\n### 改进\r\n- Android 手机和平板更新为原生界面，继续使用原应用的书库、进度及下载。\r\n- Windows 和 Web 更新书库、下载及备份界面。\r\n\r\n### 修复\r\n- 修复 Android 黑料网文章内的视频起播失败。\r\n- 修复 JMComic 在首页加载时未正确发送线路所需信息的问题。\r\n\r\n### 插件更新\r\n- JMComic 更新到 0.0.14，色文网更新到 0.0.12。\r\n\r\n### 注意事项\r\n- iPhone 和 iPad 的 unsigned IPA 需要侧载签名，覆盖安装时使用与原包一致的 Bundle ID 和签名身份。\r\n- macOS ZIP 是原型体验包，采用临时签名，尚未通过 Apple 公证。\r\n\r\n## English\r\n\r\n### New\r\n- Native clients are available for iPhone, iPad, and macOS, with access to the library, favorites, reading, playback, and site plugins.\r\n\r\n### Improvements\r\n- Android phones ",
-          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.0/HentaiPark-0.16.0-89-ios-arm64-unsigned.ipa",
-          "size": 15463896,
-          "minOSVersion": "15.0",
-          "buildNumber": "89"
+          "version": "0.15.5",
+          "date": "2026-11-29T00:11:59Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.5/HentaiPark-0.15.5-86-ios-arm64-unsigned.ipa",
+          "size": 18037274,
+          "localizedDescription": "## 中文\n\n### 新功能\n- 在作品详情选择多个标签后，可在支持的站点搜索同时包含这些标签的作品；订阅入口也会随站点支持的功能显示。\n\n### 改进\n- 折叠屏和分屏布局会按可用窗口、铰链及系统栏调整；从发现页返回时可继续浏览原来的位置。\n- Windows 可从文章详情阅读正文，从游戏详情进入在线游戏或资源渠道，从角色卡打开或开始本地酒馆会话。\n- Windows 与移动端可交换阅读标注、酒馆资源、编辑历史和会话；Web 与 Android 可交换收藏分类、进度、历史、标注、订阅、酒馆、共享设置和选择导出的站点登录状态。部分项目无法恢复时会显示提示。\n\n### 修复\n- 修复 Android 视频全屏后意外转回竖屏并重新加载，以及分屏、切到后台后播放和恢复进度异常的问题。\n- 修复部分网络下媒体无法连接，以及 iOS 中文字体回退与小说排版异常的问题。\n- 修复 Windows 分发包缺少界面资源导致的启动崩溃，以及备份恢复被中断后设置、站点会话与书库状态不一致的问题。\n- Web 导出的备份会排除酒馆模型连接、参数和 API 密钥；导入旧文件时会保留本机模型配置。\n\n### 插件更新\n- E-Hentai 0.0.23、nhentai 0.0.14、禁漫天堂 0.0.13、绅士漫画 0.0.9 支持按多个标签筛选作品。\n- 51吃瓜网、黑料网、每日大赛均更新至 0.0.11",
+          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
-          "NSPhotoLibraryAddUsageDescription": "Save the selected page to your photo library."
-        }
+        "privacy": {}
       }
     },
     {
@@ -1183,52 +1174,6 @@
       ]
     },
     {
-      "name": "INSAV",
-      "bundleIdentifier": "com.ios151.insav",
-      "developerName": "ios151",
-      "subtitle": "四站点聚合的原生影视客户端",
-      "localizedDescription": "INSAV 的第三方原生客户端，SwiftUI 编写，iPhone / iPad 通用。适配主站、无码站、动漫站与 4K 站，支持浏览搜索、系统原生播放器（画中画 / AirPlay）、调用外部播放器、整部下载离线观看，以及登录、收藏与订阅。",
-      "iconURL": "https://raw.githubusercontent.com/ios151/Insav-releases/main/icon.png",
-      "tintColor": "#91C930",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.3.2",
-          "date": "2026-12-10T00:49:29Z",
-          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.2-7/Insav-unsigned.ipa",
-          "size": 1641977,
-          "buildVersion": "7",
-          "buildNumber": "7",
-          "localizedDescription": "## 1.3.2 (build 7)\n\n- 连不上时的提示更清楚了：「安全连接失败（证书）」现在会说明是哪种原因、该怎么办，比如手机系统里的证书名单太旧、需要更新 iOS，或者是代理 / 抓包工具在解密。提示末尾带一个诊断码（形如 -1202），截图发给作者就能看出是哪种\n- 修复：手机系统的证书名单太旧时，原来会误弹「检测到抓包」，让人去关脚本，其实关了也没用；现在不再弹，改成告诉你更新 iOS\n- 其余功能同 1.3.1 (6)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.3.1",
-          "date": "2026-11-13T05:33:07Z",
-          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.1-6/Insav-unsigned.ipa",
-          "size": 1634598,
-          "buildVersion": "6",
-          "buildNumber": "6",
-          "localizedDescription": "## 1.3.1 (build 6)\n\n- 修复无码站打不开：无码站的域名会不定期更换，原来的自动发现方式已经失效，导致一直连不上；现在改成每次从官方的跳转页现取最新域名，换域名也能自动跟上，发现不了时提示里会说清楚卡在哪一步\n- 其余功能同 1.3.0 (5)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-11-10T18:39:00Z",
-          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.0-5/Insav-unsigned.ipa",
-          "size": 1630941,
-          "buildVersion": "5",
-          "buildNumber": "5",
-          "localizedDescription": "## 1.3.0 (build 5)\n\n- 新增外部字幕：详情页的圆按钮行里多了「字幕」按钮（主站和无码站的片才有，4K 站和动漫站没有番号，没有这个按钮）。点开按番号去外部字幕库搜，选一份马上显示在画面上，可以调同步（提前 / 延后 0.5 秒、5 秒）；选过的字幕下次打开同一部片自动用，不用再搜\n- 下载时会把选好的字幕一起存：离线播放也有字幕；存到「文件」App 的下载，成品旁边还会放一份同名 .srt，Infuse、VLC 这类播放器会自动识别\n- 用 SenPlayer、Lumenic、Infuse 播放时，自动带上选好的字幕（它们读的是原字幕文件，不带这里调的同步）\n- 搜字幕只会把番号发给外部字幕库，别的信息不发；只在打开字幕面板时才搜\n- 其余功能同 1.2.0 (4)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
       "name": "IPA Watch",
       "bundleIdentifier": "org.ipawatch.app",
       "developerName": "ahalotaibi",
@@ -1238,6 +1183,14 @@
       "tintColor": "#2934CB",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.3.5",
+          "date": "2026-12-15T05:57:07Z",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.5/IPA-Watch-1.3.5-unsigned.ipa",
+          "size": 6871426,
+          "localizedDescription": "## What’s New\n- Open folders inline in My Apps and Sources, with item counts.\n- Check All refreshes your sources and checks your tracked apps together. Browsing sources won’t add apps to My Apps automatically.\n- Checks and IPA downloads can continue in the background, with check progress in the Dynamic Island on supported iPhones.\n- Redesigned What’s New and cleaner version labels. Your theme stays the same.\n\n## شنو الجديد\n- افتح مجلدات تطبيقاتي والسورسات داخل القائمة، وشوف عدّاد محتويات كل مجلد.\n- زر Check All يحدّث السورسات المضافة ويفحص التطبيقات اللي تتابعها، بدون إضافة تطبيقات السورسات تل",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.3.4",
           "date": "2026-12-13T11:28:51Z",
@@ -1254,14 +1207,6 @@
           "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.3/IPA-Watch-1.3.3-unsigned.ipa",
           "size": 6633185,
           "localizedDescription": "- Fixed update checks for redirected GitLab downloads, including VyseTV.\n- Added KeyReach to Featured Apps so you can track its updates from the official GitHub releases.\n\nThe IPA is unsigned and requires signing before installation.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.3.2",
-          "date": "2026-12-12T04:56:10Z",
-          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.2/IPA-Watch-1.3.2-unsigned.ipa",
-          "size": 5402134,
-          "localizedDescription": "- Fixed Mark as Installed so confirmed updates save correctly.\n- Matching versions with no build number are shown as a note, not a failed check.\n- Removed duplicate source results. Your current source stays in place if no verified alternative is found.\n- Optional AI Search now supports your own key for OpenRouter, Gemini, or a custom provider. Regular search works without it.\n\nThe IPA is unsigned and requires signing before installation.",
           "minOSVersion": "16.0"
         }
       ]
@@ -1536,6 +1481,34 @@
       ]
     },
     {
+      "name": "Jellume",
+      "bundleIdentifier": "app.altriayu.jellume",
+      "developerName": "Altria",
+      "subtitle": "Jellyfin 和 Emby 媒体库客户端",
+      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "tintColor": "#30BA34",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.19.4",
+          "date": "2026-12-14T16:51:35Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.19.4%2B121-g6479c54d716b/Jellume-1.19.4-ios-unsigned.ipa",
+          "size": 22231269,
+          "buildVersion": "121",
+          "buildNumber": "121",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.19.4+121-g6479c54d716b",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
+      ]
+    },
+    {
       "name": "Kazumi",
       "bundleIdentifier": "com.example.kazumi",
       "developerName": "Predidit",
@@ -1631,6 +1604,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.8.14",
+          "date": "2026-12-15T03:27:15Z",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.14/Kite.ipa",
+          "size": 25334640,
+          "localizedDescription": "## What's new in 0.8.14\n\n\n- **Camera and police warnings you can see from the corner of your eye:** when a speed\n  camera, red light camera or police report is coming up, the road up to it is painted in its\n  colour (yellow for cameras, blue for police and speed traps) and the edge of the screen glows\n  in the same colour. The glow grows and beats faster as you get closer, then fades once you\n  pass, turning Kite's teal for a moment if you went past under the limit.\n- **Red means too fast:** over a camera's limit, the road, the glow and the speed box all turn\n  red. Inside an average speed che",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.8.13",
           "date": "2026-12-14T17:31:47Z",
           "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.13/Kite.ipa",
@@ -1644,14 +1625,6 @@
           "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.12/Kite.ipa",
           "size": 25284431,
           "localizedDescription": "## What's new in 0.8.12\n\n\n- **Smart search is answered on the phone only:** the \"Google's AI\" choice is gone. Google\n  stopped letting new free keys use its AI with Google Maps, so it only ever said \"Google's AI\n  couldn't answer that.\" The phone now always answers (Apple Intelligence on iPhones that have\n  it, simple word matching otherwise), and any Google key saved in Kite is wiped from the phone.\n- **Fixed: a finished offline map looked like it was still downloading.** On iPhone, every launch\n  showed \"Downloading offline map 98%\" at the top and buzzed. Kite now only says it's\n  downloadin",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.8.11",
-          "date": "2026-12-14T05:08:37Z",
-          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.11/Kite.ipa",
-          "size": 25323465,
-          "localizedDescription": "## What's new in 0.8.11\n\n\n- **Fixed: Kite crashed when starting a big offline download on iPhone,** and then on every\n  launch after. Asking iOS to keep the download going in the background was done in a way iOS\n  refuses. It is now asked the right way, and if iOS ever refuses again Kite just carries on\n  without it instead of closing.\n- **A big download cut short while starting now finishes itself:** any missing pieces are added\n  the next time Kite opens, so the whole area really ends up on the phone.\n\n\n---\nUnsigned app for sideloading. Download **Kite.ipa** below and install it with AltStor",
           "minOSVersion": "16.0"
         }
       ]

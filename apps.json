@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 184 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 183 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -294,7 +294,9 @@
           "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
           "size": 1274099672,
           "localizedDescription": "### What's new\r\n- **Profiles**: keep several Androids on one device, each with its own apps, accounts, files and snapshots. Home's Snapshots row is now Profiles. A choice applies at the next start, so Andarium asks to be closed and reopened. Home Screen icons, Shortcuts and Search open apps only in the profile they belong to.\r\n- **Display**: Resolution, Screen area and 120 Hz now sit together under Display on Home (120 Hz moves out of Performance and shows on a ProMotion iPhone or iPad only for resolutions that support it).\r\n- **Performance**: apps open up to 20% faster than in 1.2. With JIT, ",
-          "minOSVersion": "26.0"
+          "minOSVersion": "26.0",
+          "buildVersion": "20",
+          "buildNumber": "20"
         },
         {
           "version": "1.2",
@@ -302,9 +304,7 @@
           "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
           "size": 1269242800,
           "localizedDescription": "### What's new\r\n- **Screen area**: Android now fills the whole screen by default. Choose Safe area, Extend to bottom or Whole screen under Screen area on Home.\r\n- **JIT**: JIT now turns on by itself when StikDebug attaches: on iPhone and iPad, tap Turn on JIT in Performance on Home. JIT improves CPU performance by more than 100% while reducing host load by about 5%. 32-bit apps run much slower with JIT, so leave JIT off if you use them. JIT is optional and experimental.\r\n- **Keep media playing**: music and podcasts now keep playing after you leave Andarium, with controls on the Lock Screen and",
-          "minOSVersion": "26.0",
-          "buildVersion": "19",
-          "buildNumber": "19"
+          "minOSVersion": "26.0"
         },
         {
           "version": "1.1",
@@ -421,6 +421,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.5.30",
+          "date": "2026-12-15T04:23:25Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
+          "size": 25307024,
+          "localizedDescription": "- 升级Flutter版本\r\n- 新增全局字体大小调节功能\r\n- 新增过渡动画\r\n- 新增共享元素过渡动画\r\n- 观看记录在长按删除的基础上添加单独的删除按钮",
+          "minOSVersion": "12.0"
+        },
+        {
           "version": "1.5.29",
           "date": "2026-12-03T00:07:41Z",
           "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
@@ -434,14 +442,6 @@
           "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.28/anich-ios-no_sign-1.5.28.ipa",
           "size": 41232889,
           "localizedDescription": "- 播放信息中新增软硬解码状态显示功能\r\n- 画廊来源地址支持点击复制\r\n- 修复画廊每次打开详情评论都会重新加载的问题\r\n- 修复部分线路花屏或缺少前几秒画面的问题\r\n- 修复处于画中画模式时弹幕开关被隐藏的问题\r\n- 修复打开线路面板导致界面卡死的问题\r\n- 修复线路面板部分视频无法正确探测大小的问题\r\n- 修复线路面板无法正确显示错误码的问题\r\n- 修复触控板无法双指滑动滚动的问题 (#107)\r\n- 升级battery_plus的版本 (#106)",
-          "minOSVersion": "12.0"
-        },
-        {
-          "version": "1.5.27",
-          "date": "2026-10-05T03:15:29Z",
-          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.27/anich-ios-no_sign-1.5.27.ipa",
-          "size": 41226765,
-          "localizedDescription": "- 修复内存泄漏的问题",
           "minOSVersion": "12.0"
         }
       ],
@@ -545,13 +545,29 @@
       "versions": [
         {
           "version": "1.9.2",
-          "buildVersion": "192",
           "date": "2026-12-14T14:57:32Z",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
           "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.9.2/ApexDrama-1.9.2_ios_unsigned.ipa",
           "size": 20784224,
+          "localizedDescription": "## 本次更新\n\n- **播放自动恢复**：卡顿 20 秒或起播失败时自动换备用地址、重新取址，各最多一次\n- **分类筛选面板**：按体裁场景加载，不再出现「内容暂时不可用」\n- **筛选空结果提示**：如实提示没有内容，不再误报网络错误\n- **筛选分组单选**：左侧每组单选；桌面端筛选栏改为紧凑下拉一屏放下\n- **记住上次体裁**：下次打开分类页仍停在该场景\n- **详情页点播等待**：分集未加载完时点播放先等待，不再误报未开播\n- **下载超时计时**：按数据块重置，慢速下载不再被 30 秒掐断\n- **macOS 首次打开**：包内附「首次打开.command」，双击清除隔离标记并打开\n- **更新弹窗**：去掉下载徽章、链接等原始 Markdown，只留更新说明\n- **取址签名**：切回随包内置，预发布请重点试起播\n- **覆盖安装**：收藏与观看记录不受影响\n\n## What's Changed\n* feat(player): 补齐播放失败与卡顿自动恢复链路 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/109\n* fix(category): 按体裁场景加载筛选面板并修正空结果提示 by @Sxuan-Coder in https://github.com/Sxuan",
           "minOSVersion": "15.0",
+          "buildVersion": "192",
           "buildNumber": "192"
+        },
+        {
+          "version": "1.9.1",
+          "date": "2026-12-10T09:11:58Z",
+          "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.9.1/ApexDrama-1.9.1_ios_unsigned.ipa",
+          "size": 20743931,
+          "localizedDescription": "## 本次更新\n\n- **修复 macOS / iOS 视频黑屏**：v1.9.0 误把视频插件打成了空实现，画面全黑；本版已恢复，播放与弹幕正常\n- 增加发布包校验，防止同类问题再次进入正式版\n\n## What's Changed\n* feat(update): Linux 接入应用内更新与一键安装脚本 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/107\n\n\n## 多平台下载\n\n[![Android arm64](https://img.shields.io/badge/Android-arm64%20v8a-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.9.1/ApexDrama-v1.9.1-arm64-v8a.apk) [![Android armv7](https://img.shields.io/badge/Android-armeabi%20v7a-3DDC84?style=for-the-badge&logo=android&logoColor=white)](htt",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.8.2",
+          "date": "2026-12-06T17:02:17Z",
+          "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.8.2/ApexDrama-1.8.2_ios_unsigned.ipa",
+          "size": 20733516,
+          "localizedDescription": "## 本次更新\r\n\r\n**桌面端体验修复**\r\n\r\n- 移除桌面端误显示的电视焦点红框：它原本是给电视遥控器准备的，键鼠用户看着突兀，现在改为「电视遥控模式」开关控制\r\n- 电视 / 盒子首次启动自动开启该模式，手机与电脑默认关闭\r\n- 开关在「设置 → 外观与通用」和播放页的「播放设置」里都有，随时切换，立即生效\r\n\r\n**长按临时倍速修复**\r\n\r\n- 长按 → 临时倍速时，顶部指示器的时间现在会跟着播放实时走动，不再停在长按起点\r\n- 控制栏显示、焦点停在音量条上时，按住 → 恢复正常进入临时倍速，不会再把音量一路拉满\r\n\r\n**说明**\r\n\r\n- 支持直接覆盖安装，收藏与观看记录不受影响\r\n- 电视端默认开启依赖设备探测，个别机型未自动开启时可在设置中手动打开\r\n- iOS 包仍为未签名，首次打开需按包内说明操作",
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -998,8 +1014,8 @@
       "name": "BiliFast",
       "bundleIdentifier": "com.kaichuan.bilifast",
       "developerName": "KaiC",
-      "subtitle": "bilibili 第三方客户端，还是熟悉的味道，就是快了亿点点",
-      "localizedDescription": "从零写的 bilibili 第三方客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与哔哩哔哩无关。",
+      "subtitle": "BiliBili 第三方客户端，还是熟悉的味道，就是快了亿点点",
+      "localizedDescription": "从零写的 BiliBili 第三方客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与BiliBili无关。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
       "tintColor": "#B96827",
       "category": "entertainment",
@@ -1045,7 +1061,7 @@
       "name": "BiliSail",
       "bundleIdentifier": "dev.bilisail.bilisail",
       "developerName": "CKopoer",
-      "subtitle": "专注观看体验的跨平台 Bilibili 第三方客户端",
+      "subtitle": "专注观看体验的跨平台 BiliBili 第三方客户端",
       "localizedDescription": "支持视频、影视、直播和课程播放，提供多标签浏览、弹幕、云端观看历史、本地续播，以及下载队列和离线播放。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
       "tintColor": "#27B968",
@@ -1256,6 +1272,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.0",
+          "date": "2026-12-15T07:00:37Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.0/CarWithin-1.2.0-unsigned.ipa",
+          "size": 6662811,
+          "localizedDescription": "## CarWithin iOS 1.2.0（28）\n\n- 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n- BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n- 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n- 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n### 使用提示\n\n- 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n- 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n- 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。\n\n适用 iOS / iPadOS 16.0 及以上。下载 `CarWithin-1.2.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n- To sh",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.3",
           "date": "2026-12-14T02:38:20Z",
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.3/CarWithin-1.1.3-unsigned.ipa",
@@ -1269,14 +1293,6 @@
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.2/CarWithin-1.1.2-unsigned.ipa",
           "size": 6571136,
           "localizedDescription": "# CarWithin iOS 1.1.2\n\n## 仪表投屏\n\n- 新增 **五羊本田 NWT150 Pro（2025 款）7 寸仪表实验档**，支持仪表控制确认、时间应答和重连后请求关键帧。 [#288](https://github.com/xmz28/CarWithin/pull/288)\n- 修复 **五羊本田 NWG150** 因缺少通道确认而循环重连的问题。 [#299](https://github.com/xmz28/CarWithin/pull/299)\n- 改善 **无极 250RR** 的拉帧积压和重复送帧，减少由此引起的花屏。 [#302](https://github.com/xmz28/CarWithin/pull/302)\n- 调整 **春风 800MT-X** 的竖屏源画布和图标布局，针对旧版 iOS 上的裁切与底栏重叠。 [#294](https://github.com/xmz28/CarWithin/pull/294)\n\n## 诊断与 BMS\n\n- 在「设置 → 日志 → 调试模式」可查看、分享和清理诊断日志。开启后最多保留 4 天的记录，每天上限 4 MB。关闭后仍可导出简短的诊断日志。 [#296](https://github.com/xmz28/CarWithin/pull/296)\n- **艳阳 BMS** 辅助读取超时后恢复主数据轮",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.1.1",
-          "date": "2026-12-09T07:53:49Z",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.1/CarWithin-1.1.1-unsigned.ipa",
-          "size": 6526550,
-          "localizedDescription": "# CarWithin iOS 1.1.1（构建 25）\n\n- **车型预设导入与更新**：可在「设置 → 车型预设」从本地 `.cwprofile` 文件、GitHub 链接或二维码添加车型。导入档位优先显示在「当前输出」顶部，支持单档与分组子菜单、左滑删除及 GitHub Release 自动检查更新（地址、端口或协议规则变更需手动确认）。\n- **声明式协议引擎**：扩展可导入协议能力，支持声明 TCP／UDP 控制报文模板、心跳、长度前缀与偏移应答匹配、UDP 视频分片（H.264／JPEG）及独立的 CarPlay 源画布尺寸。第三方预设开发规范与公开示例见 [`docs/vehicle-presets.md`](https://github.com/xmz28/CarWithin/blob/v1.1.1/docs/vehicle-presets.md) 与 [`Examples/VehiclePresets`](https://github.com/xmz28/CarWithin/tree/v1.1.1/Examples/VehiclePresets)。\n\n## 安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。\n\n已在九号 5 寸仪表上验证声明式协议预设实车出",
           "minOSVersion": "16.0"
         }
       ],
@@ -1529,29 +1545,29 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.20",
-          "date": "2026-12-12T08:46:44Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.20/CupO-X-v1.0.20-ios-unsigned.ipa",
-          "size": 16440812,
-          "localizedDescription": "## CupO-X v1.0.20\n\n### 核心功能与体验升级\n\n1. **TV 直播 OSD 遥控器全可达 & 高对比焦框**\n   - 重构电视端直播播放页 OSD 焦点链路，遥控器方向键 / 确认键可完整触达全部控制项并配以高对比度焦点框，大屏盲操清晰顺手。\n\n2. **直播多线路 12s 看门狗自动切备用源**\n   - 直播起播与播放中断接入 12 秒看门狗自动检测，主线路超时或异常时自动平滑切换备用线路，并做好换台与故障切换防串扰保护。\n\n3. **原生全量 GBK / GB18030 直播源与 8MB 大源后台解析**\n   - 原生支持国产 TXT / M3U 直播源全量 GBK / GB18030 编码自动解码，支持每条线路独立自定义 HTTP Header（如 User-Agent / Referer），8MB 超大直播源走后台 Isolate 异步解析不卡 UI。\n\n4. **国内高速镜像更新体验优化**\n   - 应用内更新镜像优先启用高速节点 `hk.gh-proxy.org`，下载安装时自动防息屏并在完成后清理历史旧安装包缓存。\n   - 设置页检测到新版本时置顶提示更新卡片且保持遥控器/键盘焦点不丢失。\n   - > **升级提示**：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。\n\n5. **0 源空态一键扫码导",
+          "version": "1.0.23",
+          "date": "2026-12-15T08:59:14Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.23/CupO-X-v1.0.23-ios-unsigned.ipa",
+          "size": 16713285,
+          "localizedDescription": "## CupO-X v1.0.23 更新内容\n\n### 核心升级\n\n- **社区猫源 `index.js.md5` / `index.js` 聚合包与 Basic Auth 支持**\n  自动识别 `*.js.md5` 与 CatVodNode / CatPawOpen 单文件聚合包：桌面端（macOS / Windows）通过零冲突本地 `127.0.0.1` 宿主自动展开全站源并路由 `/spider/<key>/<action>`，支持多路径 `node` 探测与退出自动回收；移动端导入 Node 聚合包时会提前给出清晰提示。完整支持 `user:pass@host` Basic Auth 自动转首包认证、全链路 UI/日志凭据脱敏及跨域跳转剥离凭据。\n- **五端原生 `.js` 猫源运行时深度补齐**\n  补齐 `cat` 内置运行时（`load` / `Crypto` / `Uri` / `jinja2` / `dayjs` / 完整 `_`、`axios` / `qs` / `Buffer` / `URL` 垫片及 `wrapCheerio` 迭代器与 `:contains()`），修复词法级 ESM 混淆/压缩代码（`import *as` / `;import\"...\"` / 解构导出）、Android 9 老电视 WebView `globalThis` 兼容与",
           "minOSVersion": "15.0",
-          "buildVersion": "21",
-          "buildNumber": "21"
+          "buildVersion": "24",
+          "buildNumber": "24"
         },
         {
-          "version": "1.0.19",
-          "date": "2026-12-12T07:27:18Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.19/CupO-X-v1.0.19-ios-unsigned.ipa",
-          "size": 16402380,
-          "localizedDescription": "## CupO-X v1.0.19\n\n### 核心修复与体验升级\n\n1. **修复播放页画面比例循环切换异常**\n   - 根治播放页画面比例切换一圈后无法恢复原始 16:9 的底层参数 Bug，同步校正 Apple EDR 原生层填充比例行为，确保各比例模式精准还原。\n\n2. **Android 永久正式签名 & 应用内一键检查更新**\n   - Android / TV 端全面切用永久固定正式签名，支持未来版本无缝直接覆盖安装。\n   - 新增「设置 → 检查更新」功能，支持国内多镜像加速拉取版本清单与安装包、内置 SHA-256 完整性校验及应用内一键下载安装。\n   - > **升级提示**：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。\n\n3. **直播自动续播 & TV 侧栏零误触**\n   - 点击进入「直播」页自动续播上次观看频道，并对 TV 侧栏导航路过场景做好防护，杜绝焦点经过时误触起播。\n\n4. **TV 直播遥控器 180ms 防抖秒换台**\n   - 直播播放页支持遥控器上下键与频道加减键快速换台，接入 180ms 防抖机制，连按顺滑选台、松手即切不卡顿。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码配置。\n\n- **",
+          "version": "1.0.22",
+          "date": "2026-12-15T07:22:34Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.22/CupO-X-v1.0.22-ios-unsigned.ipa",
+          "size": 16639755,
+          "localizedDescription": "## CupO-X v1.0.22 更新内容\n\n### 核心更新\n\n- **五端原生猫源（CatVodOpen / `.js` Spider）引擎**\n  iOS / macOS（`JavaScriptCore`）、Android / TV（离屏 `WebView`）、Windows / 桌面（Node / 纯 Dart 兜底）全端原生运行 `.js` 猫源与相对 `import` 模块，支持 `{\"video\":{\"sites\":[...]}}`、相对路径自动补全与设置页/局域网扫码导入。\n- **非会员 4K 网盘满速引擎**\n  夸克 / UC 非会员自动切入 **24 路（桌面）/ 16 路（移动）+ 512 KB 小分片 + 8s 空闲超时** 冲刺档，告别大块超时与单连限速；新增鉴权 HLS `.m3u8` 本地代理与 4 路异步切片预取、UID 硬限速自动降级转码流，会员继续保持大块高速通道。\n- **选集长标题 5 端直出全称**\n  短集名（如「第01集」）保持紧凑多列，综艺/网盘长集名自动切换 **1 列（手机竖屏）/ 2 列（横屏·平板·桌面·TV）弹性高度卡片** 直接摊开完整标题，一眼看清正片/加更/沉浸版/4K；同步修复电视详情页 D-Pad 下移自动滚屏与网盘综艺/电影文件名提纯。\n- **老款电视安装兼容（V1+V2 双签名）**\n  Android",
           "minOSVersion": "15.0"
         },
         {
-          "version": "1.0.18",
-          "date": "2026-12-12T05:42:30Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.18/CupO-X-v1.0.18-ios-unsigned.ipa",
-          "size": 16379480,
-          "localizedDescription": "## CupO-X v1.0.18\n\n### 核心功能与体验升级\n\n1. **TV 端网飞风遥控器搜片键盘 & 实时联想**\n   - 新增网飞风 6×6 A–Z / 0–9 内置遥控器首字母虚拟键盘，适配大屏 D-Pad 全向焦点导航，告别繁琐的系统输入法切换。\n   - 接入 350ms 防抖实时联想与自动搜片，遥控器逐键输入即实时呈现片名联想与多源聚合结果。\n\n2. **手机 / 平板原生亮度与音量滑动手势**\n   - 点播与直播播放器统一支持左侧上下滑动调节屏幕亮度、右侧上下滑动调节系统音量，带实时 HUD 反馈。\n   - 完善 Android / iOS 亮度生命周期闭环：退后台、切应用或退出播放页自动恢复系统原始亮度，修复 iOS 首次滑动基线采样与异步恢复竞态。\n\n3. **局域网扫码推送支持直播源导入与持久化**\n   - 手机扫码局域网推送页新增「直播源」导入入口，支持远程直播源 URL 及直接粘贴 M3U / TXT 文本内容。\n   - 推送导入的自定义直播源独立持久化存储，抗版本升级覆盖失效，自动清理孤立缓存文件并过滤无效频道条目。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码配置。\n\n- **macOS (Apple Silicon)**：`CupO",
+          "version": "1.0.21",
+          "date": "2026-12-15T05:10:43Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.21/CupO-X-v1.0.21-ios-unsigned.ipa",
+          "size": 16463025,
+          "localizedDescription": "## CupO-X v1.0.21\n\n### 核心性能突破：根治 4K 网盘播放限速三大瓶颈\n\n1. **修复 `LocalStreamProxy` 206 分片断连，TLS Socket 100% Keep-Alive 复用**\n   - 根治 `LocalStreamProxy` 在 `206` 分片读取完成前提前 `sub.cancel()` 强行销毁 HTTP Keep-Alive 连接池的底层瓶颈，实现 TLS Socket 100% 复用，告别反复握手开销。\n   - 同步放大桌面端分片至 **4MB**、预取滑动窗口扩展至 **64MB**，充分吃满高码率 4K 原盘带宽。\n\n2. **解除 429 永久降速锁死：3s 冷却去重 + AIMD 自动爬升 + 2.8s 队头对冲**\n   - 修复上游偶发 `429` 限流后并发被永久锁死在 1 路的问题，引入 **3 秒冷却窗口去重**与 **AIMD 自适应爬升**，限流恢复后自动拉回满血 **8 / 16 路**并发。\n   - 新增队头慢块 **2.8 秒低速对冲（Hedging）**机制，自动用新连接抢跑卡顿分片，消除拖尾缓冲。\n\n3. **电脑端网盘国内直连，彻底绕开 Clash / v2ray 梯子海外减速**\n   - 桌面端网盘取链与拉流强制 `DIRECT`，结合阿里 / 腾讯 DoH 解析真实国内 ",
           "minOSVersion": "15.0"
         }
       ],
@@ -1850,6 +1866,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "3.0.3",
+          "date": "2026-12-15T07:51:54Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
+          "size": 22953725,
+          "localizedDescription": "# DouDuo 3.0.3\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新功能\n- 设置：Duo 外屏时间电池显示与内外屏菜单对齐开关\n- 续火花/直播：改后台网页代发与官网双击点赞\n- 转发：点发送即关面板，后台网页代发后提示\n- 转发：原生选好友，后台网页分享框代发\n\n## 修复\n- Duo：胶囊挪动量放在忽略安全区之前，免挪过头\n- Duo：概念胶囊按极简按钮列算法对齐状态列\n- Duo：右缘胶囊对齐改读系统遮挡区并记录位置\n- Duo：展开横放右缘胶囊对齐系统状态列\n- 私信：关原生发私信，转发和发文字改回网页\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "3.0.2",
           "date": "2026-12-14T19:19:16Z",
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
@@ -1863,14 +1887,6 @@
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.1/DouDuo-3.0.1-unsigned.ipa",
           "size": 22942203,
           "localizedDescription": "# 抖多 3.0.1 · 直播发言修复 · 飘屏弹幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n3.0 刚发不久，这一版主要修直播间发言掉登录，顺带几项小改动。3.0 的完整说明附在后面。\n\n## 3.0.1\n- **修复：直播间发言后立刻掉登录**（3.0 及之前版本都有）。发言改回由直播网页里的官方输入框提交；双击点赞暂时只显示动画，不再发出。\n- 直播间新增「飘屏弹幕」：右下「…」里打开后，评论像视频弹幕一样从顶部飘过，前面带昵称。\n- 概念界面：博主名上方加了「弹」，点它直接发弹幕。\n- 左上角倍速按钮平时隐藏，长按加速后下滑锁定才出现。\n\n## 3.0 更新内容\n### 新默认（可以自己改回）\n- 界面默认换成新的「概念」模式，黑边默认用封面模糊铺底。\n- 升级上来也会切一次，首页会提示一句；不喜欢可以在 **设置 → 界面** 里换回「默认 / 简洁 / 极简 / 经典」，黑边填充关掉就是纯黑。改过之后不会再被改回来。\n- 「概念」需要 iOS 27.1 及以上，更低的系统保持原来的界面。\n\n### 概念界面\n- 右下角一根导航胶囊（推荐 / 直播 / 信息 / 我的 / 更多），视频进度画在胶囊外圈。\n- 按钮列居中；屏幕矮或横放时图标和间隙自动缩小，不换排版。\n- 横屏看视频时收起导航胶囊（直板手机，以及 Duo 合上用外屏横放），按钮列上下居中，不挡画面",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.0.0",
-          "date": "2026-12-14T16:28:53Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.0/DouDuo-3.0.0-unsigned.ipa",
-          "size": 22947286,
-          "localizedDescription": "# 抖多 3.0 · 概念界面 · 倍速按钮 · 原生私信\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新默认（可以自己改回）\n- 界面默认换成新的「概念」模式，黑边默认用封面模糊铺底。\n- 升级上来也会切一次，首页会提示一句；不喜欢可以在 **设置 → 界面** 里换回「默认 / 简洁 / 极简 / 经典」，黑边填充关掉就是纯黑。改过之后不会再被改回来。\n- 「概念」需要 iOS 27.1 及以上，更低的系统保持原来的界面。\n\n## 概念界面\n- 右下角一根导航胶囊（推荐 / 直播 / 信息 / 我的 / 更多），视频进度画在胶囊外圈。\n- 按钮列居中；屏幕矮或横放时图标和间隙自动缩小，不换排版。\n- 横屏看视频时收起导航胶囊（直板手机，以及 Duo 合上用外屏横放），按钮列上下居中，不挡画面。\n- 没铺满的视频（横屏视频等）上下居中，跟右侧按钮列对齐。\n- 右侧按钮列的玻璃胶囊可以在 **设置 → 界面 → 按钮胶囊** 关掉，关掉后只显示图标。\n- 播放时隐藏状态栏；「更多」是就地展开的玻璃面板；点赞、收藏等操作有提示。\n- 「我的」页铺满全屏，切换账号点名字旁边的倒三角。\n\n## 播放\n- 新增倍速按钮：0.75 / 1 / 1.25 / 1.5 / 2 倍循环，只管当前这条，划走恢复。\n- 开着默认静音时，按音量键即解除静音。\n- 黑边填充改成一个开关（封面",
           "minOSVersion": "26.0"
         }
       ],

@@ -1,7 +1,7 @@
 {
   "name": "热门应用源③",
   "subtitle": "第 3 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 184 个，按更新频率分成 4 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 183 个，按更新频率分成 4 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.3",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -107,14 +107,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.8.14",
+          "date": "2026-12-15T03:32:01Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.14/MarcoMovie-0.8.14-ios-iphone-ipad-unsigned.ipa",
+          "size": 62732013,
+          "localizedDescription": "# Marco Movie iOS / iPadOS 0.8.14（构建号 121）\n\n发布日期：2026-12-15。\n\n## 主要优化与修复\n\n- **修复配置中心顶部背景与文字可读性**：\n  - 将配置中心顶部总览卡与订阅源配置中心详情头部卡改为高对比度不透明卡片底色，彻底消除浅色模式下深灰半透明底色遮盖文字的问题，同步提升统计说明、网盘优先序提示条及底部快捷按钮在深浅模式下的清晰度。\n- **首页沉浸式推荐重设计为无边框专属品牌铭牌**：\n  - 移除外框与填充底色，为**豆瓣**（翡翠绿「豆」字方徽）、**TMDB**（官方薄荷青渐变徽标）、**烂番茄**（红番茄 / 绿番茄酱矢量图标）定制高分矢量小铭牌，后接带柔光阴影的白色等宽评分指数，并精简国家地区、剧集类别、剧集类型与年份的排版风格。\n- **新增首页铭牌自定义开关与评分数据源配置通道 / 指引**：\n  - 在「设置 → 外观与首页定制 → 首页推荐铭牌与评分数据源」（支持设置页搜索直达）中可自由逐项开关豆瓣、TMDB、烂番茄铭牌及剧集类别、国家地区、剧集类型、上映年份，开关修改返回首页实时生效。\n  - 豆瓣免登录开箱即用；TMDB 新增免 API Key 网页解析兜底；烂番茄新增免费 MDBList 官方 API Key 配置通道（Keychain 加密保存）、一键连通性测试以及三大评分源分步免费获取指引。",
+          "minOSVersion": "15.0",
+          "buildVersion": "121",
+          "buildNumber": "121"
+        },
+        {
           "version": "0.8.13",
           "date": "2026-12-14T18:46:14Z",
           "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.13/MarcoMovie-0.8.13-ios-iphone-ipad-unsigned.ipa",
           "size": 62665047,
           "localizedDescription": "# Marco Movie iOS / iPadOS 0.8.13（构建号 120）\n\n发布日期：2026-12-14。\n\n## 主要优化与修复\n\n- **首页沉浸式推荐三大评分铭牌与完整分类展示**：\n  - 首页沉浸式推荐剧集新增**豆瓣**、**TMDB**、**烂番茄**三个独立评分指数及对应品牌铭牌，并支持零延迟并发聚合豆瓣、TMDB 及免代理评分桥接回填。\n  - 同步在沉浸式推荐区清晰展示剧集对应的**剧集类别**（电影 / 剧集 / 动漫 / 综艺 / 纪录片 / 短剧）、**国家地区**与**剧集类型**毛玻璃标签，并在窄屏与 iPad 横竖屏间自适应换行防截断。\n- **自动识别并独立承接订阅源配置中心**：\n  - 自动识别各订阅源自带的配置中心（`配置中心`、`csp_Config`、`csp_Wexconfig`、`csp_MyDrive`、`csp_PanConfig`、CatPaw `/api/baseset`、Python/JS 配置脚本等），将其从播放线路、快捷换源与搜索线路池中彻底分离，不再误当作影视剧集进入详情页。\n  - 在源管理弹窗顶部、首页菜单及配置中心内提供独立的「源配置中心」入口，支持分别进入每个订阅源的专属配置中心，直观核验 11 大网盘 Cookie 是否已同步至该源（含沙盒文件与 `ext` 参数实况核验及一键同步）。\n- **",
-          "minOSVersion": "15.0",
-          "buildVersion": "120",
-          "buildNumber": "120"
+          "minOSVersion": "15.0"
         },
         {
           "version": "0.8.12",
@@ -122,14 +130,6 @@
           "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-iphone-ipad-unsigned.ipa",
           "size": 62500967,
           "localizedDescription": "# Marco Movie iOS / iPadOS 0.8.12（构建号 119）\n\n发布日期：2026-12-14。\n\n## 主要优化与修复\n\n- **播放拉起 HUD 零掉帧优化**：\n  - 消除底栏玻璃容器（`bottomBarSurface`）内部 12+ 个工具栏按钮的嵌套 `UIGlassEffect` 叠层，改为轻量半透明胶囊，仅保留独立悬浮按钮的 Liquid Glass 效果。\n  - 将 `isHudVisible` / `isScreenLocked` 从舞台布局签名中剥离，彻底消除拉起或隐藏 HUD 时约 40 个 Auto Layout 约束的反复拆装。\n  - 关闭 `hudContainerView` 全屏离屏组透明度（`allowsGroupOpacity = false`），淡出结束后同步隐藏玻璃与悬浮控件暂停后台采样，改用 CoreGraphics 文字阴影并对进度条做可见性门控与差量刷新。\n  - libmpv 渲染管线升级三缓冲 IOSurface 环（`kMpvRingSlots = 3`）与 `QOS_CLASS_USER_INTERACTIVE` 渲染队列，Metal 视图启用最新帧合并与周期性纹理缓存清理，并在 C++ 事件线程先限频/去重再派发主线程。\n- **开启中文字幕卡顿根治**：\n  - 默认设置 `sub-fonts-",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.2.1",
-          "date": "2026-12-13T01:35:22Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.1/MarcoMovie-0.2.1-appletv-unsigned.ipa",
-          "size": 4901180,
-          "localizedDescription": "# Marco Movie Apple TV 0.2.1\r\n\r\n2026 年 12 月 13 日 · 构建号 7 · 适用于 tvOS 16.0 及以上版本\r\n\r\n## 本次更新\r\n\r\n- 直播断流或线路失效时，在同一频道内有限重试或切换备用线路，不会跳到其他频道。自动重连期间可按播放/暂停键取消。\r\n- 连续按上下键换台时，频道选择会立即更新，停止按键后只解析最后选中的频道。退出播放器时保留当前频道和分组；更换直播源后不再误播旧列表中的频道。\r\n- 改进 M3U、TXT 直播列表兼容性。直接导入 HLS 时按一路直播处理，不再把不同码率或视频分片列成多个频道。\r\n\r\n## 安装与更新\r\n\r\n下载 `MarcoMovie-0.2.1-tvos-appletv-unsigned.ipa` 和对应的 `.sha256` 校验文件。兼容文件名 `MarcoMovie-0.2.1-appletv-unsigned.ipa` 与前者内容相同，任选一个即可。安装包使用临时签名，需自行签名安装。覆盖更新请沿用原有的 Bundle ID 和签名身份。应用不提供片源。\r\n\r\n## 构建与验证\r\n\r\n- [构建源码](https://github.com/Pilipala9919/MarcoMovie/tree/c08aae72cc372160883297b6d16a5730d9ab81fe) · [",
           "minOSVersion": "15.0"
         }
       ],
@@ -675,54 +675,6 @@
       ]
     },
     {
-      "name": "One",
-      "bundleIdentifier": "com.ios151.one",
-      "developerName": "ios151",
-      "subtitle": "「ONE·一个」第三方客户端",
-      "localizedDescription": "「ONE·一个」的第三方原生客户端，SwiftUI 编写，iOS 16 以上。涵盖图文、影视点播、阅读、电台、写真与漫画，支持系统播放器与外部播放器、下载到「文件」App、收藏与搜索。",
-      "iconURL": "https://raw.githubusercontent.com/ios151/One-releases/main/icon.png",
-      "tintColor": "#33D587",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.1.2",
-          "date": "2026-12-14T03:28:49Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.2-29/One-unsigned.ipa",
-          "size": 1667780,
-          "buildVersion": "29",
-          "buildNumber": "29",
-          "localizedDescription": "## 2.1.2 (build 29)\n\n- 改进：电台、影视打开更快，不再多等几秒\n- 改进：只有点播才会去取完整视频，图文、电台、影视这些不再多发请求\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-12-14T01:15:03Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.1-28/One-unsigned.ipa",
-          "size": 1671867,
-          "buildVersion": "28",
-          "buildNumber": "28",
-          "localizedDescription": "## 2.1.1 (build 28)\n\n- 修复：个别游客账号首页提示「已经在其他设备上使用本帐号登录」、点重试没用，现在会自动换一个新账号\n- 改进：登录了自己的账号、视频却只有预览片时，也会像游客一样取完整视频\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-12-13T22:25:32Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.0-27/One-unsigned.ipa",
-          "size": 1667902,
-          "buildVersion": "27",
-          "buildNumber": "27",
-          "localizedDescription": "## 2.1.0 (build 27)\n\n- 新增：首页新样式，背景跟着当天主图换色并虚化，主卡片改成毛玻璃；首页右上角「按日期查看」菜单里的「背景跟随主图」可以关掉\n- 改进：最低系统从 iOS 16 降到 iOS 15（iOS 15 上个别动画和排版会简化）\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSPhotoLibraryAddUsageDescription": "用于把图片和视频保存到相册"
-        }
-      }
-    },
-    {
       "name": "Opaline",
       "bundleIdentifier": "com.verback.YTLite",
       "developerName": "verback2308",
@@ -916,6 +868,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.3.1",
+          "date": "2026-12-15T06:06:50Z",
+          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.1/OuroApp.ipa",
+          "size": 14049953,
+          "localizedDescription": "## Ouro v0.3.1 (Build 6)\n\n### 中文更新说明\n- **修复个人 Apple 账号登录偶发/必现 503 无响应问题**：为 Apple 官方账号登录与设备初始化握手升级为纯 Swift 独立短连接 HTTP/1.1 通道（消除长连接与 HTTP/2 复用触发的边缘 `HTTP 503` 拦截），并在命中代理/网络 503 时自动经物理网卡（无线局域网 / 蜂窝网络）穿透直连救援，大幅提升个人免费账号一次登录成功率。\n- **新增「固定线路 C · SideStore 节点」内置预设**：在「设置 › 验证线路」与登录页直接内置官方社区标准 V3 节点（`new.ani.sidestore.io`），无需手动输入地址即可自由固定选择（保持单节点锁定不自动轮换，保障账号安全）。\n- **验证状态排版优化**：精简登录页与验证线路页的绿色检测状态文案并放宽换行限制，彻底消除延迟与指纹信息被截断成省略号的问题。\n\n### English Release Notes\n- **Fixed Apple ID Sign-In `HTTP 503` Failures**: Upgraded Apple GrandSlam sign-in and device provisioning handshakes to use clean, isolated single-use",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.0",
           "date": "2026-12-15T01:12:27Z",
           "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.0/OuroApp.ipa",
@@ -931,14 +891,6 @@
           "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.2.2/OuroApp.ipa",
           "size": 10731300,
           "localizedDescription": "## Ouro v0.2.2 (Build 4)\n\n### 中文更新说明\n- **彻底修通外部「分享到 Ouro」直接导入安装**：修复自签/证书签环境下从 Telegram、微信、Safari、系统「文件」分享 `.ipa` 跳转到 Ouro 后无反应的问题，冷启动与热启动均秒弹导入页；同时支持直接分享 `.zip` / `.p12` / `.mobileprovision` 证书包自动预填并识别口令，并自动识别被重命名为 `.zip` 的安装包。\n- **修复内嵌框架应用签名校验失败**：为第三方安装包内的 `.framework` 组件补全完整的资源与配置摘要封签，并自动清理脱壳包残留的商店校验文件，解决含内嵌框架的 `.ipa` 安装时报「系统未通过应用签名校验」的问题。\n- **优化商业单应用分发证书的标识策略**：支持保留原应用标识直接覆盖更新，也可自由切换「独立多开」并存多个分身，不再将不同应用强制改写为同一个标识。\n- **导入页视觉打磨**：未开始安装/还原前隐藏空白灰色进度条与步骤点，失败态错误提示更清晰贴合当前签名模式。\n\n### English Release Notes\n- **Fixed External \"Share to Ouro\" Direct Import & Install**: Resolved silent drops when shari",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.2.1",
-          "date": "2026-12-09T03:55:31Z",
-          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.2.1/OuroApp.ipa",
-          "size": 10704144,
-          "localizedDescription": "### 中文更新说明\n- **全站自研 120Hz 流畅圆角左滑引擎**：所有列表支持逐个滑出圆钮（1 → 2 → 3）、多行 0 缝隙邻行联动圆角、点击任意区域防误触自动收回与高精度阻尼回弹，消除直角跳变与频闪抖动。\n- **彻底分离「重签」与「安装」**：证书模式下行内主按钮直装已签安装包、不重复签名；左滑或菜单执行「重签」仅更新本机签名包，完成后展示明确状态并提供「立即安装 / 导出安装包 / 稍后再说」自主选择。\n- **证书直装与安装状态全面修正**：接入本机加密直装真实传输回传，消除通道未连上却误报安装完成的问题；优化覆盖安装与原应用标识保留策略，新增预置证书包首次启动自动导入，并修复检测域名 / 证书体检偶发转圈超时。\n- **软件源与容器导入增强**：新增直接订阅 GitHub Releases 仓库与个人访问令牌支持、优化源动态标题与排版，并修复真机下载安装容器应用时误报「安装包主程序路径越界」的问题。\n\n### English Release Notes\n- **Clean-room 120Hz Fluid Rounded Swipe Engine**: Sequential one-by-one circular buttons (1 → 2 → 3), zero-gap multi-row neighbor corner morphing, tap-anyw",
           "minOSVersion": "17.0"
         }
       ]
@@ -1978,6 +1930,47 @@
           "localizedDescription": "## SteveCFDNS v1.1.0 (Build 7)\n\n### 更新内容 / What's New\n- **Cloudflare 开发者平台工作区（iOS & macOS）**：双端新增「云平台」入口，覆盖账户免费额度仪表盘（Workers / D1 / Durable Objects 20:1 WebSocket 计费核算）、Workers 完整详情管理（Bindings / Cron / Custom Domains / Routes / 部署历史 / 实时 Tail / 删除）、D1 SQL 控制台、Workers KV 前缀搜索与键值编辑、R2 存储桶、Durable Objects、Cloudflare Pages（重试与回滚）、WAE SQL 控制台、Turnstile 与 Zero Trust Access。\n- **AI 运维助手升级**：工具扩展至 14 个只读工具 + 11 个内联审批写工具、3 个端侧 `FoundationModels` 工具及第 9 套内置 Skill（账户免费额度与平台资源巡检）；新增实时工作区上下文感知、作用域优先跨会话记忆、输入栏 `+` 一键附带域名快照/最近错误日志分析、1 小时免审批实时徽章与收回、Cloudflare 专属改写动作及 Markdown 代码块直达操作（`wirefilter` / `sql` / `wa",
           "minOSVersion": "17.0"
         }
+      ]
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "subtitle": "设备内调试器与 JIT 工具",
+      "localizedDescription": "基于 idevice 的设备内调试器与开发者工具箱，适用于 iOS 17.4 以上。注意需要 LocalDevVPN，且不能在 LiveContainer 内部给同一个 LiveContainer 开 JIT。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
+      "tintColor": "#58D32B",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-10T01:26:49Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262,
+          "localizedDescription": "- Migrate off LocalDevVPN to sing-box MT. Note: sing-box removed their loopback functionality, sorry for the interruption while we find another course of action. There are still loopbacks out there but we don't want to draw attention to any and get them termed or anything\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "3.2.2",
+          "date": "2026-11-08T22:05:57Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "size": 16924687,
+          "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-11-07T05:15:03Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.1/StikDebug-3.2.1.ipa",
+          "size": 16924629,
+          "localizedDescription": "- More error cleanup\r\n- Chinese (Simplified) localization\r\n- Kill processes via name via url scheme\r\n- FYI- StikDebug now requires Xcode 27+\n\n## What's Changed\n* Added Chinese localization by @jlj1102 in https://github.com/StikDebug/StikDebug/pull/494\n\n## New Contributors\n* @jlj1102 made their first contribution in https://github.com/StikDebug/StikDebug/pull/494\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.0...3.2.1",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/scripts.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/settings.webp"
       ]
     }
   ],
