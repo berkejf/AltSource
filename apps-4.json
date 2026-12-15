@@ -1,19 +1,60 @@
 {
   "name": "热门应用源④",
   "subtitle": "第 4 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 183 个，按更新频率分成 4 个源，这里是第 4 个（33 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 184 个，按更新频率分成 4 个源，这里是第 4 个（34 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.4",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.stik.stikdebug",
     "app.asxw.s001.ios",
     "com.swiftpili.app",
     "io.nekohasekai.swipt",
-    "com.jeetraj.tdrive",
-    "com.tieba.arc"
+    "com.jeetraj.tdrive"
   ],
   "apps": [
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "subtitle": "设备内调试器与 JIT 工具",
+      "localizedDescription": "基于 idevice 的设备内调试器与开发者工具箱，适用于 iOS 17.4 以上。注意需要 LocalDevVPN，且不能在 LiveContainer 内部给同一个 LiveContainer 开 JIT。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
+      "tintColor": "#58D32B",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-10T01:26:49Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262,
+          "localizedDescription": "- Migrate off LocalDevVPN to sing-box MT. Note: sing-box removed their loopback functionality, sorry for the interruption while we find another course of action. There are still loopbacks out there but we don't want to draw attention to any and get them termed or anything\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "3.2.2",
+          "date": "2026-11-08T22:05:57Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "size": 16924687,
+          "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-11-07T05:15:03Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.1/StikDebug-3.2.1.ipa",
+          "size": 16924629,
+          "localizedDescription": "- More error cleanup\r\n- Chinese (Simplified) localization\r\n- Kill processes via name via url scheme\r\n- FYI- StikDebug now requires Xcode 27+\n\n## What's Changed\n* Added Chinese localization by @jlj1102 in https://github.com/StikDebug/StikDebug/pull/494\n\n## New Contributors\n* @jlj1102 made their first contribution in https://github.com/StikDebug/StikDebug/pull/494\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.0...3.2.1",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/scripts.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/settings.webp"
+      ]
+    },
     {
       "name": "Swift C001APK",
       "bundleIdentifier": "app.asxw.s001.ios",

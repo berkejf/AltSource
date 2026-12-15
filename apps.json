@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 183 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 184 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1545,14 +1545,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.24",
+          "date": "2026-12-15T10:19:01Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.24/CupO-X-v1.0.24-ios-unsigned.ipa",
+          "size": 16716053,
+          "localizedDescription": "## CupO-X v1.0.24 更新内容\n\n### 核心修复\n\n- **修复 Windows / 全端播放 4K / HDR 片源误弹 `Failed to allocate AVHWDeviceContext.` 假错误弹窗**\n  精准过滤 `libmpv` 硬解探测回退阶段的非致命日志（完整保留 4K 硬件解码能力与真实断流 / 打开失败告警），同时新增真实播放推进自愈机制（排除 seek 跳变与缓冲态），确保正常播放画面不再被残留误报遮挡。\n\n### 安装包说明\n\n| 平台 | 文件名 | 说明 |\n| --- | --- | --- |\n| Windows (x64) | `CupO-X-v1.0.24-windows-x64.zip` | 绿色便携版，解压即用 |\n| macOS (Apple Silicon) | `CupO-X-v1.0.24-macos-arm64.dmg` | 拖入「应用程序」即可使用 |\n| iOS (未签名) | `CupO-X-v1.0.24-ios-unsigned.ipa` | 供自签工具安装 |\n| Android / TV (64 位) | `CupO-X-v1.0.24-android-arm64_v8a.apk` | 主流 64 位手机 / 平板 / 电视（V1+V2 正式双签名，支持应用内覆盖升级） |\n| Android",
+          "minOSVersion": "15.0",
+          "buildVersion": "25",
+          "buildNumber": "25"
+        },
+        {
           "version": "1.0.23",
           "date": "2026-12-15T08:59:14Z",
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.23/CupO-X-v1.0.23-ios-unsigned.ipa",
           "size": 16713285,
           "localizedDescription": "## CupO-X v1.0.23 更新内容\n\n### 核心升级\n\n- **社区猫源 `index.js.md5` / `index.js` 聚合包与 Basic Auth 支持**\n  自动识别 `*.js.md5` 与 CatVodNode / CatPawOpen 单文件聚合包：桌面端（macOS / Windows）通过零冲突本地 `127.0.0.1` 宿主自动展开全站源并路由 `/spider/<key>/<action>`，支持多路径 `node` 探测与退出自动回收；移动端导入 Node 聚合包时会提前给出清晰提示。完整支持 `user:pass@host` Basic Auth 自动转首包认证、全链路 UI/日志凭据脱敏及跨域跳转剥离凭据。\n- **五端原生 `.js` 猫源运行时深度补齐**\n  补齐 `cat` 内置运行时（`load` / `Crypto` / `Uri` / `jinja2` / `dayjs` / 完整 `_`、`axios` / `qs` / `Buffer` / `URL` 垫片及 `wrapCheerio` 迭代器与 `:contains()`），修复词法级 ESM 混淆/压缩代码（`import *as` / `;import\"...\"` / 解构导出）、Android 9 老电视 WebView `globalThis` 兼容与",
-          "minOSVersion": "15.0",
-          "buildVersion": "24",
-          "buildNumber": "24"
+          "minOSVersion": "15.0"
         },
         {
           "version": "1.0.22",
@@ -1560,14 +1568,6 @@
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.22/CupO-X-v1.0.22-ios-unsigned.ipa",
           "size": 16639755,
           "localizedDescription": "## CupO-X v1.0.22 更新内容\n\n### 核心更新\n\n- **五端原生猫源（CatVodOpen / `.js` Spider）引擎**\n  iOS / macOS（`JavaScriptCore`）、Android / TV（离屏 `WebView`）、Windows / 桌面（Node / 纯 Dart 兜底）全端原生运行 `.js` 猫源与相对 `import` 模块，支持 `{\"video\":{\"sites\":[...]}}`、相对路径自动补全与设置页/局域网扫码导入。\n- **非会员 4K 网盘满速引擎**\n  夸克 / UC 非会员自动切入 **24 路（桌面）/ 16 路（移动）+ 512 KB 小分片 + 8s 空闲超时** 冲刺档，告别大块超时与单连限速；新增鉴权 HLS `.m3u8` 本地代理与 4 路异步切片预取、UID 硬限速自动降级转码流，会员继续保持大块高速通道。\n- **选集长标题 5 端直出全称**\n  短集名（如「第01集」）保持紧凑多列，综艺/网盘长集名自动切换 **1 列（手机竖屏）/ 2 列（横屏·平板·桌面·TV）弹性高度卡片** 直接摊开完整标题，一眼看清正片/加更/沉浸版/4K；同步修复电视详情页 D-Pad 下移自动滚屏与网盘综艺/电影文件名提纯。\n- **老款电视安装兼容（V1+V2 双签名）**\n  Android",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.21",
-          "date": "2026-12-15T05:10:43Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.21/CupO-X-v1.0.21-ios-unsigned.ipa",
-          "size": 16463025,
-          "localizedDescription": "## CupO-X v1.0.21\n\n### 核心性能突破：根治 4K 网盘播放限速三大瓶颈\n\n1. **修复 `LocalStreamProxy` 206 分片断连，TLS Socket 100% Keep-Alive 复用**\n   - 根治 `LocalStreamProxy` 在 `206` 分片读取完成前提前 `sub.cancel()` 强行销毁 HTTP Keep-Alive 连接池的底层瓶颈，实现 TLS Socket 100% 复用，告别反复握手开销。\n   - 同步放大桌面端分片至 **4MB**、预取滑动窗口扩展至 **64MB**，充分吃满高码率 4K 原盘带宽。\n\n2. **解除 429 永久降速锁死：3s 冷却去重 + AIMD 自动爬升 + 2.8s 队头对冲**\n   - 修复上游偶发 `429` 限流后并发被永久锁死在 1 路的问题，引入 **3 秒冷却窗口去重**与 **AIMD 自适应爬升**，限流恢复后自动拉回满血 **8 / 16 路**并发。\n   - 新增队头慢块 **2.8 秒低速对冲（Hedging）**机制，自动用新连接抢跑卡顿分片，消除拖尾缓冲。\n\n3. **电脑端网盘国内直连，彻底绕开 Clash / v2ray 梯子海外减速**\n   - 桌面端网盘取链与拉流强制 `DIRECT`，结合阿里 / 腾讯 DoH 解析真实国内 ",
           "minOSVersion": "15.0"
         }
       ],
