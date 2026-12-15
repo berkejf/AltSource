@@ -35,6 +35,8 @@ exclude = [
   "FrizzleM.NightFlix",
   # 2026-12-10 下包实测：TiebaPure 真实包名 dev.infinityf4p.tiebapure，排除错误包名条目
   "com.infinityf4p.TiebaPure",
+  "com.ios151.one",  # 作者 ios151 账号已删（2026-12-15 核实），链接全死
+  "com.ios151.insav",  # 同上
 ]
 
 # 源信息
@@ -99,16 +101,6 @@ tier = 0
 [[upstream]]
 label = "iPadn 官方"
 url = "https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json"
-tier = 0
-
-[[upstream]]
-label = "One 官方"
-url = "https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json"
-tier = 0
-
-[[upstream]]
-label = "INSAV 官方"
-url = "https://raw.githubusercontent.com/ios151/Insav-releases/main/altsource.json"
 tier = 0
 
 [[upstream]]
