@@ -682,5 +682,41 @@
   "com.tumoflip.unleashedcompanion": {
     "subtitle": "Flipper 伴侣应用",
     "description": "Tumoflip 与 Flipper Zero 的原生 iOS 伴侣应用：蓝牙/USB 文件、固件与 FAP 安装、屏幕控制、NFC/Sub-GHz 等。未签名 IPA，需签名后安装。"
+  },
+  "com.mcdfsteve.enji": {
+    "subtitle": "网易云音乐第三方",
+    "description": "网易云音乐第三方客户端（非官方）：小巧顺手，本地歌曲自动配歌词与封面，支持 iPhone/iPad。未签名 IPA，需签名后安装。"
+  },
+  "com.guomu.huangguo": {
+    "subtitle": "黄果短剧第三方",
+    "description": "果幕（Dramora）：黄果短剧第三方 Flutter 客户端（非官方），支持离线缓存与远程公告。未签名 IPA，需签名后安装。"
+  },
+  "com.apex.apexduanju": {
+    "subtitle": "水果短剧客户端",
+    "description": "水果短剧第三方客户端（非官方）：免登录、免广告，支持真人剧与漫剧播放。未签名 IPA，需签名后安装。"
+  },
+  "app.ouro.host": {
+    "subtitle": "本机签名与容器",
+    "description": "原生 iOS 本机签名与隔离应用容器工具（iOS 18+ 定位，包内最低 17.0），与 iPadn/Cloudn 同作者。未签名 IPA，需签名后安装。"
+  },
+  "com.tieba.arc": {
+    "subtitle": "贴吧第三方客户端",
+    "description": "百度贴吧 iOS/iPadOS 原生第三方客户端（非官方，SwiftUI+UIKit）。未签名 IPA，需签名后安装。"
+  },
+  "com.surgeee.stevecfdns": {
+    "subtitle": "Cloudflare 管理",
+    "description": "原生 iOS/iPadOS Cloudflare 管理客户端（非官方）：DNS、SSL/TLS、规则、流量分析与小组件。未签名 IPA，需签名后安装；图标暂用作者头像。"
+  },
+  "io.github.funkeyyou.zaix": {
+    "subtitle": "再漫画第三方",
+    "description": "再漫画（zaimanhua.com）第三方客户端（非官方）：漫画与轻小说阅读，支持 AI 搜索。未签名 IPA，需签名后安装。"
+  },
+  "cn.bptpw.PiliPod": {
+    "subtitle": "哔哩哔哩第三方",
+    "description": "哔哩哔哩第三方客户端（非官方，Swift 开发，需 iOS 26）。未签名 IPA，需签名后安装。"
+  },
+  "io.github.reefbarman.iplay5": {
+    "subtitle": "PS5 远程游玩",
+    "description": "PS5 Remote Play 开源客户端（基于 chiaki-ng）：局域网串流 PS5 到 iPhone，支持 DualSense 等手柄、HEVC/HDR、最高 1080p60。未签名 IPA，需签名后安装。"
   }
 }

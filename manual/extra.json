@@ -737,6 +737,186 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "Enji",
+      "bundleIdentifier": "com.mcdfsteve.enji",
+      "developerName": "MCDFsteve",
+      "subtitle": "网易云音乐第三方",
+      "localizedDescription": "网易云音乐第三方客户端（非官方）：小巧顺手，本地歌曲自动配歌词与封面，支持 iPhone/iPad。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/MCDFsteve/Enji/main/assets/icon/enji.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "buildVersion": "0.6.0",
+          "date": "2026-12-10T04:42:28Z",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.6.0/Enji-0.6.0-ios.ipa",
+          "size": 13526930,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Dramora 果幕",
+      "bundleIdentifier": "com.guomu.huangguo",
+      "developerName": "DearLicy",
+      "subtitle": "黄果短剧第三方",
+      "localizedDescription": "果幕（Dramora）：黄果短剧第三方 Flutter 客户端（非官方），支持离线缓存与远程公告。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/DearLicy/Dramora/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.40",
+          "buildVersion": "46",
+          "date": "2026-12-14T19:10:15Z",
+          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.40/Dramora-1.4.40-unsigned.ipa",
+          "size": 11206171,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "ApexDrama",
+      "bundleIdentifier": "com.apex.apexduanju",
+      "developerName": "Sxuan-Coder",
+      "subtitle": "水果短剧客户端",
+      "localizedDescription": "水果短剧第三方客户端（非官方）：免登录、免广告，支持真人剧与漫剧播放。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Sxuan-Coder/open-apex-drama/master/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.9.2",
+          "buildVersion": "192",
+          "date": "2026-12-14T14:57:32Z",
+          "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.9.2/ApexDrama-1.9.2_ios_unsigned.ipa",
+          "size": 20784224,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Ouro",
+      "bundleIdentifier": "app.ouro.host",
+      "developerName": "mengangs",
+      "subtitle": "本机签名与容器",
+      "localizedDescription": "原生 iOS 本机签名与隔离应用容器工具（iOS 18+ 定位，包内最低 17.0），与 iPadn/Cloudn 同作者。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/mengangs/Ouro/main/docs/images/icon-moon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "5",
+          "date": "2026-12-15T01:12:27Z",
+          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.0/OuroApp.ipa",
+          "size": 14017669,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "TiebaArc",
+      "bundleIdentifier": "com.tieba.arc",
+      "developerName": "Tesget512",
+      "subtitle": "贴吧第三方客户端",
+      "localizedDescription": "百度贴吧 iOS/iPadOS 原生第三方客户端（非官方，SwiftUI+UIKit）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Tesget512/TiebaArc/main/assets/branding/source/tiebaarc-reference.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.9",
+          "buildVersion": "19",
+          "date": "2026-12-10T03:52:02Z",
+          "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.9/TiebaArc-1.1.9-adhoc.ipa",
+          "size": 9621903,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "SteveCFDNS",
+      "bundleIdentifier": "com.surgeee.stevecfdns",
+      "developerName": "zxfccmm4",
+      "subtitle": "Cloudflare 管理",
+      "localizedDescription": "原生 iOS/iPadOS Cloudflare 管理客户端（非官方）：DNS、SSL/TLS、规则、流量分析与小组件。未签名 IPA，需签名后安装；图标暂用作者头像。",
+      "iconURL": "https://github.com/zxfccmm4.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "9",
+          "date": "2026-12-12T02:41:55Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.0/SteveCFDNS_v1.2.0.ipa",
+          "size": 20767733,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "再漫画X",
+      "bundleIdentifier": "io.github.funkeyyou.zaix",
+      "developerName": "funkeyyou",
+      "subtitle": "再漫画第三方",
+      "localizedDescription": "再漫画（zaimanhua.com）第三方客户端（非官方）：漫画与轻小说阅读，支持 AI 搜索。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/funkeyyou/zaimanhua/zaimanhua/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.6.1",
+          "buildVersion": "26100",
+          "date": "2026-11-17T08:58:09Z",
+          "downloadURL": "https://github.com/funkeyyou/zaimanhua/releases/download/v2.6.1/ZAI-X-ios-unsigned.ipa",
+          "size": 27540045,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "PiliPod",
+      "bundleIdentifier": "cn.bptpw.PiliPod",
+      "developerName": "BPTPW",
+      "subtitle": "哔哩哔哩第三方",
+      "localizedDescription": "哔哩哔哩第三方客户端（非官方，Swift 开发，需 iOS 26）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/BPTPW/PiliPod/main/PiliPod/AppIcon.icon/Assets/%E4%BA%AE%E8%89%B2icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "buildVersion": "441",
+          "date": "2026-11-04T10:35:30Z",
+          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.4.0/PiliPod.0.4.0%2B441.ipa",
+          "size": 8753055,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "iPlay5",
+      "bundleIdentifier": "io.github.reefbarman.iplay5",
+      "developerName": "reefbarman",
+      "subtitle": "PS5 远程游玩",
+      "localizedDescription": "PS5 Remote Play 开源客户端（基于 chiaki-ng）：局域网串流 PS5 到 iPhone，支持 DualSense 等手柄、HEVC/HDR、最高 1080p60。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/reefbarman/iPlay5/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.14.6",
+          "buildVersion": "30",
+          "date": "2026-11-27T07:18:20Z",
+          "downloadURL": "https://github.com/reefbarman/iPlay5/releases/download/v0.14.6/iPlay5.ipa",
+          "size": 6127358,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []
