@@ -1,19 +1,463 @@
 {
   "name": "热门应用源④",
   "subtitle": "第 4 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 184 个，按更新频率分成 4 个源，这里是第 4 个（34 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 198 个，按更新频率分成 4 个源，这里是第 4 个（48 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.4",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
-    "com.stik.stikdebug",
-    "app.asxw.s001.ios",
-    "com.swiftpili.app",
-    "io.nekohasekai.swipt",
-    "com.jeetraj.tdrive"
+    "com.sean.roamcontrol",
+    "com.burbn.instagram",
+    "ryuk2.anoxclan.com",
+    "app.scenebox.SceneBox",
+    "com.shirox.app"
   ],
   "apps": [
+    {
+      "name": "Roam Control",
+      "bundleIdentifier": "com.sean.roamcontrol",
+      "developerName": "seanhowarthdev",
+      "subtitle": "定位固定与路线模拟",
+      "localizedDescription": "在一张地图上设定固定的上报位置、预览并模拟 Apple 地图步行路线、保存收藏与历史。需要 iOS 27 或更新版本，并配合 LocalDevVPN 会话使用。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/icon.webp",
+      "tintColor": "#9D2EC6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.9",
+          "date": "2026-10-20T19:33:03Z",
+          "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
+          "size": 4627321,
+          "localizedDescription": "<!-- roam-control-distribution-update -->\n\n> [!IMPORTANT]\n> **Distribution update - 25 November 2026**\n>\n> Roam Control was released on the App Store on 24 November 2026. Following a subsequent re-evaluation by Apple, App Store and TestFlight availability have been disabled.\n>\n> The original [Roam Control 0.9.9 (Build 105)](https://github.com/seanhowarthdev/Roam-Control/releases/tag/v0.9.9) IPA is available again for independent sideloading. This is an existing release, not a new update.\n>\n> Apple has been contacted and clarification is pending.\n>\n> **Do not unnecessarily delete or uninstall y",
+          "minOSVersion": "27.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/images/welcome.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/images/fixed-location.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/images/walking-preview.webp"
+      ]
+    },
+    {
+      "name": "RyukGram",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "faroukbmiled",
+      "subtitle": "Instagram 改版",
+      "localizedDescription": "Instagram 第三方改版客户端（RyukGram 插件注入版）：去广告、下载媒体、隐藏已读与在线状态等增强功能。原仓库只发插件不发 IPA，本包为第三方编译版，体积约 326MB。",
+      "iconURL": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
+      "tintColor": "#57CD37",
+      "category": "social",
+      "versions": [
+        {
+          "version": "0.40",
+          "date": "2026-11-24T07:03:06Z",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/70141015-6cd5-4c7e-90ad-7911d1cfd0YM.ipa",
+          "size": 136285843,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.39",
+          "date": "2026-11-17T02:05:01Z",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.39/7002adf2-0cdb-44ea-be53-bb54184846YM.ipa",
+          "size": 135588277,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.38",
+          "date": "2026-11-09T07:01:14Z",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.38/1e7f2f6f-8d16-49cd-b1e8-e91f23d066YM.ipa",
+          "size": 134197755,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "RyukSign",
+      "bundleIdentifier": "ryuk2.anoxclan.com",
+      "developerName": "faroukbmiled",
+      "subtitle": "本地签名与安装工具",
+      "localizedDescription": "RyukSign 用你自己的证书在设备上签名并安装 IPA，是 Feather 的分支版本。适合手里有开发者证书、想直接在手机上装包的人。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
+      "tintColor": "#D930B1",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.5.0",
+          "date": "2026-12-15T21:48:57Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
+          "size": 22798634,
+          "localizedDescription": "## What's new in 4.5.0\n\n### New\n\n- Added Escape Scan to check apps and tweaks for sandbox escape code, manually or before signing\n- Added review for flagged apps in batches and auto sign, without stopping the queue\n- Added an Escape Scan allow list that matches files by contents, so same-named fakes are still caught\n- Added protection against the hotd0g sandbox escape\n- Added Replace Existing Tweaks to swap tweaks from an earlier sign\n- Added Keep Recent Downloads\n- Added Menu Items to hide optional long-press actions\n- Added install history with redownload, share and certificate details\n- Add",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "4.4.0",
+          "date": "2026-12-10T08:58:18Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
+          "size": 22580668,
+          "localizedDescription": "## What's new in 4.4.0\r\n\r\n### New\r\n- Added auto-connect for LocalDevVPN, so idevice installs turn it on and wait for it instead of failing\r\n- Added a custom User-Agent in Settings › Sources, plus per-source overrides, based on the idea from @miuirussia in [#40](https://github.com/faroukbmiled/RyukSign/pull/40)\r\n- Added Merge Entitlements in Signing Options\r\n- Added Notifications settings to pick which toasts show, their style, position and duration, plus a toast History\r\n- Added RyukSign Source to the recommended sources\r\n- Added a split Settings layout on iPad and the unfolded iPhone Duo\r\n- A",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "4.3.0",
+          "date": "2026-12-02T03:07:32Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
+          "size": 22479916,
+          "localizedDescription": "## What's new in 4.3.0\r\n\r\n### New\r\n\r\n- Added signing presets that save every signing setting, including bundle ID, icon and tweaks\r\n- Added Undo when deleting apps, sources and tweaks\r\n- Added Library sorting by name, date or size\r\n- Added Settings search that finds any option and jumps right to it\r\n- Added retry for failed downloads and a Recent downloads list\r\n- Added certificate expiry reminders\r\n- Added in-app translation for descriptions and release notes in other languages\r\n- Added Re-sign, Install and Get Info when swiping right on a Library app\r\n- Added a Reset button to the Name, Iden",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/images/main.webp"
+      ]
+    },
+    {
+      "name": "SceneBox",
+      "bundleIdentifier": "app.scenebox.SceneBox",
+      "developerName": "donbytyqi",
+      "subtitle": "种子流媒体播放器",
+      "localizedDescription": "SwiftUI 编写的种子流媒体客户端，覆盖 iOS、iPadOS、tvOS 与 Mac。视频流来自兼容 Stremio 的插件，由内置 libtorrent 引擎喂给 VLC 播放。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/icon.webp",
+      "tintColor": "#2A6BC0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-09-23T15:44:54Z",
+          "downloadURL": "https://github.com/donbytyqi/scenebox/releases/download/v1.0.4/SceneBox-1.0.4-tvOS.ipa",
+          "size": 29820367,
+          "localizedDescription": "Important: accounts now need your own Firebase project\n\nSceneBox no longer connects to a shared Firebase project. Sign-in, profiles and sync between devices now run on a free Firebase project that you create and own. Your data stays in your own account, not mine.\n\n- Guest mode still works without any setup. Everything is kept on the device.\n- To sign in, tap Connect Firebase on the sign-in screen and import the GoogleService-Info.plist from your Firebase project (on Apple TV, type in the values). Step-by-step guide and the security rules: https://github.com/donbytyqi/scenebox#firebase-setup\n- ",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-09-17T17:27:35Z",
+          "downloadURL": "https://github.com/donbytyqi/scenebox/releases/download/v1.0.3/SceneBox-1.0.3-tvOS.ipa",
+          "size": 29743269,
+          "localizedDescription": "What's new\n\n- Trakt sync. Connect your Trakt account in Profile and your watchlist and watched history stay in sync.\n- Picture in Picture on iPhone and iPad.\n- Continue Watching now resumes straight into the player from where you stopped, using the same source as last time (download, debrid link or torrent).\n- IMDb, Rotten Tomatoes and Metacritic ratings on the detail page (add an OMDb key in Settings).\n- Playback recovery: if the video freezes while the audio keeps going, the player notices and recovers by itself. Streams that drop are picked back up too.\n- Apple TV: the episode row opens on ",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/images/search.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/images/profile.webp"
+      ]
+    },
+    {
+      "name": "Shirox",
+      "bundleIdentifier": "com.shirox.app",
+      "developerName": "xibrox",
+      "subtitle": "动漫漫画库管理",
+      "localizedDescription": "Shirox 是个人动漫与漫画库管理工具，记录看到第几集、读到第几话，支持评分与观看状态同步，数据完全存在本机。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/icon.webp",
+      "tintColor": "#4536D2",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-10-08T13:11:34Z",
+          "localizedDescription": "Discord: your status now goes out while something plays, not only once you pause, and it has a progress bar that follows seeks and playback speed. Titles played from Simkl show their season (\"Season 2 · Episode 5\"), and manga shows the same TV icon as anime. The status keeps working after the app was away for a while, and two token refreshes at once no longer sign you out of Discord without a word.\n\nSubtitles: every cue on screen is shown at once, so a long sign no longer hides the dialogue under it. Bottom Padding goes up to 400 pt, so subtitles can sit on the picture when you watch in portra",
+          "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
+          "size": 27327422,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/library.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/player.webp"
+      ]
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "免电脑装 SideStore",
+      "localizedDescription": "在 iPhone 上直接安装 SideStore 与 LiveContainer，全程不用电脑：配对文件、证书配置等整个安装流程都在设备上完成。面向 iOS 27 的侧载安装工具。",
+      "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "#5734CA",
+      "category": "other",
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-10T11:15:15Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+          "size": 12088921,
+          "localizedDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore"
+        },
+        {
+          "version": "2.4.2",
+          "date": "2026-12-07T09:15:00Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
+          "size": 12014652,
+          "localizedDescription": "## v2.4.2 fixes\n\n- SideStore's certificate imports again when SideStore sends it with the wrong password (\"MAC tag mismatch\", #130).\n- Tools › Pairing has an **Import pairing file** button, next to generating and exporting one (#126).\n- When Apple asks which certificate to revoke, the one SideInstaller itself is signed with is marked and listed last, since revoking it stops SideInstaller from opening (#133). Tools › Certificates marks it too.\n- JIT and Location spoofing download the developer disk image from raw.githubusercontent.com or jsDelivr when github.com doesn't answer (#179).\n- IPAs wh"
+        },
+        {
+          "version": "2.4.1",
+          "date": "2026-12-04T08:36:13Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
+          "size": 11996821,
+          "localizedDescription": "## v2.4.1 fixes\n\n- Signing in works with an Apple ID typed with a capital letter (Name@icloud.com used to fail as a wrong password).\n- Every custom IPA is kept, one per app, so My apps and Shortcuts can refresh all your custom apps, not only the last one imported (#192, #194). Settings › Downloaded IPAs lists them.\n- SideInstaller shows in My apps after it installs itself (#194).\n- Apps that carry an Apple Watch app install without deleting its folder by hand, and so do IPAs zipped on a Mac (`._` files).\n- The Device IP set under Settings › Advanced is kept between launches, for example a refl"
+        }
+      ]
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore Team",
+      "subtitle": "无需电脑的替代商店",
+      "localizedDescription": "社区维护的替代应用商店，无需越狱也无需电脑：用你自己的 Apple ID 重签并安装 IPA，并在后台自动刷新签名。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
+      "tintColor": "#C9263E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.7.0-20261027.1507+cd260851",
+          "date": "2026-10-27T04:19:42Z",
+          "localizedDescription": "This is an ⚠️ **EXPERIMENTAL** ⚠️ Nightly build for commit [cd260851ae99bf1fc946b123db24e89c8cd21dc6](https://github.com/SideStore/SideStore/commit/cd260851ae99bf1fc946b123db24e89c8cd21dc6).\n\nNightly builds are **extremely experimental builds only meant to be used by developers and beta testers. They often contain bugs and experimental features. Use at your own risk!**\n\n## Build Info\n\nBuilt at (UTC): `Tue Oct 27 04:19:32 2026`\nBuilt at (UTC date): `2026-10-27`\nCommit SHA: `cd260851ae99bf1fc946b123db24e89c8cd21dc6`\nVersion: `0.7.0-20261027.1507+cd260851`\n#### What's Changed:\n- Update SDK to 27.",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/nightly/SideStore.ipa",
+          "size": 30681634,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/apps.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/browse.webp"
+      ]
+    },
+    {
+      "name": "Silverphase",
+      "bundleIdentifier": "com.silverphase.editor",
+      "developerName": "akinal5765-byte",
+      "subtitle": "胶片与印相模拟器",
+      "localizedDescription": "面向 iPhone 与 iPad 的原生胶片与印相模拟器：光谱级胶片、冲洗与印相模拟，给照片上真实的胶片味。中文界面。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
+      "tintColor": "#BDC02A",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "3",
+          "date": "2026-11-02T16:14:09Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa",
+          "size": 92284015,
+          "minOSVersion": "18.0",
+          "buildNumber": "3"
+        }
+      ]
+    },
+    {
+      "name": "Simple Live",
+      "bundleIdentifier": "com.xycz.simple-live",
+      "developerName": "June6699",
+      "subtitle": "多平台直播聚合",
+      "localizedDescription": "Simple Live 把多个直播平台的频道聚到一个 App 里，支持弹幕、画质切换、IPTV 源导入与自定义直播源。Flutter 开发，跨 iOS 与 Android。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp",
+      "tintColor": "#C62490",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.13.4",
+          "date": "2026-11-29T09:34:13Z",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
+          "size": 31996317,
+          "localizedDescription": "# Simple Live v1.13.4 更新速览\r\n\r\n更新日期：2026-11-29\r\n\r\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\r\n\r\n追加更新：移动端IPTV无法全屏问题。\r\n\r\n## IPTV 功能全面升级\r\n> [!IMPORTANT]\r\n> \r\n> 注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\r\n> 另外你可以自定义/自建你自己的IP源.\r\n\r\n- 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\r\n- 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\r\n- 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。\r\n- 修复横向选择条无法滑动问题，全平台支持手动滚动，选中项自动平滑居中，桌面端适配鼠标滚轮与拖动。\r\n- 完整保留源作者公告、赞助频道与官方提示，文档标注所有源作者、项目地址与",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.13.3",
+          "date": "2026-11-08T13:17:59Z",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.3/ios_no_sign.ipa",
+          "size": 35414735,
+          "localizedDescription": "# Simple Live v1.13.3 更新速览\r\n\r\n发布日期：2026-10-25\r\n\r\n本版主题：发热优化、Windows 退出修复、桌面端快捷键中文输入法适配、B站弹幕缺失修复与虎牙 4K 断流调查结论。2026-11-01 追加全屏四角时钟（#160），2026-11-02 追加音量增强与音量手势修复（#161），2026-11-03 修复抖音部分房间登录墙导致进不去、关注页刷不出，2026-11-08 追加 iOS 系统画中画、取消关注不再触发全量刷新（#163）与 WebDAV 恢复 500 根因修复（#164）。\r\n\r\n经过19次构建，终于解决了，连media_kit都没解决的iOS PIP问题，在一个PR中，获得了思路，经过一些修复，与我们项目实现了兼容。\r\n\r\n在此，感谢各位提供日志的用户：@laobai95 等等多位用户（请在群内提供git用户名）。\r\n## 省电模式（新增，默认关闭）\r\n\r\n- 针对安卓端观看时发热严重的反馈，新增一键「省电模式」（设置 → 直播间设置 → 播放器，置于首位）：视频缩放降档（均衡 → bilinear、画质 → spline36）、弹幕限 60 帧、关闭弹幕描边、放宽安卓播放检测频率、多开上限 4 个且压至最低清晰度。\r\n- 默认关闭，关闭时所有行为与 v1.13.2 完全一致；打开后进入下一个直播间生效。全端开关一致可见",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.13.2",
+          "date": "2026-10-20T10:21:52Z",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.2/ios_no_sign.ipa",
+          "size": 35118814,
+          "localizedDescription": "# Simple Live v1.13.2\r\n\r\n发布日期：2026-10-01（2026-10-20 重新构建，版本号不变）\r\n\r\n## 2026-10-22 追加改动\r\n\r\n### Windows 安装包 [Discussion #147](https://github.com/June6699/dart_simple_live/discussions/147)，[PR #148](https://github.com/June6699/dart_simple_live/pull/148)，感谢 @821869798 \r\n\r\n- Windows 端新增官方 Inno Setup 安装包 `SimpleLive-Windows-v1.13.2-Setup.exe`，与原有 zip 绿色版同时提供，按需选择。\r\n- 普通用户免管理员权限即可安装到当前用户目录；以管理员身份运行时安装到 Program Files。\r\n- 自动创建开始菜单快捷方式，桌面快捷方式为可选项；注册 App Paths，支持 `Win+R` 输入 `simplelive` 直接启动。\r\n- 在系统「已安装的应用」中可正常卸载，自动清理安装目录与注册表项。\r\n- 安装包采用 LZMA2 压缩（约 59.7 MB）；安装向导界面为英文。\r\n- 构建侧顺带修复两处问题，保证 Windows 包可持续构建：libmp",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/category.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/settings.webp"
+      ]
+    },
+    {
+      "name": "Spanani Store",
+      "bundleIdentifier": "de.spanani.store",
+      "developerName": "spananide",
+      "subtitle": "本机侧载商店",
+      "localizedDescription": "基于 SideStore 的本机侧载商店：用免费 Apple ID 安装与续签应用，初次设置后无需电脑。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/spananide/spanani-store/develop/Branding/AppIcon-1024.png",
+      "tintColor": "#4BC22D",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.13.0",
+          "date": "2026-12-14T21:24:04Z",
+          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.13.0/SpananiStore.ipa",
+          "size": 30854713,
+          "localizedDescription": "New Discover: filters, Top picks, a feed that adapts to what you install, an updates strip and 9 new open-source apps (Delta, PPSSPP, Provenance, Pocket8, Aidoku, Reynard, UTM SE, iSH, Code App). My Apps shows when to renew. Install with spanani Installer.",
+          "minOSVersion": "17.0",
+          "buildVersion": "0700",
+          "buildNumber": "0700"
+        },
+        {
+          "version": "0.12.0",
+          "date": "2026-12-14T18:58:10Z",
+          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.12.0/SpananiStore.ipa",
+          "size": 30822818,
+          "localizedDescription": "One store: the main screen now has the new Discover, share links, a short welcome, and clear feedback after a download. No Apple ID login or VPN needed to install apps. Renew weekly with spanani Installer.",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.9.0",
+          "date": "2026-11-22T23:03:25Z",
+          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.9.0/SpananiStore.ipa",
+          "size": 30699887,
+          "localizedDescription": "Pre-release, not tested on a device yet.\n\n- Builds only from spanani's own copies of the core libraries and pinned binaries (no more upstream downloads at build time)\n- LiveContainer base pinned (2026-11-20) and checksummed instead of following nightly\n- Help, issues and community links now point to spanani\n- Removed upstream leftovers",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Spotube",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "team-spotube",
+      "subtitle": "开源音乐流媒体",
+      "localizedDescription": "Spotube 是跨平台开源音乐播放器，用 Spotify 的元数据配你自己的音源，通过社区插件扩展音源，界面清爽，支持歌词与下载。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
+      "tintColor": "#C32C54",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "6.2.0",
+          "date": "2026-12-08T03:28:41Z",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
+          "size": 47659467,
+          "localizedDescription": "# **Spotube 6.2.0 is out** 🎧\r\n\r\n## Highlights\r\n\r\n🎚 **Crossfade**: blend tracks into each other (2–12 s). Off by default, under Settings › Playback.\r\n⚡ **Smart transitions**: skips silence between tracks, follows a track's own fade-out and plays albums without gaps. On by default.\r\n🔊 **Loudness normalization**: Quiet, Normal or Loud, so tracks play at a similar volume. Off by default.\r\n🎛 **10-band equalizer** with presets, the same on every platform\r\n🔈 **Audio output picker**: choose where the sound goes, with a separate EQ curve per output\r\n📤 **Playlist import/export**: M3U8, JSPF and CSV\r\n🔌 *",
+          "minOSVersion": "18.2"
+        },
+        {
+          "version": "6.1.0",
+          "date": "2026-12-01T08:58:44Z",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
+          "size": 46848748,
+          "localizedDescription": "# 🎉 Spotube 6.1.0 is here!\r\n\r\n### Features\r\n\r\n- **homebrew**: Add Homebrew support for Spotube with Apple silicon DMG\r\n- **publishing**: Enhance packaging version handling for releases and improve tag management\r\n- **macos**: Add Intel mac DMG build\r\n- **player**: Add copy button for the matched track URL in track details\r\n- **shortcuts**: Add in-app keyboard shortcuts\r\n- **theming**: Installable JSON theme packages with fonts, icons and full brush control\r\n- **theming**: Add the built-in Modern theme and warn about unknown theme properties\r\n- **theming**: Flat Modern hover/dock/dropdown/dialo",
+          "minOSVersion": "18.2"
+        },
+        {
+          "version": "6.0.0",
+          "date": "2026-11-10T03:40:12Z",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0/Spotube-ios.ipa",
+          "size": 45020424,
+          "localizedDescription": "## Spotube V6 is here 🎉🚀\r\n\r\n### 🔥Highlights\r\n\r\n- Migration from Flutter to Compose Multiplatform, [learn why we did it](https://spotube.cc/blog/compose-multiplatform-migration/)\r\n- UI redesign, introducing [Millennium](https://github.com/team-spotube/millennium/) UI. 2000s look and feel with 2026's modernity\r\n- Jam sessions, play music with friends and family in sync. Runs on a new dedicated room server, with host-only controls and device bans to keep rooms safe\r\n- Full Android Auto integration. Browse, Library, Search all are there now, not just queue\r\n- iOS now plays audio through VLC, so ev",
+          "minOSVersion": "18.2"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-3.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-4.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-5.webp"
+      ]
+    },
+    {
+      "name": "Stats",
+      "bundleIdentifier": "com.ishtiaqsyed.StatsForIOS",
+      "developerName": "Ishtiaq Ul Haq Syed",
+      "subtitle": "手机上查看 Mac 状态",
+      "localizedDescription": "通过本地加密连接，在 iPhone 上查看 Mac 的 CPU、内存、网络等系统状态。原生本地优先，配一个轻量 Mac 端和一个手机仪表盘。",
+      "iconURL": "https://raw.githubusercontent.com/ishtiaq156/stats/main/Apps/Mobile/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#34CAA0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.3.18",
+          "date": "2026-11-18T02:58:26Z",
+          "downloadURL": "https://github.com/ishtiaq156/stats/releases/download/v0.3.27/Stats-v0.3.18-iOS.ipa",
+          "size": 2881745,
+          "localizedDescription": "Stats for iPhone 0.3.18 adds interactive one-minute CPU and memory charts to the dashboard.\n\n## What's changed\n\n- Drag across either mini chart to see the sample's time and percentage. Light haptics follow the in-app setting.\n- The CPU chart adjusts its percentage scale to make small changes easier to see. The memory chart shows usage, with memory pressure shown separately.\n- The Mac card keeps the last update time and opens About This Mac when tapped. The dashboard refreshes automatically.\n\n## Download\n\n**Stats for iPhone 0.3.18 (build 21)** requires iOS 17 or later. The arm64 IPA is unsigned",
+          "minOSVersion": "17.0",
+          "buildVersion": "21",
+          "buildNumber": "21"
+        },
+        {
+          "version": "0.3.17",
+          "date": "2026-11-18T00:25:30Z",
+          "downloadURL": "https://github.com/ishtiaq156/stats/releases/download/v0.3.26/Stats-v0.3.17-iOS.ipa",
+          "size": 2861581,
+          "localizedDescription": "Stats for iPhone 0.3.17 makes the Mac device card more compact and adds a manual refresh.\n\n## What's changed\n\n- See more live metrics sooner with the shorter Mac card. The card keeps the device render, Mac name, chip, connection status, and alerts.\n- Tap the Mac card to open About This Mac. It is still available in Dashboard Settings.\n- Tap the refresh icon to request a new snapshot, recent history, and updated Mac details.\n\n## Download\n\n**Stats for iPhone 0.3.17 (build 20)** requires iOS 17 or later. The arm64 IPA is unsigned for AltStore, SideStore, and LiveContainer.\n\n**SHA-256** f9b77cb1a4",
+          "minOSVersion": "17.0",
+          "buildVersion": "20",
+          "buildNumber": "20"
+        },
+        {
+          "version": "0.3.16",
+          "date": "2026-11-17T23:55:32Z",
+          "downloadURL": "https://github.com/ishtiaq156/stats/releases/download/v0.3.25/Stats-v0.3.16-iOS.ipa",
+          "size": 2847721,
+          "localizedDescription": "Stats for iPhone 0.3.16 introduces a redesigned dashboard for your paired Mac.\n\n## What's changed\n\n- See your Mac's model, connection status, last update, and low-storage or memory-pressure warnings at a glance.\n- Follow one-minute CPU and memory trends, with temperatures and memory pressure when available.\n- Check remaining disk space, download and upload rates, and measured network latency from the overview.\n- Open any card for its detailed metrics. The dashboard supports light mode, dark mode, and larger text.\n\n## Download\n\n**Stats for iPhone 0.3.16 (build 19)** requires iOS 17 or later. Th",
+          "minOSVersion": "17.0",
+          "buildVersion": "19",
+          "buildNumber": "19"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Allow nearby device support. Stats currently connects to your Mac over your local network.",
+          "NSLocalNetworkUsageDescription": "Find Stats Companion on your local network and connect to your Mac."
+        }
+      }
+    },
+    {
+      "name": "SteveCFDNS",
+      "bundleIdentifier": "com.surgeee.stevecfdns",
+      "developerName": "zxfccmm4",
+      "subtitle": "Cloudflare 管理",
+      "localizedDescription": "原生 iOS/iPadOS Cloudflare 管理客户端（非官方）：DNS、SSL/TLS、规则、流量分析与小组件。未签名 IPA，需签名后安装；图标暂用作者头像。",
+      "iconURL": "https://github.com/zxfccmm4.png?size=256",
+      "tintColor": "#7A2CC3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-12T02:41:55Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.0/SteveCFDNS_v1.2.0.ipa",
+          "size": 20767733,
+          "localizedDescription": "## SteveCFDNS v1.2.0\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.3.0`（同步升级 `MarkdownView 4.9.1` 与 `Litext 3.8.1`）**：\n  - **Apple `FoundationModels` 统一工具桥接**：移除旧版 8 个端侧只读工具，统一通过 `AssistantFoundationModelsToolProxy` 将全部 25 个 Cloudflare 读写工具、Skills 与外部 MCP 工具无重复桥接至 Apple Intelligence 与 Private Cloud Compute，完整保留域名范围过滤、写操作内联审批与活动轨迹卡片。\n  - **iOS 半屏上下文助手与双端代码块动作**：为 iOS 域名详情页与开发者平台主页新增 `AssistantIOSCopilotSheet` 半屏 AI 诊断入口（自动锁定当前域名/账户、一键附带实时快照与专属快捷诊断卡片）；双端统一支持 Markdown 代码块中的 Wirefilter 一键建 WAF 规则、SQL 复制/跳转与「引用追问」。\n  - **Cloudflare Dashboard 引用解析、外部 MCP 治理与 macOS 检查器遥测**：所有 Cloudflare 只读工具自动注册官方",
+          "minOSVersion": "17.0",
+          "buildVersion": "9",
+          "buildNumber": "9"
+        },
+        {
+          "version": "1.1.1",
+          "date": "2026-12-08T12:03:38Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.1/SteveCFDNS_v1.1.1_b8.ipa",
+          "size": 20049755,
+          "localizedDescription": "## SteveCFDNS v1.1.1 (Build 8)\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.2.0`**：macOS 输入框切换为原生 AppKit `NSTextView` 多行编辑器，彻底修复中文 IME 组合态误提交、发送后草稿残留与 `⌘ + Return` 换行问题，支持自定义 `Return` / `⌘ + Return` 发送快捷键、剪贴板图片/文件粘贴与长文本自动转附件；新增 4 套 Cloudflare 运维对话模板、双端原生 `Speech` 语音输入（含 5 语种麦克风与语音识别权限说明）、macOS 助手偏好设置内置 HTTP/SSE MCP 客户端、ImageIO 图片归一化与 EXIF/GPS 隐私脱敏、PDF 导入、iOS `PhotosPicker`、按会话持久化草稿附件、非视觉模型发图护栏、15 分钟长推理流式超时、单条回复与整段对话 PNG 图片导出、macOS 快捷操作（`⌘N` / `⌘K` / `⌘.` / `⌘⇧C`），并修复 macOS Private Cloud Compute 权限检测。\n- **全项目 5 语种完整本地化（简体中文 · 繁體中文 · English · 日本語 · 한국어）**：将 iOS、macOS、桌面小组件、快捷指令、云平台工作区、告警中心、",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-07T01:54:54Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.0/SteveCFDNS_v1.1.0_b7.ipa",
+          "size": 19769294,
+          "localizedDescription": "## SteveCFDNS v1.1.0 (Build 7)\n\n### 更新内容 / What's New\n- **Cloudflare 开发者平台工作区（iOS & macOS）**：双端新增「云平台」入口，覆盖账户免费额度仪表盘（Workers / D1 / Durable Objects 20:1 WebSocket 计费核算）、Workers 完整详情管理（Bindings / Cron / Custom Domains / Routes / 部署历史 / 实时 Tail / 删除）、D1 SQL 控制台、Workers KV 前缀搜索与键值编辑、R2 存储桶、Durable Objects、Cloudflare Pages（重试与回滚）、WAE SQL 控制台、Turnstile 与 Zero Trust Access。\n- **AI 运维助手升级**：工具扩展至 14 个只读工具 + 11 个内联审批写工具、3 个端侧 `FoundationModels` 工具及第 9 套内置 Skill（账户免费额度与平台资源巡检）；新增实时工作区上下文感知、作用域优先跨会话记忆、输入栏 `+` 一键附带域名快照/最近错误日志分析、1 小时免审批实时徽章与收回、Cloudflare 专属改写动作及 Markdown 代码块直达操作（`wirefilter` / `sql` / `wa",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
     {
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
@@ -186,6 +630,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_02_home_shared_drives.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_03_account_folder.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_04_account_drives.webp"
+      ]
+    },
+    {
+      "name": "Tether",
+      "bundleIdentifier": "com.vsvirskyi.phoneshare",
+      "developerName": "viktor-svirsky",
+      "subtitle": "手机流量共享",
+      "localizedDescription": "把 iPhone 的移动数据经 WireGuard 分享给电脑、平板等设备，走手机流量而非热点流量。需 iOS 26，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2EB22E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.15.2",
+          "date": "2026-12-16T01:27:37Z",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.2/Tether.ipa",
+          "size": 5433361,
+          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Fixed: On IPv6-only carriers, saved configs likely break when the iPhone's IPv6 address changes (#65)\n- Fixed: When the code for the next device can't be saved, the main screen shows a grey heading (#408)\n- Fixed: A device's and the proxy's speed graph is blank until t",
+          "minOSVersion": "26.0",
+          "buildVersion": "812",
+          "buildNumber": "812"
+        },
+        {
+          "version": "1.15.1",
+          "date": "2026-12-07T14:45:01Z",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.1/Tether.ipa",
+          "size": 5293478,
+          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Fixed: A device's speed isn't on a card like the main screen's (#402)\n- Fixed: Scrolled content runs under the clock and shows through the top bars (#404)\n- Fixed: At large text sizes a device's usage on the main screen is cut off (#405)\n- Fixed: At large text sizes th",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.15.0",
+          "date": "2026-12-06T19:51:28Z",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.0/Tether.ipa",
+          "size": 5291884,
+          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- A support place for people who don't use GitHub (#97)\n- A SOCKS5 proxy, to carry UDP for devices without WireGuard (#263)\n- Fixed: Pause label goes stale across midnight (#367)\n- Fixed: Add a device right after a new config's download can get that config again (#370)\n-",
+          "minOSVersion": "26.0"
+        }
       ]
     },
     {

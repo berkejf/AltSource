@@ -1,19 +1,96 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 184 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 198 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "me.rrmm.douduo",
+    "com.guomu.huangguo",
     "io.github.ccch1mneyyy.dshgo",
     "com.iky.dsmgr",
-    "com.mafty.dukex",
-    "dev.twilitrealm.dusk",
-    "com.xuegao.theosmobilecompiler"
+    "com.mafty.dukex"
   ],
   "apps": [
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "第三方抖音客户端",
+      "localizedDescription": "开源免费的第三方抖音客户端（非官方），原生 SwiftUI 编写，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "tintColor": "#B4472B",
+      "category": "social",
+      "versions": [
+        {
+          "version": "3.0.3",
+          "date": "2026-12-15T07:51:54Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
+          "size": 22953725,
+          "localizedDescription": "# DouDuo 3.0.3\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新功能\n- 设置：Duo 外屏时间电池显示与内外屏菜单对齐开关\n- 续火花/直播：改后台网页代发与官网双击点赞\n- 转发：点发送即关面板，后台网页代发后提示\n- 转发：原生选好友，后台网页分享框代发\n\n## 修复\n- Duo：胶囊挪动量放在忽略安全区之前，免挪过头\n- Duo：概念胶囊按极简按钮列算法对齐状态列\n- Duo：右缘胶囊对齐改读系统遮挡区并记录位置\n- Duo：展开横放右缘胶囊对齐系统状态列\n- 私信：关原生发私信，转发和发文字改回网页\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.0.2",
+          "date": "2026-12-14T19:19:16Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
+          "size": 22953125,
+          "localizedDescription": "# 抖多 3.0.2 · 灵动岛进度圈\n\n包为**未签名 IPA**，需要自行签名安装。\n\n3.0 以来的全部更新都在下面：先是 3.0.2，再是 3.0.1，最后是 3.0 的完整说明。\n\n## 3.0.2\n- **灵动岛进度圈**：沉浸模式播放时，进度画成一圈彩虹，套在灵动岛外面（Duo 外屏套在前摄外面），配色跟导航胶囊外圈一样。暂停、刷到直播卡、打开别的页面时收起；刘海屏、Duo 展开大屏不画。**设置 → 界面 →「灵动岛进度圈」**可关。\n- **时间 / 电池显示调整**：\n  - 直板机：沉浸模式、概念界面都照常显示。\n  - Duo 外屏：概念界面播放时藏，暂停就回来；消息、我的页面也藏。\n  - Duo 内屏：概念界面照常显示。\n- 私信里点分享来的视频打不开时，会自动换一种方式重取一次；还是不行就提示「视频暂时打不开」，不再没反应。\n\n## 3.0.1\n- **修复：直播间发言后立刻掉登录**（3.0 及之前版本都有）。发言改回由直播网页里的官方输入框提交；双击点赞暂时只显示动画，不再发出。\n- 直播间新增「飘屏弹幕」：右下「…」里打开后，评论像视频弹幕一样从顶部飘过，前面带昵称。\n- 概念界面：博主名上方加了「弹」，点它直接发弹幕。\n- 左上角倍速按钮平时隐藏，长按加速后下滑锁定才出现。\n\n## 3.0 更新内容\n### 新默认（可以自己改回）\n- 界面默认",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "3.0.1",
+          "date": "2026-12-14T17:51:55Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.1/DouDuo-3.0.1-unsigned.ipa",
+          "size": 22942203,
+          "localizedDescription": "# 抖多 3.0.1 · 直播发言修复 · 飘屏弹幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n3.0 刚发不久，这一版主要修直播间发言掉登录，顺带几项小改动。3.0 的完整说明附在后面。\n\n## 3.0.1\n- **修复：直播间发言后立刻掉登录**（3.0 及之前版本都有）。发言改回由直播网页里的官方输入框提交；双击点赞暂时只显示动画，不再发出。\n- 直播间新增「飘屏弹幕」：右下「…」里打开后，评论像视频弹幕一样从顶部飘过，前面带昵称。\n- 概念界面：博主名上方加了「弹」，点它直接发弹幕。\n- 左上角倍速按钮平时隐藏，长按加速后下滑锁定才出现。\n\n## 3.0 更新内容\n### 新默认（可以自己改回）\n- 界面默认换成新的「概念」模式，黑边默认用封面模糊铺底。\n- 升级上来也会切一次，首页会提示一句；不喜欢可以在 **设置 → 界面** 里换回「默认 / 简洁 / 极简 / 经典」，黑边填充关掉就是纯黑。改过之后不会再被改回来。\n- 「概念」需要 iOS 27.1 及以上，更低的系统保持原来的界面。\n\n### 概念界面\n- 右下角一根导航胶囊（推荐 / 直播 / 信息 / 我的 / 更多），视频进度画在胶囊外圈。\n- 按钮列居中；屏幕矮或横放时图标和间隙自动缩小，不换排版。\n- 横屏看视频时收起导航胶囊（直板手机，以及 Duo 合上用外屏横放），按钮列上下居中，不挡画面",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/images/home.webp"
+      ]
+    },
+    {
+      "name": "Dramora 果幕",
+      "bundleIdentifier": "com.guomu.huangguo",
+      "developerName": "DearLicy",
+      "subtitle": "黄果短剧第三方",
+      "localizedDescription": "果幕（Dramora）：黄果短剧第三方 Flutter 客户端（非官方），支持离线缓存与远程公告。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/DearLicy/Dramora/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#3DC62E",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.40",
+          "date": "2026-12-14T19:10:15Z",
+          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.40/Dramora-1.4.40-unsigned.ipa",
+          "size": 11206171,
+          "localizedDescription": "# 果幕 · Dramora v1.4.40\n\n## 封面恢复显示\n\n- 修复首页轮播、剧场、榜单和观看历史中封面不显示的问题。升级后无需清理缓存或删除旧记录。\n- 果幕会随数据源同步最新封面地址，当前线路超时时自动尝试备用线路。已经下载到本机的封面仍可离线查看。\n\n## 吃瓜视频可以正常退出横屏\n\n- 横屏观看后将手机转回竖直方向，即可回到文章。也可以点击左上角返回、右下角退出全屏，或使用系统返回。\n- 全屏和文章内播放共用同一个播放器，返回后保留播放进度和倍速。\n- 修复同一篇文章里多个视频互相影响、重复显示，以及没有视频地址时一直加载的问题。",
+          "minOSVersion": "15.0",
+          "buildVersion": "46",
+          "buildNumber": "46"
+        },
+        {
+          "version": "1.4.39",
+          "date": "2026-11-27T12:20:45Z",
+          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.39/Dramora-1.4.39-unsigned.ipa",
+          "size": 11202132,
+          "localizedDescription": "# 果幕 · Dramora v1.4.39 更新说明\n\n## 已缓存视频可以真正离线播放\n\n- HLS 缓存通过设备本机回环媒体服务加载，支持分片读取、拖动进度和断网观看。\n- 缓存直链 MP4 同样支持本机播放与分段读取，不会再被误判为损坏的播放列表。\n- 缓存文件缺失或损坏时会自动回退网络播放，并重新获取有效播放地址。\n- 已缓存短剧可从下载页进入离线详情，手动选择集数播放。\n\n## 播放页重新排版\n\n- 短剧标题移近播放操作区，点击标题可直接进入短剧详情。\n- 移除画面中部重复的集数与更新信息。\n- 底部选集栏改为贴底全宽，统一显示“全 X 集 · 当前第 X 集”。\n- 缩小标题、进度条和选集栏之间的空白，保留更大的滑动进度条触控区域。\n\n## 入口与缓存体验\n\n- 榜单、专题、追剧、历史、下载页和深链统一先进入详情页，再由用户手动点击播放。\n- 详情页仍是缓存入口，离线状态下也能展示已缓存短剧并继续播放。\n- Android 与 iOS 增加本机回环媒体访问配置，不依赖短时签名播放地址。\n\n## 修复\n\n- 修复缓存视频播放时提示“视频源加载失败，请检查网络后重试”的问题。\n- 修复 HLS 分片缺失时缓存仍被标记为可播放的问题。\n- 修复本机缓存播放启动失败后不能自动回退网络播放的问题。\n\n版本：`1.4.39` · 构建号：`45`",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.4.38",
+          "date": "2026-11-26T21:07:36Z",
+          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.38/Dramora-1.4.38-unsigned.ipa",
+          "size": 11179622,
+          "localizedDescription": "# 果幕 · Dramora v1.4.38 更新说明\n\n## 新增功能\n\n- 新增 GitHub 远程公告中心，用于发布新版本、新项目、活动与维护通知。\n- 公告阅读后可选择“今日不再提醒”或“下次再通知我”；选择后者后，只有发布新公告才会再次提醒。\n- 设置页新增“公告与活动通知”开关和公告中心，可查看未读、已读、今日稍后与历史公告。\n- 点击公告系统通知可直接打开对应公告。\n\n## 体验优化\n\n- 公告在应用启动、回到前台和系统允许的后台任务中检查，不阻塞首屏，也不影响播放。\n- 每轮只展示最新一条未处理公告，并与版本更新、版本记录和数据源恢复面板互斥。\n- 公告通过 GitHub API、jsDelivr、Raw GitHub 和内置资源多级回退，网络失败时保留上次有效内容。\n- 项目英文品牌与 GitHub 仓库名统一为 Dramora，中文产品名继续使用果幕；应用包标识保持不变，保证覆盖升级与签名配置兼容。\n\n## 修复\n\n- 修复公告网络异常时可能丢失上次有效记录的问题。\n- 修复公告可能在播放页面或已有全局面板上方重复弹出的问题。\n\n## 平台说明\n\n- GitHub Actions 负责发布公告 JSON，客户端通过用户网络主动检查；不依赖果幕业务服务端。\n- Android 与 iOS 的系统后台调度由操作系统决定，不承诺应用被强制结束后仍能即时收到公告通知。\n",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
     {
       "name": "dsh-Go",
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
@@ -360,6 +437,36 @@
           }
         ]
       }
+    },
+    {
+      "name": "EirenYu",
+      "bundleIdentifier": "io.github.brainer00.eirenyu",
+      "developerName": "Brainer-00",
+      "subtitle": "MangaBaka 漫画",
+      "localizedDescription": "MangaBaka 非官方客户端（开源）：管理漫画书库、追踪阅读进度，发现漫画、条漫与轻小说。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Brainer-00/EirenYu/main/assets/branding/eirenyu/app_icon_1024.png",
+      "tintColor": "#CE3B71",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-12T21:30:34Z",
+          "downloadURL": "https://github.com/Brainer-00/EirenYu/releases/download/v2.0.0/EirenYu-v2.0.0-unsigned.ipa",
+          "size": 15545059,
+          "localizedDescription": "What's new\r\n\r\nHey everyone! I know it's been a while, but here we are. v2.0.0 is finally here, and MangaBaka iOS has a new name: EirenYu.\r\n\r\nWhat started as a few improvements turned into a much bigger update than I originally planned. There are new ways to organize your library, a lot more to discover, more control over how the app looks, and even a dice button for when you can't decide what to read next. (Choosing something from your Plan to Read list is apparently too easy.)\r\n\r\nComing from MangaBaka iOS v1? EirenYu installs as a separate app. Sign in with your existing MangaBaka account and",
+          "minOSVersion": "15.0",
+          "buildVersion": "16",
+          "buildNumber": "16"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-10-01T01:59:05Z",
+          "downloadURL": "https://github.com/Brainer-00/EirenYu/releases/download/v1.0.0/MangaBaka-iOS-v1.0.0-unsigned.ipa",
+          "size": 13298228,
+          "localizedDescription": "## MangaBaka iOS v1.0.0 🎉\r\n\r\nFirst public release of MangaBaka iOS!\r\n\r\nTrack your library and progress, browse and search MangaBaka, import your lists, manage ratings and more — now with an iOS-focused experience.\r\n\r\nThe IPA below is unsigned and will need to be sideloaded using a compatible signing tool.\r\n\r\nFound a bug or have a suggestion? Feel free to open an issue here on GitHub or mention it in the MangaBaka Discord forum once it's live.\r\n\r\nFor security-related issues, please use GitHub's private vulnerability reporting instead of posting them publicly.\r\n\r\nThanks for checking it out ❤️",
+          "minOSVersion": "15.0"
+        }
+      ]
     },
     {
       "name": "EmuPC",
@@ -1181,6 +1288,44 @@
       ]
     },
     {
+      "name": "iDesk",
+      "bundleIdentifier": "dev.kryvanta.idesk",
+      "developerName": "Kryvanta",
+      "subtitle": "iPhone 桌面模式",
+      "localizedDescription": "给 iPhone/iPad 的桌面模式：可移动窗口、浏览器、文件与小组件，可在外接屏或浏览器里运行 IPA 应用，无需越狱。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Kryvanta/iDesk/main/iDesk/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#552CB3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T13:17:22Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v1.0.0/iDesk-1.0.0.ipa",
+          "size": 8564574,
+          "localizedDescription": "## What's Changed\n\n- feat(app): launch v1.0.0 with native SwiftUI Files/SFTP, Pointer Lock, and Continuity\n\n## Install\n\n1. Download **iDesk-1.0.0.ipa** below. It is unsigned.\n2. Open it in your signing app, sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [IPA Apps](https://github.com/Kryvanta/iDesk#ipa-apps).\n\n## Cài đặt\n\n1. Tải **iDesk-1.0.0.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký IPA của bạn, ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C san",
+          "minOSVersion": "17.0",
+          "buildVersion": "32",
+          "buildNumber": "32"
+        },
+        {
+          "version": "0.8.0",
+          "date": "2026-12-14T12:13:35Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.8.0/iDesk-0.8.0.ipa",
+          "size": 8429653,
+          "localizedDescription": "## What's Changed\n\n- feat(security): harden laptop display and SSH TOFU, remove embedded iSH and mini-apps (v0.8.0)\n\n## Install\n\n1. Download **iDesk-0.8.0.ipa** below. It is unsigned.\n2. Open it in your signing app, sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [IPA Apps](https://github.com/Kryvanta/iDesk#ipa-apps).\n\n## Cài đặt\n\n1. Tải **iDesk-0.8.0.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký IPA của bạn, ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp ",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.7.5",
+          "date": "2026-12-10T03:30:53Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.5/iDesk-0.7.5.ipa",
+          "size": 13048963,
+          "localizedDescription": "## What's Changed\n\n- feat(desktop,files): add video wallpaper, iPhone folder mount, and smoother drag input\n\n## Install\n\n1. Download **iDesk-0.7.5.ipa** below. It is unsigned.\n2. Open it in your signing app, sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [IPA Apps](https://github.com/Kryvanta/iDesk#ipa-apps).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.5.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký IPA của bạn, ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sa",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "IPA Watch",
       "bundleIdentifier": "org.ipawatch.app",
       "developerName": "ahalotaibi",
@@ -1273,6 +1418,28 @@
         "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/05-downloads.jpg",
         "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/06-purchased.jpg",
         "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/07-native-install.jpg"
+      ]
+    },
+    {
+      "name": "ipatool",
+      "bundleIdentifier": "rs.ipatool.ios",
+      "developerName": "Kosthi",
+      "subtitle": "App Store 下包",
+      "localizedDescription": "在 iPhone 上搜索、购买并下载 App Store 应用的 IPA（含旧版与已下架应用），无 JIT。未签名 IPA，需签名后安装，需登录自己的 Apple 账号使用。",
+      "iconURL": "https://raw.githubusercontent.com/Kosthi/ipatool-rs/master/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024.png",
+      "tintColor": "#24C627",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-15T02:02:40Z",
+          "downloadURL": "https://github.com/Kosthi/ipatool-rs/releases/download/v0.4.0/ipatool-ios.ipa",
+          "size": 4905469,
+          "localizedDescription": "## Release Notes\n\n### 🚀 Features\n\n- **ios:** add no-JIT iOS app (`ipatool-ios.ipa`), 5-platform App Store support (`iphone`, `ipad`, `tvos`, `macos`, `visionos`), resumable HTTP Range downloads, and loopback OTA installation ([#32](https://github.com/Kosthi/ipatool-rs/pull/32), closes [#33](https://github.com/Kosthi/ipatool-rs/issues/33))\n### 📚 Documentation\n\n- document no-JIT iOS app installation, SideStore/AltStore one-click source subscription, and build workflow in READMEs\n### ⚙️ Miscellaneous\n\n- **ci:** automatically build and attach `ipatool-ios.ipa`, `.sha256` checksum, and `altstore-so",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
       ]
     },
     {
@@ -1528,6 +1695,44 @@
       ]
     },
     {
+      "name": "JM Reader",
+      "bundleIdentifier": "com.denia.jmreader",
+      "developerName": "denia-dev",
+      "subtitle": "JMComic 阅读",
+      "localizedDescription": "JMComic 第三方阅读客户端（非官方）：简洁无广告。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/denia-dev/jmcomic-app/main/JMReader/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2FD4AE",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.37",
+          "date": "2026-12-15T04:36:53Z",
+          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.37/JMReader-unsigned.ipa",
+          "size": 3486230,
+          "localizedDescription": "- 修复收藏：登录失效时明确提示，不再点了没反应\n- 收藏加载提速并显示进度，最早收藏排序不再乱序\n- 收藏后立刻出现在收藏列表，切换收藏不再重复提交",
+          "minOSVersion": "16.0",
+          "buildVersion": "107",
+          "buildNumber": "107"
+        },
+        {
+          "version": "2.36",
+          "date": "2026-12-13T08:45:12Z",
+          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.36/JMReader-unsigned.ipa",
+          "size": 3459568,
+          "localizedDescription": "- 新增紳士漫畫源：首页可切换 JM / 紳士漫畫，收藏与历史独立保存\n- 紳士源支持分类、排行榜、换一批、搜索、标签\n- 每日签到卡改版：本周条显示，点开看整月\n- 更新提示显示更新内容\n- 以上同步到 Android 与网页版\n\niOS build 105 / Android vc35，网页版已同步上线。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.35",
+          "date": "2026-12-07T23:54:03Z",
+          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.35/JMReader-unsigned.ipa",
+          "size": 2720091,
+          "localizedDescription": "- 修复收藏排序：切到「最早收藏」时列表不动的问题\n- 屏蔽更干净：列表内容先检查再显示，不再先冒出来又消失\n- 以上修复同步到 Android 与网页版\n\niOS build 93 / Android vc29，网页版已同步上线。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Kazumi",
       "bundleIdentifier": "com.example.kazumi",
       "developerName": "Predidit",
@@ -1779,28 +1984,34 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.4.3",
-          "date": "2026-12-14T20:29:13Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
-          "size": 3335519,
-          "localizedDescription": "LaunchShield 0.4.3 正式版\n构建号：2\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worse_query / bad_query → hotd0g → kernel\n【/公告】\n\n- hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。\n- 界面上的通道可用性判断同步放开（不再把 27.3 之后的 hotd0g 选项置灰），提示文案同步改为「需要 iOS 15.0 及以上」。\n- 「自动」优先级不变：worse_query / bad_query → hotd0g → kernel，kernel 排最后，仅作 iOS 17/18 的",
-          "minOSVersion": "17.0"
+          "version": "0.3.7",
+          "buildVersion": "1",
+          "date": "2026-12-04T06:47:34Z",
+          "localizedDescription": "备份校验三处误报修好（精确同步、重新去除、复发重冻），应用内更新下载更稳。",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.7/LaunchShield-0.3.7-unsigned.ipa",
+          "size": 3165910,
+          "minOSVersion": "17.0",
+          "buildNumber": "1"
         },
         {
-          "version": "0.4.2",
-          "date": "2026-12-14T15:56:36Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
-          "size": 3334694,
-          "localizedDescription": "LaunchShield 0.4.2 正式版\n构建号：1\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n\n- 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n- 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。\n- 「选择应用」页不再每次强制全量刷新：以前每次打开都会清掉容器缓存、应用名目录和共享扫描槽，把整轮枚举重走一遍。现在 2 分钟内刷新过就直接复用列表；刚装的应用要立刻看到时，用主页的「刷新」按钮强制刷新。\n- 临时内",
-          "minOSVersion": "17.0"
+          "version": "0.3.6",
+          "buildVersion": "1",
+          "date": "2026-12-03T11:51:29Z",
+          "localizedDescription": "仅升版本号，内容与 0.3.5 完全一致。",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.6/LaunchShield-0.3.6-unsigned.ipa",
+          "size": 3158875,
+          "minOSVersion": "17.0",
+          "buildNumber": "1"
         },
         {
-          "version": "0.4.1",
-          "date": "2026-12-13T06:17:47Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
-          "size": 3333964,
-          "localizedDescription": "LaunchShield 0.4.1 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.4.1 正式版：LaunchHack 能认广告配置文件了\r\n本版重点：\r\nLaunchHack 扫描新增「疑似广告配置文件」：小 json/plist 按信号挑出来（文件名、键名、广告素材 URL、所在目录），卡片上看键名结构（值打码），认准了点标记，同步到主页素材清单处理\r\n清除配置文件改写法：json 写成 {}、plist 写成空 plist 再冻结，不再留 0 字节坏文件，应用读到的是「配置为空」而不是损坏\r\n标记的广告配置随识别数据上传（只带路径、信号、键名，不带内容），攒起来以后进名单\r\n清除清单不再列 SQLite 数据库文件：以前看得见清不掉，现在出清单就过滤\r\n授权令牌存下来复用：通道服务抽风时，已经授权过的容器照样能读，不再刚能用就翻不可用\r\n主页全扫扫描挪到守护卡下面、目标应用上面，顺手就能点\r\n-->\r\n\r\n\r\n- LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位",
-          "minOSVersion": "17.0"
+          "version": "0.3.5",
+          "buildVersion": "2",
+          "date": "2026-12-03T06:44:23Z",
+          "localizedDescription": "主页顶部新增「关于作者」卡片。",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.5/LaunchShield-0.3.5-unsigned.ipa",
+          "size": 3158876,
+          "minOSVersion": "17.0",
+          "buildNumber": "2"
         }
       ]
     },
@@ -1842,253 +2053,6 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/images/community.webp"
-      ]
-    },
-    {
-      "name": "LiLite",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "developerName": "liuliuya2333",
-      "subtitle": "轻盈顺滑的哔哩哔哩客户端",
-      "localizedDescription": "使用 SwiftUI / UIKit 从头编写的原生第三方哔哩哔哩客户端，支持 mpv / AVPlayer 双内核、弹幕、画中画与离线缓存，适配 iOS 26 Liquid Glass。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
-      "tintColor": "#A32ED5",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.0.79",
-          "date": "2026-12-15T19:03:14Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
-          "size": 40071096,
-          "localizedDescription": "### 新功能\n\n- 直播间弹幕点按照官方重做：\n  - 点弹幕正文，弹出面板：回复弹幕、举报弹幕、复制弹幕。\n  - 点昵称、粉丝牌或主播标签，弹出用户卡：头像、等级、粉丝牌、粉丝和关注数，下面是更多（举报、屏蔽此人的弹幕、复制、查看主页）、私信、@ 和关注；点头像或名字进主页。\n  - 点「回复 @某人」里的名字，打开被回复那个人的卡；点空白处不响应，也不再震动。\n  - iOS 26 起是液态玻璃样式。\n- 画质里加「转 HDR」一档：在 设置 › 画面与音轨 › 画质增强 打开「SDR 转 HDR」后，画质菜单里多一档「1080P60 转 HDR」这样的选项，并把它设为默认画质。播放时换成别的画质会像平常一样记住，之后按那个画质播，开关不会关；再选「转 HDR」又设回默认。只在 App 内核、屏幕支持 HDR 时出现。\n- 听视频页「最近收听」：没在播时列出听过的视频，点一下从上次的位置接着听。每个账号各一份，最多 100 条，可以左滑删除或清空；无痕模式和离线缓存不记。\n- 灵动岛和锁屏播放卡照官方：快进快退改成 15 秒，左边加星标，点一下给当前视频点赞（已经赞过不会取消）。\n\n### 改进\n\n- 视频在前台播放时也登记到控制中心和锁屏，照官方。这可能是杜比全景声的空间音频「固定」切不过去、控制中心只显示「多声道可用」的原因之一（GitHub #55）；还没在 AirP",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.78",
-          "date": "2026-12-14T16:46:20Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
-          "size": 39962599,
-          "localizedDescription": "### 新功能\n\n- 补帧（Beta，默认关）：在 设置 › 画面与音轨 › 画质增强 里打开，iOS 26 起才有这个开关。\n  - 24、25、30 帧的视频补到 48–60 帧，App 内核和系统内核都能用。\n  - 直播、HDR、超过 1080P 或 30 帧的视频、倍速、画中画、隔空播放、低电量模式和手机过热时自动不补，原因写在「播放信息」的「补帧」一行。\n  - 更耗电、更容易发热；用 App 内核时，画面和声音会一起晚约 1.5 帧。隔空播放还没实测。\n- 竖屏模式照官方：\n  - 竖着的视频在视频页点全屏，会进入竖屏模式，可以上下滑看更多视频。设置 › 详情与播放控制 › 竖屏模式 里可以关掉「竖屏视频全屏用竖屏模式播放」。\n  - 竖屏模式有自己的「播放方式」，和视频页的「播放顺序」分开。默认自动循环，和官方一样；选「自动连播」时，播完会像上滑一样翻到下一条。\n\n### 改进\n\n- 「播放顺序」默认照官方改成自动连播：合集、分 P 接着播下一个，单个视频播完出结束页（原来默认播完暂停）。自己选过的不受影响。\n- 离线缓存：下载中进度条下面显示下载速度和「已下载 / 总大小」，暂停时也显示已下载多少。\n- 空降助手接上 BilibiliSponsorBlock 的服务器列表，打开就能用（GitHub #50）：\n  - 默认「自动」，官方服务器连不上时依次换镜像。\n",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.77",
-          "date": "2026-12-14T04:53:17Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
-          "size": 39887499,
-          "localizedDescription": "### 新功能\n\n- AI 字幕：\n  - 没有字幕的视频，在字幕面板（半屏和全屏都有）里点「AI 字幕」，用本机语音识别生成字幕，不用 API Key。\n  - 生成后自动选上并保存在本机，下次打开这个视频时，它会和视频自带的字幕排在一起（「中文 · 本机生成（AI）」）。\n  - iOS 26 起用系统的 SpeechTranscriber，第一次识别某种语言时会先下载语音模型；iOS 17/18 用系统的语音识别。\n  - 「转写服务」里可以换成兼容 OpenAI 接口的在线服务，可以直接用 Agent 里配好的 Key。只能试看的充电视频不能生成。\n  - 这部分还没在真机上实测，遇到问题请反馈。\n- 多线程加速（默认关）：在 设置 › 网络连接 › 视频线路 里打开。\n  - 把视频切成小块，从多个节点同时下载，主要是给海外网络用的；线程数可选自动（4–16）、4、8、16。\n  - 直播、离线缓存、投屏和 AirPlay 不走加速，加速出错时自动回到直连。\n  - 海外网络下的实际提速效果还没实测。\n\n### 改进\n\n- 横竖屏切换：\n  - 进全屏不再先停在一张冻住的截图上，转屏前后画面一直在播。\n  - 控件在转屏动画结束时就出来，不再转完愣一下才跳出来。\n  - 退全屏时横屏控件立刻收起，不再跟着画面一起转；转完马上露出小窗，状态栏也随转屏一起回来。\n- 从作品详",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/images/play.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/images/profile.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/images/stream.webp"
-      ]
-    },
-    {
-      "name": "Lily",
-      "bundleIdentifier": "local.lily.ios",
-      "developerName": "Visxoz",
-      "subtitle": "YT Music 客户端",
-      "localizedDescription": "原生 SwiftUI 的 YouTube Music 第三方客户端（非官方、非改版注入）：无缝播放、逐字歌词、离线下载、均衡器与睡眠定时。需 iOS 26.0 及以上。",
-      "iconURL": "https://raw.githubusercontent.com/Visxoz/Lily-ios/main/docs/icon.png",
-      "tintColor": "#2AD49B",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.0.9",
-          "date": "2026-12-12T01:08:03Z",
-          "downloadURL": "https://github.com/Visxoz/Lily-ios/releases/download/v1.0.9/Lily.ipa",
-          "size": 12435026,
-          "localizedDescription": "<img src=\"https://raw.githubusercontent.com/Visxoz/Lily-ios/v1.0.9/docs/banner.svg\" width=\"100%\" alt=\"Lily: a native YouTube Music client for iPhone\">\n\n## Highlights\n\n- **iPad support.** Lily runs on iPad in any orientation, with tabs down the side, the mini player along the bottom, and side by side layouts in landscape.\n- **Multiple accounts.** Sign in to more than one Google account and switch between them, brand channels included.\n- **Discord Rich Presence.** Show what you're playing on Discord, album art and all.\n- **Chromecast (experimental).** Cast to a TV or speaker. Add the Cast button",
-          "minOSVersion": "26.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
-        },
-        {
-          "version": "1.0.8",
-          "date": "2026-12-07T23:31:06Z",
-          "downloadURL": "https://github.com/Visxoz/Lily-ios/releases/download/v1.0.8/Lily.ipa",
-          "size": 11185058,
-          "localizedDescription": "<img src=\"https://raw.githubusercontent.com/Visxoz/Lily-ios/v1.0.8/docs/banner.svg\" width=\"100%\" alt=\"Lily: a native YouTube Music client for iPhone\">\r\n\r\n## Automix got a lot better\r\n\r\nAutomix now uses on-device models to actually listen to your music. It finds the beat and the bars, matches tempo, keeps one singer from talking over the next, and picks up on key, so songs blend into each other like a DJ mixed them instead of just fading. To try it, go to Settings, Playback, turn on Automix, then tap Download next to Beat detection (a one-time 21 MB download). Play anything that isn't an album ",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.7",
-          "date": "2026-12-04T23:55:25Z",
-          "downloadURL": "https://github.com/Visxoz/Lily-ios/releases/download/v1.0.7/Lily.ipa",
-          "size": 10240841,
-          "localizedDescription": "<img src=\"https://raw.githubusercontent.com/Visxoz/Lily-ios/v1.0.7/docs/banner.svg\" width=\"100%\" alt=\"Lily: a native YouTube Music client for iPhone\">\n\n**Lily now uses two App IDs. The new Home Screen widget is an extension with an App ID of its own, so installing or updating Lily takes one more of the ten App IDs a free Apple ID can register each week. If your store says you're out of App IDs, wait for an older one to expire, then try again.**\n\n## Top Features\n\n- Downloads and History show their icon on the accent.\n- The engine reads FLAC, ready for lossless sources.\n- Replay tells a year as ",
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "LinuxRunner",
-      "bundleIdentifier": "dev.linuxrunner.app",
-      "developerName": "mxhm11cr",
-      "subtitle": "免越狱跑 Linux 应用",
-      "localizedDescription": "在 iOS 上运行 ARM64 Linux 程序与桌面环境，不需要越狱、虚拟机或 JIT。",
-      "iconURL": "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/main/app/Icons/icon1337.png",
-      "tintColor": "#D94C30",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.1.3",
-          "date": "2026-11-29T21:20:14Z",
-          "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
-          "size": 31815793,
-          "localizedDescription": "LinuxRunner brings ARM64 Linux applications and desktop environments to iPhone and iPad without a jailbreak. Version 1.1.3 puts Blender on the GPU, adds experimental Vulkan and OpenGL 4.6, and turns the iPhone into a 24/7 home server with Pi-hole and faster self-hosted services.\n\n## What's New\n\n- **Blender on the GPU:** every draw of the test scene now runs on Apple's GPU through the Mesa/Metal bridge. Measured on an iPhone 16 Pro (iOS 27.2): **about 20 FPS in Blender**. New on Metal: geometry-shader lines, integer outline textures, large uniform blocks, up to 256 instances, program point size",
-          "minOSVersion": "15.0",
-          "buildVersion": "915",
-          "buildNumber": "915"
-        },
-        {
-          "version": "1.1.2",
-          "date": "2026-11-15T18:03:39Z",
-          "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.2/LinuxRunner-1.1.2-build910.ipa",
-          "size": 26858049,
-          "localizedDescription": "LinuxRunner 1.1.2 brings **LinuxRunner Modes**, six optional ways to turn the Linux on your iPhone into something new: an AI coding workstation, a remote desktop for your PC, a server, a web lab, a Wi-Fi file server or a retro console. It adds new distributions and their real desktops, makes window dragging lighter, and fixes the desktop freezes reported in 1.1.1.\n\n## LinuxRunner Modes\n\nOpen **Settings › General › LinuxRunner Modes**. Every mode is off until you install and start it, and everything stops when Linux stops.\n\n- **Agent Mode:** Claude Code, Codex CLI and OpenCode, with Node.js, gi",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.1.1",
-          "date": "2026-11-08T16:35:07Z",
-          "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.1/LinuxRunner-1.1.1-build905.ipa",
-          "size": 26429748,
-          "localizedDescription": "LinuxRunner 1.1.1 adds Fedora and Kali Linux, an experimental SteamOS ARM64 environment that installs from Valve's image, and a redesigned interface. It also reduces memory pressure on iPhone and iPad and fixes a long list of desktop problems.\n\n## What's New\n\n- **Redesigned interface:** a new Home screen with a live desktop preview, a Distributions tab with installed cards and each distribution's own logo, and Settings grouped into clear categories. Existing preferences are kept.\n- **Termux-like terminal on iPhone:** sharper text, true black background, a two-row key bar (ESC, TAB, CTRL, ALT, ",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/main/assets/screenshots/applications/firefox-github.jpg",
-        "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/main/assets/screenshots/applications/freecad-metal-iphone.jpg",
-        "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/main/assets/screenshots/applications/vesktop-redacted.png"
-      ]
-    },
-    {
-      "name": "Livebox",
-      "bundleIdentifier": "NNSAD.Livebox",
-      "developerName": "noneedtobesad7-sketch",
-      "subtitle": "LC 应用管理",
-      "localizedDescription": "在 LiveContainer 里管理侧载应用：商店源、GitHub 绑定与外链三种更新来源，下载、更新检查、IPA 归档与更新前快照。未签名 IPA，需 iOS 17.6 及以上。",
-      "iconURL": "https://raw.githubusercontent.com/noneedtobesad7-sketch/Livebox/main/screenshots/livebox_icon.png",
-      "tintColor": "#C0702A",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.8.6",
-          "date": "2026-12-15T17:28:30Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.6/Livebox-2.8.6-unsigned.ipa",
-          "size": 3045225,
-          "localizedDescription": "## 主要变更\n\n- 修复商店源按钮区横向滑动误触发刷新、刷新失败后源被自动关闭导致 App 与源按钮消失的问题（失败不再禁用源；下拉刷新只作用于 App 列表）\n- 修复「我的仓库」里未安装但已绑定的 App 不显示「已绑定」标识\n- 商店 App 列表去掉右滑绑定与左滑进详情；去掉行尾「＞」，改为整行点击进入详情，卡片恢复全宽\n- 缓存清理增强：除图标、翻译、网页请求缓存外，还清理 Library/Caches 其它缓存、WebView 磁盘/内存缓存（保留 Cookie/登录）、来源扫描与 Release 缓存、来源图标/探测缓存、临时目录；清理后刷新时间戳，下次启动重新检查\n- 设置 › 开源致谢：图标作者改为 I.R.I.S（README 同步）\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.6 (build 79) |\n| 基线 | 2.8.5 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `1F0C69BE872D25374FCC9B32C8282EF8580B4867B009F611298EF93E28468C02` |",
-          "minOSVersion": "17.6"
-        },
-        {
-          "version": "2.8.5",
-          "date": "2026-12-15T16:51:39Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.5/Livebox-2.8.5-unsigned.ipa",
-          "size": 3046736,
-          "localizedDescription": "## 主要变更\n\n- 我的仓库里未安装的绑定：右滑显示「解绑」，绑定成功提示改为「已绑定」；解绑会同时移除未安装的绑定\n- 应用主界面网格也会显示已绑定但未安装的 App（灰色图标 + 未安装），与已绑定列表一致\n- 应用主界面支持下拉刷新检查更新；有更新时弹出 App Store 风格「App 更新」面板：全部更新、更新列表、更新说明（更多/收起），右侧按钮状态与已绑定行一致（更新/下载/安装/进度）\n- 检查更新、全部更新、全部安装只针对已安装了 App\n- 应用更新说明读取 GitHub Release 正文\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.5 (build 78) |\n| 基线 | 2.8.4 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `BB7DE2C6F2426EBDC10D9DB3CEAFC5C6B12DFB7104411AA7629BB89D6233C792` |",
-          "minOSVersion": "17.6"
-        },
-        {
-          "version": "2.8.4",
-          "date": "2026-12-15T16:22:13Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.4/Livebox-2.8.4-unsigned.ipa",
-          "size": 3015347,
-          "localizedDescription": "## 主要变更\n\n- 已绑定但未安装的 App 直接显示在应用页「已绑定」：图标置灰、显示「未安装」，右侧按钮为 下载 → 安装；仓库「绑定为新 App」也会立即显示（自动获取最新 ipa 地址）\n- 仓库搜索栏第一行标题改为「应用名」；标签未选择时显示「全部标签」\n- 仓库详情「说明」清洗 HTML 与 Markdown（Camlo 这类 HTML README 不再显示标签源码）\n- 检查来源提速：并行分批查询、减少每个 App 的搜索次数、只检查前 3 个仓库的 Release；搜索支持 bundle ID、去空格名称和作者段，HTTP 422 不再中断扫描\n- 设置 › 管理源 › 我的外链 改为显示下载管理 › 外链收藏（带站点图标）；添加弹窗里直接输入外链即可添加，不再需要 bundle ID\n- 数据还原 › 我的外链 导出/导入改为外链收藏数据，并兼容旧的我的外链 JSON\n- 启动 Livebox 时自动检查自身更新，有新版时弹窗显示当前版本、新版本号与更新说明\n- 移除设置中的「刷新包含外链」「检查更新包含外链」开关及对应的后台检查\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.4 (build 77) |\n| 基线 | 2.8.3 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID",
-          "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Locus",
-      "bundleIdentifier": "com.chrismack.locus",
-      "developerName": "ChrisMack32",
-      "subtitle": "Free and open-source iPhone location teleport",
-      "localizedDescription": "Free and open-source iPhone location teleport. Tap the map, search a place, or drive a route — Locus injects coordinates through Apple's developer location service, so Maps and other apps see the spoofed GPS. Requires iOS 18+ and a one-time pairing setup.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/icon.webp",
-      "tintColor": "#CC3C3E",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.3",
-          "date": "2026-11-22T04:17:20Z",
-          "downloadURL": "https://github.com/ChrisMack32/Locus/releases/download/v1.0.3/Locus-1.0.3.ipa",
-          "size": 7152965,
-          "localizedDescription": "## Locus 1.0.3\n\n### iPhone Duo\nBuilt with the iOS 27.2 SDK, so the app fills the display instead of sitting in the compatibility window with a black bar beside the status area.\n\n### Fixes\n- **LocalDevVPN status.** The chip could stay on “Connect LocalDevVPN” after the tunnel was already up. Newer LocalDevVPN builds put `10.7.1.1` on the interface and only route `10.7.0.1`, so the old check missed a working tunnel. Teleport was already fine. The status now follows that route.\n\n### Install\nSideload `Locus-1.0.3.ipa` with Feather, SideStore, AltStore, Sideloadly, or LiveContainer.\n\nBundle ID: `co",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.2",
-          "date": "2026-07-27T21:49:25Z",
-          "downloadURL": "https://github.com/ChrisMack32/Locus/releases/download/v1.0.2/Locus-1.0.2.ipa",
-          "size": 7153016,
-          "localizedDescription": "## Locus 1.0.2\n\n### Fixes\n- **Pairing file picker** — selecting an RPPairing `.plist` in the importer works again (reported broken on iOS 26 when taps did nothing)\n- **LiveContainer** — added **Paste RPPairing from clipboard**, plus README/SETUP notes for Fix File Picker and Share → Locus\n\n### Install\nSideload `Locus-1.0.2.ipa` with Feather, SideStore, AltStore, Sideloadly, or LiveContainer.\n\nSee [SETUP.md](https://github.com/ChrisMack32/Locus/blob/main/SETUP.md) for pairing and LocalDevVPN.\n\nBundle ID: `com.chrismack.locus`",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.0.0",
-          "date": "2026-07-27T20:02:23Z",
-          "downloadURL": "https://github.com/ChrisMack32/Locus/releases/download/v1.0.0/Locus-1.0.0.ipa",
-          "size": 7138916,
-          "localizedDescription": "## Locus 1.0.0\n\nFirst public release — free MIT open-source iPhone location teleport.\n\n### Highlights\n- Map teleport, joystick, routes & GPX\n- On-device pairing (iOS 27) or RPPairing import\n- First-run setup + LocalDevVPN deep link\n- Icon Composer split-pin app icon\n\n### Install\nSideload `Locus-1.0.0.ipa` with Feather, SideStore, AltStore, or Sideloadly.\n\nSee [SETUP.md](https://github.com/ChrisMack32/Locus/blob/main/SETUP.md) for pairing and LocalDevVPN.\n\nBundle ID: `com.chrismack.locus`",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/map.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/spoofing.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/joystick.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/route.webp"
-      ]
-    },
-    {
-      "name": "LSX4",
-      "bundleIdentifier": "com.llayerlinux.LSX4RuntimeProbe",
-      "developerName": "lpfoj",
-      "subtitle": "PS4 与 PS5 模拟器",
-      "localizedDescription": "面向 Android 与 iOS 的开源 PlayStation 4 / 5 模拟器。当前 iOS 构建支持 PS4 游戏，需要 iOS 26 以上并开启 JIT。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/icon.webp",
-      "tintColor": "#D27736",
-      "category": "games",
-      "versions": [
-        {
-          "version": "128.9955",
-          "date": "2026-12-10T00:24:34Z",
-          "downloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-JIT-128.9955.ipa",
-          "size": 77587720,
-          "localizedDescription": "[Download IPA](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-JIT-128.9955.ipa) | [IPA with English installation instructions](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-iOS-JIT-128.9955-English.zip)\n\n- The original PS4 Hollow Knight now uses the same CPU and launch settings for CUSA13285, CUSA13632 and CUSA17681. Other games keep their existing profiles.\n- Added optional iOS crash reports under Settings > Send data to server. Reports are off by default. If you enable them, Firebase Crashlytics can receive native crash reports, import errors an",
-          "minOSVersion": "26.0",
-          "buildVersion": "128.9955",
-          "buildNumber": "128.9955"
-        },
-        {
-          "version": "128.9954",
-          "date": "2026-12-04T00:23:02Z",
-          "downloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9954/LSX4-JIT-128.9954.ipa",
-          "size": 77020574,
-          "localizedDescription": "[Download IPA](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9954/LSX4-JIT-128.9954.ipa) | [IPA + English instructions](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9954/LSX4-iOS-JIT-128.9954-English.zip)\n\n- Fixed games failing to start on iOS 27.2.1 and later with fex_mapped_entry_failed (status -5), including **The Last of Us Remastered**.\n- Other regional editions now use the same per-game settings as the tested ones: **God of War III Remastered** US (CUSA01623), **The Last of Us Remastered** US and EU digital (CUSA00552, CUSA00557) and **Bloodborne** (CUSA00900",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "128.9934",
-          "date": "2026-11-08T00:33:06Z",
-          "downloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9934/LSX4-JIT-128.9934.ipa",
-          "size": 77017813,
-          "localizedDescription": "[Download IPA](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9934/LSX4-JIT-128.9934.ipa) · [IPA + English instructions](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9934/LSX4-iOS-JIT-128.9934-English.zip)\n\n- Fixed visual issues in select games, including green video frames in **The Last of Us Remastered** and title-screen flicker in **God of War III Remastered**.\n- Updated per-game settings and presets, including a presentation setting for **God of War III Remastered**.\n\n[Installation guide](https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9934/INSTALLAT",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/images/settings.webp"
       ]
     }
   ],

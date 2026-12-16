@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 184 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 198 个，按更新频率分成 4 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -870,6 +870,44 @@
       ]
     },
     {
+      "name": "Audion",
+      "bundleIdentifier": "com.audionplayer.audion",
+      "developerName": "dupitydumb",
+      "subtitle": "本地音乐播放器",
+      "localizedDescription": "开源本地音乐播放器：管理本地曲库，支持同步歌词、自定义主题与插件，跨平台。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dupitydumb/Audion/master/src-tauri/icons/icon.png",
+      "tintColor": "#33D5CA",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.6.3",
+          "date": "2026-12-14T14:17:03Z",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.3-9/Audion-1.6.3-9-ios-unsigned.ipa",
+          "size": 13502103,
+          "buildVersion": "9",
+          "buildNumber": "9",
+          "localizedDescription": "## Audion v1.6.3\n\nYour listening history now follows you across all your devices. This release also adds email sign-in, a built-in Subsonic library, a redesigned Discover page, a new Wrapped, Smart Shuffle, and the Braun Hi-Fi skin.\n\n> **Upgrade note for self-hosters:** Update your Audion Server before or at the same time as the app. Listening history sync needs the new server version.\n\n### New Features\n\n**Accounts and sync**\n- Sign in with email and password, in addition to Google and other accounts.\n- Changes now sync to your other devices in real time.\n- Listening history (top tracks, album",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.6.2",
+          "date": "2026-12-04T10:14:45Z",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.2/Audion-1.6.2-ios-unsigned.ipa",
+          "size": 14518355,
+          "localizedDescription": "# Audion v1.6.2 (2026-12-04)\r\n\r\n**Summary:** Audion now plays everything through the native Rust `rodio` engine on Desktop, Android, and iOS, for both local files and streams. HTML5/WebView audio is only a fallback.\r\n\r\n## Playback flow\r\n\r\n```\r\nLocal file / Audion Server / Subsonic / YouTube / Plugin stream\r\n        ↓\r\n   Native rodio pipeline\r\n   (streams go through stream-download + disk cache)\r\n        ↓\r\n   SymphoniaSource / OpusSource  (decoding)\r\n        ↓\r\n   GatedSource slots + SharedClock + DecisionThread\r\n   (sample-accurate gapless and crossfade)\r\n        ↓\r\n   EqSource + LimiterSour",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-12-03T17:16:31Z",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.1-beta/Audion-1.6.1-beta-ios-unsigned.ipa",
+          "size": 12800856,
+          "localizedDescription": "## [v1.6.1] - 2026-12-03\r\n\r\n### Highlights: iOS Support & Background AVPlayer, Audio Engine Overhaul (AutoEQ, ReplayGain, LRU Cache), Performance & Idle GPU/Battery Optimization, and Android Background Playback\r\n\r\n### 📱 iOS & Android Mobile\r\n* **iOS IPA Support & Background Audio**:\r\n  * Added unsigned iOS `.ipa` build workflow (`aarch64-apple-ios`) with `AVAudioSessionCategoryPlayback`, interruption/headphone-disconnect handling, and `MPNowPlayingInfoCenter` / `MPRemoteCommandCenter` lock-screen controls.\r\n  * Routed HTTP/HTTPS streams (including YouTube plugin tracks) to native iOS `AVPlayer",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "AvPlay",
       "bundleIdentifier": "com.javdb.avplay2",
       "developerName": "anonymousjav",
@@ -1344,6 +1382,44 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/images/main.webp"
+      ]
+    },
+    {
+      "name": "Chogumi",
+      "bundleIdentifier": "io.github.touhougo.chogumi",
+      "developerName": "TouhouGO",
+      "subtitle": "Bangumi 第三方",
+      "localizedDescription": "Bangumi（bgm.tv）第三方 iOS 客户端（非官方，需 iOS 26，预发布版）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/TouhouGO.png?size=256",
+      "tintColor": "#2AAAB5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.4",
+          "date": "2026-12-13T10:54:57Z",
+          "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.1.4/Chogumi-0.1.4-Release-unsigned.ipa",
+          "size": 46127391,
+          "localizedDescription": "> 本版本为预发布测试包（Pre-release），集中修复了话题阅读、探索画廊、人机验证、动态裁切、BBCode 混排与海报长按层级等多项反馈问题，并新增角色多声优展开与收藏/进度短评浏览能力；当前默认正式版仍为 `v0.1.0`。\n\n### 变更内容\n\n#### 问题修复\n- **帖子阅读、回复与通知跳楼稳定化**：隔离回复弹窗输入状态并缓存楼层投影，修复长帖打字卡顿、关闭回复弹窗后跳离原楼层，以及从通知进入话题时目标楼层定位偏差的问题。\n- **探索页影院画廊横滑交互**：主海报区域支持直接横向滑动切换焦点作品并保持上下滚页顺畅，不再仅靠左右两侧边缘区域触发。\n- **人机验证边框裁切**：修正 Turnstile 挑战面板视口与容器尺寸，完整保留顶部边框与圆角。\n- **动态贴贴表情与长按层级修复**：消除动态左下角贴贴表情被圆角裁切的问题；统一收口收藏页、进度页及探索/搜索等透明标题海报卡的长按浮层范围，仅浮起不透明封面本身，避免标题区阴影渗透与闪跳；修复游客在动态详情内触发登录时登录页被弹窗遮挡的问题。\n- **BBCode 表情混排换行**：修正含小电视/站内表情段落的文本宽度计算与换行逻辑，避免行尾文字溢出裁切及连续纯文本行末单字孤立换行。\n\n#### 体验新增\n- **角色多声优展开**：角色页顶部保留单颗 CV 胶囊，多声优角色点击展开完整声优列表弹窗（从作品页",
+          "minOSVersion": "26.0",
+          "buildVersion": "5",
+          "buildNumber": "5"
+        },
+        {
+          "version": "0.1.3",
+          "date": "2026-12-11T09:16:12Z",
+          "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.1.3/Chogumi-0.1.3-Release-unsigned.ipa",
+          "size": 45888860,
+          "localizedDescription": "> 本版本为预发布测试包（Pre-release），用于实测登录与代理密文输入框的彻底根治方案，同时包含动态详情与底栏回顶刷新优化；当前默认正式版仍为 `v0.1.0`。\n\n### 变更内容\n\n- **根治 `iOS 27.x` 登录与代理密码框卡死**：登录页「密码」「Access Token」与网络设置「代理密码」永久关闭系统 `isSecureTextEntry` 密文输入通道，改用应用内圆点视觉掩码（完整保留粘贴、中间编辑、退格、眼睛显隐原地切换与中文输入法兼容，同时在密文态屏蔽拷贝、剪切、拖拽、写作工具并脱敏 VoiceOver），彻底脱离系统安全输入与密码自动填充挂接。\n- **动态详情与误触热区优化**：动态详情完整呈现收藏/日志短评（含批量收藏各作品的独立 BBCode 短评）与全部目标跳转卡；动态列表卡片将跳转作品热区收敛至左侧封面/头像/图标区域，点击标题、元信息、留白或短评直开动态详情。\n- **动态范围筛选**：圈子动态左上角筛选菜单新增「动态范围（好友动态 / 全站动态）」，登录态默认展示好友动态并在全站动态中对好友标示徽标，游客直进全站动态。\n- **底栏与顶栏复点回顶 / 刷新**：四个根标签页支持复点当前底栏标签或顶栏滚轮中槽平滑回顶，短时双击或已在顶部时触发刷新。\n\n### 安装与校验\n\n- 仅支持 **iOS 26.0+** iPhone，未签名",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-10T03:13:40Z",
+          "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.1.0/Chogumi-0.1.0-Release-unsigned.ipa",
+          "size": 45810233,
+          "localizedDescription": "Chogumi iOS 首个公开测试版本，面向 iOS 26.0+ 的原生 SwiftUI Bangumi（bgm.tv）客户端。\n\n### 主要特性\n- **完整登录方式**：支持账号密码登录、浏览器 OAuth 授权登录与 Access Token 登录，并兼容网页会话与人机验证续期。\n- **追番与进度管理**：今日放送、分集一键点亮、全品类收藏管理与主屏幕 / 锁屏小组件。\n- **自定义探索舞台**：自由排布的探索模块、每日放送时间表、多维筛选与全局搜索。\n- **沉浸条目详情与生涯年鉴**：封面环境色溶出头部、完整角色/制作人员/评论/关联浏览，以及交互式生涯故事与网格统计。\n- **社区与私信**：时间胶囊、小组讨论、目录、站内短信与本地提醒。\n- **灵活网络策略**：支持系统网络、直连 ECH 与自定义应用内代理。\n\n### 安装说明（未签名 IPA）\n- 需要 **iPhone / iOS 26.0+**。\n- 下载附件中的 `Chogumi-0.1.0-Release-unsigned.ipa`，使用 AltStore、SideStore、Sideloadly 等自签名工具签装到设备。\n- 校验文件：`Chogumi-0.1.0-Release-unsigned.ipa.sha256`（SHA-256: `3444ed82bf9f3ad09bca1dd3c25",
+          "minOSVersion": "26.0"
+        }
       ]
     },
     {
@@ -1866,83 +1942,6 @@
           "size": 17963367,
           "minOSVersion": "14.0",
           "buildNumber": "26"
-        }
-      ]
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "subtitle": "第三方抖音客户端",
-      "localizedDescription": "开源免费的第三方抖音客户端（非官方），原生 SwiftUI 编写，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
-      "tintColor": "#B4472B",
-      "category": "social",
-      "versions": [
-        {
-          "version": "3.0.3",
-          "date": "2026-12-15T07:51:54Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
-          "size": 22953725,
-          "localizedDescription": "# DouDuo 3.0.3\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新功能\n- 设置：Duo 外屏时间电池显示与内外屏菜单对齐开关\n- 续火花/直播：改后台网页代发与官网双击点赞\n- 转发：点发送即关面板，后台网页代发后提示\n- 转发：原生选好友，后台网页分享框代发\n\n## 修复\n- Duo：胶囊挪动量放在忽略安全区之前，免挪过头\n- Duo：概念胶囊按极简按钮列算法对齐状态列\n- Duo：右缘胶囊对齐改读系统遮挡区并记录位置\n- Duo：展开横放右缘胶囊对齐系统状态列\n- 私信：关原生发私信，转发和发文字改回网页\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.0.2",
-          "date": "2026-12-14T19:19:16Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
-          "size": 22953125,
-          "localizedDescription": "# 抖多 3.0.2 · 灵动岛进度圈\n\n包为**未签名 IPA**，需要自行签名安装。\n\n3.0 以来的全部更新都在下面：先是 3.0.2，再是 3.0.1，最后是 3.0 的完整说明。\n\n## 3.0.2\n- **灵动岛进度圈**：沉浸模式播放时，进度画成一圈彩虹，套在灵动岛外面（Duo 外屏套在前摄外面），配色跟导航胶囊外圈一样。暂停、刷到直播卡、打开别的页面时收起；刘海屏、Duo 展开大屏不画。**设置 → 界面 →「灵动岛进度圈」**可关。\n- **时间 / 电池显示调整**：\n  - 直板机：沉浸模式、概念界面都照常显示。\n  - Duo 外屏：概念界面播放时藏，暂停就回来；消息、我的页面也藏。\n  - Duo 内屏：概念界面照常显示。\n- 私信里点分享来的视频打不开时，会自动换一种方式重取一次；还是不行就提示「视频暂时打不开」，不再没反应。\n\n## 3.0.1\n- **修复：直播间发言后立刻掉登录**（3.0 及之前版本都有）。发言改回由直播网页里的官方输入框提交；双击点赞暂时只显示动画，不再发出。\n- 直播间新增「飘屏弹幕」：右下「…」里打开后，评论像视频弹幕一样从顶部飘过，前面带昵称。\n- 概念界面：博主名上方加了「弹」，点它直接发弹幕。\n- 左上角倍速按钮平时隐藏，长按加速后下滑锁定才出现。\n\n## 3.0 更新内容\n### 新默认（可以自己改回）\n- 界面默认",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.0.1",
-          "date": "2026-12-14T17:51:55Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.1/DouDuo-3.0.1-unsigned.ipa",
-          "size": 22942203,
-          "localizedDescription": "# 抖多 3.0.1 · 直播发言修复 · 飘屏弹幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n3.0 刚发不久，这一版主要修直播间发言掉登录，顺带几项小改动。3.0 的完整说明附在后面。\n\n## 3.0.1\n- **修复：直播间发言后立刻掉登录**（3.0 及之前版本都有）。发言改回由直播网页里的官方输入框提交；双击点赞暂时只显示动画，不再发出。\n- 直播间新增「飘屏弹幕」：右下「…」里打开后，评论像视频弹幕一样从顶部飘过，前面带昵称。\n- 概念界面：博主名上方加了「弹」，点它直接发弹幕。\n- 左上角倍速按钮平时隐藏，长按加速后下滑锁定才出现。\n\n## 3.0 更新内容\n### 新默认（可以自己改回）\n- 界面默认换成新的「概念」模式，黑边默认用封面模糊铺底。\n- 升级上来也会切一次，首页会提示一句；不喜欢可以在 **设置 → 界面** 里换回「默认 / 简洁 / 极简 / 经典」，黑边填充关掉就是纯黑。改过之后不会再被改回来。\n- 「概念」需要 iOS 27.1 及以上，更低的系统保持原来的界面。\n\n### 概念界面\n- 右下角一根导航胶囊（推荐 / 直播 / 信息 / 我的 / 更多），视频进度画在胶囊外圈。\n- 按钮列居中；屏幕矮或横放时图标和间隙自动缩小，不换排版。\n- 横屏看视频时收起导航胶囊（直板手机，以及 Duo 合上用外屏横放），按钮列上下居中，不挡画面",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/images/home.webp"
-      ]
-    },
-    {
-      "name": "Dramora 果幕",
-      "bundleIdentifier": "com.guomu.huangguo",
-      "developerName": "DearLicy",
-      "subtitle": "黄果短剧第三方",
-      "localizedDescription": "果幕（Dramora）：黄果短剧第三方 Flutter 客户端（非官方），支持离线缓存与远程公告。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/DearLicy/Dramora/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "#3DC62E",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.4.40",
-          "date": "2026-12-14T19:10:15Z",
-          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.40/Dramora-1.4.40-unsigned.ipa",
-          "size": 11206171,
-          "localizedDescription": "# 果幕 · Dramora v1.4.40\n\n## 封面恢复显示\n\n- 修复首页轮播、剧场、榜单和观看历史中封面不显示的问题。升级后无需清理缓存或删除旧记录。\n- 果幕会随数据源同步最新封面地址，当前线路超时时自动尝试备用线路。已经下载到本机的封面仍可离线查看。\n\n## 吃瓜视频可以正常退出横屏\n\n- 横屏观看后将手机转回竖直方向，即可回到文章。也可以点击左上角返回、右下角退出全屏，或使用系统返回。\n- 全屏和文章内播放共用同一个播放器，返回后保留播放进度和倍速。\n- 修复同一篇文章里多个视频互相影响、重复显示，以及没有视频地址时一直加载的问题。",
-          "minOSVersion": "15.0",
-          "buildVersion": "46",
-          "buildNumber": "46"
-        },
-        {
-          "version": "1.4.39",
-          "date": "2026-11-27T12:20:45Z",
-          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.39/Dramora-1.4.39-unsigned.ipa",
-          "size": 11202132,
-          "localizedDescription": "# 果幕 · Dramora v1.4.39 更新说明\n\n## 已缓存视频可以真正离线播放\n\n- HLS 缓存通过设备本机回环媒体服务加载，支持分片读取、拖动进度和断网观看。\n- 缓存直链 MP4 同样支持本机播放与分段读取，不会再被误判为损坏的播放列表。\n- 缓存文件缺失或损坏时会自动回退网络播放，并重新获取有效播放地址。\n- 已缓存短剧可从下载页进入离线详情，手动选择集数播放。\n\n## 播放页重新排版\n\n- 短剧标题移近播放操作区，点击标题可直接进入短剧详情。\n- 移除画面中部重复的集数与更新信息。\n- 底部选集栏改为贴底全宽，统一显示“全 X 集 · 当前第 X 集”。\n- 缩小标题、进度条和选集栏之间的空白，保留更大的滑动进度条触控区域。\n\n## 入口与缓存体验\n\n- 榜单、专题、追剧、历史、下载页和深链统一先进入详情页，再由用户手动点击播放。\n- 详情页仍是缓存入口，离线状态下也能展示已缓存短剧并继续播放。\n- Android 与 iOS 增加本机回环媒体访问配置，不依赖短时签名播放地址。\n\n## 修复\n\n- 修复缓存视频播放时提示“视频源加载失败，请检查网络后重试”的问题。\n- 修复 HLS 分片缺失时缓存仍被标记为可播放的问题。\n- 修复本机缓存播放启动失败后不能自动回退网络播放的问题。\n\n版本：`1.4.39` · 构建号：`45`",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.4.38",
-          "date": "2026-11-26T21:07:36Z",
-          "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.38/Dramora-1.4.38-unsigned.ipa",
-          "size": 11179622,
-          "localizedDescription": "# 果幕 · Dramora v1.4.38 更新说明\n\n## 新增功能\n\n- 新增 GitHub 远程公告中心，用于发布新版本、新项目、活动与维护通知。\n- 公告阅读后可选择“今日不再提醒”或“下次再通知我”；选择后者后，只有发布新公告才会再次提醒。\n- 设置页新增“公告与活动通知”开关和公告中心，可查看未读、已读、今日稍后与历史公告。\n- 点击公告系统通知可直接打开对应公告。\n\n## 体验优化\n\n- 公告在应用启动、回到前台和系统允许的后台任务中检查，不阻塞首屏，也不影响播放。\n- 每轮只展示最新一条未处理公告，并与版本更新、版本记录和数据源恢复面板互斥。\n- 公告通过 GitHub API、jsDelivr、Raw GitHub 和内置资源多级回退，网络失败时保留上次有效内容。\n- 项目英文品牌与 GitHub 仓库名统一为 Dramora，中文产品名继续使用果幕；应用包标识保持不变，保证覆盖升级与签名配置兼容。\n\n## 修复\n\n- 修复公告网络异常时可能丢失上次有效记录的问题。\n- 修复公告可能在播放页面或已有全局面板上方重复弹出的问题。\n\n## 平台说明\n\n- GitHub Actions 负责发布公告 JSON，客户端通过用户网络主动检查；不依赖果幕业务服务端。\n- Android 与 iOS 的系统后台调度由操作系统决定，不承诺应用被强制结束后仍能即时收到公告通知。\n",
-          "minOSVersion": "15.0"
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，184 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，198 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -870,6 +870,44 @@
       ]
     },
     {
+      "name": "Audion",
+      "bundleIdentifier": "com.audionplayer.audion",
+      "developerName": "dupitydumb",
+      "subtitle": "本地音乐播放器",
+      "localizedDescription": "开源本地音乐播放器：管理本地曲库，支持同步歌词、自定义主题与插件，跨平台。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dupitydumb/Audion/master/src-tauri/icons/icon.png",
+      "tintColor": "#33D5CA",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.6.3",
+          "date": "2026-12-14T14:17:03Z",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.3-9/Audion-1.6.3-9-ios-unsigned.ipa",
+          "size": 13502103,
+          "buildVersion": "9",
+          "buildNumber": "9",
+          "localizedDescription": "## Audion v1.6.3\n\nYour listening history now follows you across all your devices. This release also adds email sign-in, a built-in Subsonic library, a redesigned Discover page, a new Wrapped, Smart Shuffle, and the Braun Hi-Fi skin.\n\n> **Upgrade note for self-hosters:** Update your Audion Server before or at the same time as the app. Listening history sync needs the new server version.\n\n### New Features\n\n**Accounts and sync**\n- Sign in with email and password, in addition to Google and other accounts.\n- Changes now sync to your other devices in real time.\n- Listening history (top tracks, album",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.6.2",
+          "date": "2026-12-04T10:14:45Z",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.2/Audion-1.6.2-ios-unsigned.ipa",
+          "size": 14518355,
+          "localizedDescription": "# Audion v1.6.2 (2026-12-04)\r\n\r\n**Summary:** Audion now plays everything through the native Rust `rodio` engine on Desktop, Android, and iOS, for both local files and streams. HTML5/WebView audio is only a fallback.\r\n\r\n## Playback flow\r\n\r\n```\r\nLocal file / Audion Server / Subsonic / YouTube / Plugin stream\r\n        ↓\r\n   Native rodio pipeline\r\n   (streams go through stream-download + disk cache)\r\n        ↓\r\n   SymphoniaSource / OpusSource  (decoding)\r\n        ↓\r\n   GatedSource slots + SharedClock + DecisionThread\r\n   (sample-accurate gapless and crossfade)\r\n        ↓\r\n   EqSource + LimiterSour",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-12-03T17:16:31Z",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.1-beta/Audion-1.6.1-beta-ios-unsigned.ipa",
+          "size": 12800856,
+          "localizedDescription": "## [v1.6.1] - 2026-12-03\r\n\r\n### Highlights: iOS Support & Background AVPlayer, Audio Engine Overhaul (AutoEQ, ReplayGain, LRU Cache), Performance & Idle GPU/Battery Optimization, and Android Background Playback\r\n\r\n### 📱 iOS & Android Mobile\r\n* **iOS IPA Support & Background Audio**:\r\n  * Added unsigned iOS `.ipa` build workflow (`aarch64-apple-ios`) with `AVAudioSessionCategoryPlayback`, interruption/headphone-disconnect handling, and `MPNowPlayingInfoCenter` / `MPRemoteCommandCenter` lock-screen controls.\r\n  * Routed HTTP/HTTPS streams (including YouTube plugin tracks) to native iOS `AVPlayer",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "AvPlay",
       "bundleIdentifier": "com.javdb.avplay2",
       "developerName": "anonymousjav",
@@ -1344,6 +1382,44 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/images/main.webp"
+      ]
+    },
+    {
+      "name": "Chogumi",
+      "bundleIdentifier": "io.github.touhougo.chogumi",
+      "developerName": "TouhouGO",
+      "subtitle": "Bangumi 第三方",
+      "localizedDescription": "Bangumi（bgm.tv）第三方 iOS 客户端（非官方，需 iOS 26，预发布版）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/TouhouGO.png?size=256",
+      "tintColor": "#2AAAB5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.4",
+          "date": "2026-12-13T10:54:57Z",
+          "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.1.4/Chogumi-0.1.4-Release-unsigned.ipa",
+          "size": 46127391,
+          "localizedDescription": "> 本版本为预发布测试包（Pre-release），集中修复了话题阅读、探索画廊、人机验证、动态裁切、BBCode 混排与海报长按层级等多项反馈问题，并新增角色多声优展开与收藏/进度短评浏览能力；当前默认正式版仍为 `v0.1.0`。\n\n### 变更内容\n\n#### 问题修复\n- **帖子阅读、回复与通知跳楼稳定化**：隔离回复弹窗输入状态并缓存楼层投影，修复长帖打字卡顿、关闭回复弹窗后跳离原楼层，以及从通知进入话题时目标楼层定位偏差的问题。\n- **探索页影院画廊横滑交互**：主海报区域支持直接横向滑动切换焦点作品并保持上下滚页顺畅，不再仅靠左右两侧边缘区域触发。\n- **人机验证边框裁切**：修正 Turnstile 挑战面板视口与容器尺寸，完整保留顶部边框与圆角。\n- **动态贴贴表情与长按层级修复**：消除动态左下角贴贴表情被圆角裁切的问题；统一收口收藏页、进度页及探索/搜索等透明标题海报卡的长按浮层范围，仅浮起不透明封面本身，避免标题区阴影渗透与闪跳；修复游客在动态详情内触发登录时登录页被弹窗遮挡的问题。\n- **BBCode 表情混排换行**：修正含小电视/站内表情段落的文本宽度计算与换行逻辑，避免行尾文字溢出裁切及连续纯文本行末单字孤立换行。\n\n#### 体验新增\n- **角色多声优展开**：角色页顶部保留单颗 CV 胶囊，多声优角色点击展开完整声优列表弹窗（从作品页",
+          "minOSVersion": "26.0",
+          "buildVersion": "5",
+          "buildNumber": "5"
+        },
+        {
+          "version": "0.1.3",
+          "date": "2026-12-11T09:16:12Z",
+          "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.1.3/Chogumi-0.1.3-Release-unsigned.ipa",
+          "size": 45888860,
+          "localizedDescription": "> 本版本为预发布测试包（Pre-release），用于实测登录与代理密文输入框的彻底根治方案，同时包含动态详情与底栏回顶刷新优化；当前默认正式版仍为 `v0.1.0`。\n\n### 变更内容\n\n- **根治 `iOS 27.x` 登录与代理密码框卡死**：登录页「密码」「Access Token」与网络设置「代理密码」永久关闭系统 `isSecureTextEntry` 密文输入通道，改用应用内圆点视觉掩码（完整保留粘贴、中间编辑、退格、眼睛显隐原地切换与中文输入法兼容，同时在密文态屏蔽拷贝、剪切、拖拽、写作工具并脱敏 VoiceOver），彻底脱离系统安全输入与密码自动填充挂接。\n- **动态详情与误触热区优化**：动态详情完整呈现收藏/日志短评（含批量收藏各作品的独立 BBCode 短评）与全部目标跳转卡；动态列表卡片将跳转作品热区收敛至左侧封面/头像/图标区域，点击标题、元信息、留白或短评直开动态详情。\n- **动态范围筛选**：圈子动态左上角筛选菜单新增「动态范围（好友动态 / 全站动态）」，登录态默认展示好友动态并在全站动态中对好友标示徽标，游客直进全站动态。\n- **底栏与顶栏复点回顶 / 刷新**：四个根标签页支持复点当前底栏标签或顶栏滚轮中槽平滑回顶，短时双击或已在顶部时触发刷新。\n\n### 安装与校验\n\n- 仅支持 **iOS 26.0+** iPhone，未签名",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-10T03:13:40Z",
+          "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.1.0/Chogumi-0.1.0-Release-unsigned.ipa",
+          "size": 45810233,
+          "localizedDescription": "Chogumi iOS 首个公开测试版本，面向 iOS 26.0+ 的原生 SwiftUI Bangumi（bgm.tv）客户端。\n\n### 主要特性\n- **完整登录方式**：支持账号密码登录、浏览器 OAuth 授权登录与 Access Token 登录，并兼容网页会话与人机验证续期。\n- **追番与进度管理**：今日放送、分集一键点亮、全品类收藏管理与主屏幕 / 锁屏小组件。\n- **自定义探索舞台**：自由排布的探索模块、每日放送时间表、多维筛选与全局搜索。\n- **沉浸条目详情与生涯年鉴**：封面环境色溶出头部、完整角色/制作人员/评论/关联浏览，以及交互式生涯故事与网格统计。\n- **社区与私信**：时间胶囊、小组讨论、目录、站内短信与本地提醒。\n- **灵活网络策略**：支持系统网络、直连 ECH 与自定义应用内代理。\n\n### 安装说明（未签名 IPA）\n- 需要 **iPhone / iOS 26.0+**。\n- 下载附件中的 `Chogumi-0.1.0-Release-unsigned.ipa`，使用 AltStore、SideStore、Sideloadly 等自签名工具签装到设备。\n- 校验文件：`Chogumi-0.1.0-Release-unsigned.ipa.sha256`（SHA-256: `3444ed82bf9f3ad09bca1dd3c25",
+          "minOSVersion": "26.0"
+        }
       ]
     },
     {
@@ -2294,6 +2370,36 @@
       }
     },
     {
+      "name": "EirenYu",
+      "bundleIdentifier": "io.github.brainer00.eirenyu",
+      "developerName": "Brainer-00",
+      "subtitle": "MangaBaka 漫画",
+      "localizedDescription": "MangaBaka 非官方客户端（开源）：管理漫画书库、追踪阅读进度，发现漫画、条漫与轻小说。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Brainer-00/EirenYu/main/assets/branding/eirenyu/app_icon_1024.png",
+      "tintColor": "#CE3B71",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-12T21:30:34Z",
+          "downloadURL": "https://github.com/Brainer-00/EirenYu/releases/download/v2.0.0/EirenYu-v2.0.0-unsigned.ipa",
+          "size": 15545059,
+          "localizedDescription": "What's new\r\n\r\nHey everyone! I know it's been a while, but here we are. v2.0.0 is finally here, and MangaBaka iOS has a new name: EirenYu.\r\n\r\nWhat started as a few improvements turned into a much bigger update than I originally planned. There are new ways to organize your library, a lot more to discover, more control over how the app looks, and even a dice button for when you can't decide what to read next. (Choosing something from your Plan to Read list is apparently too easy.)\r\n\r\nComing from MangaBaka iOS v1? EirenYu installs as a separate app. Sign in with your existing MangaBaka account and",
+          "minOSVersion": "15.0",
+          "buildVersion": "16",
+          "buildNumber": "16"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-10-01T01:59:05Z",
+          "downloadURL": "https://github.com/Brainer-00/EirenYu/releases/download/v1.0.0/MangaBaka-iOS-v1.0.0-unsigned.ipa",
+          "size": 13298228,
+          "localizedDescription": "## MangaBaka iOS v1.0.0 🎉\r\n\r\nFirst public release of MangaBaka iOS!\r\n\r\nTrack your library and progress, browse and search MangaBaka, import your lists, manage ratings and more — now with an iOS-focused experience.\r\n\r\nThe IPA below is unsigned and will need to be sideloaded using a compatible signing tool.\r\n\r\nFound a bug or have a suggestion? Feel free to open an issue here on GitHub or mention it in the MangaBaka Discord forum once it's live.\r\n\r\nFor security-related issues, please use GitHub's private vulnerability reporting instead of posting them publicly.\r\n\r\nThanks for checking it out ❤️",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "EmuPC",
       "bundleIdentifier": "io.github.emupc.EmuPC",
       "developerName": "EmuPC",
@@ -3113,6 +3219,44 @@
       ]
     },
     {
+      "name": "iDesk",
+      "bundleIdentifier": "dev.kryvanta.idesk",
+      "developerName": "Kryvanta",
+      "subtitle": "iPhone 桌面模式",
+      "localizedDescription": "给 iPhone/iPad 的桌面模式：可移动窗口、浏览器、文件与小组件，可在外接屏或浏览器里运行 IPA 应用，无需越狱。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Kryvanta/iDesk/main/iDesk/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#552CB3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T13:17:22Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v1.0.0/iDesk-1.0.0.ipa",
+          "size": 8564574,
+          "localizedDescription": "## What's Changed\n\n- feat(app): launch v1.0.0 with native SwiftUI Files/SFTP, Pointer Lock, and Continuity\n\n## Install\n\n1. Download **iDesk-1.0.0.ipa** below. It is unsigned.\n2. Open it in your signing app, sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [IPA Apps](https://github.com/Kryvanta/iDesk#ipa-apps).\n\n## Cài đặt\n\n1. Tải **iDesk-1.0.0.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký IPA của bạn, ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C san",
+          "minOSVersion": "17.0",
+          "buildVersion": "32",
+          "buildNumber": "32"
+        },
+        {
+          "version": "0.8.0",
+          "date": "2026-12-14T12:13:35Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.8.0/iDesk-0.8.0.ipa",
+          "size": 8429653,
+          "localizedDescription": "## What's Changed\n\n- feat(security): harden laptop display and SSH TOFU, remove embedded iSH and mini-apps (v0.8.0)\n\n## Install\n\n1. Download **iDesk-0.8.0.ipa** below. It is unsigned.\n2. Open it in your signing app, sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [IPA Apps](https://github.com/Kryvanta/iDesk#ipa-apps).\n\n## Cài đặt\n\n1. Tải **iDesk-0.8.0.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký IPA của bạn, ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp ",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.7.5",
+          "date": "2026-12-10T03:30:53Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v0.7.5/iDesk-0.7.5.ipa",
+          "size": 13048963,
+          "localizedDescription": "## What's Changed\n\n- feat(desktop,files): add video wallpaper, iPhone folder mount, and smoother drag input\n\n## Install\n\n1. Download **iDesk-0.7.5.ipa** below. It is unsigned.\n2. Open it in your signing app, sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [IPA Apps](https://github.com/Kryvanta/iDesk#ipa-apps).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.5.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký IPA của bạn, ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sa",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "IPA Watch",
       "bundleIdentifier": "org.ipawatch.app",
       "developerName": "ahalotaibi",
@@ -3205,6 +3349,28 @@
         "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/05-downloads.jpg",
         "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/06-purchased.jpg",
         "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/07-native-install.jpg"
+      ]
+    },
+    {
+      "name": "ipatool",
+      "bundleIdentifier": "rs.ipatool.ios",
+      "developerName": "Kosthi",
+      "subtitle": "App Store 下包",
+      "localizedDescription": "在 iPhone 上搜索、购买并下载 App Store 应用的 IPA（含旧版与已下架应用），无 JIT。未签名 IPA，需签名后安装，需登录自己的 Apple 账号使用。",
+      "iconURL": "https://raw.githubusercontent.com/Kosthi/ipatool-rs/master/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024.png",
+      "tintColor": "#24C627",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-15T02:02:40Z",
+          "downloadURL": "https://github.com/Kosthi/ipatool-rs/releases/download/v0.4.0/ipatool-ios.ipa",
+          "size": 4905469,
+          "localizedDescription": "## Release Notes\n\n### 🚀 Features\n\n- **ios:** add no-JIT iOS app (`ipatool-ios.ipa`), 5-platform App Store support (`iphone`, `ipad`, `tvos`, `macos`, `visionos`), resumable HTTP Range downloads, and loopback OTA installation ([#32](https://github.com/Kosthi/ipatool-rs/pull/32), closes [#33](https://github.com/Kosthi/ipatool-rs/issues/33))\n### 📚 Documentation\n\n- document no-JIT iOS app installation, SideStore/AltStore one-click source subscription, and build workflow in READMEs\n### ⚙️ Miscellaneous\n\n- **ci:** automatically build and attach `ipatool-ios.ipa`, `.sha256` checksum, and `altstore-so",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
       ]
     },
     {
@@ -3460,6 +3626,44 @@
       ]
     },
     {
+      "name": "JM Reader",
+      "bundleIdentifier": "com.denia.jmreader",
+      "developerName": "denia-dev",
+      "subtitle": "JMComic 阅读",
+      "localizedDescription": "JMComic 第三方阅读客户端（非官方）：简洁无广告。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/denia-dev/jmcomic-app/main/JMReader/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2FD4AE",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.37",
+          "date": "2026-12-15T04:36:53Z",
+          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.37/JMReader-unsigned.ipa",
+          "size": 3486230,
+          "localizedDescription": "- 修复收藏：登录失效时明确提示，不再点了没反应\n- 收藏加载提速并显示进度，最早收藏排序不再乱序\n- 收藏后立刻出现在收藏列表，切换收藏不再重复提交",
+          "minOSVersion": "16.0",
+          "buildVersion": "107",
+          "buildNumber": "107"
+        },
+        {
+          "version": "2.36",
+          "date": "2026-12-13T08:45:12Z",
+          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.36/JMReader-unsigned.ipa",
+          "size": 3459568,
+          "localizedDescription": "- 新增紳士漫畫源：首页可切换 JM / 紳士漫畫，收藏与历史独立保存\n- 紳士源支持分类、排行榜、换一批、搜索、标签\n- 每日签到卡改版：本周条显示，点开看整月\n- 更新提示显示更新内容\n- 以上同步到 Android 与网页版\n\niOS build 105 / Android vc35，网页版已同步上线。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.35",
+          "date": "2026-12-07T23:54:03Z",
+          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.35/JMReader-unsigned.ipa",
+          "size": 2720091,
+          "localizedDescription": "- 修复收藏排序：切到「最早收藏」时列表不动的问题\n- 屏蔽更干净：列表内容先检查再显示，不再先冒出来又消失\n- 以上修复同步到 Android 与网页版\n\niOS build 93 / Android vc29，网页版已同步上线。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Kazumi",
       "bundleIdentifier": "com.example.kazumi",
       "developerName": "Predidit",
@@ -3711,28 +3915,34 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.4.3",
-          "date": "2026-12-14T20:29:13Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
-          "size": 3335519,
-          "localizedDescription": "LaunchShield 0.4.3 正式版\n构建号：2\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worse_query / bad_query → hotd0g → kernel\n【/公告】\n\n- hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。\n- 界面上的通道可用性判断同步放开（不再把 27.3 之后的 hotd0g 选项置灰），提示文案同步改为「需要 iOS 15.0 及以上」。\n- 「自动」优先级不变：worse_query / bad_query → hotd0g → kernel，kernel 排最后，仅作 iOS 17/18 的",
-          "minOSVersion": "17.0"
+          "version": "0.3.7",
+          "buildVersion": "1",
+          "date": "2026-12-04T06:47:34Z",
+          "localizedDescription": "备份校验三处误报修好（精确同步、重新去除、复发重冻），应用内更新下载更稳。",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.7/LaunchShield-0.3.7-unsigned.ipa",
+          "size": 3165910,
+          "minOSVersion": "17.0",
+          "buildNumber": "1"
         },
         {
-          "version": "0.4.2",
-          "date": "2026-12-14T15:56:36Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
-          "size": 3334694,
-          "localizedDescription": "LaunchShield 0.4.2 正式版\n构建号：1\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n\n- 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n- 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。\n- 「选择应用」页不再每次强制全量刷新：以前每次打开都会清掉容器缓存、应用名目录和共享扫描槽，把整轮枚举重走一遍。现在 2 分钟内刷新过就直接复用列表；刚装的应用要立刻看到时，用主页的「刷新」按钮强制刷新。\n- 临时内",
-          "minOSVersion": "17.0"
+          "version": "0.3.6",
+          "buildVersion": "1",
+          "date": "2026-12-03T11:51:29Z",
+          "localizedDescription": "仅升版本号，内容与 0.3.5 完全一致。",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.6/LaunchShield-0.3.6-unsigned.ipa",
+          "size": 3158875,
+          "minOSVersion": "17.0",
+          "buildNumber": "1"
         },
         {
-          "version": "0.4.1",
-          "date": "2026-12-13T06:17:47Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
-          "size": 3333964,
-          "localizedDescription": "LaunchShield 0.4.1 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.4.1 正式版：LaunchHack 能认广告配置文件了\r\n本版重点：\r\nLaunchHack 扫描新增「疑似广告配置文件」：小 json/plist 按信号挑出来（文件名、键名、广告素材 URL、所在目录），卡片上看键名结构（值打码），认准了点标记，同步到主页素材清单处理\r\n清除配置文件改写法：json 写成 {}、plist 写成空 plist 再冻结，不再留 0 字节坏文件，应用读到的是「配置为空」而不是损坏\r\n标记的广告配置随识别数据上传（只带路径、信号、键名，不带内容），攒起来以后进名单\r\n清除清单不再列 SQLite 数据库文件：以前看得见清不掉，现在出清单就过滤\r\n授权令牌存下来复用：通道服务抽风时，已经授权过的容器照样能读，不再刚能用就翻不可用\r\n主页全扫扫描挪到守护卡下面、目标应用上面，顺手就能点\r\n-->\r\n\r\n\r\n- LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位",
-          "minOSVersion": "17.0"
+          "version": "0.3.5",
+          "buildVersion": "2",
+          "date": "2026-12-03T06:44:23Z",
+          "localizedDescription": "主页顶部新增「关于作者」卡片。",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.5/LaunchShield-0.3.5-unsigned.ipa",
+          "size": 3158876,
+          "minOSVersion": "17.0",
+          "buildNumber": "2"
         }
       ]
     },
@@ -3979,6 +4189,28 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/spoofing.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/joystick.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/route.webp"
+      ]
+    },
+    {
+      "name": "Loxis",
+      "bundleIdentifier": "com.loxis.app",
+      "developerName": "geclon",
+      "subtitle": "三星手表伴侣",
+      "localizedDescription": "三星 Galaxy Watch 的 iPhone 伴侣应用（开源，beta 版）：回复部分 iMessage、蓝牙上网与文件分享。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/geclon.png?size=256",
+      "tintColor": "#BABD28",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T22:45:25Z",
+          "downloadURL": "https://github.com/geclon/Loxis/releases/download/v1.0.0-beta.2/Loxis.ipa",
+          "size": 2997054,
+          "localizedDescription": "**Watch-only hotfix — no iPhone update required.** If you already installed `Loxis.ipa` from Beta 1 (`1.0.0 (46456)`), you can update only the watch app using `[U]pdate` in the new `setup-watch.bat` (keep all watch settings and permissions). `Loxis.ipa` below is unchanged from Beta 1 and is re-attached for fresh installations.\n\n## Watch App Fixes (Wear OS 1.0.0-beta.2 / code 46)\n\n- **International E.164 phone normalization** (`MapMasClient.kt`, `PbapClient.kt`, `PbapContactStore.kt`, `AncsNotificationPoster.kt`): Removed the hardcoded Ukraine (`+380`) local-number assumption. Country detection",
+          "minOSVersion": "16.0",
+          "buildVersion": "46456",
+          "buildNumber": "46456"
+        }
       ]
     },
     {
@@ -4690,6 +4922,82 @@
       ]
     },
     {
+      "name": "Oni",
+      "bundleIdentifier": "local.wave.player",
+      "developerName": "D4SuCE",
+      "subtitle": "Yandex 音乐第三方",
+      "localizedDescription": "Yandex Music 非官方客户端。发布仓库只发安装包，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/D4SuCE/oni-releases/main/assets/logo.png",
+      "tintColor": "#2DBC83",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.8.2",
+          "date": "2026-12-15T21:48:12Z",
+          "downloadURL": "https://github.com/D4SuCE/oni-releases/releases/download/v3.8.2/Oni-3.8.2.ipa",
+          "size": 5439623,
+          "localizedDescription": "### Исправлено\n- Oni открывает сохранённую коллекцию сразу, если устройство без сети, и через пять секунд, если Яндекс Музыка не отвечает. Скачанные треки можно слушать, а при возвращении связи приложение само подключается.",
+          "minOSVersion": "15.0",
+          "buildVersion": "336",
+          "buildNumber": "336"
+        },
+        {
+          "version": "3.8.1",
+          "date": "2026-12-15T15:24:51Z",
+          "downloadURL": "https://github.com/D4SuCE/oni-releases/releases/download/v3.8.1/Oni-3.8.1.ipa",
+          "size": 5439133,
+          "localizedDescription": "### Исправлено\n- После перехода из «Мне нравится» или другого плейлиста «Моя волна» переключается на следующую песню, даже если в плейлисте включён повтор одного трека.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.8.0",
+          "date": "2026-12-12T09:15:03Z",
+          "downloadURL": "https://github.com/D4SuCE/oni-releases/releases/download/v3.8.0/Oni-3.8.0.ipa",
+          "size": 5439130,
+          "localizedDescription": "### Добавлено\n- В историях «Итогов» по вашему прослушиванию появились карточки с числом разных треков и исполнителей, любимым альбомом, самым музыкальным днём, серией дней подряд и треком на повторе за день.\n\n### Исправлено\n- На странице исполнителя кнопка «Слушать» ставит музыку на паузу и продолжает с того же места. «Показать все» раскрывает полный список его треков без смены очереди. Если запустить отдельный трек, дальше играет полный список в порядке Яндекс Музыки.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Onside TV",
+      "bundleIdentifier": "tv.onside.app",
+      "developerName": "mongoosemonke504",
+      "subtitle": "体育直播比分",
+      "localizedDescription": "体育比分与电视播放应用（开源，需 iOS 26）：实时比分，用自己的频道源看比赛。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/mongoosemonke504/OnsideTV/main/OnsideTV/Assets.xcassets/AppIcon.appiconset/Robby%20App%20Logo%20Clean.png",
+      "tintColor": "#A134CF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.1.1",
+          "date": "2026-11-27T05:04:05Z",
+          "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.1.1/OnsideTV_V3.1.1.ipa",
+          "size": 53550760,
+          "localizedDescription": "### **Install it over your current version**\n- **Coming from Onside TV V3.0.0 or V3.1.0?** Sideload this one on top and keep your login, favorites, recordings and settings.\n- **Coming from Nebulo?** Onside TV installs as a new app, so you'll have to log in again.\n- **You need iOS 26 or newer.**\n\n### **What's New**\n- **Update pop-up:** The app tells you when a new version is out, once per version. No more checking Settings.\n- **Clear a Live Activity:** There's an X on the Lock Screen card, so you can get rid of it any time.\n- **Finished games go away:** A Live Activity ends by itself after the ",
+          "minOSVersion": "26",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "3.1.0",
+          "date": "2026-11-25T04:41:14Z",
+          "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.1.0/OnsideTV_V3.1.0.ipa",
+          "size": 53455882,
+          "localizedDescription": "### **Install it over your current version**\n- **Coming from Onside TV V3.0.0?** Sideload this one on top and keep your login, favorites and settings.\n- **Coming from Nebulo?** Onside TV installs as a new app, so you'll have to log in again.\n- **You need iOS 26 or newer.**\n\n### **What's New**\n- **Player pages:** Tap anyone in a team's squad to see their season, average rating, recent games and stats.\n- **App icons:** 12 new icons to pick from in Settings. The original is still there too.\n- **Picture in Picture for recordings:** It starts from where you are and picks up from the same spot when ",
+          "minOSVersion": "26"
+        },
+        {
+          "version": "3.0.0",
+          "date": "2026-09-28T14:29:27Z",
+          "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.0.0/OnsideTV_V3.0.0.ipa",
+          "size": 51168260,
+          "localizedDescription": "### **Nebulo is now Onside TV!**\nSame app, new name, and the biggest update so far.\n\n### **Read this before you install**\n- **You need iOS 26 or newer.** If your phone is on an older version, stay on Nebulo V2.3 for now.\n- **Onside TV installs as a new app next to Nebulo.** You'll have to log in again, and your favorites and settings from Nebulo won't carry over. Once you're set up you can delete Nebulo.\n- **There's just one IPA this time**, no backup version.\n\n### **What's New**\n- **New look:** Liquid Glass all through the app, a new home screen with big channel cards and a full screen hero a",
+          "minOSVersion": "26"
+        }
+      ]
+    },
+    {
       "name": "Opaline",
       "bundleIdentifier": "com.verback.YTLite",
       "developerName": "verback2308",
@@ -5118,6 +5426,82 @@
       ]
     },
     {
+      "name": "Pinna",
+      "bundleIdentifier": "io.github.zasaonsk.pinna",
+      "developerName": "ZASAonSK",
+      "subtitle": "Galaxy Buds 控制",
+      "localizedDescription": "在 iPhone 上控制三星 Galaxy Buds：降噪、通透与自适应模式、均衡器、手势、灯光与电量。非官方开源，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ZASAonSK/Pinna/main/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2EB2A0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.12.2.1",
+          "date": "2026-12-15T20:21:45Z",
+          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.2.1/Pinna.ipa",
+          "size": 1788514,
+          "localizedDescription": "## What's Changed\n* Add Simplified Chinese (zh-Hans) localization by @Clsital in https://github.com/ZASAonSK/Pinna/pull/6\n\n## New Contributors\n* @Clsital made their first contribution in https://github.com/ZASAonSK/Pinna/pull/6\n\n**Full Changelog**: https://github.com/ZASAonSK/Pinna/compare/v1.12.2...v1.12.2.1",
+          "minOSVersion": "16.0",
+          "buildVersion": "42",
+          "buildNumber": "42"
+        },
+        {
+          "version": "1.12.2",
+          "date": "2026-12-08T06:55:33Z",
+          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.2/Pinna.ipa",
+          "size": 1767628,
+          "localizedDescription": "- While *Choose your earbuds* is open, *Device → Diagnostics → Log* lists every Samsung broadcast and every device connected to the iPhone, so earbuds missing from the list (e.g. Galaxy Buds3 FE, issue #5) can be tracked down.",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.12.1",
+          "date": "2026-12-06T08:54:05Z",
+          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.1/Pinna.ipa",
+          "size": 1763967,
+          "localizedDescription": "- **Forget earbuds really disconnects.** Pinna used to pick up the earbuds connected to the iPhone straight away, so it looked as if nothing happened. Now it stays at *Earbuds are not connected* until you choose earbuds, tap *Reconnect* or restart the app.\n- Choosing **another pair** starts clean: the battery, broadcast key, identities and battery history of the previous pair are dropped, so the battery shown can't come from the old pair or other Samsung buds nearby.\n- Late replies from a dropped connection attempt are ignored, so settings can't go to the wrong connection; a connection without",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "PiPixiv",
+      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
+      "developerName": "darriousliu",
+      "subtitle": "Pixiv 第三方",
+      "localizedDescription": "Pixiv 第三方客户端（非官方，开源跨平台）：插画、漫画、动图与小说，支持 AI 翻译、多账号与免代理直连。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/darriousliu/PiPixiv/master/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "tintColor": "#31B12F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.9.1",
+          "date": "2026-12-15T02:51:51Z",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-ios.ipa",
+          "size": 24234251,
+          "localizedDescription": "## 🐛 问题修复与体验优化\n\n- 修复桌面端进入作品详情页时可能崩溃的问题。\n- 修复批量下载及动图保存时可能触发内存溢出（OOM）崩溃循环与取消残留问题。\n- 优化 iOS 26+ 漫画竖排识别与本地 OCR 状态判断，iOS 18 及以下改用双专用识别模型；统一漫画翻译模式命名为「文字翻译 / 识图翻译」。\n- 移除图片预览页滑动关闭手势，避免浏览缩放时误触退出。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.1-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.1-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.1-ios.ipa](https://github.com/darriousliu/PiPi",
+          "minOSVersion": "18.0",
+          "buildVersion": "20901",
+          "buildNumber": "20901"
+        },
+        {
+          "version": "2.9.0",
+          "date": "2026-12-14T07:27:07Z",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.0/PiPixiv-v2.9.0-ios.ipa",
+          "size": 24165195,
+          "localizedDescription": "## ✨ 新功能\n\n- 💬 **AI 漫画翻译。** 支持本地 OCR + 在线翻译与在线识图两种模式，提供气泡叠加层、译文列表、长条漫切片、整部批量翻译与译图导出，并支持在设置中管理本地识别模型。\n- 📖 **轻小说阅读器重构。** 宽屏改为独占全屏，新增 5 套护眼主题、浮动工具栏、更多排版选项、双视图目录、下一话预载、翻译术语表及独立阅读设置页。\n- 🔌 **AI 服务预设与局域网发现。** 重构服务预设弹层，支持扫描局域网模型网关与本地服务空 API Key 选项。\n- 📊 **翻译数据与 AI 用量统计。** 新增本地译文缓存管理与本机 Token / 模型用量统计。\n- 🌐 **ECH 优化与中国大陆默认启用。** 中国大陆全新安装默认启用 ECH，账号登录与默认图片源纳入 ECH 连接。\n- 🔍 **桌面端整体界面缩放。** 支持 75%–200% 缩放调节与 `Ctrl` / `Cmd` + `+` / `-` / `0` 快捷键。 [#183](https://github.com/darriousliu/PiPixiv/issues/183)\n- 📲 **iOS 侧载软件源。** 新增 SideStore / LiveContainer / AltStore 自动更新软件源及官网一键添加入口。\n\n## 🐛 问题修复与体验优化\n\n- 优化宽屏自适应双栏架构，修复双",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.8.4",
+          "date": "2026-12-09T02:11:35Z",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-ios.ipa",
+          "size": 22572535,
+          "localizedDescription": "## ✨ 新功能\n\n- 🔍 **重构网络自检页面。** 新增顶部总览卡展示检测结论与当前网络配置，端点检测与 DNS 详情改为分组可展开卡片，支持一键复制完整自检报告。\n\n## 🐛 问题修复与体验优化\n\n- 修复多列瀑布流列表数据缩容后滚动时可能触发越界崩溃的问题。\n- 过滤关注动态、推荐、排行、搜索、收藏、历史记录及作者页等列表中的已删除、非公开及已屏蔽占位作品；整页均为占位项时自动继续加载下一页，并拦截无效作品触发详情或作者页跳转。 [#179](https://github.com/darriousliu/PiPixiv/issues/179)\n\n## ✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| 🟡 已修复，待复测 | [#179](https://github.com/darriousliu/PiPixiv/issues/179) | 统一过滤动态与各列表中的已删除 / 非公开占位作品，并在详情页拦截无效 ID 跳转。待报告设备复测 |\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.4-android-default.apk](https://github.com/darriousliu/PiPixiv/relea",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
       "developerName": "Duke486",
@@ -5284,6 +5668,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/game-page.webp"
+      ]
+    },
+    {
+      "name": "Prisim",
+      "bundleIdentifier": "com.alzaden.prisim",
+      "developerName": "Alzaden",
+      "subtitle": "隐私浏览器",
+      "localizedDescription": "iOS 隐私浏览器：Safari 风格界面，内置十万级广告拦截规则，支持 WebExtensions（iOS 18.4+）与任务管理。液态玻璃版，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Alzaden/PrisimBrowser/main/Prisim/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#83BD32",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-15T03:15:18Z",
+          "downloadURL": "https://github.com/Alzaden/PrisimBrowser/releases/download/v1.0.4/Prisim-v1.0.4-Liquid-Glass.ipa",
+          "size": 6569489,
+          "localizedDescription": "# Prisim v1.0.4 (Build 5)\n\n> **iOS 15.0+ Supported** *(iOS 15 support is Beta — iOS 16+ is stable)*\n>\n> Two unsigned IPA builds are attached below (install via **Feather**, **ESign**, **Scarlet**, **AltStore**, or **SideStore**):\n> - **`Prisim-v1.0.4-Liquid-Glass.ipa`** — Liquid Glass UI (iOS 26 Safari Liquid Glass + customizable Frosted Glass fallback on iOS 15–25, Start Page, Tab Groups, animated searchbar tab-swipe)\n> - **`Prisim-v1.0.4-Old-UI.ipa`** — Old UI (Classic non-Liquid-Glass layout)\n\n---\n\n### What's New Since v1.0.3\n\n#### ✨ Prisim Free AI (Zero-Setup)\n- **Built-in Free AI Provider",
+          "minOSVersion": "15.0",
+          "buildVersion": "5",
+          "buildNumber": "5"
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-12-09T02:50:49Z",
+          "downloadURL": "https://github.com/Alzaden/PrisimBrowser/releases/download/v1.0.3/Prisim-v1.0.3-Liquid-Glass.ipa",
+          "size": 6541632,
+          "localizedDescription": "## Prisim v1.0.3 (Build 4)\n\n> **iOS 15+ Supported** *(iOS 15 support is **Beta** — only iOS 15 is beta; iOS 16+ is stable)*\n>\n> **Two IPA builds are included below:**\n> - **`Prisim-v1.0.3-Liquid-Glass.ipa`** — **Liquid Glass** UI (iOS 26 Safari Liquid Glass + customizable Frosted Glass fallback on iOS 15–25, Start Page, Tab Groups, and animated searchbar tab-swipe)\n> - **`Prisim-v1.0.3-Old-UI.ipa`** — **Old UI** (Classic non-Liquid-Glass layout)\n\n---\n\n### What's New Since v1.0.2\n\n#### 🛡️ Ad & Tracker Blocker v2\n- **Leaner & Faster Filter Lists**: Split into `ads` (28K), `trackers` (22K), `cosm",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-07T14:25:50Z",
+          "downloadURL": "https://github.com/Alzaden/PrisimBrowser/releases/download/v1.0.2/Prisim.ipa",
+          "size": 6132483,
+          "localizedDescription": "## Prisim v1.0.2 — What's New\n\n- **Download Pause, Resume, Stop & Retry Controls**: Full per-download controls in **Downloads** and **Task Manager** (`Pause`, `Resume`, `Stop`, `Retry`, `Delete`) with URLSession resume-data support and clean handling for files removed outside Prisim.\n- **Standalone PDF & Media Download Bar**: Non-blocking download offer bar when viewing standalone PDFs, videos, or audio files directly in a tab.\n- **No Re-Downloads on Relaunch**: Download-only URLs are no longer saved as a tab's address or re-triggered when waking tabs or relaunching Prisim, and stale backgroun",
+          "minOSVersion": "15.0"
+        }
       ]
     },
     {
@@ -5861,6 +6283,44 @@
       ]
     },
     {
+      "name": "Spanani Store",
+      "bundleIdentifier": "de.spanani.store",
+      "developerName": "spananide",
+      "subtitle": "本机侧载商店",
+      "localizedDescription": "基于 SideStore 的本机侧载商店：用免费 Apple ID 安装与续签应用，初次设置后无需电脑。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/spananide/spanani-store/develop/Branding/AppIcon-1024.png",
+      "tintColor": "#4BC22D",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.13.0",
+          "date": "2026-12-14T21:24:04Z",
+          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.13.0/SpananiStore.ipa",
+          "size": 30854713,
+          "localizedDescription": "New Discover: filters, Top picks, a feed that adapts to what you install, an updates strip and 9 new open-source apps (Delta, PPSSPP, Provenance, Pocket8, Aidoku, Reynard, UTM SE, iSH, Code App). My Apps shows when to renew. Install with spanani Installer.",
+          "minOSVersion": "17.0",
+          "buildVersion": "0700",
+          "buildNumber": "0700"
+        },
+        {
+          "version": "0.12.0",
+          "date": "2026-12-14T18:58:10Z",
+          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.12.0/SpananiStore.ipa",
+          "size": 30822818,
+          "localizedDescription": "One store: the main screen now has the new Discover, share links, a short welcome, and clear feedback after a download. No Apple ID login or VPN needed to install apps. Renew weekly with spanani Installer.",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.9.0",
+          "date": "2026-11-22T23:03:25Z",
+          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.9.0/SpananiStore.ipa",
+          "size": 30699887,
+          "localizedDescription": "Pre-release, not tested on a device yet.\n\n- Builds only from spanani's own copies of the core libraries and pinned binaries (no more upstream downloads at build time)\n- LiveContainer base pinned (2026-11-20) and checksummed instead of following nightly\n- Help, issues and community links now point to spanani\n- Removed upstream leftovers",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Spotube",
       "bundleIdentifier": "org.spotube.spotube.Spotube",
       "developerName": "team-spotube",
@@ -6162,6 +6622,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_02_home_shared_drives.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_03_account_folder.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_04_account_drives.webp"
+      ]
+    },
+    {
+      "name": "Tether",
+      "bundleIdentifier": "com.vsvirskyi.phoneshare",
+      "developerName": "viktor-svirsky",
+      "subtitle": "手机流量共享",
+      "localizedDescription": "把 iPhone 的移动数据经 WireGuard 分享给电脑、平板等设备，走手机流量而非热点流量。需 iOS 26，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2EB22E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.15.2",
+          "date": "2026-12-16T01:27:37Z",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.2/Tether.ipa",
+          "size": 5433361,
+          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Fixed: On IPv6-only carriers, saved configs likely break when the iPhone's IPv6 address changes (#65)\n- Fixed: When the code for the next device can't be saved, the main screen shows a grey heading (#408)\n- Fixed: A device's and the proxy's speed graph is blank until t",
+          "minOSVersion": "26.0",
+          "buildVersion": "812",
+          "buildNumber": "812"
+        },
+        {
+          "version": "1.15.1",
+          "date": "2026-12-07T14:45:01Z",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.1/Tether.ipa",
+          "size": 5293478,
+          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Fixed: A device's speed isn't on a card like the main screen's (#402)\n- Fixed: Scrolled content runs under the clock and shows through the top bars (#404)\n- Fixed: At large text sizes a device's usage on the main screen is cut off (#405)\n- Fixed: At large text sizes th",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.15.0",
+          "date": "2026-12-06T19:51:28Z",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.0/Tether.ipa",
+          "size": 5291884,
+          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- A support place for people who don't use GitHub (#97)\n- A SOCKS5 proxy, to carry UDP for devices without WireGuard (#263)\n- Fixed: Pause label goes stale across midnight (#367)\n- Fixed: Add a device right after a new config's download can get that config again (#370)\n-",
+          "minOSVersion": "26.0"
+        }
       ]
     },
     {
