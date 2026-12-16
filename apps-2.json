@@ -25,6 +25,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "3.0.4",
+          "date": "2026-12-16T05:03:28Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
+          "size": 22993980,
+          "localizedDescription": "# DouDuo 3.0.4\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新功能\n- 概念模式：「更多」里加「锁横屏」，竖屏时点一下转成横屏并锁住；横屏右下角常驻解锁按钮，解锁后跟系统自动横竖屏\n- 概念模式：导航胶囊中间三格可自定义（设置 → 导航胶囊图标），推荐和更多固定；默认改为 搜索 / 信息 / 我的，直播挪进「更多」\n- 搜索：点搜索时按正在看的视频猜一个词，灰字显示在搜索框里，直接点搜索就搜它，也可以自己输入；评论区不再显示相关搜索\n- 概念模式：横屏收起导航胶囊时，播放进度画到灵动岛一圈\n- 设置：新增「省电帧率」开关，划视频的收尾动画最多 60 帧，省电少发热\n\n## 优化\n- 播放：当前视频也走边下边播，下载跟着播放进度走，不再一口气拉满整条\n- 播放：当前视频缓冲快见底时，预加载的下一条先让路，长视频播几秒就卡的情况更少\n- 播放：弹幕降到 60 帧、文字图改后台预画；画面没放大时视频直接上屏，更省电\n- 启动：读剪贴板分享链接挪到后台，打开时不再卡一秒\n- 储存空间：缓存上限默认 1GB，超了先清网页缓存，再清已下好的视频\n\n## 修复\n- 我的：切换账号后，作品和喜欢按新账号重新拉取\n- 点灵动岛回顶时，不再跳到还没起播的黑视频\n- 概念模式：横屏时弹幕键自动避开灵动岛\n\n## 关注不走失\n项目在 GitHub [81199000/DouDu",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "3.0.3",
           "date": "2026-12-15T07:51:54Z",
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
@@ -38,14 +46,6 @@
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
           "size": 22953125,
           "localizedDescription": "# 抖多 3.0.2 · 灵动岛进度圈\n\n包为**未签名 IPA**，需要自行签名安装。\n\n3.0 以来的全部更新都在下面：先是 3.0.2，再是 3.0.1，最后是 3.0 的完整说明。\n\n## 3.0.2\n- **灵动岛进度圈**：沉浸模式播放时，进度画成一圈彩虹，套在灵动岛外面（Duo 外屏套在前摄外面），配色跟导航胶囊外圈一样。暂停、刷到直播卡、打开别的页面时收起；刘海屏、Duo 展开大屏不画。**设置 → 界面 →「灵动岛进度圈」**可关。\n- **时间 / 电池显示调整**：\n  - 直板机：沉浸模式、概念界面都照常显示。\n  - Duo 外屏：概念界面播放时藏，暂停就回来；消息、我的页面也藏。\n  - Duo 内屏：概念界面照常显示。\n- 私信里点分享来的视频打不开时，会自动换一种方式重取一次；还是不行就提示「视频暂时打不开」，不再没反应。\n\n## 3.0.1\n- **修复：直播间发言后立刻掉登录**（3.0 及之前版本都有）。发言改回由直播网页里的官方输入框提交；双击点赞暂时只显示动画，不再发出。\n- 直播间新增「飘屏弹幕」：右下「…」里打开后，评论像视频弹幕一样从顶部飘过，前面带昵称。\n- 概念界面：博主名上方加了「弹」，点它直接发弹幕。\n- 左上角倍速按钮平时隐藏，长按加速后下滑锁定才出现。\n\n## 3.0 更新内容\n### 新默认（可以自己改回）\n- 界面默认",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.0.1",
-          "date": "2026-12-14T17:51:55Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.1/DouDuo-3.0.1-unsigned.ipa",
-          "size": 22942203,
-          "localizedDescription": "# 抖多 3.0.1 · 直播发言修复 · 飘屏弹幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n3.0 刚发不久，这一版主要修直播间发言掉登录，顺带几项小改动。3.0 的完整说明附在后面。\n\n## 3.0.1\n- **修复：直播间发言后立刻掉登录**（3.0 及之前版本都有）。发言改回由直播网页里的官方输入框提交；双击点赞暂时只显示动画，不再发出。\n- 直播间新增「飘屏弹幕」：右下「…」里打开后，评论像视频弹幕一样从顶部飘过，前面带昵称。\n- 概念界面：博主名上方加了「弹」，点它直接发弹幕。\n- 左上角倍速按钮平时隐藏，长按加速后下滑锁定才出现。\n\n## 3.0 更新内容\n### 新默认（可以自己改回）\n- 界面默认换成新的「概念」模式，黑边默认用封面模糊铺底。\n- 升级上来也会切一次，首页会提示一句；不喜欢可以在 **设置 → 界面** 里换回「默认 / 简洁 / 极简 / 经典」，黑边填充关掉就是纯黑。改过之后不会再被改回来。\n- 「概念」需要 iOS 27.1 及以上，更低的系统保持原来的界面。\n\n### 概念界面\n- 右下角一根导航胶囊（推荐 / 直播 / 信息 / 我的 / 更多），视频进度画在胶囊外圈。\n- 按钮列居中；屏幕矮或横放时图标和间隙自动缩小，不换排版。\n- 横屏看视频时收起导航胶囊（直板手机，以及 Duo 合上用外屏横放），按钮列上下居中，不挡画面",
           "minOSVersion": "26.0"
         }
       ],
@@ -557,6 +557,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.11",
+          "date": "2026-12-16T03:08:01Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "size": 7104594,
+          "localizedDescription": "## Erosion-CN v1.0.11 (Build 36)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题** *(Thanks to [@undef1ned-dev0](https://github.com/undef1ned-dev0) in [#107](https://github.com/Kianuni/Erosion-CN/issues/107))*\n   - **Trimmed V",
+          "minOSVersion": "26.0",
+          "buildVersion": "36",
+          "buildNumber": "36"
+        },
+        {
           "version": "1.0.10",
           "date": "2026-12-15T08:44:23Z",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
@@ -575,16 +585,6 @@
           "minOSVersion": "26.0",
           "buildVersion": "34",
           "buildNumber": "34"
-        },
-        {
-          "version": "1.0.8",
-          "date": "2026-11-28T02:48:12Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-          "size": 7081576,
-          "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [",
-          "minOSVersion": "26.0",
-          "buildVersion": "33",
-          "buildNumber": "33"
         }
       ],
       "appPermissions": {
@@ -645,6 +645,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.2.4",
+          "date": "2026-12-16T08:26:25Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
+          "size": 1620319,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.4/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **Built-in Activation Helper (Generate & Copy Sandbox Token)**: Facet can now grant and issue transferable read-write sandbox-extension tokens (`Containers/Data/Application`, `Media`, `Library`) directly from **About → Sandbox Token (blobswap)** and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\n### Improved\n\n- Clearer XPC / Bundle ID mismatch error message guiding users to match the Bundle ID to the ",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.2.3",
           "date": "2026-12-14T12:46:40Z",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
@@ -658,14 +666,6 @@
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
           "size": 1549340,
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.2/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.2.1",
-          "date": "2026-12-14T05:15:38Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
-          "size": 1545858,
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.1/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted / plain-HTTP (`http://…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.",
           "minOSVersion": "16.0"
         }
       ]
@@ -1475,6 +1475,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.3.2",
+          "date": "2026-12-16T03:06:50Z",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
+          "size": 4678509,
+          "localizedDescription": "- Bug fixes & improvements",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.3.1",
           "date": "2026-09-18T23:43:28Z",
           "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
@@ -1488,14 +1496,6 @@
           "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.0/iRAM-Plus.ipa",
           "size": 4556375,
           "localizedDescription": "- **Fixed login**: Fix GSA authentication & login\r\n- **Dual Entitlements System**: Now supports both Increased Memory Limit and Extended Virtual Addressing with individual toggles\r\n- **Settings Restructuring**: New \"Entitlements\" and \"Options\" sections with improved organization\r\n- **Apple ID → Apple Account**: Renamed throughout the app with automatic credential migration\r\n- **Debug Mode**: New debug toggle that controls API responses, server response buttons, and debug logs\r\n- **Navigation Fixes**: Fixed login flow to properly navigate to app selection instead of skipping to add entitlements",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-08-01T02:37:39Z",
-          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.2.0/iRAM-Plus.ipa",
-          "size": 2846145,
-          "localizedDescription": "- Add settings page with custom anisette server dropdown, loaded from official SideStore anisette servers list\r\n- Save login to keychain option (Default on) in settings\r\n- Add proper page navigation and back buttons\r\n- Autofill sign in details from keychain if stored\r\n- App logo in 'Choose an app' page\r\n- Bug fixes",
           "minOSVersion": "16.0"
         }
       ],
@@ -1984,34 +1984,28 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.3.7",
-          "buildVersion": "1",
-          "date": "2026-12-04T06:47:34Z",
-          "localizedDescription": "备份校验三处误报修好（精确同步、重新去除、复发重冻），应用内更新下载更稳。",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.7/LaunchShield-0.3.7-unsigned.ipa",
-          "size": 3165910,
-          "minOSVersion": "17.0",
-          "buildNumber": "1"
+          "version": "0.4.3",
+          "date": "2026-12-14T20:29:13Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
+          "size": 3335519,
+          "localizedDescription": "LaunchShield 0.4.3 正式版\n构建号：2\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worse_query / bad_query → hotd0g → kernel\n【/公告】\n\n- hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。\n- 界面上的通道可用性判断同步放开（不再把 27.3 之后的 hotd0g 选项置灰），提示文案同步改为「需要 iOS 15.0 及以上」。\n- 「自动」优先级不变：worse_query / bad_query → hotd0g → kernel，kernel 排最后，仅作 iOS 17/18 的",
+          "minOSVersion": "17.0"
         },
         {
-          "version": "0.3.6",
-          "buildVersion": "1",
-          "date": "2026-12-03T11:51:29Z",
-          "localizedDescription": "仅升版本号，内容与 0.3.5 完全一致。",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.6/LaunchShield-0.3.6-unsigned.ipa",
-          "size": 3158875,
-          "minOSVersion": "17.0",
-          "buildNumber": "1"
+          "version": "0.4.2",
+          "date": "2026-12-14T15:56:36Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
+          "size": 3334694,
+          "localizedDescription": "LaunchShield 0.4.2 正式版\n构建号：1\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n\n- 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n- 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。\n- 「选择应用」页不再每次强制全量刷新：以前每次打开都会清掉容器缓存、应用名目录和共享扫描槽，把整轮枚举重走一遍。现在 2 分钟内刷新过就直接复用列表；刚装的应用要立刻看到时，用主页的「刷新」按钮强制刷新。\n- 临时内",
+          "minOSVersion": "17.0"
         },
         {
-          "version": "0.3.5",
-          "buildVersion": "2",
-          "date": "2026-12-03T06:44:23Z",
-          "localizedDescription": "主页顶部新增「关于作者」卡片。",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.5/LaunchShield-0.3.5-unsigned.ipa",
-          "size": 3158876,
-          "minOSVersion": "17.0",
-          "buildNumber": "2"
+          "version": "0.4.1",
+          "date": "2026-12-13T06:17:47Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
+          "size": 3333964,
+          "localizedDescription": "LaunchShield 0.4.1 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.4.1 正式版：LaunchHack 能认广告配置文件了\r\n本版重点：\r\nLaunchHack 扫描新增「疑似广告配置文件」：小 json/plist 按信号挑出来（文件名、键名、广告素材 URL、所在目录），卡片上看键名结构（值打码），认准了点标记，同步到主页素材清单处理\r\n清除配置文件改写法：json 写成 {}、plist 写成空 plist 再冻结，不再留 0 字节坏文件，应用读到的是「配置为空」而不是损坏\r\n标记的广告配置随识别数据上传（只带路径、信号、键名，不带内容），攒起来以后进名单\r\n清除清单不再列 SQLite 数据库文件：以前看得见清不掉，现在出清单就过滤\r\n授权令牌存下来复用：通道服务抽风时，已经授权过的容器照样能读，不再刚能用就翻不可用\r\n主页全扫扫描挪到守护卡下面、目标应用上面，顺手就能点\r\n-->\r\n\r\n\r\n- LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位",
+          "minOSVersion": "17.0"
         }
       ]
     },

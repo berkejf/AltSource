@@ -416,10 +416,20 @@
       "developerName": "Sle2p",
       "subtitle": "多平台动漫弹幕播放器",
       "localizedDescription": "多平台动漫应用，支持多番剧源切换、实时超分辨率、弹幕过滤、追番管理与离线缓存。安装包来自上游发布，需自行签名。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/Sle2p/AniCh/1.5.31/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#8633C1",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.5.31",
+          "date": "2026-12-16T05:56:05Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
+          "size": 41666992,
+          "localizedDescription": "- 回退Flutter版本解决部分用户卡顿、闪退的问题\r\n- 修复鸿蒙平台无法保存图片的问题",
+          "minOSVersion": "12.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
         {
           "version": "1.5.30",
           "date": "2026-12-15T04:23:25Z",
@@ -435,21 +445,12 @@
           "size": 41583725,
           "localizedDescription": "- 新增消息中心\r\n- 新增显示未识别剧集的功能\r\n- 新增番剧纠错功能\r\n- 新增网络图片缓存功能\r\n- 新增缓存清理功能\r\n- 观看记录页面新增搜索功能\r\n- 观看记录页面新增云端/本地/画廊(本地)\r\n- 安卓平台新增帧率设置功能\r\n- 优化性能\r\n- 优化错误页UI\r\n- 修复退出播放页面时系统媒体控制器不消失的问题\r\n- 修复安卓平台应用内更新没有存储权限的问题\r\n- 尝试修复平板会变成TV模式的问题",
           "minOSVersion": "12.0"
-        },
-        {
-          "version": "1.5.28",
-          "date": "2026-11-27T01:01:29Z",
-          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.28/anich-ios-no_sign-1.5.28.ipa",
-          "size": 41232889,
-          "localizedDescription": "- 播放信息中新增软硬解码状态显示功能\r\n- 画廊来源地址支持点击复制\r\n- 修复画廊每次打开详情评论都会重新加载的问题\r\n- 修复部分线路花屏或缺少前几秒画面的问题\r\n- 修复处于画中画模式时弹幕开关被隐藏的问题\r\n- 修复打开线路面板导致界面卡死的问题\r\n- 修复线路面板部分视频无法正确探测大小的问题\r\n- 修复线路面板无法正确显示错误码的问题\r\n- 修复触控板无法双指滑动滚动的问题 (#107)\r\n- 升级battery_plus的版本 (#106)",
-          "minOSVersion": "12.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/play.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "AnimeFlow",
@@ -883,7 +884,7 @@
           "version": "1.6.3",
           "date": "2026-12-14T14:17:03Z",
           "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.3-9/Audion-1.6.3-9-ios-unsigned.ipa",
-          "size": 13502103,
+          "size": 13501925,
           "buildVersion": "9",
           "buildNumber": "9",
           "localizedDescription": "## Audion v1.6.3\n\nYour listening history now follows you across all your devices. This release also adds email sign-in, a built-in Subsonic library, a redesigned Discover page, a new Wrapped, Smart Shuffle, and the Braun Hi-Fi skin.\n\n> **Upgrade note for self-hosters:** Update your Audion Server before or at the same time as the app. Listening history sync needs the new server version.\n\n### New Features\n\n**Accounts and sync**\n- Sign in with email and password, in addition to Google and other accounts.\n- Changes now sync to your other devices in real time.\n- Listening history (top tracks, album",
@@ -977,19 +978,27 @@
       "developerName": "thebcd69",
       "subtitle": "Windows 游戏启动器",
       "localizedDescription": "面向手柄优化的快速启动器，在 iOS 与 iPadOS 上通过 Wine、FEX 与 Metal（DXMT）运行 Windows 游戏，内置 Steam 与 GOG 支持。",
-      "iconURL": "https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.1012/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.1014/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#30CEAC",
       "category": "games",
       "versions": [
+        {
+          "version": "0.1.1014",
+          "date": "2026-12-16T07:59:10Z",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+          "size": 240701010,
+          "localizedDescription": "# BCD 0.1.1014 (Beta)\n\nThis update covers the changes since **0.1.1012**. It adds an in-app aspect ratio mod installer, improves Steam Cloud save handling, and updates the game profiles and runtime paths used by Football Manager 27, Hades, NINJA GAIDEN Σ2, WARRIORS OROCHI 3 Ultimate, and other games.\n\n## Aspect ratio mods\n\n- Open **Mods › Aspect Ratio Mod** on a supported Steam game installed on the device. For entries that support automatic installation, BCD downloads the selected files on demand and verifies their SHA-256 checksums. The catalog contains 208 hosted entries and one external au",
+          "minOSVersion": "18.0",
+          "buildVersion": "1014",
+          "buildNumber": "1014"
+        },
         {
           "version": "0.1.1012",
           "date": "2026-12-14T12:09:20Z",
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
           "size": 240217760,
           "localizedDescription": "# BCD 0.1.1012 (Beta)\n\n## ⚠️ IMPORTANT: Read Before Downloading — LocalDevVPN Users Do NOT Need This Update\n\n**This release is ONLY for users who do not have access to LocalDevVPN** (following its removal from the App Store) and need the new opt-in **WireGuard loopback** alternative.\n\n- **There are NO game fixes, engine changes, or performance improvements in 0.1.1012 compared to 0.1.1009.**\n- **If you already have LocalDevVPN installed and working, you do NOT need to download or install this update — stay on 0.1.1009.**\n- **LocalDevVPN remains the #1 recommended method** and continues to work",
-          "minOSVersion": "18.0",
-          "buildVersion": "1012",
-          "buildNumber": "1012"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.1.1009",
@@ -997,14 +1006,6 @@
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1009/BCD.ipa",
           "size": 239668237,
           "localizedDescription": "# BCD 0.1.1009 (Beta)\n\nBCD 0.1.1009 restores full **Rockstar Games Launcher (`2.4.0.319`)** support and smooth JIT code-buffer performance across Rockstar titles (Red Dead Redemption 2, GTA V Enhanced/Legacy, Max Payne 3, GTA IV, and Red Dead Redemption), ships a **bundled, auto-refreshing Community Compatibility Catalog (rev 3)**, adds **Dynamic Thumbstick**, **Mouse-Look Cursor** modes, **Movable Desktop Icons**, lower-latency touch controls with haptics, and delivers broad D3D12, D3D9, Wine, runtime, Auto-Tune, and recommended-settings (`v101`) improvements based on beta reports and Discord",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.1005",
-          "date": "2026-12-08T05:15:35Z",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1005/BCD.ipa",
-          "size": 239422382,
-          "localizedDescription": "# BCD 0.1.1005 (Beta)\n\nBCD 0.1.1005 brings opt-in single-pass **Native Metal Post-FX + `.cube` 3D LUT** color grading across Direct3D, OpenGL/Zink and Vulkan, real **Steam achievement icons**, **1 GiB / 4 GiB streaming local mod imports** for texture mods, a clearer **Performance HUD battery percentage (`Batt XX%`)**, fast permanent folder deletion inside `drive_c`, customizable Windows Desktop entries, smoother Steam downloads, iOS 27 external display support, and engine, Auto-Tune and recommended-settings fixes based on 0.1.1000 beta reports.\n\n## Visual effects, Achievements, Mods & HUD\n\n- *",
           "minOSVersion": "18.0"
         }
       ],
@@ -1107,13 +1108,13 @@
       "versions": [
         {
           "version": "1.3.3",
-          "buildVersion": "2",
-          "date": "2026-12-13T03:33:37Z",
-          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.3+2 · Android TV 与宽屏导航 ⛵**\r\n\r\n本次汇总自 1.3.3+0 以来的更新，新增 Android TV 界面和遥控操作。宽屏导航合并到一体式顶栏，播放队列支持随机顺序，登录凭据可以自动续期，Linux 新增 DEB 安装包。\r\n\r\n**📺 Android TV**\r\n\r\n- **电视界面与遥控导航** 支持从电视桌面启动，自动识别电视布局，默认横屏。用方向键、确认和返回即可浏览首页、搜索、查看动态和个人空间，也可在「设置 → 外观 → 界面模式」手动切换回标准界面。\r\n- **电视播放与常用操作** 全屏控件适配遥控器，可定位进度、选集、调节弹幕和字幕。下载、离线播放、互动和投屏也增加了遥控操作入口。电视适配已完成部分",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B2/BiliSail-1.3.3%2B2-ios-arm64-unsigned.ipa",
-          "size": 48999189,
+          "buildVersion": "3",
+          "date": "2026-12-13T17:02:43Z",
+          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.3+3 · 追番时间表与影视筛选 ⛵**\r\n\r\n本次汇总自 1.3.3+2 以来的更新。番剧、国创和放映厅新增筛选与最近追看，番剧和国创可按日期查看更新。播放方面修复部分在线分轨视频缓冲后失声的问题，Windows 新增自动切换系统 HDR 的选项。\r\n\r\n**🎬 番剧、国创与放映厅**\r\n\r\n- **筛选与排序** 在推荐、索引及放映厅各分类中，可按页面提供的地区、风格、年份、付费类型等条件筛选。切换筛选或排序时保留当前位置，方便继续浏览。\r\n- **追番时间表** 番剧与国创各有独立排期，默认显示今天。有集号的排期可直达对应集。\r\n- **最近追看与海报角标** 登录后可在推荐页继续最近追番或追剧，点「查看全部」可按想看、在看、看过筛选。",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B3/BiliSail-1.3.3%2B3-ios-arm64-unsigned.ipa",
+          "size": 48758536,
           "minOSVersion": "15.0",
-          "buildNumber": "2"
+          "buildNumber": "3"
         }
       ],
       "screenshots": [
@@ -1635,29 +1636,29 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.26",
+          "date": "2026-12-16T04:55:56Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.26/CupO-X-v1.0.26-ios-unsigned.ipa",
+          "size": 16733950,
+          "localizedDescription": "## CupO-X v1.0.26 更新内容\n\n### 核心修复与加固\n\n- **修复 TV 端节目源报错弹窗无法用遥控器操作（#6）**\n  报错浮层弹出时自动落焦且放行方向键 / 确认键 / 菜单键，新增直接「切换线路」按钮并支持按菜单键呼出换源抽屉，同步完善详情页 / 直播页 / 首页 / 设置页弹窗 TV 焦框与焦点归还。\n- **局域网扫码推送安全加固**\n  推送服务启动生成一次性配对令牌嵌入二维码 URL，校验令牌与同源请求，关闭即失效（扫码体验无变化）。\n\n### 安装包说明\n\n| 平台 | 文件名 | 说明 |\n| --- | --- | --- |\n| Windows (x64) | `CupO-X-v1.0.26-windows-x64.zip` | 绿色便携版，解压即用 |\n| macOS (Apple Silicon) | `CupO-X-v1.0.26-macos-arm64.dmg` | 拖入「应用程序」即可使用 |\n| iOS (未签名) | `CupO-X-v1.0.26-ios-unsigned.ipa` | 供自签工具安装 |\n| Android / TV (64 位) | `CupO-X-v1.0.26-android-arm64_v8a.apk` | 主流 64 位手机 / 平板 / 电视（V1+V2 正式双签名，支持应用内覆盖升级） |\n",
+          "minOSVersion": "15.0",
+          "buildVersion": "27",
+          "buildNumber": "27"
+        },
+        {
+          "version": "1.0.25",
+          "date": "2026-12-16T04:16:40Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.25/CupO-X-v1.0.25-ios-unsigned.ipa",
+          "size": 16716492,
+          "localizedDescription": "## CupO-X v1.0.25 更新内容\n\n### 核心升级与修复\n\n- **网盘打开 / 续播 / 拖动进度极速起播**（特别感谢 `@peterparker520` 贡献 #7）\n  修复视频跳转后新 Range 请求被旧会话占满并发槽位导致“饿死”、以及会员首轮即平分 4 MB 大块造成长时间缓冲的问题（等待下一分块临时借用 1 个并发名额 + 会员分块从首块起逐轮翻倍）。实测 4–8 MB/s 带宽下桌面端续播耗时从 33–80s+ 降至 **1.9–3.6 秒**，移动端从 12–26s 降至 **1.9–5.6 秒**。\n- **开发测试跨平台修复**\n  `catvod_js_engine_test.dart` 改走 `node -` 标准输入传入脚本，彻底消除 Linux 下超过 128 KiB 命令行参数长度触发的 `Argument list too long` (`E2BIG`) 报错；补齐 `local_stream_proxy_seek_test.dart` 完成器防重入守卫。\n\n### 安装包说明\n\n| 平台 | 文件名 | 说明 |\n| --- | --- | --- |\n| Windows (x64) | `CupO-X-v1.0.25-windows-x64.zip` | 绿色便携版，解压即用 |\n| macOS (Apple Silicon)",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.24",
           "date": "2026-12-15T10:19:01Z",
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.24/CupO-X-v1.0.24-ios-unsigned.ipa",
           "size": 16716053,
           "localizedDescription": "## CupO-X v1.0.24 更新内容\n\n### 核心修复\n\n- **修复 Windows / 全端播放 4K / HDR 片源误弹 `Failed to allocate AVHWDeviceContext.` 假错误弹窗**\n  精准过滤 `libmpv` 硬解探测回退阶段的非致命日志（完整保留 4K 硬件解码能力与真实断流 / 打开失败告警），同时新增真实播放推进自愈机制（排除 seek 跳变与缓冲态），确保正常播放画面不再被残留误报遮挡。\n\n### 安装包说明\n\n| 平台 | 文件名 | 说明 |\n| --- | --- | --- |\n| Windows (x64) | `CupO-X-v1.0.24-windows-x64.zip` | 绿色便携版，解压即用 |\n| macOS (Apple Silicon) | `CupO-X-v1.0.24-macos-arm64.dmg` | 拖入「应用程序」即可使用 |\n| iOS (未签名) | `CupO-X-v1.0.24-ios-unsigned.ipa` | 供自签工具安装 |\n| Android / TV (64 位) | `CupO-X-v1.0.24-android-arm64_v8a.apk` | 主流 64 位手机 / 平板 / 电视（V1+V2 正式双签名，支持应用内覆盖升级） |\n| Android",
-          "minOSVersion": "15.0",
-          "buildVersion": "25",
-          "buildNumber": "25"
-        },
-        {
-          "version": "1.0.23",
-          "date": "2026-12-15T08:59:14Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.23/CupO-X-v1.0.23-ios-unsigned.ipa",
-          "size": 16713285,
-          "localizedDescription": "## CupO-X v1.0.23 更新内容\n\n### 核心升级\n\n- **社区猫源 `index.js.md5` / `index.js` 聚合包与 Basic Auth 支持**\n  自动识别 `*.js.md5` 与 CatVodNode / CatPawOpen 单文件聚合包：桌面端（macOS / Windows）通过零冲突本地 `127.0.0.1` 宿主自动展开全站源并路由 `/spider/<key>/<action>`，支持多路径 `node` 探测与退出自动回收；移动端导入 Node 聚合包时会提前给出清晰提示。完整支持 `user:pass@host` Basic Auth 自动转首包认证、全链路 UI/日志凭据脱敏及跨域跳转剥离凭据。\n- **五端原生 `.js` 猫源运行时深度补齐**\n  补齐 `cat` 内置运行时（`load` / `Crypto` / `Uri` / `jinja2` / `dayjs` / 完整 `_`、`axios` / `qs` / `Buffer` / `URL` 垫片及 `wrapCheerio` 迭代器与 `:contains()`），修复词法级 ESM 混淆/压缩代码（`import *as` / `;import\"...\"` / 解构导出）、Android 9 老电视 WebView `globalThis` 兼容与",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.22",
-          "date": "2026-12-15T07:22:34Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.22/CupO-X-v1.0.22-ios-unsigned.ipa",
-          "size": 16639755,
-          "localizedDescription": "## CupO-X v1.0.22 更新内容\n\n### 核心更新\n\n- **五端原生猫源（CatVodOpen / `.js` Spider）引擎**\n  iOS / macOS（`JavaScriptCore`）、Android / TV（离屏 `WebView`）、Windows / 桌面（Node / 纯 Dart 兜底）全端原生运行 `.js` 猫源与相对 `import` 模块，支持 `{\"video\":{\"sites\":[...]}}`、相对路径自动补全与设置页/局域网扫码导入。\n- **非会员 4K 网盘满速引擎**\n  夸克 / UC 非会员自动切入 **24 路（桌面）/ 16 路（移动）+ 512 KB 小分片 + 8s 空闲超时** 冲刺档，告别大块超时与单连限速；新增鉴权 HLS `.m3u8` 本地代理与 4 路异步切片预取、UID 硬限速自动降级转码流，会员继续保持大块高速通道。\n- **选集长标题 5 端直出全称**\n  短集名（如「第01集」）保持紧凑多列，综艺/网盘长集名自动切换 **1 列（手机竖屏）/ 2 列（横屏·平板·桌面·TV）弹性高度卡片** 直接摊开完整标题，一眼看清正片/加更/沉浸版/4K；同步修复电视详情页 D-Pad 下移自动滚屏与网盘综艺/电影文件名提纯。\n- **老款电视安装兼容（V1+V2 双签名）**\n  Android",
           "minOSVersion": "15.0"
         }
       ],
@@ -1956,6 +1957,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "3.0.4",
+          "date": "2026-12-16T05:03:28Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
+          "size": 22993980,
+          "localizedDescription": "# DouDuo 3.0.4\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新功能\n- 概念模式：「更多」里加「锁横屏」，竖屏时点一下转成横屏并锁住；横屏右下角常驻解锁按钮，解锁后跟系统自动横竖屏\n- 概念模式：导航胶囊中间三格可自定义（设置 → 导航胶囊图标），推荐和更多固定；默认改为 搜索 / 信息 / 我的，直播挪进「更多」\n- 搜索：点搜索时按正在看的视频猜一个词，灰字显示在搜索框里，直接点搜索就搜它，也可以自己输入；评论区不再显示相关搜索\n- 概念模式：横屏收起导航胶囊时，播放进度画到灵动岛一圈\n- 设置：新增「省电帧率」开关，划视频的收尾动画最多 60 帧，省电少发热\n\n## 优化\n- 播放：当前视频也走边下边播，下载跟着播放进度走，不再一口气拉满整条\n- 播放：当前视频缓冲快见底时，预加载的下一条先让路，长视频播几秒就卡的情况更少\n- 播放：弹幕降到 60 帧、文字图改后台预画；画面没放大时视频直接上屏，更省电\n- 启动：读剪贴板分享链接挪到后台，打开时不再卡一秒\n- 储存空间：缓存上限默认 1GB，超了先清网页缓存，再清已下好的视频\n\n## 修复\n- 我的：切换账号后，作品和喜欢按新账号重新拉取\n- 点灵动岛回顶时，不再跳到还没起播的黑视频\n- 概念模式：横屏时弹幕键自动避开灵动岛\n\n## 关注不走失\n项目在 GitHub [81199000/DouDu",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "3.0.3",
           "date": "2026-12-15T07:51:54Z",
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
@@ -1969,14 +1978,6 @@
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
           "size": 22953125,
           "localizedDescription": "# 抖多 3.0.2 · 灵动岛进度圈\n\n包为**未签名 IPA**，需要自行签名安装。\n\n3.0 以来的全部更新都在下面：先是 3.0.2，再是 3.0.1，最后是 3.0 的完整说明。\n\n## 3.0.2\n- **灵动岛进度圈**：沉浸模式播放时，进度画成一圈彩虹，套在灵动岛外面（Duo 外屏套在前摄外面），配色跟导航胶囊外圈一样。暂停、刷到直播卡、打开别的页面时收起；刘海屏、Duo 展开大屏不画。**设置 → 界面 →「灵动岛进度圈」**可关。\n- **时间 / 电池显示调整**：\n  - 直板机：沉浸模式、概念界面都照常显示。\n  - Duo 外屏：概念界面播放时藏，暂停就回来；消息、我的页面也藏。\n  - Duo 内屏：概念界面照常显示。\n- 私信里点分享来的视频打不开时，会自动换一种方式重取一次；还是不行就提示「视频暂时打不开」，不再没反应。\n\n## 3.0.1\n- **修复：直播间发言后立刻掉登录**（3.0 及之前版本都有）。发言改回由直播网页里的官方输入框提交；双击点赞暂时只显示动画，不再发出。\n- 直播间新增「飘屏弹幕」：右下「…」里打开后，评论像视频弹幕一样从顶部飘过，前面带昵称。\n- 概念界面：博主名上方加了「弹」，点它直接发弹幕。\n- 左上角倍速按钮平时隐藏，长按加速后下滑锁定才出现。\n\n## 3.0 更新内容\n### 新默认（可以自己改回）\n- 界面默认",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.0.1",
-          "date": "2026-12-14T17:51:55Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.1/DouDuo-3.0.1-unsigned.ipa",
-          "size": 22942203,
-          "localizedDescription": "# 抖多 3.0.1 · 直播发言修复 · 飘屏弹幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n3.0 刚发不久，这一版主要修直播间发言掉登录，顺带几项小改动。3.0 的完整说明附在后面。\n\n## 3.0.1\n- **修复：直播间发言后立刻掉登录**（3.0 及之前版本都有）。发言改回由直播网页里的官方输入框提交；双击点赞暂时只显示动画，不再发出。\n- 直播间新增「飘屏弹幕」：右下「…」里打开后，评论像视频弹幕一样从顶部飘过，前面带昵称。\n- 概念界面：博主名上方加了「弹」，点它直接发弹幕。\n- 左上角倍速按钮平时隐藏，长按加速后下滑锁定才出现。\n\n## 3.0 更新内容\n### 新默认（可以自己改回）\n- 界面默认换成新的「概念」模式，黑边默认用封面模糊铺底。\n- 升级上来也会切一次，首页会提示一句；不喜欢可以在 **设置 → 界面** 里换回「默认 / 简洁 / 极简 / 经典」，黑边填充关掉就是纯黑。改过之后不会再被改回来。\n- 「概念」需要 iOS 27.1 及以上，更低的系统保持原来的界面。\n\n### 概念界面\n- 右下角一根导航胶囊（推荐 / 直播 / 信息 / 我的 / 更多），视频进度画在胶囊外圈。\n- 按钮列居中；屏幕矮或横放时图标和间隙自动缩小，不换排版。\n- 横屏看视频时收起导航胶囊（直板手机，以及 Duo 合上用外屏横放），按钮列上下居中，不挡画面",
           "minOSVersion": "26.0"
         }
       ],
@@ -2488,6 +2489,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.11",
+          "date": "2026-12-16T03:08:01Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "size": 7104594,
+          "localizedDescription": "## Erosion-CN v1.0.11 (Build 36)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Streamlined Main UI Footers & Removed Technical Jargon Clutter / 全面精简主界面分组脚注与技术副标题** *(Thanks to [@undef1ned-dev0](https://github.com/undef1ned-dev0) in [#107](https://github.com/Kianuni/Erosion-CN/issues/107))*\n   - **Trimmed V",
+          "minOSVersion": "26.0",
+          "buildVersion": "36",
+          "buildNumber": "36"
+        },
+        {
           "version": "1.0.10",
           "date": "2026-12-15T08:44:23Z",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
@@ -2506,16 +2517,6 @@
           "minOSVersion": "26.0",
           "buildVersion": "34",
           "buildNumber": "34"
-        },
-        {
-          "version": "1.0.8",
-          "date": "2026-11-28T02:48:12Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-          "size": 7081576,
-          "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [",
-          "minOSVersion": "26.0",
-          "buildVersion": "33",
-          "buildNumber": "33"
         }
       ],
       "appPermissions": {
@@ -2576,6 +2577,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.2.4",
+          "date": "2026-12-16T08:26:25Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
+          "size": 1620319,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.4/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **Built-in Activation Helper (Generate & Copy Sandbox Token)**: Facet can now grant and issue transferable read-write sandbox-extension tokens (`Containers/Data/Application`, `Media`, `Library`) directly from **About → Sandbox Token (blobswap)** and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\n### Improved\n\n- Clearer XPC / Bundle ID mismatch error message guiding users to match the Bundle ID to the ",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.2.3",
           "date": "2026-12-14T12:46:40Z",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
@@ -2589,14 +2598,6 @@
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
           "size": 1549340,
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.2/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.2.1",
-          "date": "2026-12-14T05:15:38Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
-          "size": 1545858,
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.1/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted / plain-HTTP (`http://…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.",
           "minOSVersion": "16.0"
         }
       ]
@@ -3406,6 +3407,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.3.2",
+          "date": "2026-12-16T03:06:50Z",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
+          "size": 4678509,
+          "localizedDescription": "- Bug fixes & improvements",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.3.1",
           "date": "2026-09-18T23:43:28Z",
           "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
@@ -3419,14 +3428,6 @@
           "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.0/iRAM-Plus.ipa",
           "size": 4556375,
           "localizedDescription": "- **Fixed login**: Fix GSA authentication & login\r\n- **Dual Entitlements System**: Now supports both Increased Memory Limit and Extended Virtual Addressing with individual toggles\r\n- **Settings Restructuring**: New \"Entitlements\" and \"Options\" sections with improved organization\r\n- **Apple ID → Apple Account**: Renamed throughout the app with automatic credential migration\r\n- **Debug Mode**: New debug toggle that controls API responses, server response buttons, and debug logs\r\n- **Navigation Fixes**: Fixed login flow to properly navigate to app selection instead of skipping to add entitlements",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-08-01T02:37:39Z",
-          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.2.0/iRAM-Plus.ipa",
-          "size": 2846145,
-          "localizedDescription": "- Add settings page with custom anisette server dropdown, loaded from official SideStore anisette servers list\r\n- Save login to keychain option (Default on) in settings\r\n- Add proper page navigation and back buttons\r\n- Autofill sign in details from keychain if stored\r\n- App logo in 'Choose an app' page\r\n- Bug fixes",
           "minOSVersion": "16.0"
         }
       ],
@@ -3915,34 +3916,28 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.3.7",
-          "buildVersion": "1",
-          "date": "2026-12-04T06:47:34Z",
-          "localizedDescription": "备份校验三处误报修好（精确同步、重新去除、复发重冻），应用内更新下载更稳。",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.7/LaunchShield-0.3.7-unsigned.ipa",
-          "size": 3165910,
-          "minOSVersion": "17.0",
-          "buildNumber": "1"
+          "version": "0.4.3",
+          "date": "2026-12-14T20:29:13Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
+          "size": 3335519,
+          "localizedDescription": "LaunchShield 0.4.3 正式版\n构建号：2\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worse_query / bad_query → hotd0g → kernel\n【/公告】\n\n- hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。\n- 界面上的通道可用性判断同步放开（不再把 27.3 之后的 hotd0g 选项置灰），提示文案同步改为「需要 iOS 15.0 及以上」。\n- 「自动」优先级不变：worse_query / bad_query → hotd0g → kernel，kernel 排最后，仅作 iOS 17/18 的",
+          "minOSVersion": "17.0"
         },
         {
-          "version": "0.3.6",
-          "buildVersion": "1",
-          "date": "2026-12-03T11:51:29Z",
-          "localizedDescription": "仅升版本号，内容与 0.3.5 完全一致。",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.6/LaunchShield-0.3.6-unsigned.ipa",
-          "size": 3158875,
-          "minOSVersion": "17.0",
-          "buildNumber": "1"
+          "version": "0.4.2",
+          "date": "2026-12-14T15:56:36Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
+          "size": 3334694,
+          "localizedDescription": "LaunchShield 0.4.2 正式版\n构建号：1\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n\n- 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n- 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。\n- 「选择应用」页不再每次强制全量刷新：以前每次打开都会清掉容器缓存、应用名目录和共享扫描槽，把整轮枚举重走一遍。现在 2 分钟内刷新过就直接复用列表；刚装的应用要立刻看到时，用主页的「刷新」按钮强制刷新。\n- 临时内",
+          "minOSVersion": "17.0"
         },
         {
-          "version": "0.3.5",
-          "buildVersion": "2",
-          "date": "2026-12-03T06:44:23Z",
-          "localizedDescription": "主页顶部新增「关于作者」卡片。",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.3.5/LaunchShield-0.3.5-unsigned.ipa",
-          "size": 3158876,
-          "minOSVersion": "17.0",
-          "buildNumber": "2"
+          "version": "0.4.1",
+          "date": "2026-12-13T06:17:47Z",
+          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
+          "size": 3333964,
+          "localizedDescription": "LaunchShield 0.4.1 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.4.1 正式版：LaunchHack 能认广告配置文件了\r\n本版重点：\r\nLaunchHack 扫描新增「疑似广告配置文件」：小 json/plist 按信号挑出来（文件名、键名、广告素材 URL、所在目录），卡片上看键名结构（值打码），认准了点标记，同步到主页素材清单处理\r\n清除配置文件改写法：json 写成 {}、plist 写成空 plist 再冻结，不再留 0 字节坏文件，应用读到的是「配置为空」而不是损坏\r\n标记的广告配置随识别数据上传（只带路径、信号、键名，不带内容），攒起来以后进名单\r\n清除清单不再列 SQLite 数据库文件：以前看得见清不掉，现在出清单就过滤\r\n授权令牌存下来复用：通道服务抽风时，已经授权过的容器照样能读，不再刚能用就翻不可用\r\n主页全扫扫描挪到守护卡下面、目标应用上面，顺手就能点\r\n-->\r\n\r\n\r\n- LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位",
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -4299,12 +4294,12 @@
     {
       "name": "ManicEMU",
       "bundleIdentifier": "com.aoshuang.manicemu",
-      "developerName": "Manic-EMU",
+      "developerName": "Manic EMU Development Team",
       "subtitle": "全能复古模拟器",
       "localizedDescription": "把主机、街机、电脑与手机 Java 游戏整合到一个应用里，支持即时存档、金手指、自定义皮肤与 RetroAchievements 成就。",
-      "iconURL": "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/System.core/RomPatcher/webapp/app_icon_192.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/icon.webp",
       "tintColor": "#31B965",
-      "category": "entertainment",
+      "category": "games",
       "versions": [
         {
           "version": "2.1.0",
@@ -4312,9 +4307,7 @@
           "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
           "size": 326348407,
           "localizedDescription": "- Added PS2 support\r\n  · RetroAchievements\r\n  · Advanced core settings\r\n  · Online Cheat Codes, resolution, and Save States\r\n- Added PSV support\r\n  · JIT support\r\n  · Advanced core settings\r\n  · Online Cheat Codes, patches, mods, and trophies\r\n- Integrated the PokeDaisy core\r\n  · A creative, powerful core with a built-in game companion\r\n  · GB, GBC, GBA, and NDS\r\n  · Dual-screen skins for GB, GBC, and GBA\r\n  · NDS adds a \"Game Companion\" settings option to switch what's shown on the secondary screen\r\n- Added watchOS support\r\n  · GB, GBA, GBC, NES, FDS, SNES, SG-1000, GG, MS, MD, and NGP/NGPC\r\n",
-          "minOSVersion": "15.0",
-          "buildVersion": "9",
-          "buildNumber": "9"
+          "minOSVersion": "15.0"
         },
         {
           "version": "2.0.2",
@@ -4333,14 +4326,10 @@
           "minOSVersion": "15.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
       "screenshots": [
-        "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/images_manicemu_ver5_a01.jpg",
-        "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/images_manicemu_ver5_a02.jpg",
-        "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/images_manicemu_ver5_a03.jpg"
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/library.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/landscape.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/achievements.webp"
       ]
     },
     {
@@ -4970,6 +4959,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.2.1",
+          "date": "2026-12-16T04:49:53Z",
+          "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.2.1/OnsideTV_V3.2.1.ipa",
+          "size": 53628329,
+          "localizedDescription": "### **Install it over your current version**\n- **Coming from Onside TV V3.0.0 or newer?** Sideload this one on top and keep your login, favorites, recordings and settings.\n- **Coming from Nebulo?** Onside TV installs as a new app, so you'll have to log in again.\n- **You need iOS 26 or newer.**\n\n### **Why it asks for your location**\n- **It's only for live scores on your Lock Screen.** iOS stops an app from updating a Live Activity while the phone is locked unless it has a reason to stay awake, and location is the one that works.\n- **Your location is never looked at, saved or sent anywhere.** It",
+          "minOSVersion": "26"
+        },
+        {
           "version": "3.1.1",
           "date": "2026-11-27T05:04:05Z",
           "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.1.1/OnsideTV_V3.1.1.ipa",
@@ -4985,14 +4982,6 @@
           "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.1.0/OnsideTV_V3.1.0.ipa",
           "size": 53455882,
           "localizedDescription": "### **Install it over your current version**\n- **Coming from Onside TV V3.0.0?** Sideload this one on top and keep your login, favorites and settings.\n- **Coming from Nebulo?** Onside TV installs as a new app, so you'll have to log in again.\n- **You need iOS 26 or newer.**\n\n### **What's New**\n- **Player pages:** Tap anyone in a team's squad to see their season, average rating, recent games and stats.\n- **App icons:** 12 new icons to pick from in Settings. The original is still there too.\n- **Picture in Picture for recordings:** It starts from where you are and picks up from the same spot when ",
-          "minOSVersion": "26"
-        },
-        {
-          "version": "3.0.0",
-          "date": "2026-09-28T14:29:27Z",
-          "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.0.0/OnsideTV_V3.0.0.ipa",
-          "size": 51168260,
-          "localizedDescription": "### **Nebulo is now Onside TV!**\nSame app, new name, and the biggest update so far.\n\n### **Read this before you install**\n- **You need iOS 26 or newer.** If your phone is on an older version, stay on Nebulo V2.3 for now.\n- **Onside TV installs as a new app next to Nebulo.** You'll have to log in again, and your favorites and settings from Nebulo won't carry over. Once you're set up you can delete Nebulo.\n- **There's just one IPA this time**, no backup version.\n\n### **What's New**\n- **New look:** Liquid Glass all through the app, a new home screen with big channel cards and a full screen hero a",
           "minOSVersion": "26"
         }
       ]
@@ -6456,10 +6445,20 @@
       "developerName": "StikDebug",
       "subtitle": "设备内调试器与 JIT 工具",
       "localizedDescription": "基于 idevice 的设备内调试器与开发者工具箱，适用于 iOS 17.4 以上。注意需要 LocalDevVPN，且不能在 LiveContainer 内部给同一个 LiveContainer 开 JIT。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
+      "iconURL": "https://github.com/StikDebug.png?size=460",
       "tintColor": "#58D32B",
-      "category": "developer",
+      "category": "utilities",
       "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-16T06:07:23Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661,
+          "localizedDescription": "* Yet another loopback VPN migration\r\n* Proper Apple TV support\r\n* Misc fixes, including #507\r\n\r\n## What's Changed\r\n* feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n## New Contributors\r\n* @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0",
+          "minOSVersion": "17.4",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
         {
           "version": "3.3.0",
           "date": "2026-12-10T01:26:49Z",
@@ -6475,20 +6474,15 @@
           "size": 16924687,
           "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
           "minOSVersion": "17.4"
-        },
-        {
-          "version": "3.2.1",
-          "date": "2026-11-07T05:15:03Z",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.1/StikDebug-3.2.1.ipa",
-          "size": 16924629,
-          "localizedDescription": "- More error cleanup\r\n- Chinese (Simplified) localization\r\n- Kill processes via name via url scheme\r\n- FYI- StikDebug now requires Xcode 27+\n\n## What's Changed\n* Added Chinese localization by @jlj1102 in https://github.com/StikDebug/StikDebug/pull/494\n\n## New Contributors\n* @jlj1102 made their first contribution in https://github.com/StikDebug/StikDebug/pull/494\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.0...3.2.1",
-          "minOSVersion": "17.4"
         }
       ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/scripts.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/settings.webp"
+        "https://raw.githubusercontent.com/StikDebug/StikDebug/main/assets/StikDebug_26.icon/Assets/STIKCOIN-10-removebg-preview.png",
+        "https://raw.githubusercontent.com/StikDebug/StikDebug/main/assets/StikDebug_26.icon/Assets/STIKCOIN-8-removebg-preview.png"
       ]
     },
     {
@@ -7164,46 +7158,6 @@
       ]
     },
     {
-      "name": "WCLab",
-      "bundleIdentifier": "com.huami.wclab",
-      "developerName": "huami1314",
-      "subtitle": "在 iPhone 上开关微信灰度实验",
-      "localizedDescription": "在 iPhone 上直接开关微信灰度实验，修改微信本地实验缓存，无需注入、重签微信或越狱。使用前请先退出微信并备份数据；修改实验缓存可能导致微信功能异常。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
-      "tintColor": "#C8273A",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.0.3",
-          "date": "2026-12-12T08:55:43Z",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
-          "size": 1138249,
-          "localizedDescription": "- 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n- 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-12-12T08:43:15Z",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.2/WCLab_2.0.2.ipa",
-          "size": 1136932,
-          "localizedDescription": "- 修复：巨魔版（iOS 17）装好后界面点不动——检测环境时不再去连 siriactionsd，巨魔本来就有直接权限\n- 修复：2.0.1 在 iOS 27.0.1 上一直停在「检测中」——逃逸探测的总耗时收敛（连接失败不再每次死等 5 秒，失败即退避），不会再把检测挂住\n- 优化：`/private/var/mobile/Library` 改走 File Provider 的 `fid=<inode>`（fsgetpath 扫 inode 16），不再用 Photos 穿越（那会在第 5 层掐断连接）",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-12-12T08:17:18Z",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.1/WCLab_2.0.1.ipa",
-          "size": 1136433,
-          "localizedDescription": "- 修复：iOS 27.3 RC 上找不到微信容器",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/images/1.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/images/2.webp"
-      ]
-    },
-    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
@@ -7489,6 +7443,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.0.5",
+          "date": "2026-12-16T04:31:00Z",
+          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.5/zfeed-v0.0.5-unsigned.ipa",
+          "size": 16383437,
+          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\r\n\r\n<!-- Release notes generated using configuration in .github/release.yml at ed4783888172c4a58f9d89042e692b91c5b8ba4e -->\r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.4...v0.0.5",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.0.4",
           "date": "2026-12-02T13:37:32Z",
           "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
@@ -7502,14 +7464,6 @@
           "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.3/zfeed-v0.0.3-unsigned.ipa",
           "size": 16377538,
           "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\n\n<!-- Release notes generated using configuration in .github/release.yml at 3d5feaf5a2a5ba28cb0f18be7b8a1dd0cc28d630 -->\n\n## What's Changed\n### Other changes\n* [ImgBot] Optimize images by @imgbot[bot] in https://github.com/mcxen/ZFeed/pull/1\n* chore(deps): bump the npm-patch-updates group across 1 directory with 175 updates by @dependabot[bot] in https://github.com/mcxen/ZFeed/pull/2\n\n## New Contr",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.0.2",
-          "date": "2026-11-30T12:25:48Z",
-          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.2/zfeed-v0.0.2-unsigned.ipa",
-          "size": 16033634,
-          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\n\n<!-- Release notes generated using configuration in .github/release.yml at 207293cfb0a9912049bca7cf748b22936ef0fc8b -->\n\n\n\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.1...v0.0.2",
           "minOSVersion": "16.4"
         }
       ],
@@ -7586,6 +7540,48 @@
           "minOSVersion": "15.0"
         }
       ]
+    },
+    {
+      "name": "微信实验室",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami",
+      "subtitle": "微信灰度实验开关",
+      "localizedDescription": "在 iPhone 上开关微信的灰度实验：不注入、不重签微信，也不需要越狱，改的是微信本地的实验缓存。支持精选实验分类开关、远程清单同步、灰度配置导入导出、键值查看与还原、备份（最多 15 份）、热更新管理，以及多开与多账号批量写入。\n\n开源协议：GPL-3.0　·　项目主页：https://github.com/huami1314/WCLab",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/v2.0.4/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#C8273A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.4",
+          "date": "2026-12-16T08:33:55Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa",
+          "size": 1152477,
+          "localizedDescription": "- 新增：关于 → 沙盒里支持粘贴外部沙盒 Token（兼容 Facet / blobswap 激活助手），导入后自动持久化并在启动时生效，任意 Bundle ID 侧载均可直接读写微信容器\n- 新增：内置实验特性表更新（通话中进资料页、多人视频水平分屏、来电悬浮卡长昵称换行、收藏多选发送 / 实况图、备注页语音输入等）",
+          "minOSVersion": "16.0",
+          "buildVersion": "12161632",
+          "buildNumber": "12161632"
+        },
+        {
+          "version": "2.0.3",
+          "date": "2026-12-12T08:55:43Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+          "size": 1138249,
+          "localizedDescription": "- 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n- 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-12-12T08:43:15Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.2/WCLab_2.0.2.ipa",
+          "size": 1136932,
+          "localizedDescription": "- 修复：巨魔版（iOS 17）装好后界面点不动——检测环境时不再去连 siriactionsd，巨魔本来就有直接权限\n- 修复：2.0.1 在 iOS 27.0.1 上一直停在「检测中」——逃逸探测的总耗时收敛（连接失败不再每次死等 5 秒，失败即退避），不会再把检测挂住\n- 优化：`/private/var/mobile/Library` 改走 File Provider 的 `fid=<inode>`（fsgetpath 扫 inode 16），不再用 Photos 穿越（那会在第 5 层掐断连接）",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "真果鉴",

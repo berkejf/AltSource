@@ -416,10 +416,20 @@
       "developerName": "Sle2p",
       "subtitle": "多平台动漫弹幕播放器",
       "localizedDescription": "多平台动漫应用，支持多番剧源切换、实时超分辨率、弹幕过滤、追番管理与离线缓存。安装包来自上游发布，需自行签名。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/Sle2p/AniCh/1.5.31/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#8633C1",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.5.31",
+          "date": "2026-12-16T05:56:05Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
+          "size": 41666992,
+          "localizedDescription": "- 回退Flutter版本解决部分用户卡顿、闪退的问题\r\n- 修复鸿蒙平台无法保存图片的问题",
+          "minOSVersion": "12.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
         {
           "version": "1.5.30",
           "date": "2026-12-15T04:23:25Z",
@@ -435,21 +445,12 @@
           "size": 41583725,
           "localizedDescription": "- 新增消息中心\r\n- 新增显示未识别剧集的功能\r\n- 新增番剧纠错功能\r\n- 新增网络图片缓存功能\r\n- 新增缓存清理功能\r\n- 观看记录页面新增搜索功能\r\n- 观看记录页面新增云端/本地/画廊(本地)\r\n- 安卓平台新增帧率设置功能\r\n- 优化性能\r\n- 优化错误页UI\r\n- 修复退出播放页面时系统媒体控制器不消失的问题\r\n- 修复安卓平台应用内更新没有存储权限的问题\r\n- 尝试修复平板会变成TV模式的问题",
           "minOSVersion": "12.0"
-        },
-        {
-          "version": "1.5.28",
-          "date": "2026-11-27T01:01:29Z",
-          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.28/anich-ios-no_sign-1.5.28.ipa",
-          "size": 41232889,
-          "localizedDescription": "- 播放信息中新增软硬解码状态显示功能\r\n- 画廊来源地址支持点击复制\r\n- 修复画廊每次打开详情评论都会重新加载的问题\r\n- 修复部分线路花屏或缺少前几秒画面的问题\r\n- 修复处于画中画模式时弹幕开关被隐藏的问题\r\n- 修复打开线路面板导致界面卡死的问题\r\n- 修复线路面板部分视频无法正确探测大小的问题\r\n- 修复线路面板无法正确显示错误码的问题\r\n- 修复触控板无法双指滑动滚动的问题 (#107)\r\n- 升级battery_plus的版本 (#106)",
-          "minOSVersion": "12.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/play.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "AnimeFlow",
@@ -883,7 +884,7 @@
           "version": "1.6.3",
           "date": "2026-12-14T14:17:03Z",
           "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.3-9/Audion-1.6.3-9-ios-unsigned.ipa",
-          "size": 13502103,
+          "size": 13501925,
           "buildVersion": "9",
           "buildNumber": "9",
           "localizedDescription": "## Audion v1.6.3\n\nYour listening history now follows you across all your devices. This release also adds email sign-in, a built-in Subsonic library, a redesigned Discover page, a new Wrapped, Smart Shuffle, and the Braun Hi-Fi skin.\n\n> **Upgrade note for self-hosters:** Update your Audion Server before or at the same time as the app. Listening history sync needs the new server version.\n\n### New Features\n\n**Accounts and sync**\n- Sign in with email and password, in addition to Google and other accounts.\n- Changes now sync to your other devices in real time.\n- Listening history (top tracks, album",
@@ -977,19 +978,27 @@
       "developerName": "thebcd69",
       "subtitle": "Windows 游戏启动器",
       "localizedDescription": "面向手柄优化的快速启动器，在 iOS 与 iPadOS 上通过 Wine、FEX 与 Metal（DXMT）运行 Windows 游戏，内置 Steam 与 GOG 支持。",
-      "iconURL": "https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.1012/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.1014/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#30CEAC",
       "category": "games",
       "versions": [
+        {
+          "version": "0.1.1014",
+          "date": "2026-12-16T07:59:10Z",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+          "size": 240701010,
+          "localizedDescription": "# BCD 0.1.1014 (Beta)\n\nThis update covers the changes since **0.1.1012**. It adds an in-app aspect ratio mod installer, improves Steam Cloud save handling, and updates the game profiles and runtime paths used by Football Manager 27, Hades, NINJA GAIDEN Σ2, WARRIORS OROCHI 3 Ultimate, and other games.\n\n## Aspect ratio mods\n\n- Open **Mods › Aspect Ratio Mod** on a supported Steam game installed on the device. For entries that support automatic installation, BCD downloads the selected files on demand and verifies their SHA-256 checksums. The catalog contains 208 hosted entries and one external au",
+          "minOSVersion": "18.0",
+          "buildVersion": "1014",
+          "buildNumber": "1014"
+        },
         {
           "version": "0.1.1012",
           "date": "2026-12-14T12:09:20Z",
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
           "size": 240217760,
           "localizedDescription": "# BCD 0.1.1012 (Beta)\n\n## ⚠️ IMPORTANT: Read Before Downloading — LocalDevVPN Users Do NOT Need This Update\n\n**This release is ONLY for users who do not have access to LocalDevVPN** (following its removal from the App Store) and need the new opt-in **WireGuard loopback** alternative.\n\n- **There are NO game fixes, engine changes, or performance improvements in 0.1.1012 compared to 0.1.1009.**\n- **If you already have LocalDevVPN installed and working, you do NOT need to download or install this update — stay on 0.1.1009.**\n- **LocalDevVPN remains the #1 recommended method** and continues to work",
-          "minOSVersion": "18.0",
-          "buildVersion": "1012",
-          "buildNumber": "1012"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.1.1009",
@@ -997,14 +1006,6 @@
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1009/BCD.ipa",
           "size": 239668237,
           "localizedDescription": "# BCD 0.1.1009 (Beta)\n\nBCD 0.1.1009 restores full **Rockstar Games Launcher (`2.4.0.319`)** support and smooth JIT code-buffer performance across Rockstar titles (Red Dead Redemption 2, GTA V Enhanced/Legacy, Max Payne 3, GTA IV, and Red Dead Redemption), ships a **bundled, auto-refreshing Community Compatibility Catalog (rev 3)**, adds **Dynamic Thumbstick**, **Mouse-Look Cursor** modes, **Movable Desktop Icons**, lower-latency touch controls with haptics, and delivers broad D3D12, D3D9, Wine, runtime, Auto-Tune, and recommended-settings (`v101`) improvements based on beta reports and Discord",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.1005",
-          "date": "2026-12-08T05:15:35Z",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1005/BCD.ipa",
-          "size": 239422382,
-          "localizedDescription": "# BCD 0.1.1005 (Beta)\n\nBCD 0.1.1005 brings opt-in single-pass **Native Metal Post-FX + `.cube` 3D LUT** color grading across Direct3D, OpenGL/Zink and Vulkan, real **Steam achievement icons**, **1 GiB / 4 GiB streaming local mod imports** for texture mods, a clearer **Performance HUD battery percentage (`Batt XX%`)**, fast permanent folder deletion inside `drive_c`, customizable Windows Desktop entries, smoother Steam downloads, iOS 27 external display support, and engine, Auto-Tune and recommended-settings fixes based on 0.1.1000 beta reports.\n\n## Visual effects, Achievements, Mods & HUD\n\n- *",
           "minOSVersion": "18.0"
         }
       ],
@@ -1107,13 +1108,13 @@
       "versions": [
         {
           "version": "1.3.3",
-          "buildVersion": "2",
-          "date": "2026-12-13T03:33:37Z",
-          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.3+2 · Android TV 与宽屏导航 ⛵**\r\n\r\n本次汇总自 1.3.3+0 以来的更新，新增 Android TV 界面和遥控操作。宽屏导航合并到一体式顶栏，播放队列支持随机顺序，登录凭据可以自动续期，Linux 新增 DEB 安装包。\r\n\r\n**📺 Android TV**\r\n\r\n- **电视界面与遥控导航** 支持从电视桌面启动，自动识别电视布局，默认横屏。用方向键、确认和返回即可浏览首页、搜索、查看动态和个人空间，也可在「设置 → 外观 → 界面模式」手动切换回标准界面。\r\n- **电视播放与常用操作** 全屏控件适配遥控器，可定位进度、选集、调节弹幕和字幕。下载、离线播放、互动和投屏也增加了遥控操作入口。电视适配已完成部分",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B2/BiliSail-1.3.3%2B2-ios-arm64-unsigned.ipa",
-          "size": 48999189,
+          "buildVersion": "3",
+          "date": "2026-12-13T17:02:43Z",
+          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.3+3 · 追番时间表与影视筛选 ⛵**\r\n\r\n本次汇总自 1.3.3+2 以来的更新。番剧、国创和放映厅新增筛选与最近追看，番剧和国创可按日期查看更新。播放方面修复部分在线分轨视频缓冲后失声的问题，Windows 新增自动切换系统 HDR 的选项。\r\n\r\n**🎬 番剧、国创与放映厅**\r\n\r\n- **筛选与排序** 在推荐、索引及放映厅各分类中，可按页面提供的地区、风格、年份、付费类型等条件筛选。切换筛选或排序时保留当前位置，方便继续浏览。\r\n- **追番时间表** 番剧与国创各有独立排期，默认显示今天。有集号的排期可直达对应集。\r\n- **最近追看与海报角标** 登录后可在推荐页继续最近追番或追剧，点「查看全部」可按想看、在看、看过筛选。",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B3/BiliSail-1.3.3%2B3-ios-arm64-unsigned.ipa",
+          "size": 48758536,
           "minOSVersion": "15.0",
-          "buildNumber": "2"
+          "buildNumber": "3"
         }
       ],
       "screenshots": [
@@ -1635,29 +1636,29 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.26",
+          "date": "2026-12-16T04:55:56Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.26/CupO-X-v1.0.26-ios-unsigned.ipa",
+          "size": 16733950,
+          "localizedDescription": "## CupO-X v1.0.26 更新内容\n\n### 核心修复与加固\n\n- **修复 TV 端节目源报错弹窗无法用遥控器操作（#6）**\n  报错浮层弹出时自动落焦且放行方向键 / 确认键 / 菜单键，新增直接「切换线路」按钮并支持按菜单键呼出换源抽屉，同步完善详情页 / 直播页 / 首页 / 设置页弹窗 TV 焦框与焦点归还。\n- **局域网扫码推送安全加固**\n  推送服务启动生成一次性配对令牌嵌入二维码 URL，校验令牌与同源请求，关闭即失效（扫码体验无变化）。\n\n### 安装包说明\n\n| 平台 | 文件名 | 说明 |\n| --- | --- | --- |\n| Windows (x64) | `CupO-X-v1.0.26-windows-x64.zip` | 绿色便携版，解压即用 |\n| macOS (Apple Silicon) | `CupO-X-v1.0.26-macos-arm64.dmg` | 拖入「应用程序」即可使用 |\n| iOS (未签名) | `CupO-X-v1.0.26-ios-unsigned.ipa` | 供自签工具安装 |\n| Android / TV (64 位) | `CupO-X-v1.0.26-android-arm64_v8a.apk` | 主流 64 位手机 / 平板 / 电视（V1+V2 正式双签名，支持应用内覆盖升级） |\n",
+          "minOSVersion": "15.0",
+          "buildVersion": "27",
+          "buildNumber": "27"
+        },
+        {
+          "version": "1.0.25",
+          "date": "2026-12-16T04:16:40Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.25/CupO-X-v1.0.25-ios-unsigned.ipa",
+          "size": 16716492,
+          "localizedDescription": "## CupO-X v1.0.25 更新内容\n\n### 核心升级与修复\n\n- **网盘打开 / 续播 / 拖动进度极速起播**（特别感谢 `@peterparker520` 贡献 #7）\n  修复视频跳转后新 Range 请求被旧会话占满并发槽位导致“饿死”、以及会员首轮即平分 4 MB 大块造成长时间缓冲的问题（等待下一分块临时借用 1 个并发名额 + 会员分块从首块起逐轮翻倍）。实测 4–8 MB/s 带宽下桌面端续播耗时从 33–80s+ 降至 **1.9–3.6 秒**，移动端从 12–26s 降至 **1.9–5.6 秒**。\n- **开发测试跨平台修复**\n  `catvod_js_engine_test.dart` 改走 `node -` 标准输入传入脚本，彻底消除 Linux 下超过 128 KiB 命令行参数长度触发的 `Argument list too long` (`E2BIG`) 报错；补齐 `local_stream_proxy_seek_test.dart` 完成器防重入守卫。\n\n### 安装包说明\n\n| 平台 | 文件名 | 说明 |\n| --- | --- | --- |\n| Windows (x64) | `CupO-X-v1.0.25-windows-x64.zip` | 绿色便携版，解压即用 |\n| macOS (Apple Silicon)",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.24",
           "date": "2026-12-15T10:19:01Z",
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.24/CupO-X-v1.0.24-ios-unsigned.ipa",
           "size": 16716053,
           "localizedDescription": "## CupO-X v1.0.24 更新内容\n\n### 核心修复\n\n- **修复 Windows / 全端播放 4K / HDR 片源误弹 `Failed to allocate AVHWDeviceContext.` 假错误弹窗**\n  精准过滤 `libmpv` 硬解探测回退阶段的非致命日志（完整保留 4K 硬件解码能力与真实断流 / 打开失败告警），同时新增真实播放推进自愈机制（排除 seek 跳变与缓冲态），确保正常播放画面不再被残留误报遮挡。\n\n### 安装包说明\n\n| 平台 | 文件名 | 说明 |\n| --- | --- | --- |\n| Windows (x64) | `CupO-X-v1.0.24-windows-x64.zip` | 绿色便携版，解压即用 |\n| macOS (Apple Silicon) | `CupO-X-v1.0.24-macos-arm64.dmg` | 拖入「应用程序」即可使用 |\n| iOS (未签名) | `CupO-X-v1.0.24-ios-unsigned.ipa` | 供自签工具安装 |\n| Android / TV (64 位) | `CupO-X-v1.0.24-android-arm64_v8a.apk` | 主流 64 位手机 / 平板 / 电视（V1+V2 正式双签名，支持应用内覆盖升级） |\n| Android",
-          "minOSVersion": "15.0",
-          "buildVersion": "25",
-          "buildNumber": "25"
-        },
-        {
-          "version": "1.0.23",
-          "date": "2026-12-15T08:59:14Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.23/CupO-X-v1.0.23-ios-unsigned.ipa",
-          "size": 16713285,
-          "localizedDescription": "## CupO-X v1.0.23 更新内容\n\n### 核心升级\n\n- **社区猫源 `index.js.md5` / `index.js` 聚合包与 Basic Auth 支持**\n  自动识别 `*.js.md5` 与 CatVodNode / CatPawOpen 单文件聚合包：桌面端（macOS / Windows）通过零冲突本地 `127.0.0.1` 宿主自动展开全站源并路由 `/spider/<key>/<action>`，支持多路径 `node` 探测与退出自动回收；移动端导入 Node 聚合包时会提前给出清晰提示。完整支持 `user:pass@host` Basic Auth 自动转首包认证、全链路 UI/日志凭据脱敏及跨域跳转剥离凭据。\n- **五端原生 `.js` 猫源运行时深度补齐**\n  补齐 `cat` 内置运行时（`load` / `Crypto` / `Uri` / `jinja2` / `dayjs` / 完整 `_`、`axios` / `qs` / `Buffer` / `URL` 垫片及 `wrapCheerio` 迭代器与 `:contains()`），修复词法级 ESM 混淆/压缩代码（`import *as` / `;import\"...\"` / 解构导出）、Android 9 老电视 WebView `globalThis` 兼容与",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.22",
-          "date": "2026-12-15T07:22:34Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.22/CupO-X-v1.0.22-ios-unsigned.ipa",
-          "size": 16639755,
-          "localizedDescription": "## CupO-X v1.0.22 更新内容\n\n### 核心更新\n\n- **五端原生猫源（CatVodOpen / `.js` Spider）引擎**\n  iOS / macOS（`JavaScriptCore`）、Android / TV（离屏 `WebView`）、Windows / 桌面（Node / 纯 Dart 兜底）全端原生运行 `.js` 猫源与相对 `import` 模块，支持 `{\"video\":{\"sites\":[...]}}`、相对路径自动补全与设置页/局域网扫码导入。\n- **非会员 4K 网盘满速引擎**\n  夸克 / UC 非会员自动切入 **24 路（桌面）/ 16 路（移动）+ 512 KB 小分片 + 8s 空闲超时** 冲刺档，告别大块超时与单连限速；新增鉴权 HLS `.m3u8` 本地代理与 4 路异步切片预取、UID 硬限速自动降级转码流，会员继续保持大块高速通道。\n- **选集长标题 5 端直出全称**\n  短集名（如「第01集」）保持紧凑多列，综艺/网盘长集名自动切换 **1 列（手机竖屏）/ 2 列（横屏·平板·桌面·TV）弹性高度卡片** 直接摊开完整标题，一眼看清正片/加更/沉浸版/4K；同步修复电视详情页 D-Pad 下移自动滚屏与网盘综艺/电影文件名提纯。\n- **老款电视安装兼容（V1+V2 双签名）**\n  Android",
           "minOSVersion": "15.0"
         }
       ],
