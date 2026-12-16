@@ -416,7 +416,7 @@
       "developerName": "Sle2p",
       "subtitle": "多平台动漫弹幕播放器",
       "localizedDescription": "多平台动漫应用，支持多番剧源切换、实时超分辨率、弹幕过滤、追番管理与离线缓存。安装包来自上游发布，需自行签名。",
-      "iconURL": "https://raw.githubusercontent.com/Sle2p/AniCh/1.5.31/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
       "tintColor": "#8633C1",
       "category": "entertainment",
       "versions": [
@@ -426,9 +426,7 @@
           "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
           "size": 41666992,
           "localizedDescription": "- 回退Flutter版本解决部分用户卡顿、闪退的问题\r\n- 修复鸿蒙平台无法保存图片的问题",
-          "minOSVersion": "12.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
+          "minOSVersion": "12.0"
         },
         {
           "version": "1.5.30",
@@ -447,10 +445,11 @@
           "minOSVersion": "12.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/play.webp"
+      ]
     },
     {
       "name": "AnimeFlow",
@@ -652,6 +651,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.2.0",
+          "date": "2026-12-16T19:19:13Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
+          "size": 75200140,
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "3.1.9",
           "date": "2026-12-15T19:09:24Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
@@ -665,14 +672,6 @@
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.8/APP_3.1.8.ipa",
           "size": 74982730,
           "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2727\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bdffcfd9-b432-4ae9-905a-68e3485ab10f\" />",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "3.1.7",
-          "date": "2026-12-14T18:51:24Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
-          "size": 74997979,
-          "localizedDescription": "```js\r\n\r\n1.新增：1～2个功能\r\n\r\n```\r\n<img width=\"1320\" height=\"2682\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bb8155ee-7104-42f9-bba5-28772414326d\" />\r\n<img width=\"1320\" height=\"2118\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ec1ebe3d-fbec-4c34-905c-6e5ffd8e28c5\" />",
           "minOSVersion": "16.4"
         }
       ],
@@ -1434,6 +1433,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.2.2",
+          "date": "2026-12-16T16:51:21Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
+          "size": 24729521,
+          "localizedDescription": "## v2.2.2 更新说明（Build 1023）\n\n本版本在 `v2.2.1`（Build `1008`）基础上重点带来 **全新纯本地「每日必看」个性化推荐频道**、**全应用液态玻璃通用按钮单色统一** 以及 **iPad「视频流」入口与横竖屏/分屏完整修复**，所有推荐画像与周报数据均在设备本机计算与存储，零第三方服务器、零账号数据上传。\n\n---\n\n### 一、全新纯本地「每日必看」首页频道\n\n- **端侧多源精选与透明推荐**：\n  - 在首页顶部频道切换菜单新增 **「每日必看」**，完全在设备本机融合观看历史、收藏、稍后再看、关注 UP 新作、全站热门、每周必看、24h 增长榜与双种子相关延伸生成每日清单。\n  - 支持 **推荐风格**（精准贴合 / 均衡精选 / 破圈探索）、**时长筛选**（不限 / ≤5 分 / 5–15 分 / ≥15 分）与 **每区推荐条数** 自定义，零网络瞬间重排；长按卡片支持「查看推荐依据」逐项拆解评分来源与不感兴趣/少看分区/本地屏蔽 UP 反馈。\n- **高效刷看与回看能力**：\n  - 「今日必看」支持一键 **连刷**（直接进入原生竖屏沉浸连刷播放器，未看优先）与登录态 **批量加入稍后再看**；支持当日候选池 **零网络多词快搜**（标题 / UP 主 / 分区 / 标签）。\n  - 支持 **下拉刷新直接换一批** ",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "2.2.1",
           "date": "2026-12-15T14:12:58Z",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
@@ -1447,14 +1454,6 @@
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2/bili-release-unsigned.ipa",
           "size": 23431682,
           "localizedDescription": "## v2.2 更新说明（Build 986）\n\n本版本在 `v2.1.1`（Build `823`）基础上全面升级 **竖屏连续刷视频流**、**全播放器纯清透液态玻璃视觉体系**、**iPhone Duo 折叠屏横竖屏与竖栏深度适配**、**视频流横屏全可视区弹幕** 以及 **灵动岛后台播放策略收口**，带来更流畅、通透且克制的原生播放体验。\n\n---\n\n### 一、全新竖屏连续刷「视频流」体验全面成熟\n\n- **官方 Story 推荐流与普通推荐自由切换**：\n  - 接入 B 站官方 `/x/v2/feed/index/story` 推荐流，支持持续续加载、去重过滤与独立游标，不干扰首页推荐进度；修复官方 Story 请求 `-400` 校验问题并在「推荐诊断」中提供 Story 流状态与日志导出。\n  - **未登录** 时默认使用普通推荐内容；**已登录** 时可在设置中自由切换「视频流推荐来源」（官方 Story 流 / 普通推荐），首页视频播放模式默认调整为「自动」。\n- **双渲染层零黑闪切换与静音 Standby 预解码**：\n  - 彻底取消视频流进场与翻页封面占位闪跳，改用纯黑底直接起播首帧，并通过同层 Standby 预解码无缝接力、防裁剪停靠与非 Standby 旧帧/黑闪屏蔽，显著降低上下滑切条黑闪与卡顿。\n  - 切条即时清理上一条视频弹幕，杜绝切",
-          "minOSVersion": "26.1"
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-12-11T18:24:12Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
-          "size": 22859361,
-          "localizedDescription": "## v2.1.1 更新说明（Build 823）\n\n本版本在 `v2.1`（Build `797`）基础上累计推进 **25** 个提交，带来 **投屏与画面显示控制**、**视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 边缘效果恢复**、**四套自动深浅/着色应用图标家族与空间优化瘦身**，以及 **「我的 → 关于」Apple Design 图标精修**。\n\n---\n\n### 一、投屏与画面显示控制\n- **全屏沉浸式投屏控制台（AirPlay / DLNA）**：\n  - 全新设计 `overFullScreen` 独立投屏控制页，支持自适应纯色浅/深色表面与层次过渡阴影，进入投屏自动暂停本地播放并在原位展示 16:9 投屏占位卡片，退出投屏页面自动停止 DLNA 或回收 AirPlay 视频并带侧滑误触防护。\n  - 默认启用 AirPlay 直连流传输，支持全路径清晰度切换、DLNA 单集循环、无障碍对比度增强与 iPad 弹窗适配，并在锁屏状态下提供 AirPlay 状态保护。\n- **播放器画面比例、镜像与全屏锁屏**：\n  - 新增画幅填充/适应模式切换、水平镜像翻转与全屏方向锁屏开关；横屏进入投屏支持平滑返回竖屏并优化投屏按钮圆形锐度与图标光学居中。\n\n---\n\n### 二、视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 恢复\n- **",
           "minOSVersion": "26.1"
         }
       ],
@@ -1636,29 +1635,29 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.28",
+          "date": "2026-12-16T13:58:03Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.28/CupO-X-v1.0.28-ios-unsigned.ipa",
+          "size": 16750764,
+          "localizedDescription": "## 更新亮点\n\n- **夸克 / UC 非会员原画满速引擎升级**：改用 32 路桌面 / 24 路移动（晚高峰 19–23 点自动 16 路）× 64 KB 短突发分片策略，配合 AIMD 429 冷却保护与 DoH 多边缘 IP 轮询分散连接，显著提升非会员原画下载聚合速率；\n- **串行 `__puus` 会话锁定与原画优先兜底**：消除 `file/download` 与 `v2/play` 并发 Cookie 覆盖竞态并清理冗余 `Origin` 头，恢复非会员优先原画起播（遇真限速卡顿或 429 仍自动无缝切入可用转码流，真 VIP 4K 零重试秒开）。",
+          "minOSVersion": "15.0",
+          "buildVersion": "29",
+          "buildNumber": "29"
+        },
+        {
+          "version": "1.0.27",
+          "date": "2026-12-16T12:47:47Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.27/CupO-X-v1.0.27-ios-unsigned.ipa",
+          "size": 16741595,
+          "localizedDescription": "## 更新亮点\n\n- **优化夸克 / UC 非会员播放体验**：确认非会员账号时默认优先起播最高可用转码流（告别原画账号级总带宽限速卡顿，原画移至末尾标注供手动切换；真 VIP / 88VIP 仍默认原画 4K 满速）；补齐转存后 `21002` 短重试与兜底接口，压低非会员原画并发至 6–8 路防 429 踩踏，遇 429 或滑动窗口持续卡顿时自动切至可用转码档（暂停/拖动/满缓冲零误切）。\n- **猫源网盘直链自动加速**：CatVod 源直出夸克/UC/百度/阿里网盘链接时自动接入本地多线程代理。",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.26",
           "date": "2026-12-16T04:55:56Z",
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.26/CupO-X-v1.0.26-ios-unsigned.ipa",
           "size": 16733950,
           "localizedDescription": "## CupO-X v1.0.26 更新内容\n\n### 核心修复与加固\n\n- **修复 TV 端节目源报错弹窗无法用遥控器操作（#6）**\n  报错浮层弹出时自动落焦且放行方向键 / 确认键 / 菜单键，新增直接「切换线路」按钮并支持按菜单键呼出换源抽屉，同步完善详情页 / 直播页 / 首页 / 设置页弹窗 TV 焦框与焦点归还。\n- **局域网扫码推送安全加固**\n  推送服务启动生成一次性配对令牌嵌入二维码 URL，校验令牌与同源请求，关闭即失效（扫码体验无变化）。\n\n### 安装包说明\n\n| 平台 | 文件名 | 说明 |\n| --- | --- | --- |\n| Windows (x64) | `CupO-X-v1.0.26-windows-x64.zip` | 绿色便携版，解压即用 |\n| macOS (Apple Silicon) | `CupO-X-v1.0.26-macos-arm64.dmg` | 拖入「应用程序」即可使用 |\n| iOS (未签名) | `CupO-X-v1.0.26-ios-unsigned.ipa` | 供自签工具安装 |\n| Android / TV (64 位) | `CupO-X-v1.0.26-android-arm64_v8a.apk` | 主流 64 位手机 / 平板 / 电视（V1+V2 正式双签名，支持应用内覆盖升级） |\n",
-          "minOSVersion": "15.0",
-          "buildVersion": "27",
-          "buildNumber": "27"
-        },
-        {
-          "version": "1.0.25",
-          "date": "2026-12-16T04:16:40Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.25/CupO-X-v1.0.25-ios-unsigned.ipa",
-          "size": 16716492,
-          "localizedDescription": "## CupO-X v1.0.25 更新内容\n\n### 核心升级与修复\n\n- **网盘打开 / 续播 / 拖动进度极速起播**（特别感谢 `@peterparker520` 贡献 #7）\n  修复视频跳转后新 Range 请求被旧会话占满并发槽位导致“饿死”、以及会员首轮即平分 4 MB 大块造成长时间缓冲的问题（等待下一分块临时借用 1 个并发名额 + 会员分块从首块起逐轮翻倍）。实测 4–8 MB/s 带宽下桌面端续播耗时从 33–80s+ 降至 **1.9–3.6 秒**，移动端从 12–26s 降至 **1.9–5.6 秒**。\n- **开发测试跨平台修复**\n  `catvod_js_engine_test.dart` 改走 `node -` 标准输入传入脚本，彻底消除 Linux 下超过 128 KiB 命令行参数长度触发的 `Argument list too long` (`E2BIG`) 报错；补齐 `local_stream_proxy_seek_test.dart` 完成器防重入守卫。\n\n### 安装包说明\n\n| 平台 | 文件名 | 说明 |\n| --- | --- | --- |\n| Windows (x64) | `CupO-X-v1.0.25-windows-x64.zip` | 绿色便携版，解压即用 |\n| macOS (Apple Silicon)",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.24",
-          "date": "2026-12-15T10:19:01Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.24/CupO-X-v1.0.24-ios-unsigned.ipa",
-          "size": 16716053,
-          "localizedDescription": "## CupO-X v1.0.24 更新内容\n\n### 核心修复\n\n- **修复 Windows / 全端播放 4K / HDR 片源误弹 `Failed to allocate AVHWDeviceContext.` 假错误弹窗**\n  精准过滤 `libmpv` 硬解探测回退阶段的非致命日志（完整保留 4K 硬件解码能力与真实断流 / 打开失败告警），同时新增真实播放推进自愈机制（排除 seek 跳变与缓冲态），确保正常播放画面不再被残留误报遮挡。\n\n### 安装包说明\n\n| 平台 | 文件名 | 说明 |\n| --- | --- | --- |\n| Windows (x64) | `CupO-X-v1.0.24-windows-x64.zip` | 绿色便携版，解压即用 |\n| macOS (Apple Silicon) | `CupO-X-v1.0.24-macos-arm64.dmg` | 拖入「应用程序」即可使用 |\n| iOS (未签名) | `CupO-X-v1.0.24-ios-unsigned.ipa` | 供自签工具安装 |\n| Android / TV (64 位) | `CupO-X-v1.0.24-android-arm64_v8a.apk` | 主流 64 位手机 / 平板 / 电视（V1+V2 正式双签名，支持应用内覆盖升级） |\n| Android",
           "minOSVersion": "15.0"
         }
       ],
