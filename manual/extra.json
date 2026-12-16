@@ -917,6 +917,286 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "PiPixiv",
+      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
+      "developerName": "darriousliu",
+      "subtitle": "Pixiv 第三方",
+      "localizedDescription": "Pixiv 第三方客户端（非官方，开源跨平台）：插画、漫画、动图与小说，支持 AI 翻译、多账号与免代理直连。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/darriousliu/PiPixiv/master/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.9.1",
+          "buildVersion": "20901",
+          "date": "2026-12-15T00:00:00Z",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-ios.ipa",
+          "size": 24234251,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Audion",
+      "bundleIdentifier": "com.audionplayer.audion",
+      "developerName": "dupitydumb",
+      "subtitle": "本地音乐播放器",
+      "localizedDescription": "开源本地音乐播放器：管理本地曲库，支持同步歌词、自定义主题与插件，跨平台。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dupitydumb/Audion/master/src-tauri/icons/icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.6.3",
+          "buildVersion": "1.6.3",
+          "date": "2026-12-14T00:00:00Z",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.3-9/Audion-1.6.3-9-ios-unsigned.ipa",
+          "size": 13502103,
+          "minOSVersion": "14.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Prisim",
+      "bundleIdentifier": "com.alzaden.prisim",
+      "developerName": "Alzaden",
+      "subtitle": "隐私浏览器",
+      "localizedDescription": "iOS 隐私浏览器：Safari 风格界面，内置十万级广告拦截规则，支持 WebExtensions（iOS 18.4+）与任务管理。液态玻璃版，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Alzaden/PrisimBrowser/main/Prisim/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "5",
+          "date": "2026-12-15T00:00:00Z",
+          "downloadURL": "https://github.com/Alzaden/PrisimBrowser/releases/download/v1.0.4/Prisim-v1.0.4-Liquid-Glass.ipa",
+          "size": 6569489,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Tether",
+      "bundleIdentifier": "com.vsvirskyi.phoneshare",
+      "developerName": "viktor-svirsky",
+      "subtitle": "手机流量共享",
+      "localizedDescription": "把 iPhone 的移动数据经 WireGuard 分享给电脑、平板等设备，走手机流量而非热点流量。需 iOS 26，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.15.2",
+          "buildVersion": "812",
+          "date": "2026-12-16T00:00:00Z",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.2/Tether.ipa",
+          "size": 5433361,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "ipatool",
+      "bundleIdentifier": "rs.ipatool.ios",
+      "developerName": "Kosthi",
+      "subtitle": "App Store 下包",
+      "localizedDescription": "在 iPhone 上搜索、购买并下载 App Store 应用的 IPA（含旧版与已下架应用），无 JIT。未签名 IPA，需签名后安装，需登录自己的 Apple 账号使用。",
+      "iconURL": "https://raw.githubusercontent.com/Kosthi/ipatool-rs/master/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "buildVersion": "1",
+          "date": "2026-12-15T00:00:00Z",
+          "downloadURL": "https://github.com/Kosthi/ipatool-rs/releases/download/v0.4.0/ipatool-ios.ipa",
+          "size": 4905469,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "EirenYu",
+      "bundleIdentifier": "io.github.brainer00.eirenyu",
+      "developerName": "Brainer-00",
+      "subtitle": "MangaBaka 漫画",
+      "localizedDescription": "MangaBaka 非官方客户端（开源）：管理漫画书库、追踪阅读进度，发现漫画、条漫与轻小说。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Brainer-00/EirenYu/main/assets/branding/eirenyu/app_icon_1024.png",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "16",
+          "date": "2026-12-12T00:00:00Z",
+          "downloadURL": "https://github.com/Brainer-00/EirenYu/releases/download/v2.0.0/EirenYu-v2.0.0-unsigned.ipa",
+          "size": 15545059,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Chogumi",
+      "bundleIdentifier": "io.github.touhougo.chogumi",
+      "developerName": "TouhouGO",
+      "subtitle": "Bangumi 第三方",
+      "localizedDescription": "Bangumi（bgm.tv）第三方 iOS 客户端（非官方，需 iOS 26，预发布版）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/TouhouGO.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "date": "2026-12-13T00:00:00Z",
+          "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.1.4/Chogumi-0.1.4-Release-unsigned.ipa",
+          "size": 46127391,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "JM Reader",
+      "bundleIdentifier": "com.denia.jmreader",
+      "developerName": "denia-dev",
+      "subtitle": "JMComic 阅读",
+      "localizedDescription": "JMComic 第三方阅读客户端（非官方）：简洁无广告。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/denia-dev/jmcomic-app/main/JMReader/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.37",
+          "buildVersion": "107",
+          "date": "2026-12-15T00:00:00Z",
+          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.37/JMReader-unsigned.ipa",
+          "size": 3486230,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Pinna",
+      "bundleIdentifier": "io.github.zasaonsk.pinna",
+      "developerName": "ZASAonSK",
+      "subtitle": "Galaxy Buds 控制",
+      "localizedDescription": "在 iPhone 上控制三星 Galaxy Buds：降噪、通透与自适应模式、均衡器、手势、灯光与电量。非官方开源，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ZASAonSK/Pinna/main/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.12.2.1",
+          "buildVersion": "42",
+          "date": "2026-12-15T00:00:00Z",
+          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.2.1/Pinna.ipa",
+          "size": 1788514,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Oni",
+      "bundleIdentifier": "local.wave.player",
+      "developerName": "D4SuCE",
+      "subtitle": "Yandex 音乐第三方",
+      "localizedDescription": "Yandex Music 非官方客户端。发布仓库只发安装包，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/D4SuCE/oni-releases/main/assets/logo.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.8.2",
+          "buildVersion": "336",
+          "date": "2026-12-15T00:00:00Z",
+          "downloadURL": "https://github.com/D4SuCE/oni-releases/releases/download/v3.8.2/Oni-3.8.2.ipa",
+          "size": 5439623,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Loxis",
+      "bundleIdentifier": "com.loxis.app",
+      "developerName": "geclon",
+      "subtitle": "三星手表伴侣",
+      "localizedDescription": "三星 Galaxy Watch 的 iPhone 伴侣应用（开源，beta 版）：回复部分 iMessage、蓝牙上网与文件分享。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/geclon.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "46456",
+          "date": "2026-12-14T00:00:00Z",
+          "downloadURL": "https://github.com/geclon/Loxis/releases/download/v1.0.0-beta.2/Loxis.ipa",
+          "size": 2997054,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Spanani Store",
+      "bundleIdentifier": "de.spanani.store",
+      "developerName": "spananide",
+      "subtitle": "本机侧载商店",
+      "localizedDescription": "基于 SideStore 的本机侧载商店：用免费 Apple ID 安装与续签应用，初次设置后无需电脑。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/spananide/spanani-store/develop/Branding/AppIcon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.13.0",
+          "buildVersion": "0700",
+          "date": "2026-12-14T00:00:00Z",
+          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.13.0/SpananiStore.ipa",
+          "size": 30854713,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Onside TV",
+      "bundleIdentifier": "tv.onside.app",
+      "developerName": "mongoosemonke504",
+      "subtitle": "体育直播比分",
+      "localizedDescription": "体育比分与电视播放应用（开源，需 iOS 26）：实时比分，用自己的频道源看比赛。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/mongoosemonke504/OnsideTV/main/OnsideTV/Assets.xcassets/AppIcon.appiconset/Robby%20App%20Logo%20Clean.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.1.1",
+          "buildVersion": "1",
+          "date": "2026-11-27T00:00:00Z",
+          "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.1.1/OnsideTV_V3.1.1.ipa",
+          "size": 53550760,
+          "minOSVersion": "26",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "iDesk",
+      "bundleIdentifier": "dev.kryvanta.idesk",
+      "developerName": "Kryvanta",
+      "subtitle": "iPhone 桌面模式",
+      "localizedDescription": "给 iPhone/iPad 的桌面模式：可移动窗口、浏览器、文件与小组件，可在外接屏或浏览器里运行 IPA 应用，无需越狱。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Kryvanta/iDesk/main/iDesk/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "32",
+          "date": "2026-12-14T00:00:00Z",
+          "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v1.0.0/iDesk-1.0.0.ipa",
+          "size": 8564574,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []
