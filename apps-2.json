@@ -25,6 +25,14 @@
       "category": "developer",
       "versions": [
         {
+          "version": "2.0.0",
+          "date": "2026-12-15T20:36:54Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
+          "size": 166595323,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.9.2",
           "date": "2026-12-13T19:56:03Z",
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
@@ -38,14 +46,6 @@
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.1/dsh-go-1.9.1-ios-unsigned.ipa",
           "size": 163956642,
           "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.9.0",
-          "date": "2026-12-13T13:04:37Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
-          "size": 163855681,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-g",
           "minOSVersion": "15.0"
         }
       ]
@@ -372,6 +372,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.1",
+          "date": "2026-12-15T01:09:46Z",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1/EmuPC-2.1.ipa",
+          "size": 183854742,
+          "localizedDescription": "## EmuPC 2.1\n\nA round of game fixes, from Ubisoft Connect to Vortex, plus StikDebug inside LiveContainer.\n\n### Game fixes\n- **Ubisoft Connect games no longer stop with a Visual C++ \"Runtime Error!\"** after syncing achievements. Ubisoft Connect looks for Windows' `icu.dll` to read time zones. EmuPC now has one, which passes the calls to the ICU library built into iOS (#36).\n- **Rayman Legends** keeps its saved screen size in step with EmuPC's **Resolution**, so it no longer draws in a small top-left corner. It also runs windowed, so it no longer hides itself when Ubisoft Connect opens a window.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.0.19",
           "date": "2026-12-14T23:26:36Z",
           "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.19/EmuPC-2.0.19.ipa",
@@ -385,14 +393,6 @@
           "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.18/EmuPC-2.0.18.ipa",
           "size": 182873184,
           "localizedDescription": "## EmuPC 2.0.18\n\nEmuPC has a new look, and it brings together every fix from the 2.0.10 to 2.0.17 betas plus a new round of game fixes.\n\n### A fresh new look\n- **New home screen.** Your last game fills the top with its art, with a big **Play** button to pick up where you left off and a **Played recently** row below.\n- **Controller home.** Big game covers sit in a sliding row, and the name and details change as you move. A Store banner shows your friends' most-played game and a pick for you.\n- **Simpler game page.** It shows the art, the cover, Play and the key facts, sized to fit its content. ",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.9",
-          "date": "2026-12-08T04:19:51Z",
-          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.9/EmuPC-2.0.9.ipa",
-          "size": 181372560,
-          "localizedDescription": "## New in 2.0.9\n\n- **Mods:** a new **Mods** tab finds mods for the games in your library on Thunderstore, the Hollow Knight community's mod list and Steam Workshop. **Get** adds a mod and everything it needs, such as BepInEx. Turn mods on and off or remove them, and the game's own files come back. Adult and outdated mods are hidden, and Hollow Knight files are checked against the list's checksums.\n- **Your own mod files:** add a .zip, .7z, .dll or folder to any game (Game details › Mods, or the Mods tab). EmuPC puts it in the right folder and keeps any file it replaces.\n- **Play with friends:*",
           "minOSVersion": "17.0"
         }
       ],
@@ -750,6 +750,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.7.2",
+          "date": "2026-12-16T01:55:18Z",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.2-463/GhostRemote-1.7.2-463.ipa",
+          "size": 7453930,
+          "buildVersion": "463",
+          "buildNumber": "463",
+          "localizedDescription": "iGhostVT 1.7.2-463 speeds up remote connections, network switching, and relay throughput, updates Ghostty, and fixes remote session and settings-observer bugs; it connects to devices on any 1.7 release.\n\n- Remote connections open and restore faster over relays and away networks: hosts can park ready connections at the relay so apps connect without waiting for a callback, apps and the CLI remember per network when a host's direct address does not answer and dial the relay immediately, apps keep a spare connection ready to active hosts and send the hello a round trip sooner with TLS False Start ",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.7.0",
           "date": "2026-12-11T09:06:08Z",
           "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.0-462/GhostRemote-1.7.0-462.ipa",
@@ -767,16 +777,6 @@
           "buildVersion": "461",
           "buildNumber": "461",
           "localizedDescription": "iGhostVT 1.6.44-461 is a maintenance release that trims internal code and documentation, hardens monotonic timing and replay-bound invariants, and expands automated repository checks; it connects to devices on any 1.6 release.\n\n- Monotonic elapsed-time checks across the daemon, supervisors, and ZMODEM progress throttling now use saturating subtraction instead of wrapping arithmetic, preventing negative-delta underflow.\n- Consolidated duplicated UI, daemon, CLI, and relay code paths while preserving all existing behavior and adding automated invariant and regression checks across builds and tes",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.6.43",
-          "date": "2026-12-09T16:43:56Z",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.43-459/GhostRemote-1.6.43-459.ipa",
-          "size": 7364653,
-          "buildVersion": "459",
-          "buildNumber": "459",
-          "localizedDescription": "iGhostVT 1.6.43-459 makes each window's sidebar state independent and refines two Mac Settings sheet footers; it connects to devices on any 1.6 release.\n\n- Sidebar visibility, width, and collapsed device groups are now kept per window instead of shared across every open window — toggling the sidebar, resizing it, or folding a device group only affects the active window, while each newly opened window inherits your last-used layout.\n- In Settings ▸ Advanced ▸ MCP Server on the Mac, Forget All now sits on the bottom-left side of the footer opposite Done, keeping the Authorized Apps row focused o",
           "minOSVersion": "15.0"
         }
       ],
@@ -938,7 +938,7 @@
           "version": "0.17.1",
           "buildVersion": "92",
           "date": "2026-12-15",
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- Windows 支持最小化到系统托盘、订阅更新系统通知，以及酒馆模型列表获取、消息分支和回滚。\n- Linux 新增浅色与深色主题切换、系统媒体控制（MPRIS）以及站点首页推荐视图。\n- Web 新增系统媒体控制，支持通过浏览器或系统媒体控件控制播放。\n\n### 改进\n\n- Android 发现页支持首屏快照预加载与有序刷新，统一作品卡片排版并将续看进度集中显示在继续看卡片内。\n- Android、iOS、macOS、Windows、Linux 和 Web 优化了设置页分组、封面网格排版、无限滚动和筛选交互。\n- 改进各平台站点访问验证与挑战重试处理，减少需要手动验证的次数。\n\n### 修复\n\n- 修复部分站点分页链接重复导致的循环加载问题，以及无痕模式下发现页缓存未隔离的问题。\n- 修复部分场景下站点验证超时或误判导致的内容无法加载问题。\n\n## English\n\n### New\n\n- Windows adds minimize to system tray, subscription update notifications, and Tavern model list loading, message branching and rollback.\n- Linux adds light and dark theme switching, ",
+          "localizedDescription": "## 中文\r\n\r\n### 新功能\r\n\r\n- Windows 支持最小化到系统托盘、订阅更新系统通知，以及酒馆模型列表获取、消息分支和回滚。\r\n- Linux 新增浅色与深色主题切换、系统媒体控制（MPRIS）以及站点首页推荐视图。\r\n- Web 新增系统媒体控制，支持通过浏览器或系统媒体控件控制播放。\r\n\r\n### 改进\r\n\r\n- Android 发现页支持首屏快照预加载与有序刷新，统一作品卡片排版并将续看进度集中显示在继续看卡片内。\r\n- Android、iOS、macOS、Windows、Linux 和 Web 优化了设置页分组、封面网格排版、无限滚动和筛选交互。\r\n- 改进各平台站点访问验证与挑战重试处理，减少需要手动验证的次数。\r\n\r\n### 修复\r\n\r\n- 修复部分站点分页链接重复导致的循环加载问题，以及无痕模式下发现页缓存未隔离的问题。\r\n- 修复部分场景下站点验证超时或误判导致的内容无法加载问题。\r\n\r\n## English\r\n\r\n### New\r\n\r\n- Windows adds minimize to system tray, subscription update notifications, and Tavern model list loading, message branching and rollback.\r\n- Linux adds light an",
           "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.1/HentaiPark-0.17.1-92-ios-arm64-unsigned.ipa",
           "size": 19565475,
           "minOSVersion": "15.0",
@@ -1124,6 +1124,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "0.2.3",
+          "date": "2026-12-16T01:49:16Z",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
+          "size": 112720085,
+          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **New engine and shader chain `802d58183c87`**: games built with 0.2.2 **must be rebuilt** once. Saves are kept.\n\n**Engine**\n- Engine moved to nxnative `c0c465fa` and NX2Apple `main` `65e00769`.\n- OpenGL and Vulkan games keep their compiled pipelines from one launch to the next.\n- Opt-in settings: sharper textures, display filters, frame pacing, MetalFX, GPU memory savers.\n\n**Games**\n- ",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.2.2",
           "date": "2026-12-12T01:52:41Z",
           "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.2/iBuilder-0.2.2.ipa",
@@ -1137,14 +1145,6 @@
           "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
           "size": 70949163,
           "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!NOTE]\n> **Same engine as 0.2.0** (framework id unchanged): games already built with 0.2.0 **do not need a rebuild**.\n\n**New**\n- **Fast build from solid `.nsz` + update**: merging a solid-compressed `.nsz` base game with its update no longer decompresses the stream again on each backward read. The decoded part is kept in a temporary file (only when there is enough free space). Mortal Kombat 11 + upda",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.2.0",
-          "date": "2026-12-08T21:41:15Z",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.0/iBuilder-0.2.0.ipa",
-          "size": 72644378,
-          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **iBuilderNX 0.2.0 replaces iBuilder 0.1.x.** Same bundle id `dev.ibuilder.app`, so SideStore offers it as an update and Documents (saves, `prod.keys`) is kept. **Games built by 0.1.x come from another engine and must be rebuilt once**: the app shows a banner on each of them.\n\n**New**\n- **New app and compiler architecture**: a native SwiftUI app driving the Rust core, the engine host at",
           "minOSVersion": "26.0"
         }
       ],
@@ -1423,7 +1423,9 @@
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
           "size": 55438470,
           "localizedDescription": "### 更新内容\n\n- **iOS 26/27 顶栏与原生液态玻璃底栏同步修复**：\n  - 修复 `HomeTabBarScrollBinder` / `TopBarScrollCollapseObserver` 重绑滚动视图时状态归零失步导致顶栏偶发卡死隐藏的问题，并将上滑展开阈值对齐原生底栏、增加停滚自动吸附与全链路底栏展开联动（二级页返回、点击收起态 Dock、音乐迷你条展开、回顶等均同步展开顶栏）。\n  - 消除 iOS 26/27 透明安全区占位触发的系统 `UIScrollEdgeEffect` 雾化横带（修复播放音乐时迷你条与底栏之间的发白截断条及顶栏收起后的状态栏模糊重影），并动态提升带音乐/听书迷你条时的底部可滚留白。\n- **插件详情二级列表真分页与上限放开（iOS / Android / Desktop）**：\n  - 将 `detail({ mode: \"list\", items })` 单页条目上限由写死的 `120` 条放宽至 `2000` 条，解决超 120 部作品的合集/标签详情被截断的问题。\n  - 新增真分页支持：请求透传 `page` 与可选游标 `cursor`，返回解析 `hasMore`、`total` / `totalCount`、`nextPage` 与 `nextCursor` / `cursor`，跨页自动去重并内置零新增防死循",
-          "minOSVersion": "16.0"
+          "minOSVersion": "16.0",
+          "buildVersion": "35",
+          "buildNumber": "35"
         },
         {
           "version": "1.0.33",
@@ -1497,6 +1499,16 @@
       "tintColor": "#30BA34",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.20.1",
+          "date": "2026-12-15T15:28:25Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.20.1%2B126-g54e958f77290/Jellume-1.20.1-ios-unsigned.ipa",
+          "size": 22257517,
+          "buildVersion": "126",
+          "buildNumber": "126",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.20.1+126-g54e958f77290",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.19.4",
           "date": "2026-12-14T16:51:35Z",
@@ -1843,6 +1855,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.79",
+          "date": "2026-12-15T19:03:14Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+          "size": 40071096,
+          "localizedDescription": "### 新功能\n\n- 直播间弹幕点按照官方重做：\n  - 点弹幕正文，弹出面板：回复弹幕、举报弹幕、复制弹幕。\n  - 点昵称、粉丝牌或主播标签，弹出用户卡：头像、等级、粉丝牌、粉丝和关注数，下面是更多（举报、屏蔽此人的弹幕、复制、查看主页）、私信、@ 和关注；点头像或名字进主页。\n  - 点「回复 @某人」里的名字，打开被回复那个人的卡；点空白处不响应，也不再震动。\n  - iOS 26 起是液态玻璃样式。\n- 画质里加「转 HDR」一档：在 设置 › 画面与音轨 › 画质增强 打开「SDR 转 HDR」后，画质菜单里多一档「1080P60 转 HDR」这样的选项，并把它设为默认画质。播放时换成别的画质会像平常一样记住，之后按那个画质播，开关不会关；再选「转 HDR」又设回默认。只在 App 内核、屏幕支持 HDR 时出现。\n- 听视频页「最近收听」：没在播时列出听过的视频，点一下从上次的位置接着听。每个账号各一份，最多 100 条，可以左滑删除或清空；无痕模式和离线缓存不记。\n- 灵动岛和锁屏播放卡照官方：快进快退改成 15 秒，左边加星标，点一下给当前视频点赞（已经赞过不会取消）。\n\n### 改进\n\n- 视频在前台播放时也登记到控制中心和锁屏，照官方。这可能是杜比全景声的空间音频「固定」切不过去、控制中心只显示「多声道可用」的原因之一（GitHub #55）；还没在 AirP",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.78",
           "date": "2026-12-14T16:46:20Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
@@ -1856,14 +1876,6 @@
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
           "size": 39887499,
           "localizedDescription": "### 新功能\n\n- AI 字幕：\n  - 没有字幕的视频，在字幕面板（半屏和全屏都有）里点「AI 字幕」，用本机语音识别生成字幕，不用 API Key。\n  - 生成后自动选上并保存在本机，下次打开这个视频时，它会和视频自带的字幕排在一起（「中文 · 本机生成（AI）」）。\n  - iOS 26 起用系统的 SpeechTranscriber，第一次识别某种语言时会先下载语音模型；iOS 17/18 用系统的语音识别。\n  - 「转写服务」里可以换成兼容 OpenAI 接口的在线服务，可以直接用 Agent 里配好的 Key。只能试看的充电视频不能生成。\n  - 这部分还没在真机上实测，遇到问题请反馈。\n- 多线程加速（默认关）：在 设置 › 网络连接 › 视频线路 里打开。\n  - 把视频切成小块，从多个节点同时下载，主要是给海外网络用的；线程数可选自动（4–16）、4、8、16。\n  - 直播、离线缓存、投屏和 AirPlay 不走加速，加速出错时自动回到直连。\n  - 海外网络下的实际提速效果还没实测。\n\n### 改进\n\n- 横竖屏切换：\n  - 进全屏不再先停在一张冻住的截图上，转屏前后画面一直在播。\n  - 控件在转屏动画结束时就出来，不再转完愣一下才跳出来。\n  - 退全屏时横屏控件立刻收起，不再跟着画面一起转；转完马上露出小窗，状态栏也随转屏一起回来。\n- 从作品详",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.76",
-          "date": "2026-12-13T19:53:10Z",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
-          "size": 39294017,
-          "localizedDescription": "### 新功能\n\n- 视频结束页（照官方客户端）：\n  - 半屏播完且不连播时，画面上出现结束页：推荐视频（封面、标题、UP 主、播放 / 弹幕数）、立即播放、重播、分享。点推荐视频在当前页切过去。\n  - 全屏播完不再退出全屏，直接出全屏结束页：上面是 UP 主和关注，右边是重播、点赞、不喜欢、投币、收藏、分享，下面一排推荐视频。点推荐视频在全屏里接着播，左上返回回到半屏结束页。\n  - 「播完退出全屏」因此默认改为关闭，想要原来的效果可以在 设置 › 播放器 › 详情与播放控制 里打开。\n- 合集 / 列表下一集倒计时（照官方客户端）：\n  - 半屏正在看评论区、或简介往下翻了一段时，合集的下一个视频不直接跳过去，先出「合集下一集」卡片，10 秒后自动播放；卡片上可以「取消连播」或「立即播放」。\n  - 滑动评论或简介、切到后台、点结束页上的其他按键，倒计时都会停下，卡片留着，换成 UP 主和播放量。\n  - 正在写评论、看评论大图时只出卡片，不倒计时；其他情况照旧直接连播。\n  - 稍后再看、收藏夹连播时显示「列表下一集」，这部分还没实测。\n- 主题商店改版（GitHub #45）：\n  - 分类筛选：免费、大会员专属、社区原创、官方装扮、收藏集、已安装、我发布的。\n  - 按颜色找主题，可以和分类一起用。\n  - 排序可选推荐、最多下载、最新上架、按名称。\n  - 首页按货",
           "minOSVersion": "17.0"
         }
       ],
@@ -1970,27 +1982,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.8.2",
-          "date": "2026-12-14T17:18:50Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.2/Livebox-2.8.2-unsigned.ipa",
-          "size": 2984812,
-          "localizedDescription": "## 主要变更\n\n- 商店行左滑直接进入详情页（去掉「详情」按钮），右滑仍为绑定\n- 我的仓库标签：6 个固定标签只按仓库 topic 匹配，用户标签单独匹配；「移除标签」只移除用户添加的标签，不影响 6 个基础分组\n- 恢复我的仓库行长按「移除仓库」\n- 修复 设置 › 管理源 外链图标的回退链（Google → DuckDuckGo → 站点 /favicon.ico）\n- 商店/仓库 详情页简介新增「翻译」按钮，使用系统离线翻译（Apple Translation 框架，跟随应用语言；译文本地缓存）\n- 底部 Tab 再点一次可让 仓库/商店/应用 回到初始状态（同下载/设置）\n- 设置 › 关于 上方新增「缓存」一栏，显示当前缓存大小并可清理（图标/翻译/网页缓存）\n- 日志新增翻译失败与缓存清理记录\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.2 (build 75) |\n| 基线 | 2.8.1 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `7BF5159A8FDD6B5242B69A6CDBAB93A7CF6028DF0F274A707F",
+          "version": "2.8.6",
+          "date": "2026-12-15T17:28:30Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.6/Livebox-2.8.6-unsigned.ipa",
+          "size": 3045225,
+          "localizedDescription": "## 主要变更\n\n- 修复商店源按钮区横向滑动误触发刷新、刷新失败后源被自动关闭导致 App 与源按钮消失的问题（失败不再禁用源；下拉刷新只作用于 App 列表）\n- 修复「我的仓库」里未安装但已绑定的 App 不显示「已绑定」标识\n- 商店 App 列表去掉右滑绑定与左滑进详情；去掉行尾「＞」，改为整行点击进入详情，卡片恢复全宽\n- 缓存清理增强：除图标、翻译、网页请求缓存外，还清理 Library/Caches 其它缓存、WebView 磁盘/内存缓存（保留 Cookie/登录）、来源扫描与 Release 缓存、来源图标/探测缓存、临时目录；清理后刷新时间戳，下次启动重新检查\n- 设置 › 开源致谢：图标作者改为 I.R.I.S（README 同步）\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.6 (build 79) |\n| 基线 | 2.8.5 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `1F0C69BE872D25374FCC9B32C8282EF8580B4867B009F611298EF93E28468C02` |",
           "minOSVersion": "17.6"
         },
         {
-          "version": "2.8.1",
-          "date": "2026-12-14T15:26:34Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.1/Livebox-2.8.1-unsigned.ipa",
-          "size": 2960157,
-          "localizedDescription": "## 主要变更\n\n- 仓库页「我的仓库」标签：改为固定 6 个标签（模拟器/音乐/视频/工具/游戏/侧载，中英文）+ 用户自己添加的标签\n- 我的仓库行：已绑定时右滑为「解绑」，未绑定右滑为「绑定」；左滑未打标签为「添加标签」，已打标签为「移除标签」；长按出现「移除仓库」\n- 仓库详情右上角改为「添加 / 移除」按钮（不再用星号/勾号）\n- 商店页「全部」按钮固定，「全部」右侧的来源按钮点一次显示该源、再点一次回到全部\n- 商店行左滑出现「详情」并可左侧滑进入详情页\n- 下载管理：外链收藏（原 URL收藏）长按可选单条操作（修复长按无反应）；标题改名；行内显示站点图标\n- 应用页已绑定列表：右滑出现「解绑」\n- 设置里的开关改名「实验性文件级安装更新」\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.1 (build 74) |\n| 基线 | 2.8.0 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `C97845D0B11F3742D5CAE3CC998B696CDB6E8D6FE5FB7DE09140501FF2A12E16` |",
+          "version": "2.8.5",
+          "date": "2026-12-15T16:51:39Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.5/Livebox-2.8.5-unsigned.ipa",
+          "size": 3046736,
+          "localizedDescription": "## 主要变更\n\n- 我的仓库里未安装的绑定：右滑显示「解绑」，绑定成功提示改为「已绑定」；解绑会同时移除未安装的绑定\n- 应用主界面网格也会显示已绑定但未安装的 App（灰色图标 + 未安装），与已绑定列表一致\n- 应用主界面支持下拉刷新检查更新；有更新时弹出 App Store 风格「App 更新」面板：全部更新、更新列表、更新说明（更多/收起），右侧按钮状态与已绑定行一致（更新/下载/安装/进度）\n- 检查更新、全部更新、全部安装只针对已安装了 App\n- 应用更新说明读取 GitHub Release 正文\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.5 (build 78) |\n| 基线 | 2.8.4 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `BB7DE2C6F2426EBDC10D9DB3CEAFC5C6B12DFB7104411AA7629BB89D6233C792` |",
           "minOSVersion": "17.6"
         },
         {
-          "version": "2.8.0",
-          "date": "2026-12-14T14:50:19Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.0/Livebox-2.8.0-unsigned.ipa",
-          "size": 2953872,
-          "localizedDescription": "## 主要变更\n\n- 应用页：只保留「已绑定 / 未绑定」两栏；已绑定优先级最高（有确认绑定就归已绑定），源文件与外链不再参与分类\n- 未绑定手动绑定弹窗去掉「外部 IPA 直链」选项，只保留 GitHub 链接\n- 商店页：去掉「外链」「我的绑定」按钮；源选择改成横向滑动的来源按钮（全部 + 各来源），外面加框\n- 商店页 App 行：右滑「绑定」（未安装时提示先安装），已绑定的 App 显示「已绑定」标识\n- 仓库页：「我的关注」合并为「我的仓库」一个按钮，右侧横向标签按钮（仓库自带 topic + 用户标签），只影响我的仓库筛选；我的仓库与标签按钮加框\n- 仓库页我的仓库列表：右滑「绑定」、左滑「标签 / 移除」；行内显示「已绑定」\n- 仓库详情：未绑定时也能按名称匹配已安装 App，显示 已安装 / 更新 / 下载 / 安装\n- 设置 › 管理源 › 我的外链：改为每行显示链接本身 + 站点图标\n- 下载管理 URL收藏：长按改为单条操作（删除确认），不再把三条收藏当成一块\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.0 (build 73) |\n| 基线 | 2.7.4 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17",
+          "version": "2.8.4",
+          "date": "2026-12-15T16:22:13Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.4/Livebox-2.8.4-unsigned.ipa",
+          "size": 3015347,
+          "localizedDescription": "## 主要变更\n\n- 已绑定但未安装的 App 直接显示在应用页「已绑定」：图标置灰、显示「未安装」，右侧按钮为 下载 → 安装；仓库「绑定为新 App」也会立即显示（自动获取最新 ipa 地址）\n- 仓库搜索栏第一行标题改为「应用名」；标签未选择时显示「全部标签」\n- 仓库详情「说明」清洗 HTML 与 Markdown（Camlo 这类 HTML README 不再显示标签源码）\n- 检查来源提速：并行分批查询、减少每个 App 的搜索次数、只检查前 3 个仓库的 Release；搜索支持 bundle ID、去空格名称和作者段，HTTP 422 不再中断扫描\n- 设置 › 管理源 › 我的外链 改为显示下载管理 › 外链收藏（带站点图标）；添加弹窗里直接输入外链即可添加，不再需要 bundle ID\n- 数据还原 › 我的外链 导出/导入改为外链收藏数据，并兼容旧的我的外链 JSON\n- 启动 Livebox 时自动检查自身更新，有新版时弹窗显示当前版本、新版本号与更新说明\n- 移除设置中的「刷新包含外链」「检查更新包含外链」开关及对应的后台检查\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.4 (build 77) |\n| 基线 | 2.8.3 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID",
           "minOSVersion": "17.6"
         }
       ]

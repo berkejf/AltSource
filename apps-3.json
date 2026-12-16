@@ -58,13 +58,23 @@
     {
       "name": "ManicEMU",
       "bundleIdentifier": "com.aoshuang.manicemu",
-      "developerName": "Manic EMU Development Team",
+      "developerName": "Manic-EMU",
       "subtitle": "全能复古模拟器",
       "localizedDescription": "把主机、街机、电脑与手机 Java 游戏整合到一个应用里，支持即时存档、金手指、自定义皮肤与 RetroAchievements 成就。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/System.core/RomPatcher/webapp/app_icon_192.png",
       "tintColor": "#31B965",
-      "category": "games",
+      "category": "entertainment",
       "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-16T01:25:41Z",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
+          "size": 326348407,
+          "localizedDescription": "- Added PS2 support\r\n  · RetroAchievements\r\n  · Advanced core settings\r\n  · Online Cheat Codes, resolution, and Save States\r\n- Added PSV support\r\n  · JIT support\r\n  · Advanced core settings\r\n  · Online Cheat Codes, patches, mods, and trophies\r\n- Integrated the PokeDaisy core\r\n  · A creative, powerful core with a built-in game companion\r\n  · GB, GBC, GBA, and NDS\r\n  · Dual-screen skins for GB, GBC, and GBA\r\n  · NDS adds a \"Game Companion\" settings option to switch what's shown on the secondary screen\r\n- Added watchOS support\r\n  · GB, GBA, GBC, NES, FDS, SNES, SG-1000, GG, MS, MD, and NGP/NGPC\r\n",
+          "minOSVersion": "15.0",
+          "buildVersion": "9",
+          "buildNumber": "9"
+        },
         {
           "version": "2.0.2",
           "date": "2026-11-02T08:03:58Z",
@@ -80,20 +90,16 @@
           "size": 288525117,
           "localizedDescription": "- Added WonderSwan support\r\n- Added NAOMI, Atomiswave, and System SP arcade support\r\n- Added Flash support\r\n  · Skin button binding\r\n  · Hardware keyboard input\r\n  · Software keyboard input\r\n  · Touch input\r\n- Built-in, self-contained JIT — no external debugger required\r\n- Added Slow Motion\r\n- Improved GameCube and Wii performance\r\n- GameCube now supports multi-disc games\r\n- Improved Wii motion controls\r\n- Simulate the Wii IR pointer by touch\r\n- Add games from other emulators via a link\r\n- Fixed some arcade systems that wouldn’t run\r\n- Fixed Dreamcast games running too fast\r\n- Fixed PSP crashe",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-09-03T10:06:18Z",
-          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.0/ManicEMU.v2.0.0.SideloadJIT.ipa",
-          "size": 273393210,
-          "localizedDescription": "> [!NOTE]\r\n> Starting from version 2.0.0, we no longer provide builds of TrollStore JIT. You can package it yourself by following the [guide](https://github.com/Rednick16/TrollStoreJITEnabler).\r\n\r\nThis is a major release focused on a redesigned interface, expanded platform support, and advanced features. Landscape browsing, library management, and external controller navigation have been rebuilt. It also adds several new systems and brings Netplay to eligible Libretro cores.\r\n\r\n\r\n### Before You Update\r\n\r\n- Dreamcast (Flycast): Existing save states will no longer work as of 2.0.0. Convert impor",
-          "minOSVersion": "15.0"
         }
       ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/library.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/landscape.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/achievements.webp"
+        "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/images_manicemu_ver5_a01.jpg",
+        "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/images_manicemu_ver5_a02.jpg",
+        "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/images_manicemu_ver5_a03.jpg"
       ]
     },
     {
@@ -107,14 +113,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.8.15",
+          "date": "2026-12-15T17:33:32Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.15/MarcoMovie-0.8.15-ios-iphone-ipad-unsigned.ipa",
+          "size": 62845182,
+          "localizedDescription": "# Marco Movie iOS / iPadOS 0.8.15（构建号 122）\n\n发布日期：2026-12-15。\n\n## 主要优化与修复\n\n- **修复播放中切后台返回卡顿及刷新/换源无法播放的问题**：\n  - 为 `LoopbackTcpListener` 补齐后台挂起后的内核监听句柄存活检测（`isListeningHealthy` / `verifyLoopbackReachable`）与失效回调，带动本地请求头代理（`LocalHeaderProxyServer`）、网盘 Range 代理（`NetdiskRangeProxyServer`）、SMB 流代理（`SmbMediaStreamProxy`）、Python 本地代理（`PythonLocalProxyServer`）、离线 HLS 租约（`OfflineHlsLease`）、CatPaw 运行时宿主（`CatpawSourceHost`）与流预热器（`PlaybackStreamPrewarmer`）在切回前台或刷新/换源时自动重建监听端口并轮换失效的上游 `URLSession`。\n  - 修复 `MMMpvNativeBridge` 与 `MarcoMpvMetalView` 进后台时的 OpenGL ES / Metal 渲染同步暂停（`glFinish()` + 排空渲染队列），避免 GPU 后",
+          "minOSVersion": "15.0",
+          "buildVersion": "122",
+          "buildNumber": "122"
+        },
+        {
           "version": "0.8.14",
           "date": "2026-12-15T03:32:01Z",
           "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.14/MarcoMovie-0.8.14-ios-iphone-ipad-unsigned.ipa",
           "size": 62732013,
           "localizedDescription": "# Marco Movie iOS / iPadOS 0.8.14（构建号 121）\n\n发布日期：2026-12-15。\n\n## 主要优化与修复\n\n- **修复配置中心顶部背景与文字可读性**：\n  - 将配置中心顶部总览卡与订阅源配置中心详情头部卡改为高对比度不透明卡片底色，彻底消除浅色模式下深灰半透明底色遮盖文字的问题，同步提升统计说明、网盘优先序提示条及底部快捷按钮在深浅模式下的清晰度。\n- **首页沉浸式推荐重设计为无边框专属品牌铭牌**：\n  - 移除外框与填充底色，为**豆瓣**（翡翠绿「豆」字方徽）、**TMDB**（官方薄荷青渐变徽标）、**烂番茄**（红番茄 / 绿番茄酱矢量图标）定制高分矢量小铭牌，后接带柔光阴影的白色等宽评分指数，并精简国家地区、剧集类别、剧集类型与年份的排版风格。\n- **新增首页铭牌自定义开关与评分数据源配置通道 / 指引**：\n  - 在「设置 → 外观与首页定制 → 首页推荐铭牌与评分数据源」（支持设置页搜索直达）中可自由逐项开关豆瓣、TMDB、烂番茄铭牌及剧集类别、国家地区、剧集类型、上映年份，开关修改返回首页实时生效。\n  - 豆瓣免登录开箱即用；TMDB 新增免 API Key 网页解析兜底；烂番茄新增免费 MDBList 官方 API Key 配置通道（Keychain 加密保存）、一键连通性测试以及三大评分源分步免费获取指引。",
-          "minOSVersion": "15.0",
-          "buildVersion": "121",
-          "buildNumber": "121"
+          "minOSVersion": "15.0"
         },
         {
           "version": "0.8.13",
@@ -122,14 +136,6 @@
           "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.13/MarcoMovie-0.8.13-ios-iphone-ipad-unsigned.ipa",
           "size": 62665047,
           "localizedDescription": "# Marco Movie iOS / iPadOS 0.8.13（构建号 120）\n\n发布日期：2026-12-14。\n\n## 主要优化与修复\n\n- **首页沉浸式推荐三大评分铭牌与完整分类展示**：\n  - 首页沉浸式推荐剧集新增**豆瓣**、**TMDB**、**烂番茄**三个独立评分指数及对应品牌铭牌，并支持零延迟并发聚合豆瓣、TMDB 及免代理评分桥接回填。\n  - 同步在沉浸式推荐区清晰展示剧集对应的**剧集类别**（电影 / 剧集 / 动漫 / 综艺 / 纪录片 / 短剧）、**国家地区**与**剧集类型**毛玻璃标签，并在窄屏与 iPad 横竖屏间自适应换行防截断。\n- **自动识别并独立承接订阅源配置中心**：\n  - 自动识别各订阅源自带的配置中心（`配置中心`、`csp_Config`、`csp_Wexconfig`、`csp_MyDrive`、`csp_PanConfig`、CatPaw `/api/baseset`、Python/JS 配置脚本等），将其从播放线路、快捷换源与搜索线路池中彻底分离，不再误当作影视剧集进入详情页。\n  - 在源管理弹窗顶部、首页菜单及配置中心内提供独立的「源配置中心」入口，支持分别进入每个订阅源的专属配置中心，直观核验 11 大网盘 Cookie 是否已同步至该源（含沙盒文件与 `ext` 参数实况核验及一键同步）。\n- **",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.8.12",
-          "date": "2026-12-14T08:33:33Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-iphone-ipad-unsigned.ipa",
-          "size": 62500967,
-          "localizedDescription": "# Marco Movie iOS / iPadOS 0.8.12（构建号 119）\n\n发布日期：2026-12-14。\n\n## 主要优化与修复\n\n- **播放拉起 HUD 零掉帧优化**：\n  - 消除底栏玻璃容器（`bottomBarSurface`）内部 12+ 个工具栏按钮的嵌套 `UIGlassEffect` 叠层，改为轻量半透明胶囊，仅保留独立悬浮按钮的 Liquid Glass 效果。\n  - 将 `isHudVisible` / `isScreenLocked` 从舞台布局签名中剥离，彻底消除拉起或隐藏 HUD 时约 40 个 Auto Layout 约束的反复拆装。\n  - 关闭 `hudContainerView` 全屏离屏组透明度（`allowsGroupOpacity = false`），淡出结束后同步隐藏玻璃与悬浮控件暂停后台采样，改用 CoreGraphics 文字阴影并对进度条做可见性门控与差量刷新。\n  - libmpv 渲染管线升级三缓冲 IOSurface 环（`kMpvRingSlots = 3`）与 `QOS_CLASS_USER_INTERACTIVE` 渲染队列，Metal 视图启用最新帧合并与周期性纹理缓存清理，并在 C++ 事件线程先限频/去重再派发主线程。\n- **开启中文字幕卡顿根治**：\n  - 默认设置 `sub-fonts-",
           "minOSVersion": "15.0"
         }
       ],
@@ -1071,6 +1077,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.4.1",
+          "date": "2026-12-15T15:08:17Z",
+          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.4.1/PiliPod.0.4.1%2B470.ipa",
+          "size": 8930181,
+          "buildVersion": "470",
+          "buildNumber": "470",
+          "localizedDescription": "### ✨ 新功能\n- feat(视频播放页): 稍后再看按钮获取视频是否已添加的状态\n- feat: 增加用户等级显示\n- feat: 增加个人主页中的彩色昵称\n- feat(私信): 优化私信气泡效果。私信分享视频可以打开\n- feat(视频播放页): 底部推荐卡片在加载时增加占位卡片\n- feat: 大会员彩色昵称显示\n- feat: 优化视频操作按钮响应\n- feat: 共创视频显示多个作者\n- feat(视频播放页): 增加弹幕列表中显示“我发送的”弹幕。增加弹幕列表滚动到当前播放位置的支持\n- feat(视频播放页): 增加首屏加载耗时显示，移除已经弃用的高动态范围信息显示\n- feat(直播间): 增加首屏加载耗时显示\n\n### 🐛 问题修复\n- fix: 优化视频的首屏加载速度\n- fix: 修复视频链接在长时间间隔后，可能失效导致无法继续播放的问题\n- fix(本地化): 删除多余本地化文本\n- fix(视频播放页): 修复评论区IP属地显示为未知的问题\n- fix(视频播放页): 优化长按倍速手势的使用体验\n- fix(视频播放页): 修复长按手势在操作覆盖在视频上的控件时会出现冲突的问题\n- fix(视频播放页): 为弹幕列表中的“弹幕颜色”增加文本描边\n- fix(视频播放页): 修复视频收缩时不跟手的问题\n- fix(视频播放页): 对于较长视频，在滚动简",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.4.0",
           "date": "2026-11-04T10:35:30Z",
           "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.4.0/PiliPod.0.4.0%2B441.ipa",
@@ -1088,16 +1104,6 @@
           "buildVersion": "418",
           "buildNumber": "418",
           "localizedDescription": "### ✨ 新功能\n- feat: 私信对话界面\n- feat: 增加私信列表\n- feat: 听视频页面背景随音乐节奏闪烁功能以及相关设置项添加\n- feat: 听视频界面基础的流动背景效果\n- feat: 增加基础的“听视频“页面\n- feat: 增加回复/at/收到喜欢的详情列表\n- feat: 增加消息页面\n\n### 🐛 问题修复\n- fix: 视频播放页面与直播播放页面增加应用级方向掩码控制，并配合 requestGeometryUpdate 更新窗口场景。\n- fix: 固定听视频界面配色方案\n- fix: 优化听视频界面动画效果\n- fix: 优化听视频页面显示效果",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.3.6",
-          "date": "2026-08-26T16:55:04Z",
-          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.3.6/PiliPod.0.3.6%2B403.ipa",
-          "size": 19998342,
-          "buildVersion": "403",
-          "buildNumber": "403",
-          "localizedDescription": "### ✨ 新功能\n- feat: 增加关注up主动态页面\n- feat: 增加基础动态详情展示\n- feat(用户空间): 增加用户空间用户动态的展示\n\n### 🐛 问题修复\n- fix: 动态单图可能横向超出显示范围的问题\n- fix: 优化视频播放界面返回可能造成的上级页面无法点击的问题，修改用户空间页面样式\n- fix: 优化动态详情样式\n- fix: 优化动态显示效果，支持动态富文本内容显示\n- fix: 优化全屏图片预览界面样式\n- fix: 优化用户动态样式\n- fix: 修复部分资源链接没有替换为https协议导致的部分图片无法显示的问题\n- fix: 修复导出视频缓存包后取消可能不会自动清理缓存的问题\n- fix: 清理缓存时不会将离线缓存视频一并清除\n- fix: 修复导出视频缓存包会导致应用占用不断变大的问题\n- fix(视频播放页): 修改正在观看人数的数据源，增加定时刷新功能\n\n### ⚡ 性能优化与重构\n- refactor: 修改DynamicCardView名字\n- refactor: 修改退出登录/登录按钮的位置与逻辑",
           "minOSVersion": "26.0"
         }
       ]
@@ -1358,9 +1364,9 @@
       "name": "Recon Bolt Revived",
       "bundleIdentifier": "com.dtl21.Recon-Bolt",
       "developerName": "TMaume",
-      "subtitle": "实用工具 · 上游 TMaume",
-      "localizedDescription": "《无畏契约》的第三方 iOS 伴侣，提供战绩、段位历史和商店轮换查看。\n\n安装选项：订阅默认下载带主屏幕和锁屏小组件的版本，占用 2 个 App ID。想节省一个 App ID，可到上游发布页下载 NoWidgets IPA 手动侧载：https://github.com/TMaume/Recon-Bolt-Revived/releases\n两版使用相同的主应用 Bundle ID，不能作为两个独立应用并装；切换可能覆盖当前安装。此应用非 Riot 官方产品，登录前请自行核对 Riot 的第三方应用政策。\n\n上游项目：https://github.com/TMaume/Recon-Bolt-Revived\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
-      "iconURL": "https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/Shared/BundledAssets/app%20icons/AppIconTacticalHeatmap.png",
+      "subtitle": "Open-source Valorant companion for iOS",
+      "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
       "tintColor": "#BE2789",
       "category": "utilities",
       "versions": [
@@ -1370,9 +1376,7 @@
           "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-NoWidgets.ipa",
           "size": 118769055,
           "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.6-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.6-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recomme",
-          "minOSVersion": "16.0",
-          "buildVersion": "260",
-          "buildNumber": "260"
+          "minOSVersion": "16.0"
         },
         {
           "version": "2.5.2",
@@ -1391,10 +1395,13 @@
           "minOSVersion": "16.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/match-summary.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
+      ]
     },
     {
       "name": "ReelFlow",
@@ -1637,6 +1644,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "4.5.0",
+          "date": "2026-12-15T21:48:57Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
+          "size": 22798634,
+          "localizedDescription": "## What's new in 4.5.0\n\n### New\n\n- Added Escape Scan to check apps and tweaks for sandbox escape code, manually or before signing\n- Added review for flagged apps in batches and auto sign, without stopping the queue\n- Added an Escape Scan allow list that matches files by contents, so same-named fakes are still caught\n- Added protection against the hotd0g sandbox escape\n- Added Replace Existing Tweaks to swap tweaks from an earlier sign\n- Added Keep Recent Downloads\n- Added Menu Items to hide optional long-press actions\n- Added install history with redownload, share and certificate details\n- Add",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "4.4.0",
           "date": "2026-12-10T08:58:18Z",
           "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
@@ -1650,14 +1665,6 @@
           "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
           "size": 22479916,
           "localizedDescription": "## What's new in 4.3.0\r\n\r\n### New\r\n\r\n- Added signing presets that save every signing setting, including bundle ID, icon and tweaks\r\n- Added Undo when deleting apps, sources and tweaks\r\n- Added Library sorting by name, date or size\r\n- Added Settings search that finds any option and jumps right to it\r\n- Added retry for failed downloads and a Recent downloads list\r\n- Added certificate expiry reminders\r\n- Added in-app translation for descriptions and release notes in other languages\r\n- Added Re-sign, Install and Get Info when swiping right on a Library app\r\n- Added a Reset button to the Name, Iden",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "4.2.0",
-          "date": "2026-11-25T22:41:34Z",
-          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.2.0/RyukSign.ipa",
-          "size": 22247678,
-          "localizedDescription": "## What's new in 4.2.0\r\n\r\n### New\r\n\r\n- Added on-device pairing on iOS 27, no computer needed for a pairing file\r\n- Added certificate reordering with Move to Top, used everywhere you pick a certificate\r\n- Added certificate search\r\n- Added Japanese translation by @kinboy56\r\n\r\n### Improvements\r\n\r\n- Improved installs to show progress while the app is sent to iOS\r\n\r\n### Fixes\r\n\r\n- Fixed installs failing after the SSL certificate renews\r\n- Fixed installs staying stuck halfway when iOS hides install progress\r\n- Fixed untranslated text in the Tweak Manager\r\n\r\n\r\n**Full changelog:** https://github.com/f",
           "minOSVersion": "16.0"
         }
       ],

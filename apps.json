@@ -651,6 +651,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.1.9",
+          "date": "2026-12-15T19:09:24Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
+          "size": 75021634,
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2408\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8447bc59-a1c1-4d3d-be11-05ecae2bdf76\" />",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "3.1.8",
           "date": "2026-12-15T01:49:10Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.8/APP_3.1.8.ipa",
@@ -664,14 +672,6 @@
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
           "size": 74997979,
           "localizedDescription": "```js\r\n\r\n1.新增：1～2个功能\r\n\r\n```\r\n<img width=\"1320\" height=\"2682\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bb8155ee-7104-42f9-bba5-28772414326d\" />\r\n<img width=\"1320\" height=\"2118\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ec1ebe3d-fbec-4c34-905c-6e5ffd8e28c5\" />",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "3.1.6",
-          "date": "2026-12-14T01:11:36Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
-          "size": 74832004,
-          "localizedDescription": "```js\r\n\r\n1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\r\n2.修改：一些细节\r\n\r\n```",
           "minOSVersion": "16.4"
         }
       ],
@@ -1357,6 +1357,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.2.1",
+          "date": "2026-12-15T14:12:58Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
+          "size": 23607783,
+          "localizedDescription": "## v2.2.1 更新说明（Build 1008）\n\n本版本在 `v2.2`（Build `986`）基础上重点围绕 **直播详情页全面重构与起播全链路提速**、**全局视频封面比例自定义（同步占位组件）**、**底部 TabBar 空心/实心高对比质感升级** 以及 **检查更新防 GitHub API 限流** 进行体验打磨，带来更快、更顺手且细节更统一的原生浏览与观看体验。\n\n---\n\n### 一、直播详情页全面重构与起播全链路提速\n\n- **直播起播全链路提速**：\n  - 消除包含 fMP4 在内的直播首帧前强行 `seek` 与 `automaticallyWaitsToMinimizeStalling` 停顿等待，首帧出画后再恢复稳态缓冲。\n  - 新增同规格多 CDN 节点 `.m3u8` 并发极速测优与死节点健康度降权，缩短慢启动换线阈值（fMP4 `2.4s` / TS `2.0s`）并改为按真实媒体缓冲判定（支持最多 2 跳跨不同主机换线）。\n  - 首帧前延后房间辅助请求与关注查询，点击进房瞬间并发预拉流，并支持无渲染表面提前建流，显著缩短首帧等待时间。\n- **直播间视觉、交互与发弹幕闭环**：\n  - 按 Apple HIG 精修直播详情页：统一顶部安全区反馈胶囊、确认未开播时呈现柔和模糊封面离线舞台、精简去重底部工具栏与聊天流沉浸延展至液态玻璃底栏下",
+          "minOSVersion": "26.1"
+        },
+        {
           "version": "2.2",
           "date": "2026-12-14T22:20:41Z",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2/bili-release-unsigned.ipa",
@@ -1370,14 +1378,6 @@
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
           "size": 22859361,
           "localizedDescription": "## v2.1.1 更新说明（Build 823）\n\n本版本在 `v2.1`（Build `797`）基础上累计推进 **25** 个提交，带来 **投屏与画面显示控制**、**视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 边缘效果恢复**、**四套自动深浅/着色应用图标家族与空间优化瘦身**，以及 **「我的 → 关于」Apple Design 图标精修**。\n\n---\n\n### 一、投屏与画面显示控制\n- **全屏沉浸式投屏控制台（AirPlay / DLNA）**：\n  - 全新设计 `overFullScreen` 独立投屏控制页，支持自适应纯色浅/深色表面与层次过渡阴影，进入投屏自动暂停本地播放并在原位展示 16:9 投屏占位卡片，退出投屏页面自动停止 DLNA 或回收 AirPlay 视频并带侧滑误触防护。\n  - 默认启用 AirPlay 直连流传输，支持全路径清晰度切换、DLNA 单集循环、无障碍对比度增强与 iPad 弹窗适配，并在锁屏状态下提供 AirPlay 状态保护。\n- **播放器画面比例、镜像与全屏锁屏**：\n  - 新增画幅填充/适应模式切换、水平镜像翻转与全屏方向锁屏开关；横屏进入投屏支持平滑返回竖屏并优化投屏按钮圆形锐度与图标光学居中。\n\n---\n\n### 二、视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 恢复\n- **",
-          "minOSVersion": "26.1"
-        },
-        {
-          "version": "2.1",
-          "date": "2026-12-10T10:05:42Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
-          "size": 29586153,
-          "localizedDescription": "## v2.1 更新说明（Build 797）\n\n本版本在 `v2.0.3`（Build `569`）基础上累计推进 85 个提交，带来 **全应用 17 阶段深度性能与功耗优化**、**Apple HIG 全页面视觉与原生液态玻璃精修（Part 1–21）**、**竖屏视频默认 16:9 窗口与评论体验升级**，以及 **iPhone Duo 内外屏状态栏与多形态适配修复**。\n\n---\n\n### 一、全应用性能与功耗深度优化（Phase 1–17）\n\n- **图片加载与内存缓存管线升级**：\n  - 统一内存解码缓存与跨尺寸图片复用、引入并发降采样解码池与 `mmap` 快速磁盘缓存（含 `fileKey` 有界记忆化）、单主机收敛与 `AVIF` 优先回退，实现卡片滑动出图零主线程 `Task` 延迟。\n  - 全链路移除图片 URL、缓存键与 CDN 容灾候选的正则及 `URLComponents` 解析开销，`sourcePixelSizes` 去除 `NSValue` 装箱。\n- **冷启动与网络请求加速**：\n  - Keychain 凭据合并读取、零 `MainActor` 请求快照、内存解码对象缓存与磁盘 SWR、冷启动封面预取及 HTTP/3 预连接。\n  - API 请求拼接、Cookie 提取、PlayURL 过期检测与 WBI 缓存键全面切换零 `URLC",
           "minOSVersion": "26.1"
         }
       ],
@@ -1433,7 +1433,7 @@
       "developerName": "Wow-CaiCai",
       "subtitle": "原生音乐客户端",
       "localizedDescription": "独立维护的原生音乐客户端，应用不内置音乐平台，在「设置 › 插件」安装第三方插件后接入音源，可用功能由插件决定。支持逐字歌词、歌单、下载与 iCloud 同步。IPA 未签名，需签名后安装。2026-12-07 曾因腾讯音乐侵权通知清空仓库，现已带着插件化新版回归。",
-      "iconURL": "https://raw.githubusercontent.com/Wow-CaiCai/Coda/main/docs/assets/icon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Wow-CaiCai/Coda@main/docs/assets/icon.png",
       "tintColor": "#6B26BA",
       "category": "entertainment",
       "versions": [
@@ -1443,7 +1443,9 @@
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
           "size": 11253583,
           "localizedDescription": "### 新增\r\n\r\n- 登录窗口支持「短信验证码」与「网页登录」。\r\n- 新增实验性功能「动态封面」（仅 iPhone竖屏，默认关闭，在设置 ›「通用」中开启）：按歌名、歌手与专辑名在 Apple Music 网页匹配动态封面。\r\n\r\n### 改进\r\n\r\n- Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。\r\n- iOS 18 以上统一迷你播放栏与打开播放页的缩放转场。\r\n\r\n### 修复\r\n\r\n- 修复 Mac 切换输出设备问题。\r\n- 修复 iOS 18 上音乐库快捷入口反复重新布局，导致应用持续占满 CPU 的问题。\r\n- 修复 iOS 18 竖屏打开或收起播放页时，从屏幕中央而不是迷你播放栏缩放的问题。\r\n- 修复 iOS 26 横屏收起播放页时，迷你播放栏先闪现白色底的问题。\r\n- 修复 iPhone 横屏启动时底部标签栏可能没有隐藏的问题。\r\n- 修复歌手页、专辑页等横向货架中，标题为两行的卡片上下被裁切的问题。\r\n- 修复 Mac 上鼠标悬停首页卡片时，放大的封面上下边缘被切平的问题。",
-          "minOSVersion": "16.0"
+          "minOSVersion": "16.0",
+          "buildVersion": "102",
+          "buildNumber": "102"
         },
         {
           "version": "0.1.6",
@@ -1455,6 +1457,18 @@
           "buildVersion": "101",
           "buildNumber": "101"
         }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于将听歌报告图片存储到照片。"
+        }
+      },
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/Wow-CaiCai/Coda@main/site/assets/screenshots/ios/home.png",
+        "https://cdn.jsdelivr.net/gh/Wow-CaiCai/Coda@main/site/assets/screenshots/ios/player.png",
+        "https://cdn.jsdelivr.net/gh/Wow-CaiCai/Coda@main/site/assets/screenshots/ios/lyrics.png",
+        "https://cdn.jsdelivr.net/gh/Wow-CaiCai/Coda@main/site/assets/screenshots/ios/search.png"
       ]
     },
     {
