@@ -1,7 +1,7 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 210 个，按更新频率分成 5 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 212 个，按更新频率分成 5 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -819,13 +819,29 @@
     {
       "name": "Getipa",
       "bundleIdentifier": "com.sngx.getipa",
-      "developerName": "sngxpro3",
+      "developerName": "公众号少年歌行pro",
       "subtitle": "IPA 商店客户端",
       "localizedDescription": "中文 IPA 商店客户端：浏览 GitHub 发行里的 IPA，一键转入 LCSign 签名安装，并监控版本更新。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/sngxpro3/Getipa/main/Getipa/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "tintColor": "#315DCD",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.3.3",
+          "date": "2026-12-17T16:28:16Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.3/Getipa-unsigned.ipa",
+          "size": 2082516,
+          "localizedDescription": "Getipa v1.3.3 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-12-17T14:18:02Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.2/Getipa-unsigned.ipa",
+          "size": 2050001,
+          "localizedDescription": "Getipa v1.3.2 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.3.1",
           "date": "2026-12-17T05:09:58Z",
@@ -833,23 +849,11 @@
           "size": 1805174,
           "localizedDescription": "Getipa v1.3.1 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-17T00:48:43Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.0/Getipa-unsigned.ipa",
-          "size": 1704636,
-          "localizedDescription": "Getipa v1.3.0 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-12-16T10:36:25Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.2.0/Getipa-unsigned.ipa",
-          "size": 1676667,
-          "localizedDescription": "Getipa v1.2.0 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
         }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store2.webp"
       ]
     },
     {
@@ -982,6 +986,52 @@
       ]
     },
     {
+      "name": "Hackers",
+      "bundleIdentifier": "com.weiranzhang.Hackers",
+      "developerName": "Weiran Zhang",
+      "subtitle": "A native Hacker News reader for iPhone and iPad",
+      "localizedDescription": "An open-source Hacker News client for iPhone and iPad, built with SwiftUI. It offers fast feed browsing, readable comment threads, voting, bookmarks, and search.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
+      "tintColor": "#442BCE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "5.6.4",
+          "date": "2026-12-02T12:19:12Z",
+          "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.4%2B175/Hackers.ipa",
+          "size": 11420255,
+          "buildVersion": "175",
+          "buildNumber": "175",
+          "localizedDescription": "From Top, open one story’s comments and go back. Open a different story’s article and check that one Back tap returns to Top.",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "5.6.3",
+          "date": "2026-11-30T11:31:44Z",
+          "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.3%2B173/Hackers.ipa",
+          "size": 11419473,
+          "buildVersion": "173",
+          "buildNumber": "173",
+          "localizedDescription": "Open a story with comments and verify the thread loads. If loading fails, use Retry on the comments screen.",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "5.6.0",
+          "date": "2026-10-13T09:55:32Z",
+          "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.0%2B170/Hackers.ipa",
+          "size": 8938581,
+          "buildVersion": "170",
+          "buildNumber": "170",
+          "localizedDescription": "Support for iPhone Duo’s distinctive design.",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/main.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/comment.webp"
+      ]
+    },
+    {
       "name": "Harbor",
       "bundleIdentifier": "io.github.dynnx.harbor",
       "developerName": "dynnx",
@@ -1086,6 +1136,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.17.3",
+          "buildVersion": "94",
+          "date": "2026-12-17",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- Windows 支持按分类浏览排行榜、逐层打开语音目录，并可在设置中开启站内搜索联想。\n- Android 和 Windows 新增备用 DNS 选项。系统无法解析站点或媒体域名时，可通过 HTTPS 向 Google 查询域名。\n\n### 改进\n\n- Android 的下载通知和离线书库会显示下载进度与已传输大小，下载中断后可重试，失败时会提示原因。\n- Android 酒馆对话增加头像和消息气泡，向上翻看历史时可以暂停跟随新回复。\n- Android 和 Windows 改进站点验证，验证通过后可继续读取原来的页面，保留搜索条件和翻页位置。\n- Windows 漫画阅读器支持滚轮翻页和复制单页或多页图片。支持网页播放的站点在原生线路不可用时可打开网页播放器。\n- Web 阅读器优先使用已下载的章节，优化了长页滚动位置恢复、窄屏视频播放和触摸操作。\n\n### 修复\n\n- 修复 Android 部分短视频首帧不显示、网页视频无法续播，以及使用系统代理时本地播放可能失败的问题。\n- 修复 Windows 调整窗口大小后部分区域无法点击，以及漫画续传时可能混用不同版本图片的问题。\n- 修复 Web 离线漫画部分拼图无法加载、未读数量不准确和事件连接中断后未恢复的问题。\n\n### 插件更新\n\n- 禁漫天堂 0.0.18 支持多选分类，区分标签搜索和关键",
+          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.3/HentaiPark-0.17.3-94-ios-arm64-unsigned.ipa",
+          "size": 19834861,
+          "minOSVersion": "15.0",
+          "buildNumber": "94"
+        },
+        {
           "version": "0.17.2",
           "buildVersion": "93",
           "date": "2026-12-16",
@@ -1104,16 +1164,6 @@
           "size": 19565475,
           "minOSVersion": "15.0",
           "buildNumber": "92"
-        },
-        {
-          "version": "0.17.0",
-          "buildVersion": "91",
-          "date": "2026-12-14",
-          "localizedDescription": "## 中文\r\n\r\n### 新功能\r\n\r\n- 新增 Linux 桌面预览版，可在 Ubuntu 26.04 x86_64 上安装。\r\n- Android 可直接阅读 EhViewer 等应用的漫画文件夹，自动读取 ComicInfo.xml，原文件保持只读。\r\n- iOS 和 macOS 可浏览 E-Hentai 原站收藏夹，收藏作品时可指定目标夹。\r\n- Android、iOS、macOS 和 Windows 支持检查和更新第三方站点，也可批量启停、分类、排序和卸载站点。\r\n- 新增睡时游戏站，支持搜索、标签筛选和查看资源更新。\r\n\r\n### 改进\r\n\r\n- Android 发现页将搜索和筛选收进工具栏，选中的筛选项会显示勾选标记。\r\n- 直链视频下载遇到短暂断流时会自动重试，服务器支持续传时可从断点继续。\r\n- Web 支持在可信局域网内通过 HTTP 访问，并可通过 Docker Compose 单文件部署。\r\n- 备份可用密码加密，恢复时仍可导入旧版明文备份。\r\n\r\n### 修复\r\n\r\n- 修复 E-Hentai 部分原图无法加载，以及旧备份中部分站点的 Cookie 索引不完整导致恢复失败的问题。\r\n- 修复 Windows 标题栏可拖动区域过小，以及使用 mihomo 默认 IPv6 虚拟地址时站点连接失败的问题。\r\n- 修复 Android 设置带用户名和密码的代理后，",
-          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.0/HentaiPark-0.17.0-91-ios-arm64-unsigned.ipa",
-          "size": 19292845,
-          "minOSVersion": "15.0",
-          "buildNumber": "91"
         }
       ],
       "appPermissions": {
@@ -1749,6 +1799,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.25.2",
+          "date": "2026-12-17T13:29:21Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.25.2%2B141-ga5e20df3b204/Jellume-1.25.2-ios-unsigned.ipa",
+          "size": 22515473,
+          "buildVersion": "141",
+          "buildNumber": "141",
+          "localizedDescription": "## 用手机配置电视\n\n* 在 Android TV 或 Apple TV 上打开「设置 → 远程配置」。手机和电视连到同一个可信的局域网后，用手机扫码，核对六位配对码并在电视上确认。\n* 在手机上添加、测试和排序 Jellyfin 或 Emby 服务器，调整播放、字幕、弹幕等设置，保存后同步到电视。Apple TV 上的二维码、配对码和按钮也放大了。\n\n## 更新与播放\n\n* Android Direct 版可在「关于 → 检查更新」下载适合设备的安装包，校验通过后由系统提示安装。\n* 修复 Emby 缺少片长时无法从 Trakt 续播，以及起播时可能跳回服务器旧进度的问题。\n* 修复拖动进度条后仍重复请求旧视频片段的问题。正常播放时，如果服务器提前断开，播放器仍会尝试从断点续传。\n\n## 下载说明\n\nAndroid 设备通常选择 ARM64，仅支持 32 位 ARM 的设备请选择 ARMv7。iOS 的 IPA 未签名，安装前需自行签名。本页不含 tvOS 安装包。\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/compare/direct-v1.23.0%2B131-gd27e13a8f0e5...direct-v1.25.2%2B141-ga5e20df3b204",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.23.0",
           "date": "2026-12-16T17:30:10Z",
           "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.23.0%2B131-gd27e13a8f0e5/Jellume-1.23.0-ios-unsigned.ipa",
@@ -1766,16 +1826,6 @@
           "buildVersion": "129",
           "buildNumber": "129",
           "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.21.0+129-g51e1e3e524a6",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.20.2",
-          "date": "2026-12-16T12:07:39Z",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.20.2%2B127-g838ce5d6d203/Jellume-1.20.2-ios-unsigned.ipa",
-          "size": 22257748,
-          "buildVersion": "127",
-          "buildNumber": "127",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.20.2+127-g838ce5d6d203",
           "minOSVersion": "15.0"
         }
       ],
@@ -1965,47 +2015,6 @@
           "buildVersion": "1",
           "buildNumber": "1"
         }
-      ]
-    },
-    {
-      "name": "KMusic",
-      "bundleIdentifier": "com.macxk.KMusic",
-      "developerName": "Mac-XK",
-      "subtitle": "歌一刀 · 多源音乐聚合播放器",
-      "localizedDescription": "歌一刀（KMusic）是 SwiftUI 开发的多源音乐聚合播放器，支持 iOS 与 macOS。内置酷我、酷狗、QQ 音乐、网易云、咪咕等音源，支持 LRC 歌词同步、全局搜索、后台播放，还能用 JS 脚本导入自定义音源。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/icon.webp",
-      "tintColor": "#2B55D3",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-03-12T08:39:59Z",
-          "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.3.0/_2.3.0_22.2.ipa",
-          "size": 3836900,
-          "localizedDescription": "- 优化增加各种问题",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-02-28T12:09:50Z",
-          "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.2.0/2.2.0.ipa",
-          "size": 9426894,
-          "localizedDescription": "歌一刀更新：\r\n- 修复自定义时间功能使用异常，无法调时间问题\r\n- 修复上一曲随机问题\r\n- 修复首页排行榜部分歌单里歌曲播放触发无限闪退\r\n- 修复ios26.4beta、beta2搜索输字后点回车必闪退\r\n- 修复歌曲搜索偶尔闪退\r\n- 修复14pmios17.0，出现“收藏歌单及我的歌单”打不开的情况\r\n- 优化歌曲封面+歌词的轮动\r\n- 优化切换源失败时提醒消息遮挡问题\r\n- 增加歌单页定位到正在播放\r\n- 增加删除歌单时，可选择删除歌单内所有歌曲\r\n- 增加歌曲收藏时，可自选收藏到哪个歌单\r\n- 增加收藏的歌单，歌单歌曲查找搜索\r\n- 增加收藏的歌单，可切换成手动模式更新歌单里的内容\r\n- 增加收藏的歌单，里面歌曲可复选收藏\r\n- 增加最高音质支持到hires+master\r\n- 增加本地歌曲可收藏到歌单\r\n- 增加播放界面选择样式\r\n- 增加摇一摇切歌功能",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-02-13T06:53:07Z",
-          "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.1.0/2.1.0.ipa",
-          "size": 8761082,
-          "localizedDescription": "年前最后一版\r\n### 更新内容：\r\n- 增加一刀搜索，极速体验，无需你懂得\r\n- 增加底部Tab自定义\r\n- 优化CPU\r\n- 优化一些问题",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/recommendation.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/playlist.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/play.webp"
       ]
     }
   ],

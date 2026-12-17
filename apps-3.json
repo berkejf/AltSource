@@ -1,19 +1,60 @@
 {
   "name": "热门应用源③",
   "subtitle": "第 3 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 210 个，按更新频率分成 5 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 212 个，按更新频率分成 5 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.3",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.macxk.KMusic",
     "nya.asami.ksign",
     "sb.moe.kumone-ios",
     "com.sociart.launchshield",
-    "app.lightnovel.shelf",
-    "com.liuliuya.PiliNative"
+    "app.lightnovel.shelf"
   ],
   "apps": [
+    {
+      "name": "KMusic",
+      "bundleIdentifier": "com.macxk.KMusic",
+      "developerName": "Mac-XK",
+      "subtitle": "歌一刀 · 多源音乐聚合播放器",
+      "localizedDescription": "歌一刀（KMusic）是 SwiftUI 开发的多源音乐聚合播放器，支持 iOS 与 macOS。内置酷我、酷狗、QQ 音乐、网易云、咪咕等音源，支持 LRC 歌词同步、全局搜索、后台播放，还能用 JS 脚本导入自定义音源。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/icon.webp",
+      "tintColor": "#2B55D3",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-03-12T08:39:59Z",
+          "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.3.0/_2.3.0_22.2.ipa",
+          "size": 3836900,
+          "localizedDescription": "- 优化增加各种问题",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-02-28T12:09:50Z",
+          "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.2.0/2.2.0.ipa",
+          "size": 9426894,
+          "localizedDescription": "歌一刀更新：\r\n- 修复自定义时间功能使用异常，无法调时间问题\r\n- 修复上一曲随机问题\r\n- 修复首页排行榜部分歌单里歌曲播放触发无限闪退\r\n- 修复ios26.4beta、beta2搜索输字后点回车必闪退\r\n- 修复歌曲搜索偶尔闪退\r\n- 修复14pmios17.0，出现“收藏歌单及我的歌单”打不开的情况\r\n- 优化歌曲封面+歌词的轮动\r\n- 优化切换源失败时提醒消息遮挡问题\r\n- 增加歌单页定位到正在播放\r\n- 增加删除歌单时，可选择删除歌单内所有歌曲\r\n- 增加歌曲收藏时，可自选收藏到哪个歌单\r\n- 增加收藏的歌单，歌单歌曲查找搜索\r\n- 增加收藏的歌单，可切换成手动模式更新歌单里的内容\r\n- 增加收藏的歌单，里面歌曲可复选收藏\r\n- 增加最高音质支持到hires+master\r\n- 增加本地歌曲可收藏到歌单\r\n- 增加播放界面选择样式\r\n- 增加摇一摇切歌功能",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-02-13T06:53:07Z",
+          "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.1.0/2.1.0.ipa",
+          "size": 8761082,
+          "localizedDescription": "年前最后一版\r\n### 更新内容：\r\n- 增加一刀搜索，极速体验，无需你懂得\r\n- 增加底部Tab自定义\r\n- 优化CPU\r\n- 优化一些问题",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/recommendation.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/playlist.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/play.webp"
+      ]
+    },
     {
       "name": "Ksign",
       "bundleIdentifier": "nya.asami.ksign",
@@ -307,27 +348,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.8.11",
-          "date": "2026-12-16T17:40:05Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.11/Livebox-2.8.11-unsigned.ipa",
-          "size": 3037525,
-          "localizedDescription": "## 主要变更\n\n- 仓库搜索栏：搜索按钮左侧新增「清空」按钮（清空三个输入框与搜索结果），两个按钮并排且左右与上方按钮对齐\n- 底部 Tab 归位重做：改为读取列表真实滚动位置，直接滚到最顶部（含分区标题），不再有占位空行/内容下移\n  - 仓库：回顶 → 取消标签（选中我的仓库）→ 再点回到主界面（我的仓库与标签都不选中）\n  - 商店：回顶 → 选回我的源文件 → 清空搜索\n  - 应用：回顶 → 清空搜索 → 回到全部\n  - 下载：回顶 → 回到下载分段 → 清空 URL\n  - 设置：回顶；二级页先回二级页顶部 → 返回设置并滚到对应分区标题（如 IPA 来源）→ 再点回到设置顶部\n- 设置外观区标题改为「外观与语言」\n- 管理来源：我的仓库、我的外链每行新增绿色显示开关（关闭后分别从仓库页我的仓库、下载页外链收藏隐藏）；我的源文件=启用/停用来源，我的绑定=确认/忽略绑定（功能说明同前）\n- 添加弹窗默认选中「我的仓库」；四个标签标题统一自动横向滚动（短标题轻微来回摆动，长标题完整滚动）\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.11 (build 84) |\n| 基线 | 2.8.10 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最",
+          "version": "2.9.1",
+          "date": "2026-12-17T16:54:02Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.1/Livebox-2.9.1-unsigned.ipa",
+          "size": 3084635,
+          "localizedDescription": "## 主要变更\n\n- 设置 › 管理来源 › 我的绑定：未安装的仓库待绑定项（之前只有「未安装」标记）也加上绿色开关，关闭后从应用页「已绑定」隐藏（不会回到「未绑定」），管理来源里仍可重新打开；隐藏状态随仓库数据导出/还原/一键重置一并处理\n- 仓库主页 README（中/英）更新：热门推荐、添加弹窗、四个绿色开关语义、搜索与清空图标、长按搜索跳转、数据还原逐行格式、缓存与 Tab 归位说明、版本历史补到 2.9.1\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.9.1 (build 88) |\n| 基线 | 2.9.0 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `CAECB0BEBCC00803A1D1D2A8B0663C2BA6DDE07E509FBF3BCC054D586C80812B` |",
           "minOSVersion": "17.6"
         },
         {
-          "version": "2.8.10",
-          "date": "2026-12-16T16:35:25Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.10/Livebox-2.8.10-unsigned.ipa",
-          "size": 3035948,
-          "localizedDescription": "## 主要变更\n\n- 修正商店列表：只显示「我的源文件」里的 App，不按绑定状态过滤（绑定与商店无关）\n- 底部 Tab 归位修复：去掉导致列表顶部出现空白行/内容下移的占位行；滚动归位改用它真正的滚动位置判断（只有实际滚动过才先回顶部）\n- 仓库界面再点 Tab 会回到主界面（我的仓库与标签都不选中）；商店回到我的源文件；应用回到全部；下载回到下载分段；设置二级页面先回顶、再返回并定位到对应分区、再回设置顶部\n- 设置 › IPA 源标题改为「IPA来源」；「管理源」改为「管理来源」；「源排序方式」改为「来源排序」；去掉两个刷新频率选择与底部说明\n- 管理来源页标题改为「管理来源」，并在「我的源文件」上方新增「我的仓库」区（可编辑删除）\n- 添加弹窗左侧新增「我的仓库」标签（输入仓库链接或 owner/repo 添加）；四个标签的英文标题过长时自动横向滚动显示（中文短标题不滚动）\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.10 (build 83) |\n| 基线 | 2.8.9 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `2C2558FB45F",
+          "version": "2.9.0",
+          "date": "2026-12-17T16:16:23Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.0/Livebox-2.9.0-unsigned.ipa",
+          "size": 3082884,
+          "localizedDescription": "## 主要变更\n\n- 仓库页热门推荐：新增「交流语言」筛选（中文 / 英语 / 日语 / 韩语 / 西班牙语 / 法语 / 德语 / 俄语 / 葡萄牙语 / 意大利语），与时间（今天 / 本周 / 本月）、编程语言筛选一起使用；数据改取 GitHub 官方 Trending 页面（支持交流语言），解析失败时回退到搜索接口；结果当日缓存\n- 设置 › 管理来源 › 我的绑定：补上未安装的仓库待绑定 App（数量与 应用页已绑定 一致），编辑模式下可移除\n- 应用页已绑定中未安装的仓库待绑定 App 现在可以右滑解绑\n- 缓存清理与一键重置同时清空热门推荐缓存；日志新增热门推荐抓取记录\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.9.0 (build 87) |\n| 基线 | 2.8.13 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `7656E15A39B835FE2E8C297DA77DF55C8534782EB2E2D8F5CA5A53F08475A06C` |",
           "minOSVersion": "17.6"
         },
         {
-          "version": "2.8.9",
-          "date": "2026-12-16T16:00:00Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.9/Livebox-2.8.9-unsigned.ipa",
-          "size": 3024294,
-          "localizedDescription": "## 主要变更\n\n- 仓库搜索栏右侧三个按钮（标签 / 仅 ipa / 搜索）统一宽度，中英文标题都能完整显示\n- 仓库「我的仓库」列表的「已绑定」标识改为与商店「已安装」相同的灰色胶囊样式，放在仓库名称旁\n- 商店界面不再显示已绑定的 App，只显示「我的源文件」里未绑定的 App\n- 底部 Tab 分步归位重做：只有界面上下滑动过才先回顶部；之后依次清除筛选/标签（仓库回到我的仓库、商店回到我的源文件）并复位页面状态；设置里的二级页面（管理源 / 最近日志 / 开源许可）先归位二级页面，再回到设置对应分区，最后归位设置界面\n- 删除设置 › 商店 › 刷新包含预发行版 开关（源文件没有预发行标记，已无作用）\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.9 (build 82) |\n| 基线 | 2.8.8 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `CF48803EE081B419C9512E5761627A550C39041490B29A430DC8F9AC6150CA05` |",
+          "version": "2.8.13",
+          "date": "2026-12-17T15:41:04Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.13/Livebox-2.8.13-unsigned.ipa",
+          "size": 3064987,
+          "localizedDescription": "## 主要变更\n\n- 设置二级页 Tab 归位修复：滚动探针改放到列表内部（取最近的列表滚动视图），管理来源/最近日志/开源许可进入后先回二级页顶部，再回设置对应分区标题（IPA来源/日志/About），再回设置顶部\n- 修复最近日志顶部多出一行空白（日志末尾换行导致）\n- 我的绑定开关语义改为「隐藏/显示」：关闭后绑定记录保留，App 从应用页「已绑定」和「未绑定」中同时隐藏并暂停检查更新；设置 › 管理来源 › 我的绑定 仍会列出（可重新打开）\n- 仓库搜索栏的「搜索」「清空」按钮改为图标：放大镜与红色 X（英文不再换行）\n- 仓库页无 App 列表时显示「热门推荐」：今天 / 本周 / 本月 + 语言筛选的横向卡片，按 GitHub 搜索结果每日缓存，点击进入仓库详情\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.13 (build 86) |\n| 基线 | 2.8.12 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `E95F26E383A1E229AFADE11A4D58AA252CE354A161139E1892CDAB1B067893EF` ",
           "minOSVersion": "17.6"
         }
       ]
@@ -1027,27 +1068,27 @@
       "category": "social",
       "versions": [
         {
+          "version": "6.12.0",
+          "date": "2026-12-17T18:54:31Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
+          "size": 307178053,
+          "localizedDescription": "# Version 6.12.0\r\n\r\n## New Features\r\n- Updated X to 12.53\r\n- Updated the “Copy Profile Details” menu to use the newer menu design\r\n- Added an option to download only audio from a video\r\n- Added an option to change the format of the date and time a user joined by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/409\r\n- Added an option to open the app to the “Following” tab by default\r\n\r\n## Fixes\r\n- Fixed an Apple Account sign-in prompt showing up during some launches by @imkrin in https://github.com/NeoFreeBird/app/pull/384\r\n- Fixed share sheets showing up in the wrong places on iPads\r",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.5.0",
+          "date": "2026-12-17T18:53:24Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-Twitter_7.5.0_12.53.ipa",
+          "size": 307207635,
+          "localizedDescription": "# Version 7.5.0\r\n\r\n## New Features\r\n- Updated X to 12.53\r\n- Updated the “Copy Profile Details” menu to use the newer menu design\r\n- Added an option to download only audio from a video\r\n- Added an option to change the format of the date and time a user joined by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/409\r\n- Added an option to open the app to the “Following” tab by default\r\n\r\n## Fixes\r\n- Fixed basically all the login and tweeting issues. Do a fresh install if you have been experiencing issues (fixed by #383 and #387)\r\n- Fixed an Apple Account sign-in prompt showing up during ",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "7.4.2",
           "date": "2026-12-10T22:04:15Z",
           "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
           "size": 295337284,
           "localizedDescription": "# Version 7.4.2\r\n\r\n## Fixes\r\n- Fixed tweets and replies being unable to be sent\r\n- Fixed extremely slow loading times by @tristanpinto in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n## New Contributors\r\n* @tristanpinto made their first contribution in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v7.4.1...v7.4.2",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "6.11.1",
-          "date": "2026-12-10T04:11:02Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-Twitter_6.11.1_12.51.ipa",
-          "size": 295310976,
-          "localizedDescription": "# Version 6.11.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on the Dim theme\r\n- Fixed the “Lock Twitter” option permanently locking users out of the app\r\n- Fixed the web reply option not workin",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "7.4.1",
-          "date": "2026-12-10T04:09:31Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-Twitter_7.4.1_12.51.ipa",
-          "size": 295331780,
-          "localizedDescription": "# Version 7.4.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Added a manual login button (click this once you’ve finished logging in through the web view but are stuck at the home timeline)\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on",
           "minOSVersion": "15.0"
         }
       ],
@@ -1223,6 +1264,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.13.0",
+          "date": "2026-12-17T15:44:58Z",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "size": 6760457,
+          "localizedDescription": "**New**\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down wor",
+          "minOSVersion": "12.0"
+        },
+        {
           "version": "1.12.0",
           "date": "2026-09-10T02:02:27Z",
           "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
@@ -1236,14 +1285,6 @@
           "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.11.0/Opaline_1.11.0.ipa",
           "size": 6666724,
           "localizedDescription": "**New**\n\n- Double tap to pause ([#107](https://github.com/verback2308/Opaline/issues/107)). The player is split into three zones: a quarter on each side seeks, and the half between them pauses. Nothing appears over the video when you use them.\n- Separate default quality for Wi-Fi and mobile data ([#108](https://github.com/verback2308/Opaline/issues/108)). Two rows in Settings; the quality you already picked stays as your Wi-Fi setting.\n- Remove a video from watch history ([#105](https://github.com/verback2308/Opaline/issues/105)) and tell the feed it missed ([#106](https://github.com/verback23",
-          "minOSVersion": "12.0"
-        },
-        {
-          "version": "1.10.0",
-          "date": "2026-08-20T13:01:23Z",
-          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.10.0/Opaline_1.10.0.ipa",
-          "size": 6650280,
-          "localizedDescription": "The big one in this version is downloads. A video can be saved to the device and watched with no network at all. You can download subtitles, dubbed audio, comments as well. The other half of the release is playlists/mixes/jams, which now open a proper queue that does not stop after the first 20 videos.\r\n\r\n**New**\r\n\r\n- Downloads ([#54](https://github.com/verback2308/Opaline/issues/54)). Save a video to the device and watch it offline. A new Downloads screen in the Library shows what you have, and the download state appears wherever a video appears. You choose what a download brings with it, so ",
           "minOSVersion": "12.0"
         }
       ],
@@ -1483,12 +1524,12 @@
       }
     },
     {
-      "name": "pikapika",
+      "name": "Pikapika",
       "bundleIdentifier": "opensource.pikapika",
       "developerName": "ComicSparks",
       "subtitle": "哔咔漫画全平台客户端",
       "localizedDescription": "pikapika 是哔咔漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、分类、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。",
-      "iconURL": "https://raw.githubusercontent.com/ComicSparks/pikapika/master/images/ic.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
       "tintColor": "#2C8AC8",
       "category": "entertainment",
       "versions": [
@@ -1505,9 +1546,7 @@
           "date": "2026-12-07T13:27:12Z",
           "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.30/pikapika-v1.8.30-ios_nosign-flutter_3.38.4.ipa",
           "size": 19320721,
-          "minOSVersion": "13.0",
-          "buildVersion": "53",
-          "buildNumber": "53"
+          "minOSVersion": "13.0"
         },
         {
           "version": "1.8.29",
@@ -1516,6 +1555,12 @@
           "size": 19291344,
           "minOSVersion": "13.0"
         }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/categories_screen.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/comic_list.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/download_list_screen.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/reader.webp"
       ]
     },
     {
@@ -1975,49 +2020,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/list.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/area.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/auth.webp"
-      ]
-    },
-    {
-      "name": "Recon Bolt Revived",
-      "bundleIdentifier": "com.dtl21.Recon-Bolt",
-      "developerName": "TMaume",
-      "subtitle": "Open-source Valorant companion for iOS",
-      "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
-      "tintColor": "#BE2789",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.6",
-          "date": "2026-12-15T00:56:58Z",
-          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-NoWidgets.ipa",
-          "size": 118769055,
-          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.6-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.6-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recomme",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.5.2",
-          "date": "2026-12-14T15:56:21Z",
-          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.5.2/Recon_Bolt-v2.5.2-NoWidgets.ipa",
-          "size": 108724322,
-          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.5.2-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets and Live Activities extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.5.2-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Wi",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.5.1",
-          "date": "2026-12-09T00:22:47Z",
-          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.5.1/Recon_Bolt-v2.5.1-NoWidgets.ipa",
-          "size": 105759872,
-          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.5.1-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available.\n> - **`Recon_Bolt-v2.5.1-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recommended for free Apple ID sideloading if you want to save App IDs within the 10-App-ID weekly limit.\n\nF",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/match-summary.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
       ]
     }
   ],

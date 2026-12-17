@@ -1,19 +1,96 @@
 {
   "name": "热门应用源⑤",
   "subtitle": "第 5 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 210 个，按更新频率分成 5 个源，这里是第 5 个（10 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 212 个，按更新频率分成 5 个源，这里是第 5 个（12 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.5",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "local.zynpj.jihe",
+    "com.mcxen.ZFeed",
     "com.ifeelok.zvstudio",
     "io.github.funkeyyou.zaix",
-    "dev.hitwh.toolbox.ios",
-    "com.yingshib.xg",
-    "com.epiboly.legado"
+    "dev.hitwh.toolbox.ios"
   ],
   "apps": [
+    {
+      "name": "ZEENO",
+      "bundleIdentifier": "local.zynpj.jihe",
+      "developerName": "85162262",
+      "subtitle": "极核 CarPlay 接收端",
+      "localizedDescription": "极核 AE5i Pro 的同机 CarPlay 接收端与仪表推流工具（iOS 16+）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/85162262/ZEENO/main/source/icon.png",
+      "tintColor": "#30BAAE",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.15",
+          "date": "2026-12-17T14:57:07Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.15/ZEENO-1.0.15-unsigned.ipa",
+          "size": 26808473,
+          "localizedDescription": "# ZEENO 1.0.15（Build 20）\n\n## 全屏数字仪表 · 32 套主题\n\n- 全屏数字仪表新增 32 套可切换主题：**极核经典 + 31 套 NinebotDash 风格主题**，覆盖运动霓虹、赛道遥测、极简高亮、Moto Sport、超维引擎、流萤 · 萨姆、自由高达 · X10A、钛曜巨盘、极光弦澜、曲速穿梭、全屏地图、战机导航、超跑座舱、脉冲档域等官方与社区作品。\n- 新增 `DashboardThemeCatalog` 主题目录与横向主题选择器，主题切换后即时生效，无需重启投屏；选择会持久保存。\n- 新增大量主题立绘与贴图资源：蓝色大肥鱼、哈吉喵、傲娇大小姐、流萤 · 萨姆、自由高达 · X10A、六星通缉 SIX STARS 等主题的多形态角色素材。\n- 曲速穿梭与极光弦澜在行驶 / 动画状态下按 10Hz 刷新仪表缓存，动画更顺滑。\n\n## 胎压监测接入仪表\n\n- 全屏仪表新增胎压显示：经典仪表顶部信息条增加前 / 后胎压读数，各主题仪表增加胎压条与胎压告警角标。\n- 胎压异常高亮：胎压低于 1.8 bar、高于 3.2 bar，或传感器上报告警时，对应前 / 后轮读数、告警角标与仪表边框变为警示色，并显示「前轮胎压偏低 / 偏高」「后轮胎压偏低 / 偏高」「前后胎压异常」「胎压告警」等提示。\n- AppModel 将官方胎压接口与车辆详情回退数据同",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.14",
+          "date": "2026-12-17T12:05:05Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.14/ZEENO-1.0.14-unsigned.ipa",
+          "size": 15711790,
+          "localizedDescription": "# ZEENO 1.0.14\n\n## 全屏仪表\n- 顶部时钟右侧新增环境气温显示（气温 ℃），与左侧 OBD 状态胶囊对称排布；无天气数据时显示 `--`。\n- 全屏数字仪表固定使用纯深色主题底色，不再叠加自定义壁纸，保证读数清晰。\n- 修复无效 SOH = 0 时仍显示 `SOH 0%` 的问题，现自动隐藏。\n\n## 协议与数据\n- 锂电池协议将 `SOH = 0` 视为无效值，不再显示 `SOH 0%`。\n- 电芯最高/最低温度原始值 `0` 也按无效处理，避免显示异常低温。\n\n## 版本\n- 版本号 1.0.14（Build 19）。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.13",
+          "date": "2026-12-17T11:12:40Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.13/ZEENO-1.0.13-unsigned.ipa",
+          "size": 15711059,
+          "localizedDescription": "# ZEENO 1.0.13\n\n## 车辆数据\n- 电机与驾驶辅助新增：转把电压、能量回收状态、自动驻车、刹车断电、陡坡缓降设置。\n- 电池组新增：电芯最高/最低温度、计量器温度、循环次数、允许充电、电池禁用；新增 13 串电芯单体电压、最高/最低单体序号与单体压差。\n- 新增三相电压/电流（U/V/W 相）显示，以及坐垫感应、倒车/推车状态、保养剩余天数、后雷达模式/状态、BSD/RCW 状态。\n- 补全相关协议解析：`0x59` 电机扩展字段、`0x49` 计量器温度、`0x81` 单体电压/坐垫感应、`0x8B` 后雷达状态。\n\n## 全屏仪表\n- 电池卡片新增电芯最高/最低温度显示与电芯单体压差 ΔV（按阈值变色）。\n- 速度表下方新增状态角标条：自动驻车、刹车断电、能量回收、后雷达状态。\n\n## 版本\n- 版本号 1.0.13（Build 18）。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "ZFeed",
+      "bundleIdentifier": "com.mcxen.ZFeed",
+      "developerName": "mcxen",
+      "subtitle": "轻量、纯净的多源 RSS 阅读器",
+      "localizedDescription": "支持本地 RSS、Feedly 与 Inoreader 的多源 RSS 阅读器：原生富文本排版、离线公式、无图模式、e-ink 阅读、宽屏双栏，支持 OPML 导入导出与 PDF / Markdown 导出。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
+      "tintColor": "#2ED5D5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.0.5",
+          "date": "2026-12-16T04:31:00Z",
+          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.5/zfeed-v0.0.5-unsigned.ipa",
+          "size": 16383437,
+          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\r\n\r\n<!-- Release notes generated using configuration in .github/release.yml at ed4783888172c4a58f9d89042e692b91c5b8ba4e -->\r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.4...v0.0.5",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.0.4",
+          "date": "2026-12-02T13:37:32Z",
+          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
+          "size": 16381006,
+          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\n\n<!-- Release notes generated using configuration in .github/release.yml at 0ef57326d263d5bfa67963fd9e77e9c6379b57c7 -->\n\n\n\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.3...v0.0.4",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.0.3",
+          "date": "2026-12-01T09:07:11Z",
+          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.3/zfeed-v0.0.3-unsigned.ipa",
+          "size": 16377538,
+          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\n\n<!-- Release notes generated using configuration in .github/release.yml at 3d5feaf5a2a5ba28cb0f18be7b8a1dd0cc28d630 -->\n\n## What's Changed\n### Other changes\n* [ImgBot] Optimize images by @imgbot[bot] in https://github.com/mcxen/ZFeed/pull/1\n* chore(deps): bump the npm-patch-updates group across 1 directory with 175 updates by @dependabot[bot] in https://github.com/mcxen/ZFeed/pull/2\n\n## New Contr",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
+      ]
+    },
     {
       "name": "ZV Studio",
       "bundleIdentifier": "com.ifeelok.zvstudio",
@@ -94,10 +171,10 @@
       "versions": [
         {
           "version": "2.12.2",
-          "date": "2026-12-16T06:56:49Z",
-          "downloadURL": "https://github.com/yiqun07/hawei-toolbox-ios/releases/download/v2.12.2-beta.27/Hawei-iOS-2.12.2-27-unsigned.ipa",
-          "size": 6229579,
-          "localizedDescription": "# 哈威工具箱 iOS 2.12.2 测试版（构建 27）\n\n适用于 iOS / iPadOS 17 及以上。请从 Assets 下载 **Hawei-iOS-2.12.2-27-unsigned.ipa**，核对 SHA-256 后自行签名安装。测试版连接正式社区。\n\n**社区服务提示**　12 月 16 日测试时，社区服务额度已用尽，老师评价、课程评价和生活点评列表暂时无法加载。若遇到「服务器开小差了」，请等服务恢复后重试，无需重装应用。\n\n### 设置首页\n\n- 打开设置就能登录或切换社区账号，查看称号、贡献值、消息与我的评价，也能直接修改资料和提交反馈。管理入口仍按当前账号的权限显示。\n- 首页卡片、卡片编辑列表和「更多功能」移除「社区账号」。升级时保留其余卡片的顺序。社区有未读消息或待处理事项时，设置按钮上显示红点。\n- 移除 App 设置内的「功能开关」和「数据管理」分组。原有数据不受影响，功能开关仍可在 iOS 系统设置中调整。\n- 显示模式移至设置下方，保留跟随系统、浅色和深色。检查更新可直接打开 GitHub Releases。\n\n### 验证范围\n\n已完成 iOS 设备版和模拟器编译，以及离线账号切换、角色权限、卡片迁移、社区评价和导航测试。未使用真实账号联调，未在真机签名安装。\n\n[完整更新记录](https://github.com/yiqun07/hawe",
+          "date": "2026-12-17T21:13:19Z",
+          "downloadURL": "https://github.com/yiqun07/hawei-toolbox-ios/releases/download/v2.12.2-beta.28/Hawei-iOS-2.12.2-28-unsigned.ipa",
+          "size": 6763178,
+          "localizedDescription": "适用于 iOS / iPadOS 17 及以上。请在 Assets 下载以 .ipa 结尾的文件，核验 SHA-256 后自行签名安装。\n\n- 哈小工已拆分为独立 App。工具箱移除了哈小工功能卡、学校账号入口、系统功能开关和日程小组件。\n- 现有首页布局跳过旧卡片，保留其余卡片顺序。图书馆预约和下载管理仍可使用，旧目录中的下载文件仍可读取。\n- 两个 App 使用独立的本机存储。旧版学校登录状态、已导入的课表和个人日程不会自动转入新 App。需要时请在升级前先保存个人日程，独立版需重新登录并同步。\n\n已通过设备版与模拟器编译、离线回归和 IPA 隐私检查。未在真实设备验证签名与校园登录。",
           "minOSVersion": "17.0",
           "buildVersion": "27",
           "buildNumber": "27"
@@ -116,13 +193,13 @@
       "versions": [
         {
           "version": "2.0.7",
-          "buildVersion": "119351",
-          "date": "2026-12-16",
-          "localizedDescription": "🧪 预发布 app-pre-release（2026-12-16）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- 2c64148 docs: 精简 2.0.7+119 更新日志并更新实机验证状态\n- 0ff5102 perf(webdav): 压缩同步数据，合并播放进度上传并减少重复下载\n- 6580df5 fix(ui): 恢复传统底栏布局，调整悬浮底栏尺寸并修复玻璃预览错位\n- 4f79714 fix(ui): 修复顶底栏不透明度保存、触控范围与玻璃采样问题\n- b7fcd53 feat(ui): 手机端新增底栏自定义选项与追剧/历史渐变磨砂顶栏\n- 89177e8 fix(danmaku): 无屏蔽词时隐藏已屏蔽计数提示并避免无效弹幕重建\n- 86241ca fix(ui): 修复全面屏手势下玻璃底栏收起时被提前截断的问题\n- f6175eb feat(ui): 为液态玻璃底栏加入按压透镜与弹性拖动，优化镜沿折射\n- 0846066 perf(ui): 优化液态玻璃底栏切换与站源菜单开合流畅度\n- 3bf78ba feat(danmaku): 新增独立屏蔽开关并改进屏蔽词管理\n- 5b2a4c7 feat(ui): refine adaptive navigation, glass dock and playback controls\n- 349cc31 f",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261217.2c64148-ios-unsigned.ipa",
-          "size": 55234695,
+          "buildVersion": "119352",
+          "date": "2026-12-17",
+          "localizedDescription": "🧪 预发布 app-pre-release（2026-12-17）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- a82a327 docs: 红果弹幕表情已通过实机验证，移除开发快照标记（#361）\n- 4090745 test(danmaku): 分开校验连续表情解析与资源文件名，精简更新日志（#361）\n- b219cb6 fix(playback): 补充播放打开失败及 Windows 临时目录和纹理诊断（#360）\n- 2c64148 docs: 精简 2.0.7+119 更新日志并更新实机验证状态\n- 0ff5102 perf(webdav): 压缩同步数据，合并播放进度上传并减少重复下载\n- 6580df5 fix(ui): 恢复传统底栏布局，调整悬浮底栏尺寸并修复玻璃预览错位\n- 4f79714 fix(ui): 修复顶底栏不透明度保存、触控范围与玻璃采样问题\n- cde1a35 feat(danmaku): 补充红果弹幕新增及常见表情图映射\n- b7fcd53 feat(ui): 手机端新增底栏自定义选项与追剧/历史渐变磨砂顶栏\n- 89177e8 fix(danmaku): 无屏蔽词时隐藏已屏蔽计数提示并避免无效弹幕重建\n- 86241ca fix(ui): 修复全面屏手势下玻璃底栏收起时被提前截断的问题\n- f6175eb feat(ui): ",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261218.a82a327-ios-unsigned.ipa",
+          "size": 55496885,
           "minOSVersion": "15.5",
-          "buildNumber": "119351"
+          "buildNumber": "119352"
         },
         {
           "version": "2.0.5",
@@ -146,9 +223,9 @@
       "developerName": "Aminark",
       "subtitle": "开源小说阅读器",
       "localizedDescription": "开源 iOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持搜书、书架、本地 TXT/EPUB、离线听书与漫画。应用不提供书源，书源需自行导入。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
       "tintColor": "#28B85F",
-      "category": "books",
+      "category": "utilities",
       "versions": [
         {
           "version": "0.1.25",
@@ -156,7 +233,9 @@
           "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.25/legado-ios-v0.1.25-build40-unsigned.ipa",
           "size": 32118834,
           "localizedDescription": "小浣熊阅读 0.1.25（构建 40），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读设置和外观面板在半屏时可直接滚动，改善快速下滑时的回弹和卡顿。修复章节标题上方间距设置不生效的问题。\n- 修复本地 EPUB 点击右边缘时误开菜单的问题。EPUB 阅读现可设置点击区域、翻页动画、外设和音量键翻页。\n- 优化横向滑动和仿真翻页的流畅度，改善高刷新率屏幕上的翻页体验。\n- 修复部分书源登录时提示消息挡住验证码或浏览器弹窗的问题。书源深度测试新增全选、选中失败项和批量删除功能。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "buildVersion": "40",
+          "buildNumber": "40"
         },
         {
           "version": "0.1.24",
@@ -164,9 +243,7 @@
           "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.24/legado-ios-v0.1.24-build39-unsigned.ipa",
           "size": 31960557,
           "localizedDescription": "小浣熊阅读 0.1.24（构建 39），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 正文支持简繁转换。长按选中文字后，可以划线、写批注，或为本书添加净化规则。\n- 有声书可以调节播放倍速、定时关闭，也可以按书设置跳过片头和片尾的时长。\n- 在阅读统计的热力图上点选日期，可查看当天的阅读时间轴。\n- 支持用键盘、翻页器或手柄翻页。漫画可选上下滚动、从左往右或从右往左翻页。\n- 改进书源兼容性，支持通过阅读口令导入书源和净化规则。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。此版本尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "minOSVersion": "15.0",
-          "buildVersion": "39",
-          "buildNumber": "39"
+          "minOSVersion": "15.0"
         },
         {
           "version": "0.1.23",
@@ -176,6 +253,11 @@
           "localizedDescription": "小浣熊阅读 0.1.23（构建 38），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 适配 iPhone Duo（#29）。进入「外观 → 阅读布局」可选自动、单页或双页。横向半折时，上屏显示正文，下屏保留进度条和阅读工具。\n- 展开、合拢或调整窗口大小时保留阅读位置。双页适用于分页文字，空间不足时会回到单页。书架网格可按宽度自动显示 2 到 6 列，也可保留手动列数。\n- 新增多人朗读，可为不同角色分配音色。书架支持并发追更，正文加载失败时可直接换源。\n\n请下载未签名 IPA，用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已在 iPhone Duo 模拟器验证阅读流程，横折布局使用模拟折痕测试，尚未在真机上验证安装和开合。\n\n应用不提供书源或在线书库，在线阅读请自行导入书源。",
           "minOSVersion": "15.0"
         }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/bookshelf.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/search.webp"
       ]
     },
     {
@@ -189,27 +271,27 @@
       "category": "photo-video",
       "versions": [
         {
-          "version": "4.3.0",
-          "date": "2026-12-17T10:26:12Z",
-          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.3.0/LucidaRebuild-ios-4.3.0-unsigned.ipa",
-          "size": 3158454,
-          "localizedDescription": "# 4.3.0 更新说明（iOS，build 59）\n\n## 360° 全景\n\n点黄色拍摄卡片选择方案。原圆圈引导保留，第二种用陀螺仪定位，拍完的照片固定在空间中并显示黄色细框。融合前转动手机可检查覆盖、撤销和补拍。\n\n第三种方案即使在有陀螺仪的 iPhone 上也不启用全景运动传感器。对准正前方拍第一张，按白框向右移动，已拍区域变为橙框。画面位移用于估计转动，弱光、白墙、快速移动时可能漂移，请对准目标后用「定位」校正。网格按镜头视角预留拼接重叠区。\n\n## 拍摄与相册\n\n- 功能面板增加电影影调和 LUT 管理。可选 4 款内置影调，导入 .cube、平铺 LUT 图片或 ZIP，调节强度。电影模式提供调色，没有模拟景深或自动跟焦。\n- 增加智能锐化及标准、增强运动防抖。防抖调用设备支持的采集模式，可能裁切或增加延迟，部分高帧率、双摄规格会降档或关闭。\n- 照片模式长按快门智能连拍，每组最多取 15 帧，松手按边缘清晰度选存一张。要连拍多张实况，请连续点按快门。\n- 实况直接读取采集帧，共用硬件编码和环形缓存。16:9 最高 1920×1080、60 帧/秒，不插帧。请把拍摄规格和单摄实况帧率都设为 60。实际分辨率、帧率取决于机型、比例、采集规格及负载。合成任务排队，低内存或已有 6 张未完成时会提示稍后拍摄。\n- 相册底栏可按住横滑选工具。新增胶片日期、极简角标、居中大标题、",
+          "version": "5.0.0",
+          "date": "2026-12-17T22:11:16Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v5.0.0/LucidaRebuild-ios-5.0.0-unsigned.ipa",
+          "size": 3461299,
+          "localizedDescription": "# 5.0.0 更新说明（iOS，build 62）\n\n## 方案与取景器\n- 在「设置 → 个人方案」分类，点方案可用当前取景设置本机封面、分享配方卡片与 JSON、导出带皮肤和 LUT 的完整 .pack.json。完整包包含自定义素材，仅分享有权分发的素材。封面不外传。旧方案缺少非核心参数时按默认值补齐。\n- 在取景器右上「方案」左右滑动切换，点开可撤销上次应用、查看输出规格和估算等效焦距、切换发热时的帧率策略。可添加并拖动快门、翻转、调色盘、手电筒浮钮。\n- 新增设置搜索。首次引导可实时预览画幅、网格、水平仪和实况标识的示意图，无需提前获取相机权限。\n- 双击主画面翻转镜头，双击双摄小窗仍调整大小。横持时部分按钮和参数跟随转向。主相机使用 iOS 17.2 起支持的系统拍摄事件，短按音量键或兼容的相机控制键触发快门，照片模式长按智能选帧。具体按键由系统和机型决定。\n- iOS 16 及以上提供 3 个桌面与锁屏小组件入口。在个人方案中先绑定入口编号，再添加相应小组件。锁屏进入可能需要解锁。\n\n## 拍摄与保存\n- 专业模式保留对焦峰值、斑马纹、亮度与 RGB 直方图、包围曝光、RAW。支持的机型可另选 Apple ProRAW。增加等效焦距估算，支持系统几何畸变校正的主相机镜头自动启用。\n- 专业模式选择 JPEG，关闭间隔与包围曝光，可拍三焦点独立照片或合成长曝光。柔水 ",
           "minOSVersion": "15.0"
         },
         {
-          "version": "4.2.0",
-          "date": "2026-12-17T04:17:33Z",
-          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.2.0/LucidaRebuild-ios-4.2.0-unsigned.ipa",
-          "size": 2937385,
-          "localizedDescription": "# 4.2.0 更新说明（iOS，build 58）\n\n## 拍摄和相册\n\n- 新拍的普通照片、夜景、专业照片及实况静帧增加 Apple 机型、澄影来源和「在澄影录入」描述。未知机型使用硬件代号。系统「照片」是否展示来源、具体措辞和位置由 iOS 决定。\n- 相册不再限于最近 2000 项。通过拍摄文件名、本机登记记录、照片元数据和旧版澄影 JPEG 随行标记识别来源，匹配时显示橙框。只检查可见项目，来源检查不会主动拉取 iCloud 原件。\n- 普通导入和编辑副本不再自动登记为新拍摄。旧文件如果已被改名、去除标识、丢失本机记录，可能无法识别。旧版导出标识只证明经澄影处理，不能据此鉴定原始拍摄设备。\n\n## 360° 全景\n\n- 列表右上角改为「选择」。选择多个项目后，可导出完整 .sphere 工程或全景图片、系统分享，也可确认后批量删除本机项目。原来的导入卡片保留。\n- 拍摄页的玻璃镜头栏可点击或长按滑动选择。已有拍摄帧时切镜头仍需确认。旧系统使用毛玻璃效果。\n- 快门旁的「撤销」更醒目。拍齐后保留最后一张的撤销机会，点「完成」开始拼接。\n\n## 版本更新\n\n- 顶栏改为「设置」。在「设置 → 版本更新」点「检查更新」，查看正式版说明。发现新版可稍后更新或立即下载，校验成功后打开「文件」保存。IPA 需自行签名安装。\n- 公共更新源使用本仓库 Releases 的最新正式版，仅",
+          "version": "4.4.0",
+          "date": "2026-12-17T18:04:21Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.4.0/LucidaRebuild-ios-4.4.0-unsigned.ipa",
+          "size": 3280015,
+          "localizedDescription": "# 4.4.0 更新说明（iOS，build 61）\n\n## 首次使用引导\n\n- 首次安装打开澄影时，可以选择日常拍摄、流畅运动或高清细节，再设置画幅、照片格式、网格线、水平仪、实况和界面风格。相机和麦克风权限在进入相机时申请。\n- 每一步右上角都能「跳过」。只有点「保存并开始拍摄」才会写入本轮选择，跳过使用默认设置。已完成或跳过后，正常启动和覆盖升级不再显示。\n- 旧版用户通过本机设置或运行记录识别。彻底删除应用和数据后重新安装会再次引导。iOS 的「卸载 App」会保留数据，重新安装后也会保留引导状态。\n- 已有方案的用户可以在引导首页直接导入 JSON，选择「保存并应用」后进入相机。\n\n## 个人方案\n\n- 进入「设置 → 个人方案」可保存多套具名方案。点选方案可以应用、更新、重命名、导出 JSON 或删除。删除方案不改变当前相机设置。\n- 可直接导出当前设置，或从「文件」选择澄影 JSON。导入前检查格式、大小、设置范围和排列顺序，并预览主要拍摄规格。同名方案会自动另存，支持「仅保存」和「保存并应用」。\n- 方案包含拍摄规格、单摄与双摄配置、实况、取景辅助、前后摄调色、滤镜、电影强度、防抖、锐化、外观、面板与调色盘顺序，以及已保存的兼容专业预设。应用含专业预设的方案会替换本机专业预设。\n- JSON 不包含照片、视频、日志、权限、更新地址或引导状态。自定义皮肤和 LUT 只",
           "minOSVersion": "15.0"
         },
         {
-          "version": "4.1.0",
-          "date": "2026-12-17T04:06:46Z",
-          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.1.0/LucidaRebuild-ios-4.1.0-unsigned.ipa",
-          "size": 2886868,
-          "localizedDescription": "# 4.1.0 更新说明（iOS，build 57）\n\n## 拍摄\n\n- 专业模式先等待主相机让出摄像头，再启动独立预览。顶部切换照片、视频与 P / EV / S / M。下方按对焦、白平衡、曝光、辅助、拍摄分组，保留原有变焦滑杆。小屏可在参数区内滚动。\n- 修正专业模式 JPEG 拍摄时 LOG 曲线的控制点设置。切换到视频时关闭间隔拍摄。\n- 后摄达到长焦小窗阈值后，左上角显示裁切前的画面，黄框标出当前视野。小窗最长边 480 像素，最高 15 帧/秒。小窗与主画面共用同一路后摄，高倍率下使用数字裁切，清晰度取决于镜头和视频输入分辨率。\n- 在主相机切到「夜景」，握稳手机再按快门。最多对齐 6 帧，排除大幅位移的帧，降噪并提升暗部。仅一帧可用时改为单帧处理。输出 JPEG，最长边约 2560 像素。移动的人物可能有重影。\n- 保留 4.0.7 的设置页和全景修复，同步全景预览的 Swift 编译兼容性修正。\n\n## 相册\n\n- 点开照片，底部玻璃工具栏提供编辑、调色盘、滤镜影调、空间重构、信息和删除。「更多」里可分享、加马赛克、加水印、修复、扩图和管理模型。\n- 编辑支持裁剪、旋转、翻转、拉直、曝光、色彩、锐度和降噪。调色盘可选风格、质感和颗粒。按住对比查看原片，另存副本不会覆盖原件。\n- 基础编辑、调色盘、滤镜支持照片、实况和视频。视频用首帧预览，保存时处理整段。局部修复、",
+          "version": "4.3.1",
+          "date": "2026-12-17T16:46:36Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.3.1/LucidaRebuild-ios-4.3.1-unsigned.ipa",
+          "size": 3202577,
+          "localizedDescription": "# 4.3.1 更新说明（iOS，build 60）\n\n## 专业模式\n\n- 取景区右上角新增常驻「重置」。清除手动曝光、焦点、白平衡、变焦、辅助叠层、间隔和包围拍摄等设置，已保存的预设保留。\n- 修复手动白平衡偏绿。按相机实际白平衡增益换算色温与色调，对焦和白平衡可分别恢复自动。切换曝光档位不再同时锁定对焦和白平衡。\n- P 使用自动曝光，EV 调补偿，S 固定快门并依据测光调整 ISO，M 手调快门和 ISO。滑块按设备范围和档位启用。新增中央和点按取景测光，调整预设恢复、格式限制及 120 fps 模式切换。\n\n## 360° 全景\n\n- 取景圆圈平滑跟随，相机实际拍摄方向独立记录。降低手抖造成的跳动，收紧自动快门的稳定条件。\n- 拼接前对重叠区域做纹理匹配，联合校正各张照片的角度。天顶和天底只融合一次。排除极暗及过曝像素对曝光匹配的干扰，颜色冲突明显的区域优先保留较居中的画面，减少双影。\n- 高质量拼接需要更多时间。近距离物体、移动人物和大面积白墙仍可能错位。建议尽量绕镜头中心转动，保持拍摄位置不变。\n\n## 界面和相册\n\n- 更新说明改为分段滚动列表，标题和操作按钮固定。移除玻璃透明度、折射强度和宽度调节，支持的系统优先使用苹果原生液态玻璃。\n- 移除多功能面板的「空间重构」「AI 扩图」和相册底栏的立方体按钮。相册「更多」里的扩图工具保留。\n- 模型下载显示进度条、百分",
           "minOSVersion": "15.0"
         }
       ]

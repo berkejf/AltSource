@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，210 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，212 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1137,12 +1137,12 @@
       "versions": [
         {
           "version": "1.3.3",
-          "date": "2026-12-16T05:04:39Z",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B4/BiliSail-1.3.3%2B4-ios-arm64-unsigned.ipa",
-          "size": 48832211,
-          "buildVersion": "4",
-          "buildNumber": "4",
-          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+4 · 移动端播放器与追番时间表 ⛵**\n\n本次汇总自 1.3.3+2 以来的更新。Android 和 iOS 播放器新增自适应控件、全屏锁定和视频截帧，番剧、国创和放映厅新增筛选与最近追看。本次还修复了在线分轨播放缓冲后失声、iOS 切换精选视频后可能失声，以及 Linux 安装包的 VA-API 库兼容问题。\n\n**📱 移动端播放器**\n\n- **自适应播放控件** Android 和 iOS 标准界面的播放器会按横竖屏和可用空间排布控件。全屏可显示视频标题、时间和电量，过长的标题可滚动查看。上下布局中的 4:3 和近方形视频也能下拉展开，直到画面铺满宽度或达到页面高度上限。\n- **全屏锁定** 全屏时可用左侧锁定按钮防止误触。锁定后，轻点画面",
+          "date": "2026-12-17T14:51:11Z",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B7/BiliSail-1.3.3%2B7-ios-arm64-unsigned.ipa",
+          "size": 48892563,
+          "buildVersion": "7",
+          "buildNumber": "7",
+          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.3+7 · 移动端播放器、消息与下载 ⛵**\r\n\r\n本次汇总自 1.3.3+2 以来的更新。Android 和 iOS 播放器新增全屏锁定与视频截帧，番剧和国创新增追番时间表。消息中心调整了未读角标与已读操作，新下载按视频标题命名。\r\n\r\n**📱 移动端播放器**\r\n\r\n- **自适应播放控件** Android 和 iOS 的标准界面会按横竖屏和可用空间排布控件。全屏可显示标题、时间和电量，长标题可滚动查看。上下布局中的 4:3 和近方形视频也能下拉展开，直到画面铺满宽度或达到页面高度上限。\r\n- **全屏锁定与视频截帧** 全屏可用左侧按钮锁定播放控件。锁定后轻点画面可唤出解锁键，按一次返回也可解锁。支持的 SDR 视频可截取当前画面并保",
           "minOSVersion": "15.0"
         },
         {
@@ -1685,14 +1685,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.29",
+          "date": "2026-12-17T17:57:48Z",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.29/CupO-X-v1.0.29-ios-unsigned.ipa",
+          "size": 16857642,
+          "localizedDescription": "## 更新亮点\n\n- **TVBox 多仓订阅与五端一键切仓**：新增单层（`urls`）与双层（`storeHouse`）多仓订阅支持及全平台一键切仓，兼容中文域名（IDN）、常见密文与图片伪装配置，并在纯直播仓切换时自动保留原有点播列表；\n- **零配置无感局域网历史续播同步**：同网段设备自动发现、增量合并与软删除同步观看历史和续播进度，默认开启可在设置页开关，仅同步观看进度不传任何账号与凭据；\n- **全端性能与流畅度优化**：修复代理首块失败悬挂与普通视频重复杜比探测，长剧集标签渲染大幅提速，优化播放页高频进度局部刷新、首页 6 Tab 按需挂载、聚合搜索并发控流及海报解码内存占用。",
+          "minOSVersion": "15.0",
+          "buildVersion": "30",
+          "buildNumber": "30"
+        },
+        {
           "version": "1.0.28",
           "date": "2026-12-16T13:58:03Z",
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.28/CupO-X-v1.0.28-ios-unsigned.ipa",
           "size": 16750764,
           "localizedDescription": "## 更新亮点\n\n- **夸克 / UC 非会员原画满速引擎升级**：改用 32 路桌面 / 24 路移动（晚高峰 19–23 点自动 16 路）× 64 KB 短突发分片策略，配合 AIMD 429 冷却保护与 DoH 多边缘 IP 轮询分散连接，显著提升非会员原画下载聚合速率；\n- **串行 `__puus` 会话锁定与原画优先兜底**：消除 `file/download` 与 `v2/play` 并发 Cookie 覆盖竞态并清理冗余 `Origin` 头，恢复非会员优先原画起播（遇真限速卡顿或 429 仍自动无缝切入可用转码流，真 VIP 4K 零重试秒开）。",
-          "minOSVersion": "15.0",
-          "buildVersion": "29",
-          "buildNumber": "29"
+          "minOSVersion": "15.0"
         },
         {
           "version": "1.0.27",
@@ -1700,14 +1708,6 @@
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.27/CupO-X-v1.0.27-ios-unsigned.ipa",
           "size": 16741595,
           "localizedDescription": "## 更新亮点\n\n- **优化夸克 / UC 非会员播放体验**：确认非会员账号时默认优先起播最高可用转码流（告别原画账号级总带宽限速卡顿，原画移至末尾标注供手动切换；真 VIP / 88VIP 仍默认原画 4K 满速）；补齐转存后 `21002` 短重试与兜底接口，压低非会员原画并发至 6–8 路防 429 踩踏，遇 429 或滑动窗口持续卡顿时自动切至可用转码档（暂停/拖动/满缓冲零误切）。\n- **猫源网盘直链自动加速**：CatVod 源直出夸克/UC/百度/阿里网盘链接时自动接入本地多线程代理。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.26",
-          "date": "2026-12-16T04:55:56Z",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.26/CupO-X-v1.0.26-ios-unsigned.ipa",
-          "size": 16733950,
-          "localizedDescription": "## CupO-X v1.0.26 更新内容\n\n### 核心修复与加固\n\n- **修复 TV 端节目源报错弹窗无法用遥控器操作（#6）**\n  报错浮层弹出时自动落焦且放行方向键 / 确认键 / 菜单键，新增直接「切换线路」按钮并支持按菜单键呼出换源抽屉，同步完善详情页 / 直播页 / 首页 / 设置页弹窗 TV 焦框与焦点归还。\n- **局域网扫码推送安全加固**\n  推送服务启动生成一次性配对令牌嵌入二维码 URL，校验令牌与同源请求，关闭即失效（扫码体验无变化）。\n\n### 安装包说明\n\n| 平台 | 文件名 | 说明 |\n| --- | --- | --- |\n| Windows (x64) | `CupO-X-v1.0.26-windows-x64.zip` | 绿色便携版，解压即用 |\n| macOS (Apple Silicon) | `CupO-X-v1.0.26-macos-arm64.dmg` | 拖入「应用程序」即可使用 |\n| iOS (未签名) | `CupO-X-v1.0.26-ios-unsigned.ipa` | 供自签工具安装 |\n| Android / TV (64 位) | `CupO-X-v1.0.26-android-arm64_v8a.apk` | 主流 64 位手机 / 平板 / 电视（V1+V2 正式双签名，支持应用内覆盖升级） |\n",
           "minOSVersion": "15.0"
         }
       ],
@@ -2778,13 +2778,29 @@
     {
       "name": "Getipa",
       "bundleIdentifier": "com.sngx.getipa",
-      "developerName": "sngxpro3",
+      "developerName": "公众号少年歌行pro",
       "subtitle": "IPA 商店客户端",
       "localizedDescription": "中文 IPA 商店客户端：浏览 GitHub 发行里的 IPA，一键转入 LCSign 签名安装，并监控版本更新。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/sngxpro3/Getipa/main/Getipa/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "tintColor": "#315DCD",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.3.3",
+          "date": "2026-12-17T16:28:16Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.3/Getipa-unsigned.ipa",
+          "size": 2082516,
+          "localizedDescription": "Getipa v1.3.3 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-12-17T14:18:02Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.2/Getipa-unsigned.ipa",
+          "size": 2050001,
+          "localizedDescription": "Getipa v1.3.2 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.3.1",
           "date": "2026-12-17T05:09:58Z",
@@ -2792,23 +2808,11 @@
           "size": 1805174,
           "localizedDescription": "Getipa v1.3.1 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-17T00:48:43Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.0/Getipa-unsigned.ipa",
-          "size": 1704636,
-          "localizedDescription": "Getipa v1.3.0 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-12-16T10:36:25Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.2.0/Getipa-unsigned.ipa",
-          "size": 1676667,
-          "localizedDescription": "Getipa v1.2.0 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
         }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store2.webp"
       ]
     },
     {
@@ -2941,6 +2945,52 @@
       ]
     },
     {
+      "name": "Hackers",
+      "bundleIdentifier": "com.weiranzhang.Hackers",
+      "developerName": "Weiran Zhang",
+      "subtitle": "A native Hacker News reader for iPhone and iPad",
+      "localizedDescription": "An open-source Hacker News client for iPhone and iPad, built with SwiftUI. It offers fast feed browsing, readable comment threads, voting, bookmarks, and search.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
+      "tintColor": "#442BCE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "5.6.4",
+          "date": "2026-12-02T12:19:12Z",
+          "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.4%2B175/Hackers.ipa",
+          "size": 11420255,
+          "buildVersion": "175",
+          "buildNumber": "175",
+          "localizedDescription": "From Top, open one story’s comments and go back. Open a different story’s article and check that one Back tap returns to Top.",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "5.6.3",
+          "date": "2026-11-30T11:31:44Z",
+          "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.3%2B173/Hackers.ipa",
+          "size": 11419473,
+          "buildVersion": "173",
+          "buildNumber": "173",
+          "localizedDescription": "Open a story with comments and verify the thread loads. If loading fails, use Retry on the comments screen.",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "5.6.0",
+          "date": "2026-10-13T09:55:32Z",
+          "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.0%2B170/Hackers.ipa",
+          "size": 8938581,
+          "buildVersion": "170",
+          "buildNumber": "170",
+          "localizedDescription": "Support for iPhone Duo’s distinctive design.",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/main.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/comment.webp"
+      ]
+    },
+    {
       "name": "Harbor",
       "bundleIdentifier": "io.github.dynnx.harbor",
       "developerName": "dynnx",
@@ -3045,6 +3095,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.17.3",
+          "buildVersion": "94",
+          "date": "2026-12-17",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- Windows 支持按分类浏览排行榜、逐层打开语音目录，并可在设置中开启站内搜索联想。\n- Android 和 Windows 新增备用 DNS 选项。系统无法解析站点或媒体域名时，可通过 HTTPS 向 Google 查询域名。\n\n### 改进\n\n- Android 的下载通知和离线书库会显示下载进度与已传输大小，下载中断后可重试，失败时会提示原因。\n- Android 酒馆对话增加头像和消息气泡，向上翻看历史时可以暂停跟随新回复。\n- Android 和 Windows 改进站点验证，验证通过后可继续读取原来的页面，保留搜索条件和翻页位置。\n- Windows 漫画阅读器支持滚轮翻页和复制单页或多页图片。支持网页播放的站点在原生线路不可用时可打开网页播放器。\n- Web 阅读器优先使用已下载的章节，优化了长页滚动位置恢复、窄屏视频播放和触摸操作。\n\n### 修复\n\n- 修复 Android 部分短视频首帧不显示、网页视频无法续播，以及使用系统代理时本地播放可能失败的问题。\n- 修复 Windows 调整窗口大小后部分区域无法点击，以及漫画续传时可能混用不同版本图片的问题。\n- 修复 Web 离线漫画部分拼图无法加载、未读数量不准确和事件连接中断后未恢复的问题。\n\n### 插件更新\n\n- 禁漫天堂 0.0.18 支持多选分类，区分标签搜索和关键",
+          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.3/HentaiPark-0.17.3-94-ios-arm64-unsigned.ipa",
+          "size": 19834861,
+          "minOSVersion": "15.0",
+          "buildNumber": "94"
+        },
+        {
           "version": "0.17.2",
           "buildVersion": "93",
           "date": "2026-12-16",
@@ -3063,16 +3123,6 @@
           "size": 19565475,
           "minOSVersion": "15.0",
           "buildNumber": "92"
-        },
-        {
-          "version": "0.17.0",
-          "buildVersion": "91",
-          "date": "2026-12-14",
-          "localizedDescription": "## 中文\r\n\r\n### 新功能\r\n\r\n- 新增 Linux 桌面预览版，可在 Ubuntu 26.04 x86_64 上安装。\r\n- Android 可直接阅读 EhViewer 等应用的漫画文件夹，自动读取 ComicInfo.xml，原文件保持只读。\r\n- iOS 和 macOS 可浏览 E-Hentai 原站收藏夹，收藏作品时可指定目标夹。\r\n- Android、iOS、macOS 和 Windows 支持检查和更新第三方站点，也可批量启停、分类、排序和卸载站点。\r\n- 新增睡时游戏站，支持搜索、标签筛选和查看资源更新。\r\n\r\n### 改进\r\n\r\n- Android 发现页将搜索和筛选收进工具栏，选中的筛选项会显示勾选标记。\r\n- 直链视频下载遇到短暂断流时会自动重试，服务器支持续传时可从断点继续。\r\n- Web 支持在可信局域网内通过 HTTP 访问，并可通过 Docker Compose 单文件部署。\r\n- 备份可用密码加密，恢复时仍可导入旧版明文备份。\r\n\r\n### 修复\r\n\r\n- 修复 E-Hentai 部分原图无法加载，以及旧备份中部分站点的 Cookie 索引不完整导致恢复失败的问题。\r\n- 修复 Windows 标题栏可拖动区域过小，以及使用 mihomo 默认 IPv6 虚拟地址时站点连接失败的问题。\r\n- 修复 Android 设置带用户名和密码的代理后，",
-          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.0/HentaiPark-0.17.0-91-ios-arm64-unsigned.ipa",
-          "size": 19292845,
-          "minOSVersion": "15.0",
-          "buildNumber": "91"
         }
       ],
       "appPermissions": {
@@ -3708,6 +3758,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.25.2",
+          "date": "2026-12-17T13:29:21Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.25.2%2B141-ga5e20df3b204/Jellume-1.25.2-ios-unsigned.ipa",
+          "size": 22515473,
+          "buildVersion": "141",
+          "buildNumber": "141",
+          "localizedDescription": "## 用手机配置电视\n\n* 在 Android TV 或 Apple TV 上打开「设置 → 远程配置」。手机和电视连到同一个可信的局域网后，用手机扫码，核对六位配对码并在电视上确认。\n* 在手机上添加、测试和排序 Jellyfin 或 Emby 服务器，调整播放、字幕、弹幕等设置，保存后同步到电视。Apple TV 上的二维码、配对码和按钮也放大了。\n\n## 更新与播放\n\n* Android Direct 版可在「关于 → 检查更新」下载适合设备的安装包，校验通过后由系统提示安装。\n* 修复 Emby 缺少片长时无法从 Trakt 续播，以及起播时可能跳回服务器旧进度的问题。\n* 修复拖动进度条后仍重复请求旧视频片段的问题。正常播放时，如果服务器提前断开，播放器仍会尝试从断点续传。\n\n## 下载说明\n\nAndroid 设备通常选择 ARM64，仅支持 32 位 ARM 的设备请选择 ARMv7。iOS 的 IPA 未签名，安装前需自行签名。本页不含 tvOS 安装包。\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/compare/direct-v1.23.0%2B131-gd27e13a8f0e5...direct-v1.25.2%2B141-ga5e20df3b204",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.23.0",
           "date": "2026-12-16T17:30:10Z",
           "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.23.0%2B131-gd27e13a8f0e5/Jellume-1.23.0-ios-unsigned.ipa",
@@ -3725,16 +3785,6 @@
           "buildVersion": "129",
           "buildNumber": "129",
           "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.21.0+129-g51e1e3e524a6",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.20.2",
-          "date": "2026-12-16T12:07:39Z",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.20.2%2B127-g838ce5d6d203/Jellume-1.20.2-ios-unsigned.ipa",
-          "size": 22257748,
-          "buildVersion": "127",
-          "buildNumber": "127",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.20.2+127-g838ce5d6d203",
           "minOSVersion": "15.0"
         }
       ],
@@ -4260,27 +4310,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.8.11",
-          "date": "2026-12-16T17:40:05Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.11/Livebox-2.8.11-unsigned.ipa",
-          "size": 3037525,
-          "localizedDescription": "## 主要变更\n\n- 仓库搜索栏：搜索按钮左侧新增「清空」按钮（清空三个输入框与搜索结果），两个按钮并排且左右与上方按钮对齐\n- 底部 Tab 归位重做：改为读取列表真实滚动位置，直接滚到最顶部（含分区标题），不再有占位空行/内容下移\n  - 仓库：回顶 → 取消标签（选中我的仓库）→ 再点回到主界面（我的仓库与标签都不选中）\n  - 商店：回顶 → 选回我的源文件 → 清空搜索\n  - 应用：回顶 → 清空搜索 → 回到全部\n  - 下载：回顶 → 回到下载分段 → 清空 URL\n  - 设置：回顶；二级页先回二级页顶部 → 返回设置并滚到对应分区标题（如 IPA 来源）→ 再点回到设置顶部\n- 设置外观区标题改为「外观与语言」\n- 管理来源：我的仓库、我的外链每行新增绿色显示开关（关闭后分别从仓库页我的仓库、下载页外链收藏隐藏）；我的源文件=启用/停用来源，我的绑定=确认/忽略绑定（功能说明同前）\n- 添加弹窗默认选中「我的仓库」；四个标签标题统一自动横向滚动（短标题轻微来回摆动，长标题完整滚动）\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.11 (build 84) |\n| 基线 | 2.8.10 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最",
+          "version": "2.9.1",
+          "date": "2026-12-17T16:54:02Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.1/Livebox-2.9.1-unsigned.ipa",
+          "size": 3084635,
+          "localizedDescription": "## 主要变更\n\n- 设置 › 管理来源 › 我的绑定：未安装的仓库待绑定项（之前只有「未安装」标记）也加上绿色开关，关闭后从应用页「已绑定」隐藏（不会回到「未绑定」），管理来源里仍可重新打开；隐藏状态随仓库数据导出/还原/一键重置一并处理\n- 仓库主页 README（中/英）更新：热门推荐、添加弹窗、四个绿色开关语义、搜索与清空图标、长按搜索跳转、数据还原逐行格式、缓存与 Tab 归位说明、版本历史补到 2.9.1\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.9.1 (build 88) |\n| 基线 | 2.9.0 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `CAECB0BEBCC00803A1D1D2A8B0663C2BA6DDE07E509FBF3BCC054D586C80812B` |",
           "minOSVersion": "17.6"
         },
         {
-          "version": "2.8.10",
-          "date": "2026-12-16T16:35:25Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.10/Livebox-2.8.10-unsigned.ipa",
-          "size": 3035948,
-          "localizedDescription": "## 主要变更\n\n- 修正商店列表：只显示「我的源文件」里的 App，不按绑定状态过滤（绑定与商店无关）\n- 底部 Tab 归位修复：去掉导致列表顶部出现空白行/内容下移的占位行；滚动归位改用它真正的滚动位置判断（只有实际滚动过才先回顶部）\n- 仓库界面再点 Tab 会回到主界面（我的仓库与标签都不选中）；商店回到我的源文件；应用回到全部；下载回到下载分段；设置二级页面先回顶、再返回并定位到对应分区、再回设置顶部\n- 设置 › IPA 源标题改为「IPA来源」；「管理源」改为「管理来源」；「源排序方式」改为「来源排序」；去掉两个刷新频率选择与底部说明\n- 管理来源页标题改为「管理来源」，并在「我的源文件」上方新增「我的仓库」区（可编辑删除）\n- 添加弹窗左侧新增「我的仓库」标签（输入仓库链接或 owner/repo 添加）；四个标签的英文标题过长时自动横向滚动显示（中文短标题不滚动）\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.10 (build 83) |\n| 基线 | 2.8.9 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `2C2558FB45F",
+          "version": "2.9.0",
+          "date": "2026-12-17T16:16:23Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.0/Livebox-2.9.0-unsigned.ipa",
+          "size": 3082884,
+          "localizedDescription": "## 主要变更\n\n- 仓库页热门推荐：新增「交流语言」筛选（中文 / 英语 / 日语 / 韩语 / 西班牙语 / 法语 / 德语 / 俄语 / 葡萄牙语 / 意大利语），与时间（今天 / 本周 / 本月）、编程语言筛选一起使用；数据改取 GitHub 官方 Trending 页面（支持交流语言），解析失败时回退到搜索接口；结果当日缓存\n- 设置 › 管理来源 › 我的绑定：补上未安装的仓库待绑定 App（数量与 应用页已绑定 一致），编辑模式下可移除\n- 应用页已绑定中未安装的仓库待绑定 App 现在可以右滑解绑\n- 缓存清理与一键重置同时清空热门推荐缓存；日志新增热门推荐抓取记录\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.9.0 (build 87) |\n| 基线 | 2.8.13 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `7656E15A39B835FE2E8C297DA77DF55C8534782EB2E2D8F5CA5A53F08475A06C` |",
           "minOSVersion": "17.6"
         },
         {
-          "version": "2.8.9",
-          "date": "2026-12-16T16:00:00Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.9/Livebox-2.8.9-unsigned.ipa",
-          "size": 3024294,
-          "localizedDescription": "## 主要变更\n\n- 仓库搜索栏右侧三个按钮（标签 / 仅 ipa / 搜索）统一宽度，中英文标题都能完整显示\n- 仓库「我的仓库」列表的「已绑定」标识改为与商店「已安装」相同的灰色胶囊样式，放在仓库名称旁\n- 商店界面不再显示已绑定的 App，只显示「我的源文件」里未绑定的 App\n- 底部 Tab 分步归位重做：只有界面上下滑动过才先回顶部；之后依次清除筛选/标签（仓库回到我的仓库、商店回到我的源文件）并复位页面状态；设置里的二级页面（管理源 / 最近日志 / 开源许可）先归位二级页面，再回到设置对应分区，最后归位设置界面\n- 删除设置 › 商店 › 刷新包含预发行版 开关（源文件没有预发行标记，已无作用）\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.9 (build 82) |\n| 基线 | 2.8.8 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `CF48803EE081B419C9512E5761627A550C39041490B29A430DC8F9AC6150CA05` |",
+          "version": "2.8.13",
+          "date": "2026-12-17T15:41:04Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.8.13/Livebox-2.8.13-unsigned.ipa",
+          "size": 3064987,
+          "localizedDescription": "## 主要变更\n\n- 设置二级页 Tab 归位修复：滚动探针改放到列表内部（取最近的列表滚动视图），管理来源/最近日志/开源许可进入后先回二级页顶部，再回设置对应分区标题（IPA来源/日志/About），再回设置顶部\n- 修复最近日志顶部多出一行空白（日志末尾换行导致）\n- 我的绑定开关语义改为「隐藏/显示」：关闭后绑定记录保留，App 从应用页「已绑定」和「未绑定」中同时隐藏并暂停检查更新；设置 › 管理来源 › 我的绑定 仍会列出（可重新打开）\n- 仓库搜索栏的「搜索」「清空」按钮改为图标：放大镜与红色 X（英文不再换行）\n- 仓库页无 App 列表时显示「热门推荐」：今天 / 本周 / 本月 + 语言筛选的横向卡片，按 GitHub 搜索结果每日缓存，点击进入仓库详情\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.8.13 (build 86) |\n| 基线 | 2.8.12 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `E95F26E383A1E229AFADE11A4D58AA252CE354A161139E1892CDAB1B067893EF` ",
           "minOSVersion": "17.6"
         }
       ]
@@ -4980,27 +5030,27 @@
       "category": "social",
       "versions": [
         {
+          "version": "6.12.0",
+          "date": "2026-12-17T18:54:31Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
+          "size": 307178053,
+          "localizedDescription": "# Version 6.12.0\r\n\r\n## New Features\r\n- Updated X to 12.53\r\n- Updated the “Copy Profile Details” menu to use the newer menu design\r\n- Added an option to download only audio from a video\r\n- Added an option to change the format of the date and time a user joined by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/409\r\n- Added an option to open the app to the “Following” tab by default\r\n\r\n## Fixes\r\n- Fixed an Apple Account sign-in prompt showing up during some launches by @imkrin in https://github.com/NeoFreeBird/app/pull/384\r\n- Fixed share sheets showing up in the wrong places on iPads\r",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.5.0",
+          "date": "2026-12-17T18:53:24Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-Twitter_7.5.0_12.53.ipa",
+          "size": 307207635,
+          "localizedDescription": "# Version 7.5.0\r\n\r\n## New Features\r\n- Updated X to 12.53\r\n- Updated the “Copy Profile Details” menu to use the newer menu design\r\n- Added an option to download only audio from a video\r\n- Added an option to change the format of the date and time a user joined by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/409\r\n- Added an option to open the app to the “Following” tab by default\r\n\r\n## Fixes\r\n- Fixed basically all the login and tweeting issues. Do a fresh install if you have been experiencing issues (fixed by #383 and #387)\r\n- Fixed an Apple Account sign-in prompt showing up during ",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "7.4.2",
           "date": "2026-12-10T22:04:15Z",
           "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
           "size": 295337284,
           "localizedDescription": "# Version 7.4.2\r\n\r\n## Fixes\r\n- Fixed tweets and replies being unable to be sent\r\n- Fixed extremely slow loading times by @tristanpinto in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n## New Contributors\r\n* @tristanpinto made their first contribution in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v7.4.1...v7.4.2",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "6.11.1",
-          "date": "2026-12-10T04:11:02Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-Twitter_6.11.1_12.51.ipa",
-          "size": 295310976,
-          "localizedDescription": "# Version 6.11.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on the Dim theme\r\n- Fixed the “Lock Twitter” option permanently locking users out of the app\r\n- Fixed the web reply option not workin",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "7.4.1",
-          "date": "2026-12-10T04:09:31Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-Twitter_7.4.1_12.51.ipa",
-          "size": 295331780,
-          "localizedDescription": "# Version 7.4.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Added a manual login button (click this once you’ve finished logging in through the web view but are stuck at the home timeline)\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on",
           "minOSVersion": "15.0"
         }
       ],
@@ -5176,6 +5226,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.13.0",
+          "date": "2026-12-17T15:44:58Z",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "size": 6760457,
+          "localizedDescription": "**New**\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down wor",
+          "minOSVersion": "12.0"
+        },
+        {
           "version": "1.12.0",
           "date": "2026-09-10T02:02:27Z",
           "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
@@ -5189,14 +5247,6 @@
           "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.11.0/Opaline_1.11.0.ipa",
           "size": 6666724,
           "localizedDescription": "**New**\n\n- Double tap to pause ([#107](https://github.com/verback2308/Opaline/issues/107)). The player is split into three zones: a quarter on each side seeks, and the half between them pauses. Nothing appears over the video when you use them.\n- Separate default quality for Wi-Fi and mobile data ([#108](https://github.com/verback2308/Opaline/issues/108)). Two rows in Settings; the quality you already picked stays as your Wi-Fi setting.\n- Remove a video from watch history ([#105](https://github.com/verback2308/Opaline/issues/105)) and tell the feed it missed ([#106](https://github.com/verback23",
-          "minOSVersion": "12.0"
-        },
-        {
-          "version": "1.10.0",
-          "date": "2026-08-20T13:01:23Z",
-          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.10.0/Opaline_1.10.0.ipa",
-          "size": 6650280,
-          "localizedDescription": "The big one in this version is downloads. A video can be saved to the device and watched with no network at all. You can download subtitles, dubbed audio, comments as well. The other half of the release is playlists/mixes/jams, which now open a proper queue that does not stop after the first 20 videos.\r\n\r\n**New**\r\n\r\n- Downloads ([#54](https://github.com/verback2308/Opaline/issues/54)). Save a video to the device and watch it offline. A new Downloads screen in the Library shows what you have, and the download state appears wherever a video appears. You choose what a download brings with it, so ",
           "minOSVersion": "12.0"
         }
       ],
@@ -5436,12 +5486,12 @@
       }
     },
     {
-      "name": "pikapika",
+      "name": "Pikapika",
       "bundleIdentifier": "opensource.pikapika",
       "developerName": "ComicSparks",
       "subtitle": "哔咔漫画全平台客户端",
       "localizedDescription": "pikapika 是哔咔漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、分类、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。",
-      "iconURL": "https://raw.githubusercontent.com/ComicSparks/pikapika/master/images/ic.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
       "tintColor": "#2C8AC8",
       "category": "entertainment",
       "versions": [
@@ -5458,9 +5508,7 @@
           "date": "2026-12-07T13:27:12Z",
           "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.30/pikapika-v1.8.30-ios_nosign-flutter_3.38.4.ipa",
           "size": 19320721,
-          "minOSVersion": "13.0",
-          "buildVersion": "53",
-          "buildNumber": "53"
+          "minOSVersion": "13.0"
         },
         {
           "version": "1.8.29",
@@ -5469,6 +5517,12 @@
           "size": 19291344,
           "minOSVersion": "13.0"
         }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/categories_screen.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/comic_list.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/download_list_screen.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/reader.webp"
       ]
     },
     {
@@ -6271,6 +6325,52 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "ServerBox",
+      "bundleIdentifier": "com.lollipopkit.toolbox",
+      "developerName": "lollipopkit",
+      "subtitle": "Monitor and manage Linux, Unix, and Windows servers",
+      "localizedDescription": "A cross-platform toolbox for monitoring and managing Linux, Unix, and Windows servers. It brings live metrics, SSH/Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent together in one app.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
+      "tintColor": "#30D36F",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2129",
+          "date": "2026-12-16T15:39:08Z",
+          "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2129/ServerBox_v1.0.2129_NoSign.ipa",
+          "size": 63395874,
+          "localizedDescription": "### Added\n\n- **Unified connection routing and visual topology canvas:** manage reusable route nodes and credentials across servers, edit multi-hop and failover paths on a visual canvas in Advanced mode, and receive inline host route hints with opt-in Cloudflare Access probing in Simple mode.\n- **Native Cloudflare Access SSH node:** connect directly to SSH hosts behind Cloudflare Access using browser sign-in or Service Tokens without requiring an external `cloudflared` binary.\n- **Cross-platform userspace Tailscale and Tailcat transport:** built-in userspace Tailscale networking with per-server",
+          "minOSVersion": "15.0",
+          "buildVersion": "2129",
+          "buildNumber": "2129"
+        },
+        {
+          "version": "1.0.2072",
+          "date": "2026-12-08T09:08:13Z",
+          "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2072/ServerBox_v1.0.2072_NoSign.ipa",
+          "size": 53730517,
+          "localizedDescription": "### Added\n\n- **Built-in file previews and high-performance editor:** preview images, SVGs, archives, structured files and large text files directly in the file browser; lifted the 1 MB editor size limit with chunked reading, Rust incremental syntax highlighting, and owner/ACL/xattr preservation on save.\n- **Desktop launch at login and start minimized to tray:** launch ServerBox automatically on system startup and optionally start minimized to the system tray on desktop platforms.\n- **Terminal palette studio, built-in palettes and import/export:** added curated built-in terminal palettes with d",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.2028",
+          "date": "2026-12-04T09:16:20Z",
+          "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2028/ServerBox_v1.0.2028_NoSign.ipa",
+          "size": 51088031,
+          "localizedDescription": "### Added\n\n- **Mosh terminal transport:** connect to interactive shells over Mosh's UDP transport with local echo prediction, link-health indicators and network roaming support.\n- **Reusable SSH proxies:** create, manage and reuse SOCKS5 and HTTP CONNECT proxies (with optional authentication and URI import) directly from the server editor's SSH route section, including on jump hosts.\n- **Post-quantum SSH and expanded key generation:** support `mlkem768x25519-sha256`, extended post-quantum key exchange and `ssh-mldsa44-ed25519` keys, plus ECDSA P-384 and P-521 key generation and native ECDH.\n- ",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/agent.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/container.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/files.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/remote-desktop.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/terminal.webp"
+      ]
     },
     {
       "name": "Shirox",
@@ -7721,6 +7821,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.15",
+          "date": "2026-12-17T14:57:07Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.15/ZEENO-1.0.15-unsigned.ipa",
+          "size": 26808473,
+          "localizedDescription": "# ZEENO 1.0.15（Build 20）\n\n## 全屏数字仪表 · 32 套主题\n\n- 全屏数字仪表新增 32 套可切换主题：**极核经典 + 31 套 NinebotDash 风格主题**，覆盖运动霓虹、赛道遥测、极简高亮、Moto Sport、超维引擎、流萤 · 萨姆、自由高达 · X10A、钛曜巨盘、极光弦澜、曲速穿梭、全屏地图、战机导航、超跑座舱、脉冲档域等官方与社区作品。\n- 新增 `DashboardThemeCatalog` 主题目录与横向主题选择器，主题切换后即时生效，无需重启投屏；选择会持久保存。\n- 新增大量主题立绘与贴图资源：蓝色大肥鱼、哈吉喵、傲娇大小姐、流萤 · 萨姆、自由高达 · X10A、六星通缉 SIX STARS 等主题的多形态角色素材。\n- 曲速穿梭与极光弦澜在行驶 / 动画状态下按 10Hz 刷新仪表缓存，动画更顺滑。\n\n## 胎压监测接入仪表\n\n- 全屏仪表新增胎压显示：经典仪表顶部信息条增加前 / 后胎压读数，各主题仪表增加胎压条与胎压告警角标。\n- 胎压异常高亮：胎压低于 1.8 bar、高于 3.2 bar，或传感器上报告警时，对应前 / 后轮读数、告警角标与仪表边框变为警示色，并显示「前轮胎压偏低 / 偏高」「后轮胎压偏低 / 偏高」「前后胎压异常」「胎压告警」等提示。\n- AppModel 将官方胎压接口与车辆详情回退数据同",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.14",
           "date": "2026-12-17T12:05:05Z",
           "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.14/ZEENO-1.0.14-unsigned.ipa",
@@ -7734,14 +7842,6 @@
           "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.13/ZEENO-1.0.13-unsigned.ipa",
           "size": 15711059,
           "localizedDescription": "# ZEENO 1.0.13\n\n## 车辆数据\n- 电机与驾驶辅助新增：转把电压、能量回收状态、自动驻车、刹车断电、陡坡缓降设置。\n- 电池组新增：电芯最高/最低温度、计量器温度、循环次数、允许充电、电池禁用；新增 13 串电芯单体电压、最高/最低单体序号与单体压差。\n- 新增三相电压/电流（U/V/W 相）显示，以及坐垫感应、倒车/推车状态、保养剩余天数、后雷达模式/状态、BSD/RCW 状态。\n- 补全相关协议解析：`0x59` 电机扩展字段、`0x49` 计量器温度、`0x81` 单体电压/坐垫感应、`0x8B` 后雷达状态。\n\n## 全屏仪表\n- 电池卡片新增电芯最高/最低温度显示与电芯单体压差 ΔV（按阈值变色）。\n- 速度表下方新增状态角标条：自动驻车、刹车断电、能量回收、后雷达状态。\n\n## 版本\n- 版本号 1.0.13（Build 18）。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.12",
-          "date": "2026-12-17T09:34:55Z",
-          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.12/ZEENO-1.0.12-unsigned.ipa",
-          "size": 15682735,
-          "localizedDescription": "# ZEENO 1.0.12\n\n## 优化\n- 全屏仪表新增控制器温度与电机温度上下叠放显示（控温 / 电机），按温度阈值变色提示；气温区域位置同步微调。\n- 版本号 1.0.12（Build 17）。",
           "minOSVersion": "16.0"
         }
       ]
@@ -7867,10 +7967,10 @@
       "versions": [
         {
           "version": "2.12.2",
-          "date": "2026-12-16T06:56:49Z",
-          "downloadURL": "https://github.com/yiqun07/hawei-toolbox-ios/releases/download/v2.12.2-beta.27/Hawei-iOS-2.12.2-27-unsigned.ipa",
-          "size": 6229579,
-          "localizedDescription": "# 哈威工具箱 iOS 2.12.2 测试版（构建 27）\n\n适用于 iOS / iPadOS 17 及以上。请从 Assets 下载 **Hawei-iOS-2.12.2-27-unsigned.ipa**，核对 SHA-256 后自行签名安装。测试版连接正式社区。\n\n**社区服务提示**　12 月 16 日测试时，社区服务额度已用尽，老师评价、课程评价和生活点评列表暂时无法加载。若遇到「服务器开小差了」，请等服务恢复后重试，无需重装应用。\n\n### 设置首页\n\n- 打开设置就能登录或切换社区账号，查看称号、贡献值、消息与我的评价，也能直接修改资料和提交反馈。管理入口仍按当前账号的权限显示。\n- 首页卡片、卡片编辑列表和「更多功能」移除「社区账号」。升级时保留其余卡片的顺序。社区有未读消息或待处理事项时，设置按钮上显示红点。\n- 移除 App 设置内的「功能开关」和「数据管理」分组。原有数据不受影响，功能开关仍可在 iOS 系统设置中调整。\n- 显示模式移至设置下方，保留跟随系统、浅色和深色。检查更新可直接打开 GitHub Releases。\n\n### 验证范围\n\n已完成 iOS 设备版和模拟器编译，以及离线账号切换、角色权限、卡片迁移、社区评价和导航测试。未使用真实账号联调，未在真机签名安装。\n\n[完整更新记录](https://github.com/yiqun07/hawe",
+          "date": "2026-12-17T21:13:19Z",
+          "downloadURL": "https://github.com/yiqun07/hawei-toolbox-ios/releases/download/v2.12.2-beta.28/Hawei-iOS-2.12.2-28-unsigned.ipa",
+          "size": 6763178,
+          "localizedDescription": "适用于 iOS / iPadOS 17 及以上。请在 Assets 下载以 .ipa 结尾的文件，核验 SHA-256 后自行签名安装。\n\n- 哈小工已拆分为独立 App。工具箱移除了哈小工功能卡、学校账号入口、系统功能开关和日程小组件。\n- 现有首页布局跳过旧卡片，保留其余卡片顺序。图书馆预约和下载管理仍可使用，旧目录中的下载文件仍可读取。\n- 两个 App 使用独立的本机存储。旧版学校登录状态、已导入的课表和个人日程不会自动转入新 App。需要时请在升级前先保存个人日程，独立版需重新登录并同步。\n\n已通过设备版与模拟器编译、离线回归和 IPA 隐私检查。未在真实设备验证签名与校园登录。",
           "minOSVersion": "17.0",
           "buildVersion": "27",
           "buildNumber": "27"
@@ -7889,13 +7989,13 @@
       "versions": [
         {
           "version": "2.0.7",
-          "buildVersion": "119351",
-          "date": "2026-12-16",
-          "localizedDescription": "🧪 预发布 app-pre-release（2026-12-16）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- 2c64148 docs: 精简 2.0.7+119 更新日志并更新实机验证状态\n- 0ff5102 perf(webdav): 压缩同步数据，合并播放进度上传并减少重复下载\n- 6580df5 fix(ui): 恢复传统底栏布局，调整悬浮底栏尺寸并修复玻璃预览错位\n- 4f79714 fix(ui): 修复顶底栏不透明度保存、触控范围与玻璃采样问题\n- b7fcd53 feat(ui): 手机端新增底栏自定义选项与追剧/历史渐变磨砂顶栏\n- 89177e8 fix(danmaku): 无屏蔽词时隐藏已屏蔽计数提示并避免无效弹幕重建\n- 86241ca fix(ui): 修复全面屏手势下玻璃底栏收起时被提前截断的问题\n- f6175eb feat(ui): 为液态玻璃底栏加入按压透镜与弹性拖动，优化镜沿折射\n- 0846066 perf(ui): 优化液态玻璃底栏切换与站源菜单开合流畅度\n- 3bf78ba feat(danmaku): 新增独立屏蔽开关并改进屏蔽词管理\n- 5b2a4c7 feat(ui): refine adaptive navigation, glass dock and playback controls\n- 349cc31 f",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261217.2c64148-ios-unsigned.ipa",
-          "size": 55234695,
+          "buildVersion": "119352",
+          "date": "2026-12-17",
+          "localizedDescription": "🧪 预发布 app-pre-release（2026-12-17）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- a82a327 docs: 红果弹幕表情已通过实机验证，移除开发快照标记（#361）\n- 4090745 test(danmaku): 分开校验连续表情解析与资源文件名，精简更新日志（#361）\n- b219cb6 fix(playback): 补充播放打开失败及 Windows 临时目录和纹理诊断（#360）\n- 2c64148 docs: 精简 2.0.7+119 更新日志并更新实机验证状态\n- 0ff5102 perf(webdav): 压缩同步数据，合并播放进度上传并减少重复下载\n- 6580df5 fix(ui): 恢复传统底栏布局，调整悬浮底栏尺寸并修复玻璃预览错位\n- 4f79714 fix(ui): 修复顶底栏不透明度保存、触控范围与玻璃采样问题\n- cde1a35 feat(danmaku): 补充红果弹幕新增及常见表情图映射\n- b7fcd53 feat(ui): 手机端新增底栏自定义选项与追剧/历史渐变磨砂顶栏\n- 89177e8 fix(danmaku): 无屏蔽词时隐藏已屏蔽计数提示并避免无效弹幕重建\n- 86241ca fix(ui): 修复全面屏手势下玻璃底栏收起时被提前截断的问题\n- f6175eb feat(ui): ",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261218.a82a327-ios-unsigned.ipa",
+          "size": 55496885,
           "minOSVersion": "15.5",
-          "buildNumber": "119351"
+          "buildNumber": "119352"
         },
         {
           "version": "2.0.5",
@@ -7919,9 +8019,9 @@
       "developerName": "Aminark",
       "subtitle": "开源小说阅读器",
       "localizedDescription": "开源 iOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持搜书、书架、本地 TXT/EPUB、离线听书与漫画。应用不提供书源，书源需自行导入。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
       "tintColor": "#28B85F",
-      "category": "books",
+      "category": "utilities",
       "versions": [
         {
           "version": "0.1.25",
@@ -7929,7 +8029,9 @@
           "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.25/legado-ios-v0.1.25-build40-unsigned.ipa",
           "size": 32118834,
           "localizedDescription": "小浣熊阅读 0.1.25（构建 40），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读设置和外观面板在半屏时可直接滚动，改善快速下滑时的回弹和卡顿。修复章节标题上方间距设置不生效的问题。\n- 修复本地 EPUB 点击右边缘时误开菜单的问题。EPUB 阅读现可设置点击区域、翻页动画、外设和音量键翻页。\n- 优化横向滑动和仿真翻页的流畅度，改善高刷新率屏幕上的翻页体验。\n- 修复部分书源登录时提示消息挡住验证码或浏览器弹窗的问题。书源深度测试新增全选、选中失败项和批量删除功能。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "buildVersion": "40",
+          "buildNumber": "40"
         },
         {
           "version": "0.1.24",
@@ -7937,9 +8039,7 @@
           "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.24/legado-ios-v0.1.24-build39-unsigned.ipa",
           "size": 31960557,
           "localizedDescription": "小浣熊阅读 0.1.24（构建 39），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 正文支持简繁转换。长按选中文字后，可以划线、写批注，或为本书添加净化规则。\n- 有声书可以调节播放倍速、定时关闭，也可以按书设置跳过片头和片尾的时长。\n- 在阅读统计的热力图上点选日期，可查看当天的阅读时间轴。\n- 支持用键盘、翻页器或手柄翻页。漫画可选上下滚动、从左往右或从右往左翻页。\n- 改进书源兼容性，支持通过阅读口令导入书源和净化规则。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。此版本尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "minOSVersion": "15.0",
-          "buildVersion": "39",
-          "buildNumber": "39"
+          "minOSVersion": "15.0"
         },
         {
           "version": "0.1.23",
@@ -7949,6 +8049,11 @@
           "localizedDescription": "小浣熊阅读 0.1.23（构建 38），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 适配 iPhone Duo（#29）。进入「外观 → 阅读布局」可选自动、单页或双页。横向半折时，上屏显示正文，下屏保留进度条和阅读工具。\n- 展开、合拢或调整窗口大小时保留阅读位置。双页适用于分页文字，空间不足时会回到单页。书架网格可按宽度自动显示 2 到 6 列，也可保留手动列数。\n- 新增多人朗读，可为不同角色分配音色。书架支持并发追更，正文加载失败时可直接换源。\n\n请下载未签名 IPA，用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已在 iPhone Duo 模拟器验证阅读流程，横折布局使用模拟折痕测试，尚未在真机上验证安装和开合。\n\n应用不提供书源或在线书库，在线阅读请自行导入书源。",
           "minOSVersion": "15.0"
         }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/bookshelf.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/search.webp"
       ]
     },
     {
@@ -7962,27 +8067,27 @@
       "category": "photo-video",
       "versions": [
         {
-          "version": "4.3.0",
-          "date": "2026-12-17T10:26:12Z",
-          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.3.0/LucidaRebuild-ios-4.3.0-unsigned.ipa",
-          "size": 3158454,
-          "localizedDescription": "# 4.3.0 更新说明（iOS，build 59）\n\n## 360° 全景\n\n点黄色拍摄卡片选择方案。原圆圈引导保留，第二种用陀螺仪定位，拍完的照片固定在空间中并显示黄色细框。融合前转动手机可检查覆盖、撤销和补拍。\n\n第三种方案即使在有陀螺仪的 iPhone 上也不启用全景运动传感器。对准正前方拍第一张，按白框向右移动，已拍区域变为橙框。画面位移用于估计转动，弱光、白墙、快速移动时可能漂移，请对准目标后用「定位」校正。网格按镜头视角预留拼接重叠区。\n\n## 拍摄与相册\n\n- 功能面板增加电影影调和 LUT 管理。可选 4 款内置影调，导入 .cube、平铺 LUT 图片或 ZIP，调节强度。电影模式提供调色，没有模拟景深或自动跟焦。\n- 增加智能锐化及标准、增强运动防抖。防抖调用设备支持的采集模式，可能裁切或增加延迟，部分高帧率、双摄规格会降档或关闭。\n- 照片模式长按快门智能连拍，每组最多取 15 帧，松手按边缘清晰度选存一张。要连拍多张实况，请连续点按快门。\n- 实况直接读取采集帧，共用硬件编码和环形缓存。16:9 最高 1920×1080、60 帧/秒，不插帧。请把拍摄规格和单摄实况帧率都设为 60。实际分辨率、帧率取决于机型、比例、采集规格及负载。合成任务排队，低内存或已有 6 张未完成时会提示稍后拍摄。\n- 相册底栏可按住横滑选工具。新增胶片日期、极简角标、居中大标题、",
+          "version": "5.0.0",
+          "date": "2026-12-17T22:11:16Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v5.0.0/LucidaRebuild-ios-5.0.0-unsigned.ipa",
+          "size": 3461299,
+          "localizedDescription": "# 5.0.0 更新说明（iOS，build 62）\n\n## 方案与取景器\n- 在「设置 → 个人方案」分类，点方案可用当前取景设置本机封面、分享配方卡片与 JSON、导出带皮肤和 LUT 的完整 .pack.json。完整包包含自定义素材，仅分享有权分发的素材。封面不外传。旧方案缺少非核心参数时按默认值补齐。\n- 在取景器右上「方案」左右滑动切换，点开可撤销上次应用、查看输出规格和估算等效焦距、切换发热时的帧率策略。可添加并拖动快门、翻转、调色盘、手电筒浮钮。\n- 新增设置搜索。首次引导可实时预览画幅、网格、水平仪和实况标识的示意图，无需提前获取相机权限。\n- 双击主画面翻转镜头，双击双摄小窗仍调整大小。横持时部分按钮和参数跟随转向。主相机使用 iOS 17.2 起支持的系统拍摄事件，短按音量键或兼容的相机控制键触发快门，照片模式长按智能选帧。具体按键由系统和机型决定。\n- iOS 16 及以上提供 3 个桌面与锁屏小组件入口。在个人方案中先绑定入口编号，再添加相应小组件。锁屏进入可能需要解锁。\n\n## 拍摄与保存\n- 专业模式保留对焦峰值、斑马纹、亮度与 RGB 直方图、包围曝光、RAW。支持的机型可另选 Apple ProRAW。增加等效焦距估算，支持系统几何畸变校正的主相机镜头自动启用。\n- 专业模式选择 JPEG，关闭间隔与包围曝光，可拍三焦点独立照片或合成长曝光。柔水 ",
           "minOSVersion": "15.0"
         },
         {
-          "version": "4.2.0",
-          "date": "2026-12-17T04:17:33Z",
-          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.2.0/LucidaRebuild-ios-4.2.0-unsigned.ipa",
-          "size": 2937385,
-          "localizedDescription": "# 4.2.0 更新说明（iOS，build 58）\n\n## 拍摄和相册\n\n- 新拍的普通照片、夜景、专业照片及实况静帧增加 Apple 机型、澄影来源和「在澄影录入」描述。未知机型使用硬件代号。系统「照片」是否展示来源、具体措辞和位置由 iOS 决定。\n- 相册不再限于最近 2000 项。通过拍摄文件名、本机登记记录、照片元数据和旧版澄影 JPEG 随行标记识别来源，匹配时显示橙框。只检查可见项目，来源检查不会主动拉取 iCloud 原件。\n- 普通导入和编辑副本不再自动登记为新拍摄。旧文件如果已被改名、去除标识、丢失本机记录，可能无法识别。旧版导出标识只证明经澄影处理，不能据此鉴定原始拍摄设备。\n\n## 360° 全景\n\n- 列表右上角改为「选择」。选择多个项目后，可导出完整 .sphere 工程或全景图片、系统分享，也可确认后批量删除本机项目。原来的导入卡片保留。\n- 拍摄页的玻璃镜头栏可点击或长按滑动选择。已有拍摄帧时切镜头仍需确认。旧系统使用毛玻璃效果。\n- 快门旁的「撤销」更醒目。拍齐后保留最后一张的撤销机会，点「完成」开始拼接。\n\n## 版本更新\n\n- 顶栏改为「设置」。在「设置 → 版本更新」点「检查更新」，查看正式版说明。发现新版可稍后更新或立即下载，校验成功后打开「文件」保存。IPA 需自行签名安装。\n- 公共更新源使用本仓库 Releases 的最新正式版，仅",
+          "version": "4.4.0",
+          "date": "2026-12-17T18:04:21Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.4.0/LucidaRebuild-ios-4.4.0-unsigned.ipa",
+          "size": 3280015,
+          "localizedDescription": "# 4.4.0 更新说明（iOS，build 61）\n\n## 首次使用引导\n\n- 首次安装打开澄影时，可以选择日常拍摄、流畅运动或高清细节，再设置画幅、照片格式、网格线、水平仪、实况和界面风格。相机和麦克风权限在进入相机时申请。\n- 每一步右上角都能「跳过」。只有点「保存并开始拍摄」才会写入本轮选择，跳过使用默认设置。已完成或跳过后，正常启动和覆盖升级不再显示。\n- 旧版用户通过本机设置或运行记录识别。彻底删除应用和数据后重新安装会再次引导。iOS 的「卸载 App」会保留数据，重新安装后也会保留引导状态。\n- 已有方案的用户可以在引导首页直接导入 JSON，选择「保存并应用」后进入相机。\n\n## 个人方案\n\n- 进入「设置 → 个人方案」可保存多套具名方案。点选方案可以应用、更新、重命名、导出 JSON 或删除。删除方案不改变当前相机设置。\n- 可直接导出当前设置，或从「文件」选择澄影 JSON。导入前检查格式、大小、设置范围和排列顺序，并预览主要拍摄规格。同名方案会自动另存，支持「仅保存」和「保存并应用」。\n- 方案包含拍摄规格、单摄与双摄配置、实况、取景辅助、前后摄调色、滤镜、电影强度、防抖、锐化、外观、面板与调色盘顺序，以及已保存的兼容专业预设。应用含专业预设的方案会替换本机专业预设。\n- JSON 不包含照片、视频、日志、权限、更新地址或引导状态。自定义皮肤和 LUT 只",
           "minOSVersion": "15.0"
         },
         {
-          "version": "4.1.0",
-          "date": "2026-12-17T04:06:46Z",
-          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.1.0/LucidaRebuild-ios-4.1.0-unsigned.ipa",
-          "size": 2886868,
-          "localizedDescription": "# 4.1.0 更新说明（iOS，build 57）\n\n## 拍摄\n\n- 专业模式先等待主相机让出摄像头，再启动独立预览。顶部切换照片、视频与 P / EV / S / M。下方按对焦、白平衡、曝光、辅助、拍摄分组，保留原有变焦滑杆。小屏可在参数区内滚动。\n- 修正专业模式 JPEG 拍摄时 LOG 曲线的控制点设置。切换到视频时关闭间隔拍摄。\n- 后摄达到长焦小窗阈值后，左上角显示裁切前的画面，黄框标出当前视野。小窗最长边 480 像素，最高 15 帧/秒。小窗与主画面共用同一路后摄，高倍率下使用数字裁切，清晰度取决于镜头和视频输入分辨率。\n- 在主相机切到「夜景」，握稳手机再按快门。最多对齐 6 帧，排除大幅位移的帧，降噪并提升暗部。仅一帧可用时改为单帧处理。输出 JPEG，最长边约 2560 像素。移动的人物可能有重影。\n- 保留 4.0.7 的设置页和全景修复，同步全景预览的 Swift 编译兼容性修正。\n\n## 相册\n\n- 点开照片，底部玻璃工具栏提供编辑、调色盘、滤镜影调、空间重构、信息和删除。「更多」里可分享、加马赛克、加水印、修复、扩图和管理模型。\n- 编辑支持裁剪、旋转、翻转、拉直、曝光、色彩、锐度和降噪。调色盘可选风格、质感和颗粒。按住对比查看原片，另存副本不会覆盖原件。\n- 基础编辑、调色盘、滤镜支持照片、实况和视频。视频用首帧预览，保存时处理整段。局部修复、",
+          "version": "4.3.1",
+          "date": "2026-12-17T16:46:36Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.3.1/LucidaRebuild-ios-4.3.1-unsigned.ipa",
+          "size": 3202577,
+          "localizedDescription": "# 4.3.1 更新说明（iOS，build 60）\n\n## 专业模式\n\n- 取景区右上角新增常驻「重置」。清除手动曝光、焦点、白平衡、变焦、辅助叠层、间隔和包围拍摄等设置，已保存的预设保留。\n- 修复手动白平衡偏绿。按相机实际白平衡增益换算色温与色调，对焦和白平衡可分别恢复自动。切换曝光档位不再同时锁定对焦和白平衡。\n- P 使用自动曝光，EV 调补偿，S 固定快门并依据测光调整 ISO，M 手调快门和 ISO。滑块按设备范围和档位启用。新增中央和点按取景测光，调整预设恢复、格式限制及 120 fps 模式切换。\n\n## 360° 全景\n\n- 取景圆圈平滑跟随，相机实际拍摄方向独立记录。降低手抖造成的跳动，收紧自动快门的稳定条件。\n- 拼接前对重叠区域做纹理匹配，联合校正各张照片的角度。天顶和天底只融合一次。排除极暗及过曝像素对曝光匹配的干扰，颜色冲突明显的区域优先保留较居中的画面，减少双影。\n- 高质量拼接需要更多时间。近距离物体、移动人物和大面积白墙仍可能错位。建议尽量绕镜头中心转动，保持拍摄位置不变。\n\n## 界面和相册\n\n- 更新说明改为分段滚动列表，标题和操作按钮固定。移除玻璃透明度、折射强度和宽度调节，支持的系统优先使用苹果原生液态玻璃。\n- 移除多功能面板的「空间重构」「AI 扩图」和相册底栏的立方体按钮。相册「更多」里的扩图工具保留。\n- 模型下载显示进度条、百分",
           "minOSVersion": "15.0"
         }
       ]

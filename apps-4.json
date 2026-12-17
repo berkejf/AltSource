@@ -1,19 +1,62 @@
 {
   "name": "热门应用源④",
   "subtitle": "第 4 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 210 个，按更新频率分成 5 个源，这里是第 4 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 212 个，按更新频率分成 5 个源，这里是第 4 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.4",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.dtl21.Recon-Bolt",
     "com.reelflow.app",
     "com.wm0104.RepoPocket",
     "com.neogamelab.neostation",
-    "pro.areu.rich4",
-    "com.roamcontrol"
+    "pro.areu.rich4"
   ],
   "apps": [
+    {
+      "name": "Recon Bolt Revived",
+      "bundleIdentifier": "com.dtl21.Recon-Bolt",
+      "developerName": "TMaume",
+      "subtitle": "Open-source Valorant companion for iOS",
+      "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
+      "tintColor": "#BE2789",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.6",
+          "date": "2026-12-15T00:56:58Z",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-NoWidgets.ipa",
+          "size": 118769055,
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.6-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.6-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recomme",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.5.2",
+          "date": "2026-12-14T15:56:21Z",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.5.2/Recon_Bolt-v2.5.2-NoWidgets.ipa",
+          "size": 108724322,
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.5.2-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets and Live Activities extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.5.2-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Wi",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.5.1",
+          "date": "2026-12-09T00:22:47Z",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.5.1/Recon_Bolt-v2.5.1-NoWidgets.ipa",
+          "size": 105759872,
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.5.1-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available.\n> - **`Recon_Bolt-v2.5.1-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recommended for free Apple ID sideloading if you want to save App IDs within the 10-App-ID weekly limit.\n\nF",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/match-summary.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
+      ]
+    },
     {
       "name": "ReelFlow",
       "bundleIdentifier": "com.reelflow.app",
@@ -312,6 +355,52 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "ServerBox",
+      "bundleIdentifier": "com.lollipopkit.toolbox",
+      "developerName": "lollipopkit",
+      "subtitle": "Monitor and manage Linux, Unix, and Windows servers",
+      "localizedDescription": "A cross-platform toolbox for monitoring and managing Linux, Unix, and Windows servers. It brings live metrics, SSH/Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent together in one app.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
+      "tintColor": "#30D36F",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2129",
+          "date": "2026-12-16T15:39:08Z",
+          "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2129/ServerBox_v1.0.2129_NoSign.ipa",
+          "size": 63395874,
+          "localizedDescription": "### Added\n\n- **Unified connection routing and visual topology canvas:** manage reusable route nodes and credentials across servers, edit multi-hop and failover paths on a visual canvas in Advanced mode, and receive inline host route hints with opt-in Cloudflare Access probing in Simple mode.\n- **Native Cloudflare Access SSH node:** connect directly to SSH hosts behind Cloudflare Access using browser sign-in or Service Tokens without requiring an external `cloudflared` binary.\n- **Cross-platform userspace Tailscale and Tailcat transport:** built-in userspace Tailscale networking with per-server",
+          "minOSVersion": "15.0",
+          "buildVersion": "2129",
+          "buildNumber": "2129"
+        },
+        {
+          "version": "1.0.2072",
+          "date": "2026-12-08T09:08:13Z",
+          "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2072/ServerBox_v1.0.2072_NoSign.ipa",
+          "size": 53730517,
+          "localizedDescription": "### Added\n\n- **Built-in file previews and high-performance editor:** preview images, SVGs, archives, structured files and large text files directly in the file browser; lifted the 1 MB editor size limit with chunked reading, Rust incremental syntax highlighting, and owner/ACL/xattr preservation on save.\n- **Desktop launch at login and start minimized to tray:** launch ServerBox automatically on system startup and optionally start minimized to the system tray on desktop platforms.\n- **Terminal palette studio, built-in palettes and import/export:** added curated built-in terminal palettes with d",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.2028",
+          "date": "2026-12-04T09:16:20Z",
+          "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2028/ServerBox_v1.0.2028_NoSign.ipa",
+          "size": 51088031,
+          "localizedDescription": "### Added\n\n- **Mosh terminal transport:** connect to interactive shells over Mosh's UDP transport with local echo prediction, link-health indicators and network roaming support.\n- **Reusable SSH proxies:** create, manage and reuse SOCKS5 and HTTP CONNECT proxies (with optional authentication and URI import) directly from the server editor's SSH route section, including on jump hosts.\n- **Post-quantum SSH and expanded key generation:** support `mlkem768x25519-sha256`, extended post-quantum key exchange and `ssh-mldsa44-ed25519` keys, plus ECDSA P-384 and P-521 key generation and native ECDH.\n- ",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/agent.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/container.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/files.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/remote-desktop.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/terminal.webp"
+      ]
     },
     {
       "name": "Shirox",
@@ -1749,83 +1838,6 @@
           "minOSVersion": "17.0",
           "buildNumber": "9.49.2"
         }
-      ]
-    },
-    {
-      "name": "ZEENO",
-      "bundleIdentifier": "local.zynpj.jihe",
-      "developerName": "85162262",
-      "subtitle": "极核 CarPlay 接收端",
-      "localizedDescription": "极核 AE5i Pro 的同机 CarPlay 接收端与仪表推流工具（iOS 16+）。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/85162262/ZEENO/main/source/icon.png",
-      "tintColor": "#30BAAE",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.14",
-          "date": "2026-12-17T12:05:05Z",
-          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.14/ZEENO-1.0.14-unsigned.ipa",
-          "size": 15711790,
-          "localizedDescription": "# ZEENO 1.0.14\n\n## 全屏仪表\n- 顶部时钟右侧新增环境气温显示（气温 ℃），与左侧 OBD 状态胶囊对称排布；无天气数据时显示 `--`。\n- 全屏数字仪表固定使用纯深色主题底色，不再叠加自定义壁纸，保证读数清晰。\n- 修复无效 SOH = 0 时仍显示 `SOH 0%` 的问题，现自动隐藏。\n\n## 协议与数据\n- 锂电池协议将 `SOH = 0` 视为无效值，不再显示 `SOH 0%`。\n- 电芯最高/最低温度原始值 `0` 也按无效处理，避免显示异常低温。\n\n## 版本\n- 版本号 1.0.14（Build 19）。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.13",
-          "date": "2026-12-17T11:12:40Z",
-          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.13/ZEENO-1.0.13-unsigned.ipa",
-          "size": 15711059,
-          "localizedDescription": "# ZEENO 1.0.13\n\n## 车辆数据\n- 电机与驾驶辅助新增：转把电压、能量回收状态、自动驻车、刹车断电、陡坡缓降设置。\n- 电池组新增：电芯最高/最低温度、计量器温度、循环次数、允许充电、电池禁用；新增 13 串电芯单体电压、最高/最低单体序号与单体压差。\n- 新增三相电压/电流（U/V/W 相）显示，以及坐垫感应、倒车/推车状态、保养剩余天数、后雷达模式/状态、BSD/RCW 状态。\n- 补全相关协议解析：`0x59` 电机扩展字段、`0x49` 计量器温度、`0x81` 单体电压/坐垫感应、`0x8B` 后雷达状态。\n\n## 全屏仪表\n- 电池卡片新增电芯最高/最低温度显示与电芯单体压差 ΔV（按阈值变色）。\n- 速度表下方新增状态角标条：自动驻车、刹车断电、能量回收、后雷达状态。\n\n## 版本\n- 版本号 1.0.13（Build 18）。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.12",
-          "date": "2026-12-17T09:34:55Z",
-          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.12/ZEENO-1.0.12-unsigned.ipa",
-          "size": 15682735,
-          "localizedDescription": "# ZEENO 1.0.12\n\n## 优化\n- 全屏仪表新增控制器温度与电机温度上下叠放显示（控温 / 电机），按温度阈值变色提示；气温区域位置同步微调。\n- 版本号 1.0.12（Build 17）。",
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "ZFeed",
-      "bundleIdentifier": "com.mcxen.ZFeed",
-      "developerName": "mcxen",
-      "subtitle": "轻量、纯净的多源 RSS 阅读器",
-      "localizedDescription": "支持本地 RSS、Feedly 与 Inoreader 的多源 RSS 阅读器：原生富文本排版、离线公式、无图模式、e-ink 阅读、宽屏双栏，支持 OPML 导入导出与 PDF / Markdown 导出。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
-      "tintColor": "#2ED5D5",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.0.5",
-          "date": "2026-12-16T04:31:00Z",
-          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.5/zfeed-v0.0.5-unsigned.ipa",
-          "size": 16383437,
-          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\r\n\r\n<!-- Release notes generated using configuration in .github/release.yml at ed4783888172c4a58f9d89042e692b91c5b8ba4e -->\r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.4...v0.0.5",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.0.4",
-          "date": "2026-12-02T13:37:32Z",
-          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
-          "size": 16381006,
-          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\n\n<!-- Release notes generated using configuration in .github/release.yml at 0ef57326d263d5bfa67963fd9e77e9c6379b57c7 -->\n\n\n\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.3...v0.0.4",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.0.3",
-          "date": "2026-12-01T09:07:11Z",
-          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.3/zfeed-v0.0.3-unsigned.ipa",
-          "size": 16377538,
-          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\n\n<!-- Release notes generated using configuration in .github/release.yml at 3d5feaf5a2a5ba28cb0f18be7b8a1dd0cc28d630 -->\n\n## What's Changed\n### Other changes\n* [ImgBot] Optimize images by @imgbot[bot] in https://github.com/mcxen/ZFeed/pull/1\n* chore(deps): bump the npm-patch-updates group across 1 directory with 175 updates by @dependabot[bot] in https://github.com/mcxen/ZFeed/pull/2\n\n## New Contr",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
       ]
     }
   ],
