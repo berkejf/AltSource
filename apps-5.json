@@ -1,60 +1,19 @@
 {
   "name": "热门应用源⑤",
   "subtitle": "第 5 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 211 个，按更新频率分成 5 个源，这里是第 5 个（11 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 210 个，按更新频率分成 5 个源，这里是第 5 个（10 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.5",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
-    "com.mcxen.ZFeed",
     "com.ifeelok.zvstudio",
     "io.github.funkeyyou.zaix",
     "dev.hitwh.toolbox.ios",
+    "com.yingshib.xg",
     "com.epiboly.legado"
   ],
   "apps": [
-    {
-      "name": "ZFeed",
-      "bundleIdentifier": "com.mcxen.ZFeed",
-      "developerName": "mcxen",
-      "subtitle": "轻量、纯净的多源 RSS 阅读器",
-      "localizedDescription": "支持本地 RSS、Feedly 与 Inoreader 的多源 RSS 阅读器：原生富文本排版、离线公式、无图模式、e-ink 阅读、宽屏双栏，支持 OPML 导入导出与 PDF / Markdown 导出。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
-      "tintColor": "#2ED5D5",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.0.5",
-          "date": "2026-12-16T04:31:00Z",
-          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.5/zfeed-v0.0.5-unsigned.ipa",
-          "size": 16383437,
-          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\r\n\r\n<!-- Release notes generated using configuration in .github/release.yml at ed4783888172c4a58f9d89042e692b91c5b8ba4e -->\r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.4...v0.0.5",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.0.4",
-          "date": "2026-12-02T13:37:32Z",
-          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
-          "size": 16381006,
-          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\n\n<!-- Release notes generated using configuration in .github/release.yml at 0ef57326d263d5bfa67963fd9e77e9c6379b57c7 -->\n\n\n\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.3...v0.0.4",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.0.3",
-          "date": "2026-12-01T09:07:11Z",
-          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.3/zfeed-v0.0.3-unsigned.ipa",
-          "size": 16377538,
-          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\n\n<!-- Release notes generated using configuration in .github/release.yml at 3d5feaf5a2a5ba28cb0f18be7b8a1dd0cc28d630 -->\n\n## What's Changed\n### Other changes\n* [ImgBot] Optimize images by @imgbot[bot] in https://github.com/mcxen/ZFeed/pull/1\n* chore(deps): bump the npm-patch-updates group across 1 directory with 175 updates by @dependabot[bot] in https://github.com/mcxen/ZFeed/pull/2\n\n## New Contr",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
-      ]
-    },
     {
       "name": "ZV Studio",
       "bundleIdentifier": "com.ifeelok.zvstudio",
@@ -146,6 +105,42 @@
       ]
     },
     {
+      "name": "小果影视",
+      "bundleIdentifier": "com.yingshib.xg",
+      "developerName": "Xanerix",
+      "subtitle": "多平台短剧影视客户端",
+      "localizedDescription": "Flutter 编写的短剧与影视客户端，包含全部站源并可在设置里逐个开关。支持追剧、观看记录、多用户、本地下载与备份。站源可用性取决于源站与网络状况。",
+      "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/app-pre-release/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#3350D0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.0.7",
+          "buildVersion": "119351",
+          "date": "2026-12-16",
+          "localizedDescription": "🧪 预发布 app-pre-release（2026-12-16）\n\n相对正式版 app-v2.0.6-118 的近期提交：\n\n- 2c64148 docs: 精简 2.0.7+119 更新日志并更新实机验证状态\n- 0ff5102 perf(webdav): 压缩同步数据，合并播放进度上传并减少重复下载\n- 6580df5 fix(ui): 恢复传统底栏布局，调整悬浮底栏尺寸并修复玻璃预览错位\n- 4f79714 fix(ui): 修复顶底栏不透明度保存、触控范围与玻璃采样问题\n- b7fcd53 feat(ui): 手机端新增底栏自定义选项与追剧/历史渐变磨砂顶栏\n- 89177e8 fix(danmaku): 无屏蔽词时隐藏已屏蔽计数提示并避免无效弹幕重建\n- 86241ca fix(ui): 修复全面屏手势下玻璃底栏收起时被提前截断的问题\n- f6175eb feat(ui): 为液态玻璃底栏加入按压透镜与弹性拖动，优化镜沿折射\n- 0846066 perf(ui): 优化液态玻璃底栏切换与站源菜单开合流畅度\n- 3bf78ba feat(danmaku): 新增独立屏蔽开关并改进屏蔽词管理\n- 5b2a4c7 feat(ui): refine adaptive navigation, glass dock and playback controls\n- 349cc31 f",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261217.2c64148-ios-unsigned.ipa",
+          "size": 55234695,
+          "minOSVersion": "15.5",
+          "buildNumber": "119351"
+        },
+        {
+          "version": "2.0.5",
+          "buildVersion": "117",
+          "date": "2026-11-30",
+          "localizedDescription": "更新内容：\n\n- 扩展通用站源账号登录接口，声明 account 能力的站源均可在模块页和播放页直接登录与退出，支持自定义表单字段及滑块验证（#280，开发快照，需在实机验证）。\n- 青空站源账号登录自动完成滑块验证，自动验证失败时回退手动拖动。\n- 安装或更新支持游客账号的站源（如青空）时若未登录，自动用设备号注册游客账号并登录，失败时可手动登录。\n- 修复 macOS 跨应用切回窗口单击直接穿透触发暂停/播放，以及播放页方向键与空格等快捷键因焦点丢失间歇失效的问题（#283，macOS 切窗交互为开发快照，需在 macOS 实机验证）。\n- Windows 设置 › 播放 的「窗口置顶」下方新增「小窗置顶」开关，可关闭小窗强制置顶（#273）。\n- 最近搜索保存上限由 20 条提高至 100 条，并纳入 WebDAV 多端双向同步（#278）。\n- 设置 › 外观 的「在主页显示模糊封面按钮」「模糊所有界面的封面」默认开启，「开屏自动模糊封面」默认设为「仅限制级」。\n- 普通用户新增「允许浏览发现与搜索」权限开关，关闭后隐藏发现页与搜索，仅可观看追剧和观看记录中的剧集；管理员可在剧集详情页直接「为其他用户追剧」（#285）。\n- Android 新增蓝牙鼠标与空中飞鼠右键及侧键返回支持，电视模式自动隐藏系统状态栏，电视模式播放页支持单击切换控制栏、双击暂停/播放与进度条点击拖动",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.5-117/guoapp-2.0.5%2B117-ios-unsigned.ipa",
+          "size": 34755551,
+          "minOSVersion": "15.1",
+          "buildNumber": "117"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "小浣熊阅读",
       "bundleIdentifier": "com.epiboly.legado",
       "developerName": "Aminark",
@@ -194,6 +189,14 @@
       "category": "photo-video",
       "versions": [
         {
+          "version": "4.3.0",
+          "date": "2026-12-17T10:26:12Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.3.0/LucidaRebuild-ios-4.3.0-unsigned.ipa",
+          "size": 3158454,
+          "localizedDescription": "# 4.3.0 更新说明（iOS，build 59）\n\n## 360° 全景\n\n点黄色拍摄卡片选择方案。原圆圈引导保留，第二种用陀螺仪定位，拍完的照片固定在空间中并显示黄色细框。融合前转动手机可检查覆盖、撤销和补拍。\n\n第三种方案即使在有陀螺仪的 iPhone 上也不启用全景运动传感器。对准正前方拍第一张，按白框向右移动，已拍区域变为橙框。画面位移用于估计转动，弱光、白墙、快速移动时可能漂移，请对准目标后用「定位」校正。网格按镜头视角预留拼接重叠区。\n\n## 拍摄与相册\n\n- 功能面板增加电影影调和 LUT 管理。可选 4 款内置影调，导入 .cube、平铺 LUT 图片或 ZIP，调节强度。电影模式提供调色，没有模拟景深或自动跟焦。\n- 增加智能锐化及标准、增强运动防抖。防抖调用设备支持的采集模式，可能裁切或增加延迟，部分高帧率、双摄规格会降档或关闭。\n- 照片模式长按快门智能连拍，每组最多取 15 帧，松手按边缘清晰度选存一张。要连拍多张实况，请连续点按快门。\n- 实况直接读取采集帧，共用硬件编码和环形缓存。16:9 最高 1920×1080、60 帧/秒，不插帧。请把拍摄规格和单摄实况帧率都设为 60。实际分辨率、帧率取决于机型、比例、采集规格及负载。合成任务排队，低内存或已有 6 张未完成时会提示稍后拍摄。\n- 相册底栏可按住横滑选工具。新增胶片日期、极简角标、居中大标题、",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "4.2.0",
           "date": "2026-12-17T04:17:33Z",
           "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.2.0/LucidaRebuild-ios-4.2.0-unsigned.ipa",
@@ -208,64 +211,8 @@
           "size": 2886868,
           "localizedDescription": "# 4.1.0 更新说明（iOS，build 57）\n\n## 拍摄\n\n- 专业模式先等待主相机让出摄像头，再启动独立预览。顶部切换照片、视频与 P / EV / S / M。下方按对焦、白平衡、曝光、辅助、拍摄分组，保留原有变焦滑杆。小屏可在参数区内滚动。\n- 修正专业模式 JPEG 拍摄时 LOG 曲线的控制点设置。切换到视频时关闭间隔拍摄。\n- 后摄达到长焦小窗阈值后，左上角显示裁切前的画面，黄框标出当前视野。小窗最长边 480 像素，最高 15 帧/秒。小窗与主画面共用同一路后摄，高倍率下使用数字裁切，清晰度取决于镜头和视频输入分辨率。\n- 在主相机切到「夜景」，握稳手机再按快门。最多对齐 6 帧，排除大幅位移的帧，降噪并提升暗部。仅一帧可用时改为单帧处理。输出 JPEG，最长边约 2560 像素。移动的人物可能有重影。\n- 保留 4.0.7 的设置页和全景修复，同步全景预览的 Swift 编译兼容性修正。\n\n## 相册\n\n- 点开照片，底部玻璃工具栏提供编辑、调色盘、滤镜影调、空间重构、信息和删除。「更多」里可分享、加马赛克、加水印、修复、扩图和管理模型。\n- 编辑支持裁剪、旋转、翻转、拉直、曝光、色彩、锐度和降噪。调色盘可选风格、质感和颗粒。按住对比查看原片，另存副本不会覆盖原件。\n- 基础编辑、调色盘、滤镜支持照片、实况和视频。视频用首帧预览，保存时处理整段。局部修复、",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "4.0.7",
-          "date": "2026-12-16T17:31:59Z",
-          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.0.7/LucidaRebuild-ios-4.0.7-unsigned.ipa",
-          "size": 2768882,
-          "localizedDescription": "# 4.0.7 更新说明（iOS，build 56）\n\n本次更新修复打开设置时的闪退，改进 360° 全景的方向提示、手动拍照和镜头切换。保留原 Bundle ID，支持 iOS 15 及以上版本。\n\n## 下载与安装\n\n在本发行版下方的 **Assets（资产）** 下载。该 IPA 是未签名测试包，不是可直接安装的 App Store 版本。\n\n- `LucidaRebuild-ios-4.0.7-unsigned.ipa` 由 Xcode 按 Release 配置构建，安装前需自行签名。\n- `LucidaRebuild-ios-4.0.7.zip` 是同一提交的完整工程，包含隐藏的 GitHub 工作流和 XcodeGen 配置。解压后可在 Mac 上运行 `xcodegen generate`。\n- `LucidaRebuild-ios-4.0.7-CHANGES.md` 是更新说明和测试清单。\n\n## 设置页闪退\n\n两次崩溃都发生在加载“更多设置”时。标题已经加到了顶栏，旧代码又将它直接加进继承自 UIVisualEffectView 的 DualBackdrop，触发 UIKit 异常。现在标题和玻璃背景在顶栏里同级显示，保留无横杠样式。滚动列表放在顶栏下层，让返回按钮能接收点击。\n\n## 360° 全景\n\n- 开拍前可选超广角、主摄或长焦，提示条显示预计目标数。没有",
-          "minOSVersion": "15.0",
-          "buildVersion": "56",
-          "buildNumber": "56"
         }
       ]
-    },
-    {
-      "name": "真果鉴",
-      "bundleIdentifier": "com.yingshib.xg",
-      "developerName": "Xanerix",
-      "subtitle": "多平台短剧影视客户端",
-      "localizedDescription": "Flutter 编写的短剧与影视客户端，包含全部站源并可在设置里逐个开关。支持追剧、观看记录、多用户、本地下载与备份。站源可用性取决于源站与网络状况。",
-      "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/app-v2.0.6-118/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "tintColor": "#3350D0",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.0.6",
-          "date": "2026-12-02T03:56:28Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
-          "size": 49682434,
-          "buildVersion": "118",
-          "buildNumber": "118",
-          "localizedDescription": "更新内容：\n\n- 修复 Android 使用 ExoPlayer 播放视频时自动息屏的问题。\n- 修复 Android ExoPlayer 在部分设备上将视频误判为纯音频仅显示封面、视频轨无法解码或未渲染画面时未自动回退 mpv，以及软解竖屏视频右侧出现绿边的问题（#292）。\n- Android 与 iOS 英文界面下新增「翻译站源内容」开关，使用 ML Kit 设备端翻译在标题和简介下方显示英文，iOS 最低版本升至 15.5（#291，iOS 为开发快照，需在 iOS 实机验证）。\n- 修复英文界面列表分隔符、站源安装失败信息冒号和备份恢复说明句间缺少空格（#291）。\n\n版本 2.0.6+118。安装包内置红果站源，其余站源在 设置 › 站源 › 模块管理 的模块商店安装。\n\nAndroid：\n- *-arm64-v8a.apk：适用于较新的安卓设备\n- *-armeabi-v7a.apk：适用于较老的安卓设备，电视推荐使用此版本\n- *-x86_64.apk：适用于模拟器\n\niOS：\n- *-ios-unsigned.ipa：未签名 IPA，可用相关工具安装\n\nWindows：\n- *-windows-x64-setup.exe：安装包，默认安装到当前用户，无需管理员权限；安装时可改为所有用户\n- *-windows-x64.zip：便携版，解压后运行 guoapp.ex",
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "2.0.5",
-          "date": "2026-11-30T18:26:21Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.5-117/guoapp-2.0.5%2B117-ios-unsigned.ipa",
-          "size": 34755551,
-          "buildVersion": "117",
-          "buildNumber": "117",
-          "localizedDescription": "更新内容：\n\n- 扩展通用站源账号登录接口，声明 `account` 能力的站源均可在模块页和播放页直接登录与退出，支持自定义表单字段及滑块验证（#280，开发快照，需在实机验证）。\n- 青空站源账号登录自动完成滑块验证，自动验证失败时回退手动拖动。\n- 安装或更新支持游客账号的站源（如青空）时若未登录，自动用设备号注册游客账号并登录，失败时可手动登录。\n- 修复 macOS 跨应用切回窗口单击直接穿透触发暂停/播放，以及播放页方向键与空格等快捷键因焦点丢失间歇失效的问题（#283，macOS 切窗交互为开发快照，需在 macOS 实机验证）。\n- Windows 设置 › 播放 的「窗口置顶」下方新增「小窗置顶」开关，可关闭小窗强制置顶（#273）。\n- 最近搜索保存上限由 20 条提高至 100 条，并纳入 WebDAV 多端双向同步（#278）。\n- 设置 › 外观 的「在主页显示模糊封面按钮」「模糊所有界面的封面」默认开启，「开屏自动模糊封面」默认设为「仅限制级」。\n- 普通用户新增「允许浏览发现与搜索」权限开关，关闭后隐藏发现页与搜索，仅可观看追剧和观看记录中的剧集；管理员可在剧集详情页直接「为其他用户追剧」（#285）。\n- Android 新增蓝牙鼠标与空中飞鼠右键及侧键返回支持，电视模式自动隐藏系统状态栏，电视模式播放页支持单击切换控制栏、双击暂停/播放与进度条点击",
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "2.0.4",
-          "date": "2026-11-27T01:29:07Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.4-116/guoapp-2.0.4%2B116-ios-unsigned.ipa",
-          "size": 34334761,
-          "buildVersion": "116",
-          "buildNumber": "116",
-          "localizedDescription": "更新内容：\n\n- 优化桌面端和平板的有声书详情页与音频播放页布局，支持左右独立滚动、分段选择、常驻选集栏、就近浮层和音量条（#219）。\n- 优化桌面端 Esc 键返回，并新增鼠标后退侧键返回（#196）。\n- 启动时检查已安装站源的新版本，可选择更新、稍后或此版本不再提醒（#230）。\n- 模块仓库新增多组 jsDelivr 与 GitHub 镜像源，提升直连拉取与安装成功率。\n- Android 手机播放页新增「返回主页」按钮，竖屏和横屏均可一键返回，免去逐层后退（#242）。\n- iPhone 和 iPad 支持系统画中画，进入系统小窗后隐藏页内播放器画面，可在播放器手动打开或在设置 › 播放 开启「离开应用时自动小窗」（#238、#243）。\n- iOS 默认启用 VideoToolbox 原始帧硬解直通播放，可在设置 › 播放 切换解码方式（#243）。\n- 修复 iOS 暂停后锁屏一段时间，回到 App 换集或重试失败（#241，开发快照，需在 iOS 上实测）。\n- 修复追剧页和历史页没有内容时，上滑仍会收起底栏。\n- 修复未开启「后台播放」时，Windows 小窗贴边自动暂停和桌面端老板键暂停不生效（#249）。\n- 修复从正常界面点小窗时偶发暂停播放（#249）。\n- 红果站源收回为私有，撤出在线仓库，安装包内置并支持应用内静默云更新。\n\n版本 2.0.4+116",
-          "minOSVersion": "15.5"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
     },
     {
       "name": "知乎--",

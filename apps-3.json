@@ -1,7 +1,7 @@
 {
   "name": "热门应用源③",
   "subtitle": "第 3 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 211 个，按更新频率分成 5 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 210 个，按更新频率分成 5 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.3",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -900,7 +900,7 @@
           "version": "2.1.4",
           "date": "2026-12-17T05:52:12Z",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.4/MoviePilot-2.1.4-ios-legacy-unsigned.ipa",
-          "size": 30535925,
+          "size": 30537618,
           "localizedDescription": "MoviePilot **2.1.4** 同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 三端客户端。\n\n### 本版本核心亮点\n\n- **媒体库浏览**。名称排序时，可在右缘点按或拖动字母，直接跳到全库中符合当前筛选的首个条目。中文片名按拼音首字母归组，排序和筛选按媒体库保存。Jellyfin 合集识别需要后端 v3.3.4 或更新版本。全库索引需要包含索引接口改动的后端。 [后端索引改动](https://github.com/jxxghp/MoviePilot/pull/7951)\n- **订阅广场与搜索**。订阅广场触底自动加载下一页，Android 和鸿蒙修复多名称资源搜索提前超时。\n- **智能助手与音乐**。改进历史会话恢复和图片处理，插件音频断流后从当前曲目的播放位置继续读取。\n- **设置与界面**。设置首页新增独立的 GitHub 授权组件，发现、下载、文件、整理和设置首页支持随实例切换语言。移除手机端的通知模板、整理选项和分类策略维护入口。\n- **iOS 播放与鸿蒙通知**。iOS 提供标准及兼容安装包，优化后台播放。鸿蒙接入业务通知，实际推送需要支持 Push Kit 的签名安装。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--",
           "minOSVersion": "16.0",
           "buildVersion": "50",
@@ -1298,30 +1298,35 @@
       "developerName": "hugeBlack",
       "subtitle": "开源 Parsec 客户端",
       "localizedDescription": "面向 iOS 与 iPadOS 的开源 Parsec 客户端，支持鼠标、键盘与触屏操作。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
+      "iconURL": "https://github.com/hugeBlack.png?size=460",
       "tintColor": "#872AC9",
       "category": "utilities",
       "versions": [
         {
           "version": "2.0.0",
-          "date": "2026-11-13T07:02:53Z",
-          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
-          "size": 4445097,
-          "localizedDescription": "## Welcome to OpenParsec v2.0.0!\r\n\r\nThis is the release promised back in 1.4.0, with everything that's been on the nightly since october.\r\n\r\nWe now have a Metal renderer, streams that hold and reconnect by themselves, new connecting screens,reworked settings, and other control-related improvements.\r\n\r\n---\r\n\r\nBefore you update:\r\n- auto reconnect is now switched on by default, see settings > developer for additional settings\r\n- everyone is now on the new Metal renderer. OpenGL is remains optional as a fallback\\\r\n- this is the last release for ios 14. it runs with some rough edges but remains fun",
-          "minOSVersion": "14.0"
+          "buildVersion": "320",
+          "date": "2026-12-09",
+          "localizedDescription": "🧪 预发布 nightly（2026-12-09）\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
+          "size": 2017023,
+          "minOSVersion": "15.0",
+          "buildNumber": "320"
         },
         {
-          "version": "1.4.0",
-          "date": "2026-10-08T16:07:29Z",
-          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/1.4.0/OpenParsec.ipa",
-          "size": 4358332,
-          "localizedDescription": "Welcome! This is the first versioned release of everything thats been on our nightly since 1.3.0 in may, future releases will be tagged and published this way going forward:\r\n\r\nstreaming\r\n- pauses in the background instead of disconnecting, and reconnects on its own after a drop or a lock (#66, #80, #109)\r\n- pip recovers when its display layer fails, thanks @alantangok (#108)\r\n- audio buffer and race fixes, memcpy clamp from #70 thanks @2extndd (#85, #110)\r\n- connecting no longer kills music thats playing, it mixes instead, plus a status overlay (#86)\r\n\r\ninput\r\n- touchpad style cursor and cris",
-          "minOSVersion": "14.0"
+          "version": "2.0.0",
+          "buildVersion": "262",
+          "date": "2026-11-13",
+          "localizedDescription": "Welcome to OpenParsec v2.0.0!\r\n\r\nThis is the release promised back in 1.4.0, with everything that's been on the nightly since october.\r\n\r\nWe now have a Metal renderer, streams that hold and reconnect by themselves, new connecting screens,reworked settings, and other control-related improvements.\r\n\r\n---\r\n\r\nBefore you update:\r\n- auto reconnect is now switched on by default, see settings > developer for additional settings\r\n- everyone is now on the new Metal renderer. OpenGL is remains optional as a fallback\\\r\n- this is the last release for ios 14. it runs with some rough edges but remains functi",
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
+          "size": 4445097,
+          "minOSVersion": "14.0",
+          "buildNumber": "262"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/images/login.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "Orca",
@@ -1393,44 +1398,6 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/images/main.webp"
-      ]
-    },
-    {
-      "name": "Ouro",
-      "bundleIdentifier": "app.ouro.host",
-      "developerName": "mengangs",
-      "subtitle": "本机签名与容器",
-      "localizedDescription": "原生 iOS 本机签名与隔离应用容器工具（iOS 18+ 定位，包内最低 17.0），与 iPadn/Cloudn 同作者。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/mengangs/Ouro/main/docs/images/icon-moon.png",
-      "tintColor": "#39CFB6",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.3.1",
-          "date": "2026-12-15T06:06:50Z",
-          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.1/OuroApp.ipa",
-          "size": 14049953,
-          "localizedDescription": "## Ouro v0.3.1 (Build 6)\n\n### 中文更新说明\n- **修复个人 Apple 账号登录偶发/必现 503 无响应问题**：为 Apple 官方账号登录与设备初始化握手升级为纯 Swift 独立短连接 HTTP/1.1 通道（消除长连接与 HTTP/2 复用触发的边缘 `HTTP 503` 拦截），并在命中代理/网络 503 时自动经物理网卡（无线局域网 / 蜂窝网络）穿透直连救援，大幅提升个人免费账号一次登录成功率。\n- **新增「固定线路 C · SideStore 节点」内置预设**：在「设置 › 验证线路」与登录页直接内置官方社区标准 V3 节点（`new.ani.sidestore.io`），无需手动输入地址即可自由固定选择（保持单节点锁定不自动轮换，保障账号安全）。\n- **验证状态排版优化**：精简登录页与验证线路页的绿色检测状态文案并放宽换行限制，彻底消除延迟与指纹信息被截断成省略号的问题。\n\n### English Release Notes\n- **Fixed Apple ID Sign-In `HTTP 503` Failures**: Upgraded Apple GrandSlam sign-in and device provisioning handshakes to use clean, isolated single-use",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.0",
-          "date": "2026-12-15T01:12:27Z",
-          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.0/OuroApp.ipa",
-          "size": 14017669,
-          "localizedDescription": "## Ouro v0.3.0 (Build 5)\n\n### 中文更新说明\n- **持久化应用工作区与全量精细改包**：支持仅保存为工作区并随时无损更换新版底包，完整保留备注、置顶、手动排序、图标、扩展插件与全部改包开关；新增多选批量重签/导出/删除、移除应用跳转、修复白色与深色图标、游戏模式开关、最低系统版本/Build 号编辑、自定义配置键值、独立移除 Watch 伴侣包、内置扩展逐项勾选、仅修包导出 IPA/TIPA、压缩级别与自定义输出文件名模板。\n- **证书全量权限体检与安装包深度体检**：证书库支持一键查看 X.509 摘要指纹、全量 30+ 项核心能力对照（已具备 / 未包含筛选）与本机设备授权高亮，支持从文件夹导入、导出标准 `.zip` 证书包及端到端离线加密存取码跨设备恢复；导入页与工作区一键深度体检安装包架构、加密态、内置扩展、内嵌框架与证书权限差异。\n- **多目标插件注入、防闪退中控与依赖编辑**：支持将插件定向注入主程序、内置框架、应用扩展或托管至运行时插件加载中控（内置 3 秒闪退自动安全恢复与三指长按控制面板）；支持一键提取应用内第三方动态库、`.deb` 自动匹配关联应用、`.framework`/`.zip` 插件入库、越狱绝对路径自动重映射，以及可视化无损移除/修改主程序动态库依赖。\n- **内置文件工作台、专业编辑器与无线传输**：新增内置文",
-          "minOSVersion": "17.0",
-          "buildVersion": "5",
-          "buildNumber": "5"
-        },
-        {
-          "version": "0.2.2",
-          "date": "2026-12-14T09:12:47Z",
-          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.2.2/OuroApp.ipa",
-          "size": 10731300,
-          "localizedDescription": "## Ouro v0.2.2 (Build 4)\n\n### 中文更新说明\n- **彻底修通外部「分享到 Ouro」直接导入安装**：修复自签/证书签环境下从 Telegram、微信、Safari、系统「文件」分享 `.ipa` 跳转到 Ouro 后无反应的问题，冷启动与热启动均秒弹导入页；同时支持直接分享 `.zip` / `.p12` / `.mobileprovision` 证书包自动预填并识别口令，并自动识别被重命名为 `.zip` 的安装包。\n- **修复内嵌框架应用签名校验失败**：为第三方安装包内的 `.framework` 组件补全完整的资源与配置摘要封签，并自动清理脱壳包残留的商店校验文件，解决含内嵌框架的 `.ipa` 安装时报「系统未通过应用签名校验」的问题。\n- **优化商业单应用分发证书的标识策略**：支持保留原应用标识直接覆盖更新，也可自由切换「独立多开」并存多个分身，不再将不同应用强制改写为同一个标识。\n- **导入页视觉打磨**：未开始安装/还原前隐藏空白灰色进度条与步骤点，失败态错误提示更清晰贴合当前签名模式。\n\n### English Release Notes\n- **Fixed External \"Share to Ouro\" Direct Import & Install**: Resolved silent drops when shari",
-          "minOSVersion": "17.0"
-        }
       ]
     },
     {
@@ -1934,30 +1901,34 @@
       "category": "games",
       "versions": [
         {
+          "version": "3.3.1",
+          "buildVersion": "2853",
+          "date": "2026-03-30",
+          "localizedDescription": "🧪 预发布 3.3.1（2026-03-30）\n\nFixes some issues with 3.3.0 maybe,\r\n\r\nI'm skipping this release officially in favor for 3.4.0",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.1/Provenance.ipa",
+          "size": 1166502021,
+          "minOSVersion": "17.0",
+          "buildNumber": "2853"
+        },
+        {
           "version": "3.3.0",
-          "date": "2026-03-14T02:17:44Z",
+          "buildVersion": "2852",
+          "date": "2026-03-14",
+          "localizedDescription": "What's New in 3.3.0\n\nThis is a big one. Four months of work since 3.2.1 covering iCloud sync, a completely revamped tvOS interface, video filters, and a ton of core and stability fixes.\n☁️ iCloud / CloudKit Sync\n- ROMs, save states, BIOS files, and artwork now sync across devices via iCloud\n- Real-time download progress indicators when loading cloud save states\n- Auto BIOS sync on game load when available in iCloud\n- ROM metadata syncs alongside files\n- Artwork syncs after library updates\n- CloudKit records management tab in Settings\n- iCloud upsell UI for new users with empty libraries\n- Sync",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
           "size": 1076407494,
-          "localizedDescription": "## What's New in 3.3.0\n\nThis is a big one. Four months of work since 3.2.1 covering iCloud sync, a completely revamped tvOS interface, video filters, and a ton of core and stability fixes.\n\n### ☁️ iCloud / CloudKit Sync\n- ROMs, save states, BIOS files, and artwork now sync across devices via iCloud\n- Real-time download progress indicators when loading cloud save states\n- Auto BIOS sync on game load when available in iCloud\n- ROM metadata syncs alongside files\n- Artwork syncs after library updates\n- CloudKit records management tab in Settings\n- iCloud upsell UI for new users with empty librarie",
           "minOSVersion": "16.0",
-          "buildVersion": "2852",
           "buildNumber": "2852"
         },
         {
-          "version": "3.2.1",
-          "date": "2025-11-23T18:54:37Z",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.2.1/Provenance-3.2.1-iOS.ipa",
-          "size": 1068698720,
-          "localizedDescription": "**Full Changelog**: https://github.com/Provenance-Emu/Provenance/compare/3.2.0...3.2.1\r\n\r\nBug fixes:\r\n\r\n- iPad skins fixed\r\n- Joystick in default skin fixed in landscape\r\n- Atari Lynx Retroach controls fixed\r\n- RetroAchievements login fixed\r\n- Skin selection and import UIs fixed\r\n- Skin rotation issues fixed\r\n- Skin previews fixed",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.0",
-          "date": "2025-11-20T20:56:43Z",
-          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.2.0/Provenance-3.2.0-iOS.ipa",
-          "size": 1067861327,
-          "localizedDescription": "# Release 3.2.0\r\n\r\nWe're excited to announce Provenance 3.2.0, a major update focused on performance, skins, and quality of life improvements. This release brings highly requested features and fixes that make Provenance faster and more enjoyable than ever.\r\n\r\n## 🎨 Skins: Now Free for Everyone!\r\n\r\nThe biggest news: **Full skin support is now available to all users—no Provenance Plus required!** We believe everyone should enjoy customizing their gaming experience. However, if you love what we're building, please consider supporting the project through [Provenance Plus](https://apps.apple.com/us/",
-          "minOSVersion": "16.0"
+          "version": "2.2.0",
+          "buildVersion": "2795",
+          "date": "2022-12-09",
+          "localizedDescription": "[2.2.0] - 2022-12-02\r\n\r\nSuper special thanks to @Carter1190 @dnicolson @ianclawson @mrjschulte @stuartcarnie for providing pull requests.\r\nSpecial thanks for all the Patreon and Discord members that provided testing feedback and support.\r\nAdded\r\n\r\n- Light/Dark theme\r\n- tvOS artwork options\r\n- Saturn Core options\r\n- Option for onscreen joystick with keyboard on/off, or never.\r\n- add build.yml for github actions\r\n- stella: joystick deadzone\r\nFixed\r\n\r\n- tvOS various layout, styling improvements\r\n- fixes #1915 joystick layout busted\r\n- BoxArt fix nil crash\r\n- add sfc extension\r\n- Catalyst, fix cra",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/2.2.0/Provenance.ipa",
+          "size": 33978209,
+          "minOSVersion": "13.0",
+          "buildNumber": "2795"
         }
       ],
       "appPermissions": {
@@ -2004,6 +1975,49 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/list.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/area.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/auth.webp"
+      ]
+    },
+    {
+      "name": "Recon Bolt Revived",
+      "bundleIdentifier": "com.dtl21.Recon-Bolt",
+      "developerName": "TMaume",
+      "subtitle": "Open-source Valorant companion for iOS",
+      "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
+      "tintColor": "#BE2789",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.6",
+          "date": "2026-12-15T00:56:58Z",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-NoWidgets.ipa",
+          "size": 118769055,
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.6-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.6-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recomme",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.5.2",
+          "date": "2026-12-14T15:56:21Z",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.5.2/Recon_Bolt-v2.5.2-NoWidgets.ipa",
+          "size": 108724322,
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.5.2-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets and Live Activities extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.5.2-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Wi",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.5.1",
+          "date": "2026-12-09T00:22:47Z",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.5.1/Recon_Bolt-v2.5.1-NoWidgets.ipa",
+          "size": 105759872,
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.5.1-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available.\n> - **`Recon_Bolt-v2.5.1-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recommended for free Apple ID sideloading if you want to save App IDs within the 10-App-ID weekly limit.\n\nF",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/match-summary.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
       ]
     }
   ],
