@@ -616,6 +616,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "4.9.0",
+          "date": "2026-12-16T23:25:27Z",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+          "size": 2293453,
+          "localizedDescription": "# What's New in Mori 4.9.0\n\n### New Features & Enhancements\n\n* **File Sizes Before Download (#52)**: Quality buttons in the app and Quick Save show the file size when the server reports it.\n* **Facebook 1080p (#52)**: Available when the post offers it. SnapSave renders the file first, so it takes a little longer than 720p.\n* **TikTok Live Photos**: Photo posts save live photos as MP4, still slides as photos, and the sound as MP3.\n* **Reddit Galleries**: Photo galleries now download at original size.\n* **Private DNS Shortcut**: Settings → Network opens Android's network settings, where you can ",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "4.8.0",
           "date": "2026-12-04T23:22:24Z",
           "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
@@ -629,14 +637,6 @@
           "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
           "size": 2257092,
           "localizedDescription": "# What's New in Mori 4.7.0\r\n\r\n### New Features & Enhancements\r\n\r\n* **Multi-Link Destination Resolver**: Upgraded resolver into universal Link Resolver supporting Safelinku (`sfl.gl`, `sfl.ink`), Move2Link (`move2link.co`, `move2link.com`), Boost.ink, and generic `.ink` shortlinks with instant direct extraction and client-side base64 decoding.\r\n* **Images to PDF Tool (`img2pdf`)**: Combine multiple photos (JPG, PNG, WebP) into a single PDF with Fit (Original) and A4 presets via `pdf-lib`.\r\n* **PDF to Images Tool (`pdf2img`)**: Render PDF document pages into high-resolution JPG or PNG images wit",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "4.6.1",
-          "date": "2026-11-20T23:42:35Z",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.1/Mori-v4.6.1-iOS-Unsigned.ipa",
-          "size": 2214932,
-          "localizedDescription": "# What's New in Mori 4.6.1\r\n\r\n### New Features & Enhancements\r\n\r\n* **Direct iOS Camera Roll Save (#27)**: Added native Photos framework integration (`saveToCameraRoll`) in AppDelegate to save downloaded videos and photos directly to iOS Camera Roll without third-party dialogs.\r\n* **Full Spanish (es) Localization (#30)**: Added complete Spanish language translation across app UI, tools, settings, and documentation.\r\n* **Chinese Share Link Extraction (#26)**: Added parser preserving extraction codes from Chinese cloud drive and media share captions (Quark, UC, Baidu, 115, Lanzou).\r\n* **Multiling",
           "minOSVersion": "14.0"
         }
       ],

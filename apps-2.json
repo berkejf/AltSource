@@ -821,6 +821,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.3.0",
+          "date": "2026-12-17T00:48:43Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.0/Getipa-unsigned.ipa",
+          "size": 1704636,
+          "localizedDescription": "Getipa v1.3.0 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.2.0",
           "date": "2026-12-16T10:36:25Z",
           "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.2.0/Getipa-unsigned.ipa",
@@ -834,14 +842,6 @@
           "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.1.0/Getipa-unsigned.ipa",
           "size": 1591616,
           "localizedDescription": "Getipa v1.1.0 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.9",
-          "date": "2026-12-15T07:01:50Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.9/Getipa-unsigned.ipa",
-          "size": 1287251,
-          "localizedDescription": "Getipa v1.0.9 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
           "minOSVersion": "16.0"
         }
       ]

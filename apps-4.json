@@ -301,6 +301,22 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.15.0",
+          "date": "2026-12-16T23:47:58Z",
+          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.15.0/spanani-Store.ipa",
+          "size": 36560926,
+          "localizedDescription": "Download spanani-Installer-setup.exe, connect your iPhone and click Install.",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.14.0",
+          "date": "2026-12-16T22:22:59Z",
+          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.14.0/spanani-Store.ipa",
+          "size": 36322340,
+          "localizedDescription": "Download spanani-Installer-setup.exe, connect your iPhone and click Install.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.13.0",
           "date": "2026-12-14T21:24:04Z",
           "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.13.0/SpananiStore.ipa",
@@ -309,22 +325,6 @@
           "minOSVersion": "17.0",
           "buildVersion": "0700",
           "buildNumber": "0700"
-        },
-        {
-          "version": "0.12.0",
-          "date": "2026-12-14T18:58:10Z",
-          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.12.0/SpananiStore.ipa",
-          "size": 30822818,
-          "localizedDescription": "One store: the main screen now has the new Discover, share links, a short welcome, and clear feedback after a download. No Apple ID login or VPN needed to install apps. Renew weekly with spanani Installer.",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.9.0",
-          "date": "2026-11-22T23:03:25Z",
-          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.9.0/SpananiStore.ipa",
-          "size": 30699887,
-          "localizedDescription": "Pre-release, not tested on a device yet.\n\n- Builds only from spanani's own copies of the core libraries and pinned binaries (no more upstream downloads at build time)\n- LiveContainer base pinned (2026-11-20) and checksummed instead of following nightly\n- Help, issues and community links now point to spanani\n- Removed upstream leftovers",
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -1433,27 +1433,27 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "20.21.6",
-          "date": "2026-12-16T10:16:51Z",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa5/YouTubePlus_20.21.6_6.0.2.ipa",
-          "size": 125776262,
-          "localizedDescription": "### iOS15+ Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n> - - -\r\n\r\n> [!WARNING]\r\n> - ⚠️ Disable Liquid Glass option in ",
+          "version": "21.33.6",
+          "date": "2026-12-17T02:18:20Z",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.2.ipa",
+          "size": 146020904,
+          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑  No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 4KHDR support. YTUHD fallback support for older devices/iOS16+.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2) \r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTUHD` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extensi",
           "minOSVersion": "16.0"
         },
         {
-          "version": "21.33.6",
-          "date": "2026-12-16T10:15:33Z",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.2.ipa",
-          "size": 145471990,
-          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑  No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support. \r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2) \r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostY",
+          "version": "20.21.6",
+          "date": "2026-12-17T02:16:30Z",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa5/YouTubePlus_20.21.6_6.0.2.ipa",
+          "size": 126325755,
+          "localizedDescription": "### iOS15+ Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTUHD` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n> - - -\r\n\r\n> [!WARNING]\r\n> - ⚠️ Disable ",
           "minOSVersion": "16.0"
         },
         {
           "version": "21.50.4",
-          "date": "2026-12-16T10:13:13Z",
+          "date": "2026-12-17T02:05:44Z",
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
-          "size": 157269119,
-          "localizedDescription": "### Latest Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n> - 📝Floating player bar glitch is fixed now. it might return if liquid glass glitched.\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCapti",
+          "size": 157818098,
+          "localizedDescription": "### Latest Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 4KHDR support. YTUHD fallback support for older devices/iOS17+. \r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTUHD` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTLowContrastMode` \r\n> -  `R",
           "minOSVersion": "16.0",
           "buildVersion": "21.50.4",
           "buildNumber": "21.50.4"

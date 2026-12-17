@@ -2752,6 +2752,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.3.0",
+          "date": "2026-12-17T00:48:43Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.0/Getipa-unsigned.ipa",
+          "size": 1704636,
+          "localizedDescription": "Getipa v1.3.0 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.2.0",
           "date": "2026-12-16T10:36:25Z",
           "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.2.0/Getipa-unsigned.ipa",
@@ -2765,14 +2773,6 @@
           "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.1.0/Getipa-unsigned.ipa",
           "size": 1591616,
           "localizedDescription": "Getipa v1.1.0 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.9",
-          "date": "2026-12-15T07:01:50Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.9/Getipa-unsigned.ipa",
-          "size": 1287251,
-          "localizedDescription": "Getipa v1.0.9 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
           "minOSVersion": "16.0"
         }
       ]
@@ -4608,6 +4608,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "4.9.0",
+          "date": "2026-12-16T23:25:27Z",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+          "size": 2293453,
+          "localizedDescription": "# What's New in Mori 4.9.0\n\n### New Features & Enhancements\n\n* **File Sizes Before Download (#52)**: Quality buttons in the app and Quick Save show the file size when the server reports it.\n* **Facebook 1080p (#52)**: Available when the post offers it. SnapSave renders the file first, so it takes a little longer than 720p.\n* **TikTok Live Photos**: Photo posts save live photos as MP4, still slides as photos, and the sound as MP3.\n* **Reddit Galleries**: Photo galleries now download at original size.\n* **Private DNS Shortcut**: Settings → Network opens Android's network settings, where you can ",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "4.8.0",
           "date": "2026-12-04T23:22:24Z",
           "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
@@ -4621,14 +4629,6 @@
           "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
           "size": 2257092,
           "localizedDescription": "# What's New in Mori 4.7.0\r\n\r\n### New Features & Enhancements\r\n\r\n* **Multi-Link Destination Resolver**: Upgraded resolver into universal Link Resolver supporting Safelinku (`sfl.gl`, `sfl.ink`), Move2Link (`move2link.co`, `move2link.com`), Boost.ink, and generic `.ink` shortlinks with instant direct extraction and client-side base64 decoding.\r\n* **Images to PDF Tool (`img2pdf`)**: Combine multiple photos (JPG, PNG, WebP) into a single PDF with Fit (Original) and A4 presets via `pdf-lib`.\r\n* **PDF to Images Tool (`pdf2img`)**: Render PDF document pages into high-resolution JPG or PNG images wit",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "4.6.1",
-          "date": "2026-11-20T23:42:35Z",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.1/Mori-v4.6.1-iOS-Unsigned.ipa",
-          "size": 2214932,
-          "localizedDescription": "# What's New in Mori 4.6.1\r\n\r\n### New Features & Enhancements\r\n\r\n* **Direct iOS Camera Roll Save (#27)**: Added native Photos framework integration (`saveToCameraRoll`) in AppDelegate to save downloaded videos and photos directly to iOS Camera Roll without third-party dialogs.\r\n* **Full Spanish (es) Localization (#30)**: Added complete Spanish language translation across app UI, tools, settings, and documentation.\r\n* **Chinese Share Link Extraction (#26)**: Added parser preserving extraction codes from Chinese cloud drive and media share captions (Quark, UC, Baidu, 115, Lanzou).\r\n* **Multiling",
           "minOSVersion": "14.0"
         }
       ],
@@ -6307,6 +6307,22 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.15.0",
+          "date": "2026-12-16T23:47:58Z",
+          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.15.0/spanani-Store.ipa",
+          "size": 36560926,
+          "localizedDescription": "Download spanani-Installer-setup.exe, connect your iPhone and click Install.",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.14.0",
+          "date": "2026-12-16T22:22:59Z",
+          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.14.0/spanani-Store.ipa",
+          "size": 36322340,
+          "localizedDescription": "Download spanani-Installer-setup.exe, connect your iPhone and click Install.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.13.0",
           "date": "2026-12-14T21:24:04Z",
           "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.13.0/SpananiStore.ipa",
@@ -6315,22 +6331,6 @@
           "minOSVersion": "17.0",
           "buildVersion": "0700",
           "buildNumber": "0700"
-        },
-        {
-          "version": "0.12.0",
-          "date": "2026-12-14T18:58:10Z",
-          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.12.0/SpananiStore.ipa",
-          "size": 30822818,
-          "localizedDescription": "One store: the main screen now has the new Discover, share links, a short welcome, and clear feedback after a download. No Apple ID login or VPN needed to install apps. Renew weekly with spanani Installer.",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.9.0",
-          "date": "2026-11-22T23:03:25Z",
-          "downloadURL": "https://github.com/spananide/spanani-store/releases/download/v0.9.0/SpananiStore.ipa",
-          "size": 30699887,
-          "localizedDescription": "Pre-release, not tested on a device yet.\n\n- Builds only from spanani's own copies of the core libraries and pinned binaries (no more upstream downloads at build time)\n- LiveContainer base pinned (2026-11-20) and checksummed instead of following nightly\n- Help, issues and community links now point to spanani\n- Removed upstream leftovers",
-          "minOSVersion": "17.0"
         }
       ]
     },
@@ -7439,27 +7439,27 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "20.21.6",
-          "date": "2026-12-16T10:16:51Z",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa5/YouTubePlus_20.21.6_6.0.2.ipa",
-          "size": 125776262,
-          "localizedDescription": "### iOS15+ Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n> - - -\r\n\r\n> [!WARNING]\r\n> - ⚠️ Disable Liquid Glass option in ",
+          "version": "21.33.6",
+          "date": "2026-12-17T02:18:20Z",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.2.ipa",
+          "size": 146020904,
+          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑  No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 4KHDR support. YTUHD fallback support for older devices/iOS16+.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2) \r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTUHD` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extensi",
           "minOSVersion": "16.0"
         },
         {
-          "version": "21.33.6",
-          "date": "2026-12-16T10:15:33Z",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.2.ipa",
-          "size": 145471990,
-          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑  No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support. \r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2) \r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostY",
+          "version": "20.21.6",
+          "date": "2026-12-17T02:16:30Z",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa5/YouTubePlus_20.21.6_6.0.2.ipa",
+          "size": 126325755,
+          "localizedDescription": "### iOS15+ Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTUHD` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n> - - -\r\n\r\n> [!WARNING]\r\n> - ⚠️ Disable ",
           "minOSVersion": "16.0"
         },
         {
           "version": "21.50.4",
-          "date": "2026-12-16T10:13:13Z",
+          "date": "2026-12-17T02:05:44Z",
           "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.2.ipa",
-          "size": 157269119,
-          "localizedDescription": "### Latest Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 Full 4KHDR support.\r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n> - 📝Floating player bar glitch is fixed now. it might return if liquid glass glitched.\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCapti",
+          "size": 157818098,
+          "localizedDescription": "### Latest Release, ENJOY!!\r\n\r\n> [!TIP]\r\n> - Full reinstall is recommended\r\n\r\n**Cracked by** [@itzzace](https://github.com/itzzace)\r\n\r\n> [!NOTE]\r\n> - 🔑 No subscription required. \r\n> - ✅ New Downloads manager.\r\n> - 📺 4KHDR support. YTUHD fallback support for older devices/iOS17+. \r\n> - 📝 [6.0.2 release notes](https://github.com/dayanch96/YTLite/releases/tag/v6.0.2)\r\n> - 🫧  Liquid Glass and iPhone Duo support. disable native tab bar option.\r\n>\r\n> - - -\r\n> #### Extra Tweaks: \r\n> - `YouPip` `YTUHD` `YTweaks` `YTABConfig` `YouQuality` `YouChooseQuality` `YouGetCaption` `YTLowContrastMode` \r\n> -  `R",
           "minOSVersion": "16.0",
           "buildVersion": "21.50.4",
           "buildNumber": "21.50.4"
