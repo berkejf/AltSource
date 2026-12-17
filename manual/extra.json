@@ -1197,6 +1197,266 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "BattLab",
+      "bundleIdentifier": "com.huami.battlab",
+      "developerName": "huami1314",
+      "subtitle": "电池底层遥测体检",
+      "localizedDescription": "手机端电池底层遥测体检：纯只读分析系统日志，看电池健康与底层数据。huami1314 出品，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/BattLab/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-16T00:00:00Z",
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+          "size": 269082,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "ZEENO",
+      "bundleIdentifier": "local.zynpj.jihe",
+      "developerName": "85162262",
+      "subtitle": "极核 CarPlay 接收端",
+      "localizedDescription": "极核 AE5i Pro 的同机 CarPlay 接收端与仪表推流工具（iOS 16+）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/85162262/ZEENO/main/source/icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "buildVersion": "13",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.8/ZEENO-1.0.8-unsigned.ipa",
+          "size": 15673373,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "铲研所",
+      "bundleIdentifier": "com.jcclab.app",
+      "developerName": "sereinibex",
+      "subtitle": "金铲铲阵容速查",
+      "localizedDescription": "金铲铲热门上分阵容、羁绊求解与解锁卡速查工具。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/sereinibex/jcc-lab/main/public/icons/icon-1024.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "buildVersion": "23",
+          "date": "2026-12-14T00:00:00Z",
+          "downloadURL": "https://github.com/sereinibex/jcc-lab/releases/download/v1.7.0/JccLab-unsigned.ipa",
+          "size": 9165920,
+          "minOSVersion": "14.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "澄影 Lucida",
+      "bundleIdentifier": "com.lucida.rebuild.ios",
+      "developerName": "Tiontec",
+      "subtitle": "原生相机应用",
+      "localizedDescription": "iOS 原生相机应用（AVFoundation，支持实况照片与 HEIF）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Tiontec/lucida-camera-iOS/main/Rebuild/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "4.0.7",
+          "buildVersion": "56",
+          "date": "2026-12-16T00:00:00Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.0.7/LucidaRebuild-ios-4.0.7-unsigned.ipa",
+          "size": 2768882,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Signer",
+      "bundleIdentifier": "com.llamajose.signer",
+      "developerName": "llamajose",
+      "subtitle": "本机 IPA 签名工具",
+      "localizedDescription": "本机 iOS 应用签名工具：用 Apple ID 或自己的 .p12 证书在 iPhone 上签名并安装 IPA。预发布版，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/llamajose/signer/main/app/Signer/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "2",
+          "date": "2026-12-12T00:00:00Z",
+          "downloadURL": "https://github.com/llamajose/signer/releases/download/v0.2.0/Signer-0.2.0-unsigned.ipa",
+          "size": 9213517,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "LoopSign 回环签",
+      "bundleIdentifier": "com.loopsign.app",
+      "developerName": "kar-liang",
+      "subtitle": "回环自动续签签名器",
+      "localizedDescription": "iOS 侧载签名器，带本地回环自动续签。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/kar-liang/LoopSign/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.4/LoopSign-unsigned.ipa",
+          "size": 3313253,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "TreeNB 树应用",
+      "bundleIdentifier": "com.openssai.app",
+      "developerName": "SheldonJoO",
+      "subtitle": "为侧载而生的树应用",
+      "localizedDescription": "TreeNewBee Ⅱ，为完美侧载而生的 iOS 应用管理工具。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/SheldonJoO/TreeNB/main/assets/treenb-app-icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.261129",
+          "buildVersion": "202611292115",
+          "date": "2026-11-29T00:00:00Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.8/TreeNB-202611292115-unsigned.ipa",
+          "size": 21030483,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "ZV Studio",
+      "bundleIdentifier": "com.ifeelok.zvstudio",
+      "developerName": "ifeelok",
+      "subtitle": "索尼 ZV-E10 伴侣",
+      "localizedDescription": "适用于索尼 ZV-E10 的 iOS 应用：传图、遥控与轻修图，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ifeelok/zve10-studio-releases/main/icon.png",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "0.1.41",
+          "buildVersion": "51",
+          "date": "2026-12-13T00:00:00Z",
+          "downloadURL": "https://github.com/ifeelok/zve10-studio-releases/releases/download/v0.1.41/ZVStudio-unsigned.ipa",
+          "size": 9119174,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Klover",
+      "bundleIdentifier": "com.AnRomanianGuy.FOSS.Clover",
+      "developerName": "AnRomanianGuy",
+      "subtitle": "Kavita 阅读客户端",
+      "localizedDescription": "原生 iOS Kavita 客户端：读漫画、EPUB 与 PDF，支持离线下载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/AnRomanianGuy/Klover-Kavita-IOS/main/Klover/Assets.xcassets/IconMark.imageset/IconMark.png",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-15T00:00:00Z",
+          "downloadURL": "https://github.com/AnRomanianGuy/Klover-Kavita-IOS/releases/download/v1.0/Klover-1.0.ipa",
+          "size": 9370050,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Harbor",
+      "bundleIdentifier": "io.github.dynnx.harbor",
+      "developerName": "dynnx",
+      "subtitle": "Stremio 影音客户端",
+      "localizedDescription": "iPhone/iPad 影音应用：用自己的 Stremio 插件看电影、剧集、动漫与直播，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dynnx/Harbor-iOS/main/docs/images/icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "3",
+          "date": "2026-12-16T00:00:00Z",
+          "downloadURL": "https://github.com/dynnx/Harbor-iOS/releases/download/v1.2.0/Harbor-iOS.ipa",
+          "size": 24411522,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "TailRemote",
+      "bundleIdentifier": "com.roysion.tailremote",
+      "developerName": "roysion",
+      "subtitle": "TailRemote iOS 客户端",
+      "localizedDescription": "TailRemote 的 iOS 客户端：扫码/设备码配对、局域网自动发现与在线状态。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/roysion/tailremote-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-16T00:00:00Z",
+          "downloadURL": "https://github.com/roysion/tailremote-ios/releases/download/v1.1.0/TailRemote-unsigned.ipa",
+          "size": 789514,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "哈威工具箱",
+      "bundleIdentifier": "dev.hitwh.toolbox.ios",
+      "developerName": "yiqun07",
+      "subtitle": "哈工大威海工具箱",
+      "localizedDescription": "哈威工具箱 iOS 客户端（SwiftUI，iOS 17+），beta 版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/yiqun07/hawei-toolbox-ios/main/HITWHToolbox/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.12.2",
+          "buildVersion": "27",
+          "date": "2026-12-16T00:00:00Z",
+          "downloadURL": "https://github.com/yiqun07/hawei-toolbox-ios/releases/download/v2.12.2-beta.27/Hawei-iOS-2.12.2-27-unsigned.ipa",
+          "size": 6229579,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Impostor",
+      "bundleIdentifier": "cz.radys.impostor",
+      "developerName": "radys-s",
+      "subtitle": "免费派对小游戏",
+      "localizedDescription": "免费捷克派对小游戏（Flutter）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/radys-s/impostor/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-11-14T00:00:00Z",
+          "downloadURL": "https://github.com/radys-s/impostor/releases/download/v1.0.0/impostor-1.0.0-unsigned.ipa",
+          "size": 7608779,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []

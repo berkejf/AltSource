@@ -774,5 +774,57 @@
   "dev.kryvanta.idesk": {
     "subtitle": "iPhone 桌面模式",
     "description": "给 iPhone/iPad 的桌面模式：可移动窗口、浏览器、文件与小组件，可在外接屏或浏览器里运行 IPA 应用，无需越狱。未签名 IPA，需签名后安装。"
+  },
+  "com.huami.battlab": {
+    "subtitle": "电池底层遥测体检",
+    "description": "手机端电池底层遥测体检：纯只读分析系统日志，看电池健康与底层数据。huami1314 出品，未签名 IPA，需签名后安装。"
+  },
+  "local.zynpj.jihe": {
+    "subtitle": "极核 CarPlay 接收端",
+    "description": "极核 AE5i Pro 的同机 CarPlay 接收端与仪表推流工具（iOS 16+）。未签名 IPA，需签名后安装。"
+  },
+  "com.jcclab.app": {
+    "subtitle": "金铲铲阵容速查",
+    "description": "金铲铲热门上分阵容、羁绊求解与解锁卡速查工具。未签名 IPA，需签名后安装。"
+  },
+  "com.lucida.rebuild.ios": {
+    "subtitle": "原生相机应用",
+    "description": "iOS 原生相机应用（AVFoundation，支持实况照片与 HEIF）。未签名 IPA，需签名后安装。"
+  },
+  "com.llamajose.signer": {
+    "subtitle": "本机 IPA 签名工具",
+    "description": "本机 iOS 应用签名工具：用 Apple ID 或自己的 .p12 证书在 iPhone 上签名并安装 IPA。预发布版，未签名 IPA，需签名后安装。"
+  },
+  "com.loopsign.app": {
+    "subtitle": "回环自动续签签名器",
+    "description": "iOS 侧载签名器，带本地回环自动续签。未签名 IPA，需签名后安装。"
+  },
+  "com.openssai.app": {
+    "subtitle": "为侧载而生的树应用",
+    "description": "TreeNewBee Ⅱ，为完美侧载而生的 iOS 应用管理工具。未签名 IPA，需签名后安装。"
+  },
+  "com.ifeelok.zvstudio": {
+    "subtitle": "索尼 ZV-E10 伴侣",
+    "description": "适用于索尼 ZV-E10 的 iOS 应用：传图、遥控与轻修图，需 iOS 26。未签名 IPA，需签名后安装。"
+  },
+  "com.AnRomanianGuy.FOSS.Clover": {
+    "subtitle": "Kavita 阅读客户端",
+    "description": "原生 iOS Kavita 客户端：读漫画、EPUB 与 PDF，支持离线下载。未签名 IPA，需签名后安装。"
+  },
+  "io.github.dynnx.harbor": {
+    "subtitle": "Stremio 影音客户端",
+    "description": "iPhone/iPad 影音应用：用自己的 Stremio 插件看电影、剧集、动漫与直播，需 iOS 26。未签名 IPA，需签名后安装。"
+  },
+  "com.roysion.tailremote": {
+    "subtitle": "TailRemote iOS 客户端",
+    "description": "TailRemote 的 iOS 客户端：扫码/设备码配对、局域网自动发现与在线状态。未签名 IPA，需签名后安装。"
+  },
+  "dev.hitwh.toolbox.ios": {
+    "subtitle": "哈工大威海工具箱",
+    "description": "哈威工具箱 iOS 客户端（SwiftUI，iOS 17+），beta 版。未签名 IPA，需签名后安装。"
+  },
+  "cz.radys.impostor": {
+    "subtitle": "免费派对小游戏",
+    "description": "免费捷克派对小游戏（Flutter）。未签名 IPA，需签名后安装。"
   }
 }
