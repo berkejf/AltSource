@@ -1808,6 +1808,22 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.10",
+          "date": "2026-12-17T04:10:24Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.10/ZEENO-1.0.10-unsigned.ipa",
+          "size": 15680922,
+          "localizedDescription": "# ZEENO 1.0.10\n\n## 蓝石（BST）控制器\n- 对照 ZEEWHO 0.0.23 反编译源码重新核对蓝石协议：实时帧在 `0xE0` 通道 2/3 均有效，修复此前只接收通道 2 导致部分帧被丢弃的问题。\n- 蓝石页面改为只展示协议实际支持的数据：实时车速、电机转速、实时/峰值功率、母线电压、母线电流、相电流、控制器温度及行程统计；隐藏电机温度、电控电量、档位、刹车、故障标志等蓝石协议不上报的占位项，并增加说明。\n\n## 任务\n- 修复任务页发帖后不自动删除动态：删帖不再只取 `articleId`，会依次尝试发帖返回与「我的动态」中的 `postId / articleId / tuuid / uuid / id` 候选 ID 和两种 `postType`；失败后延迟复查并重试，修复发帖后动态残留。\n- 「发帖后删除动态」开关在任务页单条执行和批量执行中统一生效。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.9",
+          "date": "2026-12-17T03:20:56Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.9/ZEENO-1.0.9-unsigned.ipa",
+          "size": 15675691,
+          "localizedDescription": "# ZEENO 1.0.9\n\n## 新增\n- 控制器蓝牙设置页的「近期连接日志」新增「一键复制全部日志」按钮，点击即可把全部连接日志（最新在前）复制到剪贴板，方便反馈排查问题。",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.8",
           "date": "2026-12-17T01:43:53Z",
           "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.8/ZEENO-1.0.8-unsigned.ipa",
@@ -1816,22 +1832,6 @@
           "minOSVersion": "16.0",
           "buildVersion": "13",
           "buildNumber": "13"
-        },
-        {
-          "version": "1.0.7",
-          "date": "2026-12-16T16:15:49Z",
-          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.7/ZEENO-1.0.7-unsigned.ipa",
-          "size": 15665186,
-          "localizedDescription": "# ZEENO 1.0.7\n\n## 新增\n- 投屏仪表自定义主题与壁纸：新增「仪表自定义壁纸与主题」设置入口，提供极夜青、烈焰橙、赛道绿、紫电蓝、极简白 5 套主题配色，支持从相册选择自定义壁纸并调节遮罩强度，投屏仪表同步生效。\n- OTA 推包新增「整车安全预检」：推送前检查车机 OBD 蓝牙、实时档位（P 档/静止）与动力电池电量（≥30%），并在页面展示预检结果。\n- OTA 刷写指引与独立触发：新增 AE5 / AE4 进入 OTA Update 的 10 秒长按指引与倒计时；升级包落盘后可直接发送独立 OTA 触发命令并二次确认，开始刷写。\n\n## 优化\n- OTA 刷写独占静默：进入 Wi-Fi OTA 推送或独立触发阶段时，自动暂停 CarPlay 投屏与 :10930 空闲探测，避免占用车机总线或网络，结束后自动恢复。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.6",
-          "date": "2026-12-16T13:55:48Z",
-          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.6/ZEENO-1.0.6-unsigned.ipa",
-          "size": 15540727,
-          "localizedDescription": "# ZEENO 1.0.6\n\n## 新增\n- 支持蓝石 / BlueStone 控制器：SPD 控制器驱动新增蓝石服务 UUID、通知/写入特征与蓝牙名称识别（BST- / LANSHI / 蓝石），可自动发现并读取实时数据。\n\n## 优化\n- 外接控制器蓝牙连接与特征发现超时由 6 秒延长到 25 秒，改善响应较慢设备的连接成功率与重连稳定性。",
-          "minOSVersion": "16.0"
         }
       ]
     }

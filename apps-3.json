@@ -385,6 +385,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.1.6",
+          "date": "2026-12-17T02:54:37Z",
+          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.6/LoopSign-unsigned.ipa",
+          "size": 3316449,
+          "localizedDescription": "真机验证通过：备用 Apple ID 登录成功，团队列表正常读取。\r\n\r\n## 修复\r\n- anisette v3：修复 client_info 解析失败（补 snake_case 字段映射），远程 v3 本机配给可用；本机 AuthKit 兜底不再掩盖真实失败原因；配给请求改空 Header；失效服务器降级\r\n- 双重认证：补全 complete 响应 au 路由（设备推送 / 短信 / 验证码已发送），校验流程对齐参考实现，2FA 通过后重新登录申请令牌；验证码输错留在界面重试\r\n- 登录日志记录 au/hsc 便于诊断\r\n\r\n## 验证\r\n- CI：15 个单测全过（SRP 向量、登录熔断、anisette 状态、2FA 路由）+ IPA 内容校验\r\n- 真机：anisette 配给成功 → SRP → 双重认证 → 令牌 → 团队列表全链路通过\r\n\r\n安装：用证书签 LoopSign 本体（不占免费 ID 名额），在设置里测 anisette 后用 Apple ID 登录。安装已签名 App 的 RSD 通道（M2）尚未接入，签名后安装步骤会提示未连接，属预期。",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.4",
           "date": "2026-12-17T00:55:29Z",
           "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.4/LoopSign-unsigned.ipa",
@@ -400,14 +408,6 @@
           "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.3-m1/LoopSign-unsigned.ipa",
           "size": 3258612,
           "localizedDescription": "修复登录成功但读取开发团队 HTTP 401：\n\n- 登录（SRP）成功后新增 apptokens 步骤：用解密 spd 里的 sk / c 向 GrandSlam 申请 com.apple.gs.xcode.auth 令牌（checksum=HMAC-SHA256(sk, \"apptokens\"+adsid+app)，响应 et 用 AES-256-GCM 解密），这才是开发者服务要的 X-Apple-GS-Token\n- DeveloperServicesClient 按 AltSign 协议重写：QH65B2 action 接口 + Xcode 请求头（X-Apple-App-Info / X-Apple-I-Identity-Id / X-Apple-GS-Token / X-Xcode-Version），证书列表走 v1 JSON:API\n- 旧版会话令牌自动失效并静默重登（tokenVersion=2）\n- 版本 0.1.3 (build 4)，来源 Cloud Build run 49556607426",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.2",
-          "date": "2026-12-15T09:39:34Z",
-          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.2-m1/LoopSign-unsigned.ipa",
-          "size": 3205907,
-          "localizedDescription": "修复「无法获取 anisette 数据：无法与帮助程序通信」导致无法登录：\n\n- 侧载包没有 AuthKit 私有权限，本机 AKAnisetteProvisioningController 会被 akd 拒绝；现在自动回退到远程 anisette 服务（默认 https://ani.sidestore.io，协议为 anisette-v3-server 的 GET / v1 接口），也可在「设置 → Anisette」换成自建服务\n- 同时修正了请求头方向：X-Apple-I-MD 放 OTP、X-Apple-I-MD-M 放机器标识（之前写反了）\n- 版本 0.1.2 (build 3)，来源 Cloud Build run 49506657590",
           "minOSVersion": "17.0"
         }
       ]
@@ -897,14 +897,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.4",
+          "date": "2026-12-17T05:52:12Z",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.4/MoviePilot-2.1.4-ios-legacy-unsigned.ipa",
+          "size": 30535925,
+          "localizedDescription": "MoviePilot **2.1.4** 同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 三端客户端。\n\n### 本版本核心亮点\n\n- **媒体库浏览**。名称排序时，可在右缘点按或拖动字母，直接跳到全库中符合当前筛选的首个条目。中文片名按拼音首字母归组，排序和筛选按媒体库保存。Jellyfin 合集识别需要后端 v3.3.4 或更新版本。全库索引需要包含索引接口改动的后端。 [后端索引改动](https://github.com/jxxghp/MoviePilot/pull/7951)\n- **订阅广场与搜索**。订阅广场触底自动加载下一页，Android 和鸿蒙修复多名称资源搜索提前超时。\n- **智能助手与音乐**。改进历史会话恢复和图片处理，插件音频断流后从当前曲目的播放位置继续读取。\n- **设置与界面**。设置首页新增独立的 GitHub 授权组件，发现、下载、文件、整理和设置首页支持随实例切换语言。移除手机端的通知模板、整理选项和分类策略维护入口。\n- **iOS 播放与鸿蒙通知**。iOS 提供标准及兼容安装包，优化后台播放。鸿蒙接入业务通知，实际推送需要支持 Push Kit 的签名安装。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--",
+          "minOSVersion": "16.0",
+          "buildVersion": "50",
+          "buildNumber": "50"
+        },
+        {
           "version": "2.1.3",
           "date": "2026-12-07T22:46:34Z",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.3/MoviePilot-2.1.3-ios-unsigned.ipa",
           "size": 53865640,
           "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.3`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **三端多分卷播放**：媒体服务器详情支持选择版本、音轨与字幕，按分卷顺序自动连播并累计显示进度；所选 `media_source_id` 完整透传至起播接口。\n- **iPad 与 iOS 播放体验修复**：修复 iPad 主导航构建时的栈溢出，补充系统菜单辅助功能标签及原生播放章节验收覆盖。\n- **Android 仪表盘与更新体验优化**：修复插件仪表盘图片显示，实时刷新可见 CPU/内存资源，并将手动检查更新置于自动检查和代理配置之前。\n- **HarmonyOS 与三端设置界面同步**：规范 Android/Harmony 设置与内联表单，补齐鸿蒙核心界面及媒体播放能力。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS** | `2.1.3` | `MoviePilot-2.1.3-ios-unsigned.ipa` | 需要 **iOS 16+**（小组",
-          "minOSVersion": "16.0",
-          "buildVersion": "49",
-          "buildNumber": "49"
+          "minOSVersion": "16.0"
         },
         {
           "version": "2.1.2",
@@ -912,14 +920,6 @@
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.2/MoviePilot-2.1.2-ios-unsigned.ipa",
           "size": 53453287,
           "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.2`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **三端播前多版本选择与起播透传**：iOS、Android 与 HarmonyOS 均支持在媒体服务器电影与剧集详情页播前切换版本、音轨与字幕；点击多版本分集未预先确认版本时自动弹出版本选择，并将所选 `media_source_id` 完整透传至起播接口。\n- **修复 iPad 登录成功或重启应用后闪退**：修复自适应侧栏构建时的主线程栈溢出，补充 iPadOS 27 登录、横竖屏与会话恢复回归验证；同时包含发现页布局、悬浮助手窗口挂载和社区 3D 勋章纹理兼容性修复。\n- **Android 插件自动刷新与登录体验优化**：插件配置保存及自定义动作执行成功后自动刷新原生详情与数据页；规范登录验证码输入并明确多因素认证错误提示。\n- **三端设置与服务器更新页重构**：将「服务器更新」统一归入「服务与账号」分组，服务器更新页收敛为单张聚合卡片与统一检测按钮，主程序与站点资源均有更新时支持同时下载并在一次重启中合并安装。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-12-05T23:12:45Z",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa",
-          "size": 53676485,
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.1`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **订阅卡片更简洁**：三端统一收起卡片底部按钮，搜索、文件、详情、编辑、暂停或恢复、取消订阅均可通过长按菜单操作。\n- **订阅上线时间一目了然**：显示电影上映日期或当前首个缺集的播出日期，区分即将上线、今天、已过和待定；支持剧集组、跳集和洗版进度，下拉刷新同步更新排期。\n- **三端文件管理补齐**：支持新建文件夹、文件识别、刮削、整理、批量智能重命名和删除，完善多实例隔离与操作反馈。\n- **Android 插件管理完善**：补齐原生管理菜单，修复多行配置保存和草稿丢失；插件仪表盘与自定义「我的」模块整合，移除四项展示限制。\n- **播放与电视操作修复**：修复 Android / iOS MPV 跳转、Android 章节缩略图和电视详情页遥控器焦点问题，以及鸿蒙章节缩略图鉴权续期。\n- **设置与模块布局同步**：三端遵循服务端全局功能策略，鸿蒙持久化「发现」与「我的」模块编排；修复 iOS Access OAuth 请求头和 Android 前台更新检查。\n\n### 安装包说明\n\n",
           "minOSVersion": "16.0"
         }
       ],
@@ -1896,6 +1896,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.4.1",
+          "date": "2026-12-17T05:57:33Z",
+          "downloadURL": "https://github.com/Alzaden/PrisimBrowser/releases/download/v1.0.4.1/Prisim-v1.0.4.1-Liquid-Glass.ipa",
+          "size": 6676059,
+          "localizedDescription": "# Prisim v1.0.4.1 (Build 6)\n\n> **iOS 15.0+ Supported** *(iOS 15 support is Beta — iOS 16+ is stable)*\n>\n> Two unsigned IPA builds are attached below (install via **Feather**, **ESign**, **Scarlet**, **AltStore**, or **SideStore**):\n> - **`Prisim-v1.0.4.1-Liquid-Glass.ipa`** — Liquid Glass UI (iOS 26 Safari Liquid Glass + customizable Frosted Glass fallback on iOS 15–25, Start Page, Tab Groups, animated searchbar tab-swipe)\n> - **`Prisim-v1.0.4.1-Old-UI.ipa`** — Old UI (Classic non-Liquid-Glass layout)\n\n---\n\n### What's New Since v1.0.4\n\n#### 📱 iPhone Duo Edge-to-Edge Layout & Safari-Style Top T",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.4",
           "date": "2026-12-15T03:15:18Z",
           "downloadURL": "https://github.com/Alzaden/PrisimBrowser/releases/download/v1.0.4/Prisim-v1.0.4-Liquid-Glass.ipa",
@@ -1911,14 +1919,6 @@
           "downloadURL": "https://github.com/Alzaden/PrisimBrowser/releases/download/v1.0.3/Prisim-v1.0.3-Liquid-Glass.ipa",
           "size": 6541632,
           "localizedDescription": "## Prisim v1.0.3 (Build 4)\n\n> **iOS 15+ Supported** *(iOS 15 support is **Beta** — only iOS 15 is beta; iOS 16+ is stable)*\n>\n> **Two IPA builds are included below:**\n> - **`Prisim-v1.0.3-Liquid-Glass.ipa`** — **Liquid Glass** UI (iOS 26 Safari Liquid Glass + customizable Frosted Glass fallback on iOS 15–25, Start Page, Tab Groups, and animated searchbar tab-swipe)\n> - **`Prisim-v1.0.3-Old-UI.ipa`** — **Old UI** (Classic non-Liquid-Glass layout)\n\n---\n\n### What's New Since v1.0.2\n\n#### 🛡️ Ad & Tracker Blocker v2\n- **Leaner & Faster Filter Lists**: Split into `ads` (28K), `trackers` (22K), `cosm",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.2",
-          "date": "2026-12-07T14:25:50Z",
-          "downloadURL": "https://github.com/Alzaden/PrisimBrowser/releases/download/v1.0.2/Prisim.ipa",
-          "size": 6132483,
-          "localizedDescription": "## Prisim v1.0.2 — What's New\n\n- **Download Pause, Resume, Stop & Retry Controls**: Full per-download controls in **Downloads** and **Task Manager** (`Pause`, `Resume`, `Stop`, `Retry`, `Delete`) with URLSession resume-data support and clean handling for files removed outside Prisim.\n- **Standalone PDF & Media Download Bar**: Non-blocking download offer bar when viewing standalone PDFs, videos, or audio files directly in a tab.\n- **No Re-Downloads on Relaunch**: Download-only URLs are no longer saved as a tab's address or re-triggered when waking tabs or relaunching Prisim, and stale backgroun",
           "minOSVersion": "15.0"
         }
       ]
