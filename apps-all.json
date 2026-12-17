@@ -651,6 +651,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.2.1",
+          "date": "2026-12-17T12:59:40Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
+          "size": 75207197,
+          "localizedDescription": "```js\r\n\r\n1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1f67080f-f0ad-4303-af68-0e32430a76eb\" />",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "3.2.0",
           "date": "2026-12-16T19:19:13Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
@@ -664,14 +672,6 @@
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
           "size": 75021634,
           "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2408\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8447bc59-a1c1-4d3d-be11-05ecae2bdf76\" />",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "3.1.8",
-          "date": "2026-12-15T01:49:10Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.8/APP_3.1.8.ipa",
-          "size": 74982730,
-          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2727\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bdffcfd9-b432-4ae9-905a-68e3485ab10f\" />",
           "minOSVersion": "16.4"
         }
       ],
@@ -1137,13 +1137,33 @@
       "versions": [
         {
           "version": "1.3.3",
-          "buildVersion": "3",
-          "date": "2026-12-13T17:02:43Z",
-          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.3+3 · 追番时间表与影视筛选 ⛵**\r\n\r\n本次汇总自 1.3.3+2 以来的更新。番剧、国创和放映厅新增筛选与最近追看，番剧和国创可按日期查看更新。播放方面修复部分在线分轨视频缓冲后失声的问题，Windows 新增自动切换系统 HDR 的选项。\r\n\r\n**🎬 番剧、国创与放映厅**\r\n\r\n- **筛选与排序** 在推荐、索引及放映厅各分类中，可按页面提供的地区、风格、年份、付费类型等条件筛选。切换筛选或排序时保留当前位置，方便继续浏览。\r\n- **追番时间表** 番剧与国创各有独立排期，默认显示今天。有集号的排期可直达对应集。\r\n- **最近追看与海报角标** 登录后可在推荐页继续最近追番或追剧，点「查看全部」可按想看、在看、看过筛选。",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B3/BiliSail-1.3.3%2B3-ios-arm64-unsigned.ipa",
-          "size": 48758536,
-          "minOSVersion": "15.0",
-          "buildNumber": "3"
+          "date": "2026-12-16T05:04:39Z",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B4/BiliSail-1.3.3%2B4-ios-arm64-unsigned.ipa",
+          "size": 48832211,
+          "buildVersion": "4",
+          "buildNumber": "4",
+          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+4 · 移动端播放器与追番时间表 ⛵**\n\n本次汇总自 1.3.3+2 以来的更新。Android 和 iOS 播放器新增自适应控件、全屏锁定和视频截帧，番剧、国创和放映厅新增筛选与最近追看。本次还修复了在线分轨播放缓冲后失声、iOS 切换精选视频后可能失声，以及 Linux 安装包的 VA-API 库兼容问题。\n\n**📱 移动端播放器**\n\n- **自适应播放控件** Android 和 iOS 标准界面的播放器会按横竖屏和可用空间排布控件。全屏可显示视频标题、时间和电量，过长的标题可滚动查看。上下布局中的 4:3 和近方形视频也能下拉展开，直到画面铺满宽度或达到页面高度上限。\n- **全屏锁定** 全屏时可用左侧锁定按钮防止误触。锁定后，轻点画面",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-12-10T17:38:04Z",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B9/BiliSail-1.3.2%2B9-ios-arm64-unsigned.ipa",
+          "size": 48763168,
+          "buildVersion": "9",
+          "buildNumber": "9",
+          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.2+9 · 首页分区、稍后再看与专栏历史 ⛵**\n\n本次汇总自 1.3.2+8 以来的更新。首页分区随 B 站官网更新，稍后再看可以批量清理或按顺序观看。登录后打开专栏正文也会记录到云端历史。\n\n**🧭 分区与推荐**\n\n- **首页分区**按 B 站官网目录动态加载分区和顺序，使用新版分区推荐流，修复动物等分区曾出现的空列表，支持继续下滑加载。稿件缺少分区名时，分区关键词过滤会使用当前分区的名称。\n- **精选与上下滑推荐**桌面精选切换至官方桌面端使用的推荐接口。移动端分别按首页推荐卡片、精选页和普通视频菜单的入口传递推荐信息，并更新首批和续批请求。桌面首页与精选均省略微信安装状态字段。\n\n**📚 稍后再看与阅读历史**\n\n- **稍后再看**新增「",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-11-29T07:47:30Z",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.1%2B2/BiliSail-1.3.1%2B2-ios-arm64-unsigned.ipa",
+          "size": 48545663,
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **本次升级将默认界面字体从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n> \r\n> **1.3.0及以前旧版本升级后需要重新登录哔哩哔哩账号，才能正常使用APP推荐** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.1+2 · 新增精选视频流，改进播放与音频恢复 ⛵**\r\n\r\n本次汇总自 1.3.1+0 以来的更新。新增「精选」和「上下滑观看」，可按设备选择视频流来源。点播和直播在部分断流场景下可以自动恢复，Android、macOS 和 iOS 更新了音频输出，并修复部分 7.1 杜比全景声片源的识别或播放问题。\r\n\r\n**✨ 精选与推荐**\r\n\r\n- **精选视频流**从底栏或侧栏进入，一屏播放一条视频。手机可上下滑，桌面可用滚轮或 ↑／↓ 切换。当前视频播完后自动循环，切到其他页面再回来会保留当前视频、进度和暂停状态。在精选页再次点击「精选」可换一批。\r\n- **精选来源**在「设置 → 推荐流 → 精选视频流来源」选择跟随平台、桌面端精选接口或移",
+          "minOSVersion": "15.0"
         }
       ],
       "screenshots": [
@@ -2890,6 +2910,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.3.1",
+          "date": "2026-12-17T12:13:42Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.1/GuoDuo-1.3.1-unsigned.ipa",
+          "size": 11224717,
+          "localizedDescription": "# 果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n## 首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n## 播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n## 详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n## 投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n## 修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是",
+          "minOSVersion": "18.4"
+        },
+        {
           "version": "1.3.0",
           "date": "2026-12-10T19:03:26Z",
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.0/GuoDuo-1.3.0-unsigned.ipa",
@@ -2903,14 +2931,6 @@
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.2.0/GuoDuo-1.2.0-unsigned.ipa",
           "size": 10929187,
           "localizedDescription": "# 果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n## 新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：[81199000/YinDuo](https://github.com/81199000/YinDuo)。\n- [▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户](https://v.douyin.com/f5C47rVQCFo/)\n\n## 播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n## 账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n## 关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
-          "minOSVersion": "18.4"
-        },
-        {
-          "version": "1.1.8",
-          "date": "2026-12-05T20:24:48Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
-          "size": 10461903,
-          "localizedDescription": "# 果多 1.1.8 · 正式更名果多 · 图标跟随深色模式 · 手势提示只提醒一次\n\n## 更名\n- GuoDuo 现在叫「果多」：桌面名称、设置、关于页和各类提示里的名字都已更新，电视版同步叫「果多 TV」。\n- 包名和更新地址不变，直接覆盖安装即可，登录状态、观看记录和设置都保留。\n\n## 图标\n- 桌面图标新增深色版本：手机切到深色外观时自动换成深色底、橙绿渐变的图标，浅色外观时保持原来的样子。\n\n## 播放\n- 双指手势提示改为只要你用双指触发过一次（左滑进详情、右滑返回、双指双击铺满），以后就不再提醒；没用过的话仍会在每次启动后第一次看视频时提醒。这个记录保存在你的手机上，更新版本不会清掉。\n- 整集弹幕拿到 0 条时，会换一批设备身份自动重试一次。\n\n## 详情与类别\n- 详情页选季改为页内原地切换，不再一层层压栈，返回更直接。\n- 切换真人剧 / 漫剧 / AI 剧时，保留你已选的题材。",
           "minOSVersion": "18.4"
         }
       ],
@@ -3214,6 +3234,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "0.2.5",
+          "date": "2026-12-17T11:46:52Z",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.5/iBuilder-0.2.5.ipa",
+          "size": 112600837,
+          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n**New**\n- **HDR on by default**: every game uses HDR on a screen that has it. You can turn it off for each game, and a game where you had already turned it off stays that way.\n- **iPad, the whole screen**: choose how the picture fits (fitted, filled or stretched), and a wide format that follows the shape of your screen.\n- **Updates and DLC on a NAS are found more often**: also when the file carries the ",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.2.4",
           "date": "2026-12-16T18:35:44Z",
           "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.4/iBuilder-0.2.4.ipa",
@@ -3227,14 +3255,6 @@
           "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
           "size": 112524032,
           "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!TIP]\n> **Use [0.2.4](https://github.com/Absenti/iBuilder/releases/tag/v0.2.4) instead**: it has the launch crash fix and a higher version number, so SideStore can offer it as an update.\n\n> [!IMPORTANT]\n> **New engine and shader chain `802d58183c87`**: games built with 0.2.2 **must be rebuilt** once. Saves are kept.\n\n> [!NOTE]\n> **IPA replaced on 16 December 2026** (build `202612161621`). **The app c",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.2.2",
-          "date": "2026-12-12T01:52:41Z",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.2/iBuilder-0.2.2.ipa",
-          "size": 82491718,
-          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **New engine and shader chain `1c374d88f11f`** (engine rebased on NX2Apple main): games built with 0.2.1 **must be rebuilt**.\n\n**Engine**\n- Engine patches rebased on NX2Apple main; Rust stage 3 shader chain and SPIRV-Cross ported to it.\n- Mario Kart World: no crash and no 20 s hang on quit.\n- Capture button takes a screenshot; many race and leak fixes (PSO, teardown, pads, LDN, nsz/romf",
           "minOSVersion": "26.0"
         }
       ],
@@ -4833,7 +4853,7 @@
           "version": "2.1.4",
           "date": "2026-12-17T05:52:12Z",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.4/MoviePilot-2.1.4-ios-legacy-unsigned.ipa",
-          "size": 30537618,
+          "size": 30537621,
           "localizedDescription": "MoviePilot **2.1.4** 同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 三端客户端。\n\n### 本版本核心亮点\n\n- **媒体库浏览**。名称排序时，可在右缘点按或拖动字母，直接跳到全库中符合当前筛选的首个条目。中文片名按拼音首字母归组，排序和筛选按媒体库保存。Jellyfin 合集识别需要后端 v3.3.4 或更新版本。全库索引需要包含索引接口改动的后端。 [后端索引改动](https://github.com/jxxghp/MoviePilot/pull/7951)\n- **订阅广场与搜索**。订阅广场触底自动加载下一页，Android 和鸿蒙修复多名称资源搜索提前超时。\n- **智能助手与音乐**。改进历史会话恢复和图片处理，插件音频断流后从当前曲目的播放位置继续读取。\n- **设置与界面**。设置首页新增独立的 GitHub 授权组件，发现、下载、文件、整理和设置首页支持随实例切换语言。移除手机端的通知模板、整理选项和分类策略维护入口。\n- **iOS 播放与鸿蒙通知**。iOS 提供标准及兼容安装包，优化后台播放。鸿蒙接入业务通知，实际推送需要支持 Push Kit 的签名安装。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--",
           "minOSVersion": "16.0",
           "buildVersion": "50",
@@ -7247,9 +7267,9 @@
       "developerName": "CyrilPeng",
       "subtitle": "Venera 分支，跨平台漫画",
       "localizedDescription": "Venera 的 fork，Flutter 跨平台漫画阅读器，覆盖 iOS、Android、Windows、Linux 与 macOS。长篇作品可用瀑布流跨章节连续阅读，支持收藏、追更、离线下载与 WebDAV 多设备同步。",
-      "iconURL": "https://raw.githubusercontent.com/CyrilPeng/Venera-Next/v1.20.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "tintColor": "#257ABF",
-      "category": "books",
+      "category": "entertainment",
       "versions": [
         {
           "version": "1.20.1",
@@ -7282,10 +7302,11 @@
           "minOSVersion": "14.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/explorer.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/search.webp"
+      ]
     },
     {
       "name": "VeneraX",
@@ -7425,6 +7446,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.74",
+          "date": "2026-12-17T12:20:40Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+          "size": 4032978,
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query F",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.9.73",
           "date": "2026-12-16T11:50:24Z",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
@@ -7438,14 +7467,6 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
           "size": 3983302,
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nThe Cache Clea",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.71",
-          "date": "2026-12-13T16:35:50Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-          "size": 3893984,
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nFixes hotd0g o",
           "minOSVersion": "26.0"
         }
       ],
@@ -7700,27 +7721,27 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.14",
+          "date": "2026-12-17T12:05:05Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.14/ZEENO-1.0.14-unsigned.ipa",
+          "size": 15711790,
+          "localizedDescription": "# ZEENO 1.0.14\n\n## 全屏仪表\n- 顶部时钟右侧新增环境气温显示（气温 ℃），与左侧 OBD 状态胶囊对称排布；无天气数据时显示 `--`。\n- 全屏数字仪表固定使用纯深色主题底色，不再叠加自定义壁纸，保证读数清晰。\n- 修复无效 SOH = 0 时仍显示 `SOH 0%` 的问题，现自动隐藏。\n\n## 协议与数据\n- 锂电池协议将 `SOH = 0` 视为无效值，不再显示 `SOH 0%`。\n- 电芯最高/最低温度原始值 `0` 也按无效处理，避免显示异常低温。\n\n## 版本\n- 版本号 1.0.14（Build 19）。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.13",
+          "date": "2026-12-17T11:12:40Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.13/ZEENO-1.0.13-unsigned.ipa",
+          "size": 15711059,
+          "localizedDescription": "# ZEENO 1.0.13\n\n## 车辆数据\n- 电机与驾驶辅助新增：转把电压、能量回收状态、自动驻车、刹车断电、陡坡缓降设置。\n- 电池组新增：电芯最高/最低温度、计量器温度、循环次数、允许充电、电池禁用；新增 13 串电芯单体电压、最高/最低单体序号与单体压差。\n- 新增三相电压/电流（U/V/W 相）显示，以及坐垫感应、倒车/推车状态、保养剩余天数、后雷达模式/状态、BSD/RCW 状态。\n- 补全相关协议解析：`0x59` 电机扩展字段、`0x49` 计量器温度、`0x81` 单体电压/坐垫感应、`0x8B` 后雷达状态。\n\n## 全屏仪表\n- 电池卡片新增电芯最高/最低温度显示与电芯单体压差 ΔV（按阈值变色）。\n- 速度表下方新增状态角标条：自动驻车、刹车断电、能量回收、后雷达状态。\n\n## 版本\n- 版本号 1.0.13（Build 18）。",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.12",
           "date": "2026-12-17T09:34:55Z",
           "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.12/ZEENO-1.0.12-unsigned.ipa",
           "size": 15682735,
           "localizedDescription": "# ZEENO 1.0.12\n\n## 优化\n- 全屏仪表新增控制器温度与电机温度上下叠放显示（控温 / 电机），按温度阈值变色提示；气温区域位置同步微调。\n- 版本号 1.0.12（Build 17）。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.11",
-          "date": "2026-12-17T09:09:14Z",
-          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.11/ZEENO-1.0.11-unsigned.ipa",
-          "size": 15683076,
-          "localizedDescription": "# ZEENO 1.0.11\n\n## 优化\n- CarPlay 投屏仪表顶部状态栏重构为全宽直角信息条：状态栏固定在顶部，CarPlay 画面等比缩放至下方区域，不再遮挡状态栏；触摸坐标同步按顶部信息条高度换算。\n- 顶部信息条新增电机温度显示；重新调整车速、功率、电量、续航、电压等信息的排版与字号。\n\n## 版本\n- 版本号 1.0.11（Build 16）。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.10",
-          "date": "2026-12-17T04:10:24Z",
-          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.10/ZEENO-1.0.10-unsigned.ipa",
-          "size": 15680922,
-          "localizedDescription": "# ZEENO 1.0.10\n\n## 蓝石（BST）控制器\n- 对照 ZEEWHO 0.0.23 反编译源码重新核对蓝石协议：实时帧在 `0xE0` 通道 2/3 均有效，修复此前只接收通道 2 导致部分帧被丢弃的问题。\n- 蓝石页面改为只展示协议实际支持的数据：实时车速、电机转速、实时/峰值功率、母线电压、母线电流、相电流、控制器温度及行程统计；隐藏电机温度、电控电量、档位、刹车、故障标志等蓝石协议不上报的占位项，并增加说明。\n\n## 任务\n- 修复任务页发帖后不自动删除动态：删帖不再只取 `articleId`，会依次尝试发帖返回与「我的动态」中的 `postId / articleId / tuuid / uuid / id` 候选 ID 和两种 `postType`；失败后延迟复查并重试，修复发帖后动态残留。\n- 「发帖后删除动态」开关在任务页单条执行和批量执行中统一生效。",
           "minOSVersion": "16.0"
         }
       ]
