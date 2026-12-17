@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，198 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，211 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -968,6 +968,36 @@
           "size": 32031310,
           "localizedDescription": "Automated unsigned IPA build for Bangumi tag `8.42.0`.\r\n\r\nSource: https://github.com/czy0729/Bangumi/tree/8.42.0\r\n\r\nSource archive: https://github.com/czy0729/Bangumi/archive/refs/tags/8.42.0.zip\r\n\r\nThe IPA is intentionally unsigned and should be signed by your sideloading tool or a later signing workflow.\r\n\r\nBuild run: https://github.com/czy0729/Bangumi/actions/runs/43896232150",
           "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "BattLab",
+      "bundleIdentifier": "com.huami.battlab",
+      "developerName": "huami1314",
+      "subtitle": "电池底层遥测体检",
+      "localizedDescription": "手机端电池底层遥测体检：纯只读分析系统日志，看电池健康与底层数据。huami1314 出品，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/BattLab/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#3467C5",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "date": "2026-12-16T08:41:41Z",
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+          "size": 269082,
+          "localizedDescription": "BattLab v0.1.2",
+          "minOSVersion": "16.0",
+          "buildVersion": "3",
+          "buildNumber": "3"
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-12-16T08:34:03Z",
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.1/BattLab_0.1.1.ipa",
+          "size": 268676,
+          "localizedDescription": "BattLab v0.1.1",
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -2907,6 +2937,44 @@
       ]
     },
     {
+      "name": "Harbor",
+      "bundleIdentifier": "io.github.dynnx.harbor",
+      "developerName": "dynnx",
+      "subtitle": "Stremio 影音客户端",
+      "localizedDescription": "iPhone/iPad 影音应用：用自己的 Stremio 插件看电影、剧集、动漫与直播，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dynnx/Harbor-iOS/main/docs/images/icon.png",
+      "tintColor": "#27D72D",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-16T02:43:23Z",
+          "downloadURL": "https://github.com/dynnx/Harbor-iOS/releases/download/v1.2.0/Harbor-iOS.ipa",
+          "size": 24411522,
+          "localizedDescription": "**New in 1.2.0**\n\n- **Sports:** figure skating and snow sports calendars, playoffs and Christmas games, and more leagues to follow (UFL, NRL, Six Nations, Premiership Rugby, DP World Tour, lacrosse and women's college hockey).\n- **Streams inside Harbor:** official Twitch and YouTube broadcasts play in the app, two at a time if you like. Harbor can tell you when a Twitch channel goes live.\n- **Scores outside the app:** a \"Next game\" widget for the Home Screen, and a game's score on the Lock Screen.\n- **Trailers** play inside Harbor instead of opening YouTube.\n- **Player:** leaving the app and c",
+          "minOSVersion": "26.0",
+          "buildVersion": "3",
+          "buildNumber": "3"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-14T02:46:49Z",
+          "downloadURL": "https://github.com/dynnx/Harbor-iOS/releases/download/v1.1.0/Harbor-iOS.ipa",
+          "size": 24013083,
+          "localizedDescription": "**New in 1.1.0**\n\n- **Offline mode:** download movies, episodes and whole seasons with their subtitles. Without a connection, Harbor says you're offline and shows what's saved on this device, manga included. You can also turn it on yourself in **Settings > Data & downloads**.\n- **Sports:** pick your teams and sports for live scores, game, team and player pages, and esports. Games on your own Live TV channels show up there too.\n- **Manga:** suggestions, checks for new chapters and a rebuilt reader. With Harbor on Apple TV, your reading list and place can follow you between the two.\n- **Live TV:",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-13T18:18:36Z",
+          "downloadURL": "https://github.com/dynnx/Harbor-iOS/releases/download/v1.0.0/Harbor-iOS.ipa",
+          "size": 21392501,
+          "localizedDescription": "The first public version of Harbor for iPhone and iPad.\n\n**[Install guide](https://github.com/dynnx/Harbor-iOS#install)** · **[Add to AltStore](https://altstore.io/source/raw.githubusercontent.com/dynnx/Harbor-iOS/main/altstore.json)**\n\n`Harbor-iOS.ipa` is for AltStore, SideStore or Sideloadly. It isn't signed, so it can't be opened on the iPhone directly. Needs iOS or iPadOS 26.\n\nGot an Apple TV? Get [Harbor for Apple TV](https://github.com/dynnx/HarborTV) and use your iPhone as its remote.",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Henge",
       "bundleIdentifier": "com.henge.app",
       "developerName": "Leviidev",
@@ -3253,6 +3321,28 @@
           "size": 13048963,
           "localizedDescription": "## What's Changed\n\n- feat(desktop,files): add video wallpaper, iPhone folder mount, and smoother drag input\n\n## Install\n\n1. Download **iDesk-0.7.5.ipa** below. It is unsigned.\n2. Open it in your signing app, sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [IPA Apps](https://github.com/Kryvanta/iDesk#ipa-apps).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.5.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký IPA của bạn, ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sa",
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Impostor",
+      "bundleIdentifier": "cz.radys.impostor",
+      "developerName": "radys-s",
+      "subtitle": "免费派对小游戏",
+      "localizedDescription": "免费捷克派对小游戏（Flutter）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/radys-s/impostor/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#D32BCB",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-14T19:35:52Z",
+          "downloadURL": "https://github.com/radys-s/impostor/releases/download/v1.0.0/impostor-1.0.0-unsigned.ipa",
+          "size": 7608779,
+          "localizedDescription": "First release of Impostor: a free Czech party game for one phone passed around the table. Everyone sees the secret word except the impostor. No ads, no in-app purchases, no account.\n\n### Highlights\n- **Pick the crowd on launch:** family, friends (13+), a mix (18+) or \"Freaky\" (18+). The choice filters the word packs and recolors the app.\n- **34 built-in Czech packs** with 2,300+ words, plus custom packs you can create, edit or copy.\n- **Variants:** impostor hint, undercover (a similar word), several or a random number of impostors, chaos mode and a discussion timer.\n- **Round events, special r",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
         }
       ]
     },
@@ -3811,6 +3901,28 @@
       ]
     },
     {
+      "name": "Klover",
+      "bundleIdentifier": "com.AnRomanianGuy.FOSS.Clover",
+      "developerName": "AnRomanianGuy",
+      "subtitle": "Kavita 阅读客户端",
+      "localizedDescription": "原生 iOS Kavita 客户端：读漫画、EPUB 与 PDF，支持离线下载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/AnRomanianGuy/Klover-Kavita-IOS/main/Klover/Assets.xcassets/IconMark.imageset/IconMark.png",
+      "tintColor": "#AFB62F",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T23:26:06Z",
+          "downloadURL": "https://github.com/AnRomanianGuy/Klover-Kavita-IOS/releases/download/v1.0/Klover-1.0.ipa",
+          "size": 9370050,
+          "localizedDescription": "First release of Klover for iOS: a native client for [Kavita](https://www.kavitareader.com/) servers. It reads manga, comics, webtoons, EPUB books and PDFs, syncs your progress, works offline, and has tabletop and book layouts for foldable iPhones. No server? Tap **Try the Demo Library** on the sign-in screen.\n\n**Install.** `Klover-1.0.ipa` is **not signed**. Put it on your iPhone with a sideloading tool that signs it with your own Apple ID, such as [AltStore](https://altstore.io/), [Sideloadly](https://sideloadly.io/) or Xcode's *Devices and Simulators* window. A free Apple ID's apps stop ope",
+          "minOSVersion": "18.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "KMusic",
       "bundleIdentifier": "com.macxk.KMusic",
       "developerName": "Mac-XK",
@@ -4209,6 +4321,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/spoofing.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/joystick.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/route.webp"
+      ]
+    },
+    {
+      "name": "LoopSign 回环签",
+      "bundleIdentifier": "com.loopsign.app",
+      "developerName": "kar-liang",
+      "subtitle": "回环自动续签签名器",
+      "localizedDescription": "iOS 侧载签名器，带本地回环自动续签。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/kar-liang/LoopSign/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#256DBB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.4",
+          "date": "2026-12-17T00:55:29Z",
+          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.4/LoopSign-unsigned.ipa",
+          "size": 3313253,
+          "localizedDescription": "批次 A：登录修复与范围收窄。\r\n\r\n- 登录：anisette 换 v3 本机配给（Windows ADI），停用被 Apple 拒绝的 v1 共享身份；登录熔断（拒绝 2 次暂停 15 分钟、锁号立即暂停）；2FA 后补申请开发者令牌并保存密码；令牌过期自动重登；常开日志可导出。\r\n- 外部回环：删除内置 VPN 扩展，LoopSign 本体可用证书签安装；隧道由 LocalDevVPN 等外部软件提供，LoopSign 只探测 10.7.0.1:49152 并自动续签。\r\n- 导入：系统文件夹选 IPA、文件里点 IPA 用回环签打开。\r\n- 验证：SRP 离线向量单测与独立实现对拍一致，CI 全绿。\r\n\r\n已知未完成：RSD 安装通道（M2）尚未接入，签名可完成，安装最后一步会报 M2 未接入；登录请先用备用 Apple ID 验证。\r\n\r\nIPA SHA-256：c1d8a38ba7aeb419137c6828d347a93fb6452fc1dd6b3b78e6db04ccbfe4b40d",
+          "minOSVersion": "17.0",
+          "buildVersion": "5",
+          "buildNumber": "5"
+        },
+        {
+          "version": "0.1.3",
+          "date": "2026-12-15T14:00:39Z",
+          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.3-m1/LoopSign-unsigned.ipa",
+          "size": 3258612,
+          "localizedDescription": "修复登录成功但读取开发团队 HTTP 401：\n\n- 登录（SRP）成功后新增 apptokens 步骤：用解密 spd 里的 sk / c 向 GrandSlam 申请 com.apple.gs.xcode.auth 令牌（checksum=HMAC-SHA256(sk, \"apptokens\"+adsid+app)，响应 et 用 AES-256-GCM 解密），这才是开发者服务要的 X-Apple-GS-Token\n- DeveloperServicesClient 按 AltSign 协议重写：QH65B2 action 接口 + Xcode 请求头（X-Apple-App-Info / X-Apple-I-Identity-Id / X-Apple-GS-Token / X-Xcode-Version），证书列表走 v1 JSON:API\n- 旧版会话令牌自动失效并静默重登（tokenVersion=2）\n- 版本 0.1.3 (build 4)，来源 Cloud Build run 49556607426",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-12-15T09:39:34Z",
+          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.2-m1/LoopSign-unsigned.ipa",
+          "size": 3205907,
+          "localizedDescription": "修复「无法获取 anisette 数据：无法与帮助程序通信」导致无法登录：\n\n- 侧载包没有 AuthKit 私有权限，本机 AKAnisetteProvisioningController 会被 akd 拒绝；现在自动回退到远程 anisette 服务（默认 https://ani.sidestore.io，协议为 anisette-v3-server 的 GET / v1 接口），也可在「设置 → Anisette」换成自建服务\n- 同时修正了请求头方向：X-Apple-I-MD 放 OTP、X-Apple-I-MD-M 放机器标识（之前写反了）\n- 版本 0.1.2 (build 3)，来源 Cloud Build run 49506657590",
+          "minOSVersion": "17.0"
+        }
       ]
     },
     {
@@ -6234,6 +6384,36 @@
       ]
     },
     {
+      "name": "Signer",
+      "bundleIdentifier": "com.llamajose.signer",
+      "developerName": "llamajose",
+      "subtitle": "本机 IPA 签名工具",
+      "localizedDescription": "本机 iOS 应用签名工具：用 Apple ID 或自己的 .p12 证书在 iPhone 上签名并安装 IPA。预发布版，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/llamajose/signer/main/app/Signer/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#2AC0A9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-12T07:38:34Z",
+          "downloadURL": "https://github.com/llamajose/signer/releases/download/v0.2.0/Signer-0.2.0-unsigned.ipa",
+          "size": 9213517,
+          "localizedDescription": "Unsigned, so sign it with your own Apple ID when you install it.\n\n> [!WARNING]\n> Vibecoded and tested by one person on their own devices. Read the [disclaimers](https://github.com/llamajose/signer#disclaimers) first. Use a secondary Apple ID.\n\n## What's new\n\n- **No LocalDevVPN needed.** Apple pulled LocalDevVPN from the App Store. Signer now has its own loopback for the free [WireGuard](https://apps.apple.com/app/id1441195209) app (Account › Connection), or works with Shadowrocket, Quantumult X, Surge or Egern set to loop 10.7.0.1. LocalDevVPN still works if you have it.\n- **Make a pairing fil",
+          "minOSVersion": "17.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-04T00:52:23Z",
+          "downloadURL": "https://github.com/llamajose/signer/releases/download/v0.1.0/Signer-0.1.0-unsigned.ipa",
+          "size": 8837950,
+          "localizedDescription": "First public build. Unsigned, so sign it with your own Apple ID when you install it.\n\n> [!WARNING]\n> Vibecoded and tested by one person on their own devices. Read the [disclaimers](https://github.com/llamajose/signer#disclaimers) first. Use a secondary Apple ID.\n\n**Install**\n\nSideload `Signer-0.1.0-unsigned.ipa` once with SideStore, AltStore, Sideloadly or iloader (iOS 17+). After that, Signer can sign and install apps on its own.\n\n**Setup on the iPhone**\n\n- [LocalDevVPN](https://apps.apple.com/app/id6755608044) running\n- A pairing file for your iPhone (from iloader, SideStore or idevice_pair)",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Silverphase",
       "bundleIdentifier": "com.silverphase.editor",
       "developerName": "akinal5765-byte",
@@ -6597,6 +6777,36 @@
       ]
     },
     {
+      "name": "TailRemote",
+      "bundleIdentifier": "com.roysion.tailremote",
+      "developerName": "roysion",
+      "subtitle": "TailRemote iOS 客户端",
+      "localizedDescription": "TailRemote 的 iOS 客户端：扫码/设备码配对、局域网自动发现与在线状态。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/roysion/tailremote-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#62CF2F",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-16T16:51:05Z",
+          "downloadURL": "https://github.com/roysion/tailremote-ios/releases/download/v1.1.0/TailRemote-unsigned.ipa",
+          "size": 789514,
+          "localizedDescription": "## TailRemote iOS v1.1.0\n\n未签名的 iOS IPA。请使用你自己的 Apple ID 或证书签名后安装（Sideloadly、AltStore、zsign 等）。\n\n### 本次更新\n\n- **原生 SwiftUI 界面全面重做**：深色极光背景、玻璃卡片、品牌启动页；首页、配对、设置、查看器统一设计语言\n- **应用内检查更新**：启动后自动检查 GitHub Releases，发现新版本时弹出浮窗，展示版本号与更新日志\n- **浮窗下载 IPA**：下载进度、取消、重试；下载完成后用 SHA-256 校验文件\n- **自动系统分享**：校验通过后自动弹出系统分享菜单，选择签名 App（AltStore / ESign / Scarlet 等）或存储到文件即可安装\n- **设置页**：手动检查更新、自动检查开关、系统权限入口、使用说明 / 签名指南 / 上游项目链接\n- **设备在线状态**：首页自动探测每台主机的在线状态，支持手动刷新与下拉刷新\n- **设备管理升级**：重命名、更新设备码、复制地址、删除\n- **更安全的钥匙串写入**：先就地更新，失败不会丢失已有主机记录\n- **配对体验升级**：扫码 / 设备码 / 手动三种模式分栏引导，设备码自动发现兼容 macOS、Windows、Linux\n- **启动页与品牌资产**：透明矢量 Brand",
+          "minOSVersion": "16.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-16T13:21:32Z",
+          "downloadURL": "https://github.com/roysion/tailremote-ios/releases/download/v1.0.0/TailRemote-unsigned.ipa",
+          "size": 478690,
+          "localizedDescription": "## TailRemote iOS\n\n未签名的 iOS IPA。请使用你自己的 Apple ID 或证书签名后安装（Sideloadly、AltStore、zsign 等）。\n\n### 功能\n\n- 扫描 TailRemote 主机显示的分享二维码完成配对\n- 粘贴分享链接，或手动填写 IP、端口、访问令牌\n- 输入设备码（主机访问令牌）后，自动扫描当前 Wi-Fi 的 /24 网段找到主机（同时兼容 macOS/Windows 的 `tr_direct` 与 Omarchy/Linux 的 `tr_auth` Cookie）\n- 支持直接粘贴 Tailscale HTTPS 分享链接（`https://<machine>.ts.net:7443/`）\n- 多主机保存到钥匙串，支持重命名、删除\n- 使用主机自带的 Web 查看器（WebRTC 点对点直连），支持触控、键盘与音频\n\n### 安装\n\n1. 下载 `TailRemote-unsigned.ipa`。\n2. 用 Sideloadly / AltStore 以免费 Apple ID 签名安装（通常 7 天有效），或用自己的 Ad Hoc / 企业证书签名。\n3. 首次打开时允许“本地网络”；扫码时允许相机。\n\n### 使用前\n\n- 主机需开启 TailRemote 的“局域网 / Direct”模式。\n- iPhone / i",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "TDrive",
       "bundleIdentifier": "com.jeetraj.tdrive",
       "developerName": "ndgthuan",
@@ -6753,6 +6963,42 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/thread.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/search.webp"
+      ]
+    },
+    {
+      "name": "TreeNB 树应用",
+      "bundleIdentifier": "com.openssai.app",
+      "developerName": "SheldonJoO",
+      "subtitle": "为侧载而生的树应用",
+      "localizedDescription": "TreeNewBee Ⅱ，为完美侧载而生的 iOS 应用管理工具。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/SheldonJoO/TreeNB/main/assets/treenb-app-icon.png",
+      "tintColor": "#D23694",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4.8",
+          "date": "2026-11-29T13:42:25Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.8/TreeNB-202611292115-unsigned.ipa",
+          "size": 21030483,
+          "localizedDescription": "## TreeNB 1.4.8 / 202611292115\n\n本版优先修复当前无法重置、导入 p12 证书的问题，并把 TreeNB 更新入口调整为「我的 → 关于 TreeNB → 更新树 App」。更新会锁定当前 TreeNB 的 App 身份与开发团队，在本机重签后覆盖安装，不新增第二个树 App。\n\n### 修复\n\n- 使用 CodeSignKit 兼容解析真实 p12，修复无 MAC 文件被 `SecPKCS12Import` 拒绝的问题。\n- 校验 p12 中证书与 RSA 私钥是否匹配；缺少私钥或不匹配时保留原证书。\n- 原始 p12 字节与密码原样保存，不重新导出、不修改密码、不吊销其他证书。\n- 修复「重置为当前账号证书」、手动导入 p12 与「一键自举中心」的证书导入失败。\n- TreeNB 更新入口从树 App 首页菜单迁移到「我的 → 关于 TreeNB」。\n\n### 覆盖更新\n\n- 更新包继续校验版本、大小、SHA256、IPA 结构、bundle identity、最低系统与 arm64 Mach-O。\n- 重签前确认当前 Apple ID 团队与 TreeNB 原签名团队一致；不一致时停止，避免装成另一个 App。\n- 重签后再次核对最终 bundle ID，再上传安装，确保覆盖现有 TreeNB。\n- 服务器只提供 unsigned IPA 和版本",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.4.6",
+          "date": "2026-11-28T06:29:28Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.6/TreeNB-202611281307-unsigned.ipa",
+          "size": 20940372,
+          "localizedDescription": "## TreeNB v1.4.6 — 1307\n\n本版聚焦侧载安装稳定性、Apple ID 多账号状态保持，以及错误自助排查。\n\n### 本版修复\n- 修复描述文件安装时把 C 整数错误码当作 Rust 错误对象读取导致的 SIGSEGV。\n- 为 FFI 错误对象增加地址与生命周期防护，并对齐上游错误结构 ABI。\n- 修复切换 Apple ID 时误清空已保存证书，避免 `TreeNB.OperationError 8 / Active certificate is missing.`。\n- 多账号凭据、团队、证书/私钥与 anisette 状态独立持久化；切换账号优先激活已保存状态。\n- 保留电脑侧载证书原样复用与手机独立签名两条路径。\n- 为树 APP / guest 容器加入独立启动错误日志。\n- 内置错误对照、自助排查、日志导出与开发者邮件反馈。\n\n### 构建与校验\n- 构建时间：2026-11-28 13:07\n- Xcode 26.6 / iOS 26.5 SDK / arm64\n- 主程序与 dSYM UUID 一致：`670A97AD-F843-3DB1-B03D-9298C4A51460`\n- IPA SHA256：`e44908407e6ef9219484d99519331421a76d9e71ce7c65d44ed3125bddcd8649`\n- dSY",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.4.5",
+          "date": "2026-11-26T17:22:06Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.5/TreeNB-202611270121-unsigned.ipa",
+          "size": 20544365,
+          "localizedDescription": "## 🌲 TreeNB v1.4.5 —— 免电脑首次安装\n\n一个 IPA，装完就是完整侧载环境：签名/续签 + 多 App 容器 + 小组件，零跳转。\n\n### 安装方式\n- **免电脑（推荐）**：打开 https://treenb-install.app.workbuddy.host/?sharecode=5Z4WZDFFYR ，按网页提示操作\n- **手动**：下载本页 IPA，用你常用的侧载工具安装\n\n### 本版要点\n- 首次安装全链路跑通：网页引导 → Apple ID 登录/2FA → 自配对 → 签名 → 安装\n- 修复安装失败 `0xe8008015`（签名前注册设备 UDID）\n- anisette 多服务器轮换，`ani.jkcoxson.com` 优先\n- 界面品牌归一、切前台闪屏抑制、APK 不支持原因细分\n\n### 校验\n- 文件：TreeNB-202611270121-unsigned.ipa\n- SHA256: `cb90689421bc49a1410799689c0a1446d2f04029d8496aa00b52493fc1a76eaa`\n\n> 未签名 IPA，需用你自己的 Apple ID 签名安装。",
+          "minOSVersion": "15.0"
+        }
       ]
     },
     {
@@ -7493,6 +7739,44 @@
       ]
     },
     {
+      "name": "ZEENO",
+      "bundleIdentifier": "local.zynpj.jihe",
+      "developerName": "85162262",
+      "subtitle": "极核 CarPlay 接收端",
+      "localizedDescription": "极核 AE5i Pro 的同机 CarPlay 接收端与仪表推流工具（iOS 16+）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/85162262/ZEENO/main/source/icon.png",
+      "tintColor": "#30BAAE",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-12-17T01:43:53Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.8/ZEENO-1.0.8-unsigned.ipa",
+          "size": 15673373,
+          "localizedDescription": "# ZEENO 1.0.8\n\n## 优化\n- 蓝石（BlueStone / BST）蓝牙控制器改用独立协议驱动：连接后先发送官方 `55 70 06 ... 15 19 ...` 握手帧，再按 5Hz 发送 `55 70 06 ... 40 01 ...` 实时查询帧，替代此前误用的 SPD 0A55 指令。\n- 新增蓝石实时帧解析：校验和帧头、CRC-32 与物理量范围校验，解析车速、电机转速、母线电压、电流、相电流与控制器温度，并接入车速/功率遥测与峰值统计。\n- 控制器扫描与配置自动识别蓝石设备（BST 名称/2760 服务），旧版已选择 SPD 的蓝石目标会自动迁移到蓝石驱动。",
+          "minOSVersion": "16.0",
+          "buildVersion": "13",
+          "buildNumber": "13"
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-12-16T16:15:49Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.7/ZEENO-1.0.7-unsigned.ipa",
+          "size": 15665186,
+          "localizedDescription": "# ZEENO 1.0.7\n\n## 新增\n- 投屏仪表自定义主题与壁纸：新增「仪表自定义壁纸与主题」设置入口，提供极夜青、烈焰橙、赛道绿、紫电蓝、极简白 5 套主题配色，支持从相册选择自定义壁纸并调节遮罩强度，投屏仪表同步生效。\n- OTA 推包新增「整车安全预检」：推送前检查车机 OBD 蓝牙、实时档位（P 档/静止）与动力电池电量（≥30%），并在页面展示预检结果。\n- OTA 刷写指引与独立触发：新增 AE5 / AE4 进入 OTA Update 的 10 秒长按指引与倒计时；升级包落盘后可直接发送独立 OTA 触发命令并二次确认，开始刷写。\n\n## 优化\n- OTA 刷写独占静默：进入 Wi-Fi OTA 推送或独立触发阶段时，自动暂停 CarPlay 投屏与 :10930 空闲探测，避免占用车机总线或网络，结束后自动恢复。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-12-16T13:55:48Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.6/ZEENO-1.0.6-unsigned.ipa",
+          "size": 15540727,
+          "localizedDescription": "# ZEENO 1.0.6\n\n## 新增\n- 支持蓝石 / BlueStone 控制器：SPD 控制器驱动新增蓝石服务 UUID、通知/写入特征与蓝牙名称识别（BST- / LANSHI / 蓝石），可自动发现并读取实时数据。\n\n## 优化\n- 外接控制器蓝牙连接与特征发现超时由 6 秒延长到 25 秒，改善响应较慢设备的连接成功率与重连稳定性。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "ZFeed",
       "bundleIdentifier": "com.mcxen.ZFeed",
       "developerName": "mcxen",
@@ -7534,6 +7818,44 @@
       ]
     },
     {
+      "name": "ZV Studio",
+      "bundleIdentifier": "com.ifeelok.zvstudio",
+      "developerName": "ifeelok",
+      "subtitle": "索尼 ZV-E10 伴侣",
+      "localizedDescription": "适用于索尼 ZV-E10 的 iOS 应用：传图、遥控与轻修图，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ifeelok/zve10-studio-releases/main/icon.png",
+      "tintColor": "#D2AE36",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "0.1.41",
+          "date": "2026-12-13T16:00:50Z",
+          "downloadURL": "https://github.com/ifeelok/zve10-studio-releases/releases/download/v0.1.41/ZVStudio-unsigned.ipa",
+          "size": 9119174,
+          "localizedDescription": "## ZV Studio 自用侧载版\n\n配套相机：索尼 ZV-E10（一代）。未签名 IPA，供 SideStore / LiveContainer 侧载。\n\n**v0.1.41：修复详情页缩放只在小区域、上滑时照片先下沉、信息下拉收起难且动画抖、收起信息容易误返回列表。建议升级。**\n\n### 详情页\n1. **缩放铺满屏幕**——移除照片自身的裁切，放大/缩小现在按整个屏幕区域显示，不再只在一小条里缩放。\n2. **信息滚动照片固定**——信息展开后只滚信息，照片保持在 42% 高度不动。\n3. **上滑立即展开**——照片顶边固定，拖动期间不再提前切换状态；展开距离从 240pt 降到 160pt，上滑一点信息就开始跟手。\n4. **下拉收起更跟手**——信息停在顶部时，向下拖直接 1:1 驱动收起，不走 ScrollView 橡皮筋；拖动期间暂停信息滚动，避免回弹和面板高度变化打架。\n5. **收起动画更顺**——收起结束后才切状态、恢复底栏，信息面板淡出，不再瞬间消失。\n6. **不再误返回**——从信息展开状态开始的竖向手势只负责收起信息，不会在同一次拖动里触发返回列表。",
+          "minOSVersion": "26.0",
+          "buildVersion": "51",
+          "buildNumber": "51"
+        },
+        {
+          "version": "0.1.40",
+          "date": "2026-12-13T14:13:59Z",
+          "downloadURL": "https://github.com/ifeelok/zve10-studio-releases/releases/download/v0.1.40/ZVStudio-unsigned.ipa",
+          "size": 9118463,
+          "localizedDescription": "## ZV Studio 自用侧载版\n\n配套相机：索尼 ZV-E10（一代）。未签名 IPA，供 SideStore / LiveContainer 侧载。\n\n**v0.1.40：详情页信息面板改为跟手拖动，照片和信息一起移动；新增双指/双击缩放、图库视频播放与批量删除；修复下滑收起信息时误翻页。建议升级。**\n\n### 详情页\n1. **信息面板跟手**——上滑时照片缩小、信息跟着一起上移，不再从底部盖住照片；下滑跟手收起，松手按进度吸附。\n2. **全屏阅读**——信息展开后继续上滑，照片收起、信息占满全屏；滑回顶部照片再出现。\n3. **防止误翻页**——竖向拖动或滚动信息期间暂停横向翻页，斜滑收起不再切到上/下一张。\n4. **缩放**——双指 1×–5×、双击以点击位置放大、放大后单指平移带惯性；打开信息或换页自动复位。\n5. **视频**——图库/本地视频可直接播放；相机视频提示「导入到图库后可播放」。\n6. **信息更完整**——文件大小单独一行；图库照片从导出原图读取真实大小；直方图/主色加载时等高占位，不再突然长高。\n7. **加载占位**——按照片真实宽高比预留，竖图不再从横向黑框跳到竖向。\n\n### 图库\n8. **多选入口**——长按菜单首项新增「选择」，进入多选并选中当前照片；工具栏直接显示全选/取消全选。\n9. **批量删除**——一次系统确认删除所选，",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.39",
+          "date": "2026-12-13T11:48:17Z",
+          "downloadURL": "https://github.com/ifeelok/zve10-studio-releases/releases/download/v0.1.39/ZVStudio-unsigned.ipa",
+          "size": 9090987,
+          "localizedDescription": "## ZV Studio 自用侧载版\n\n配套相机：索尼 ZV-E10（一代）。未签名 IPA，供 SideStore / LiveContainer 侧载。\n\n**v0.1.39：详情页竖图不再被缩略图条遮挡；翻页、返回与信息面板动画重做；拍照页 HUD 完整显示电量与可拍张数；去掉重复的「查看照片」入口。建议升级。**\n\n### 详情页\n1. **竖图完整显示**——按底部缩略图条 + 操作栏的实际高度让位，竖图下半截不再被盖住；全屏看图仍然铺满。\n2. **跳页与返回更顺**——点缩略图用动画滑到目标页；退出时延后并动画滚动图库，不再和详情收起动画叠在一起。\n3. **信息面板**——照片用 matchedGeometry 从整屏平滑变形到 42% 高度；展开/收起统一弹簧；下滑收起阈值从 36pt 降到 16pt，轻拉即可。\n\n### 拍照页\n4. **HUD 不再截断**——左上角电量与可拍张数固定完整宽度，空间不足时由右侧参数缩字。\n5. **去重入口**——左下角已是「查看照片」时，右上角不再重复显示；有拍后缩略图时才补上顶栏入口。\n6. **连接页提示**——查看照片模式补上「连接后可浏览并导入照片。」。\n\n### 动画细节\n7. **全局打磨**——图库多选/删除、传输队列行增删、首页张数、筛选胶囊、照片页平铺 ↔ 年月层级切换，均改为短时缓动/淡入淡出。",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "再漫画X",
       "bundleIdentifier": "io.github.funkeyyou.zaix",
       "developerName": "funkeyyou",
@@ -7560,6 +7882,28 @@
           "size": 27528605,
           "localizedDescription": "照顾一下折叠机用户看条漫的体验。",
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "哈威工具箱",
+      "bundleIdentifier": "dev.hitwh.toolbox.ios",
+      "developerName": "yiqun07",
+      "subtitle": "哈工大威海工具箱",
+      "localizedDescription": "哈威工具箱 iOS 客户端（SwiftUI，iOS 17+），beta 版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/yiqun07/hawei-toolbox-ios/main/HITWHToolbox/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#A82BC4",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.12.2",
+          "date": "2026-12-16T06:56:49Z",
+          "downloadURL": "https://github.com/yiqun07/hawei-toolbox-ios/releases/download/v2.12.2-beta.27/Hawei-iOS-2.12.2-27-unsigned.ipa",
+          "size": 6229579,
+          "localizedDescription": "# 哈威工具箱 iOS 2.12.2 测试版（构建 27）\n\n适用于 iOS / iPadOS 17 及以上。请从 Assets 下载 **Hawei-iOS-2.12.2-27-unsigned.ipa**，核对 SHA-256 后自行签名安装。测试版连接正式社区。\n\n**社区服务提示**　12 月 16 日测试时，社区服务额度已用尽，老师评价、课程评价和生活点评列表暂时无法加载。若遇到「服务器开小差了」，请等服务恢复后重试，无需重装应用。\n\n### 设置首页\n\n- 打开设置就能登录或切换社区账号，查看称号、贡献值、消息与我的评价，也能直接修改资料和提交反馈。管理入口仍按当前账号的权限显示。\n- 首页卡片、卡片编辑列表和「更多功能」移除「社区账号」。升级时保留其余卡片的顺序。社区有未读消息或待处理事项时，设置按钮上显示红点。\n- 移除 App 设置内的「功能开关」和「数据管理」分组。原有数据不受影响，功能开关仍可在 iOS 系统设置中调整。\n- 显示模式移至设置下方，保留跟随系统、浅色和深色。检查更新可直接打开 GitHub Releases。\n\n### 验证范围\n\n已完成 iOS 设备版和模拟器编译，以及离线账号切换、角色权限、卡片迁移、社区评价和导航测试。未使用真实账号联调，未在真机签名安装。\n\n[完整更新记录](https://github.com/yiqun07/hawe",
+          "minOSVersion": "17.0",
+          "buildVersion": "27",
+          "buildNumber": "27"
         }
       ]
     },
@@ -7597,6 +7941,44 @@
           "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.23/legado-ios-v0.1.23-build38-unsigned.ipa",
           "size": 30903779,
           "localizedDescription": "小浣熊阅读 0.1.23（构建 38），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 适配 iPhone Duo（#29）。进入「外观 → 阅读布局」可选自动、单页或双页。横向半折时，上屏显示正文，下屏保留进度条和阅读工具。\n- 展开、合拢或调整窗口大小时保留阅读位置。双页适用于分页文字，空间不足时会回到单页。书架网格可按宽度自动显示 2 到 6 列，也可保留手动列数。\n- 新增多人朗读，可为不同角色分配音色。书架支持并发追更，正文加载失败时可直接换源。\n\n请下载未签名 IPA，用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已在 iPhone Duo 模拟器验证阅读流程，横折布局使用模拟折痕测试，尚未在真机上验证安装和开合。\n\n应用不提供书源或在线书库，在线阅读请自行导入书源。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "澄影 Lucida",
+      "bundleIdentifier": "com.lucida.rebuild.ios",
+      "developerName": "Tiontec",
+      "subtitle": "原生相机应用",
+      "localizedDescription": "iOS 原生相机应用（AVFoundation，支持实况照片与 HEIF）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Tiontec/lucida-camera-iOS/main/Rebuild/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2756BE",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "4.0.7",
+          "date": "2026-12-16T17:31:59Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.0.7/LucidaRebuild-ios-4.0.7-unsigned.ipa",
+          "size": 2768882,
+          "localizedDescription": "# 4.0.7 更新说明（iOS，build 56）\n\n本次更新修复打开设置时的闪退，改进 360° 全景的方向提示、手动拍照和镜头切换。保留原 Bundle ID，支持 iOS 15 及以上版本。\n\n## 下载与安装\n\n在本发行版下方的 **Assets（资产）** 下载。该 IPA 是未签名测试包，不是可直接安装的 App Store 版本。\n\n- `LucidaRebuild-ios-4.0.7-unsigned.ipa` 由 Xcode 按 Release 配置构建，安装前需自行签名。\n- `LucidaRebuild-ios-4.0.7.zip` 是同一提交的完整工程，包含隐藏的 GitHub 工作流和 XcodeGen 配置。解压后可在 Mac 上运行 `xcodegen generate`。\n- `LucidaRebuild-ios-4.0.7-CHANGES.md` 是更新说明和测试清单。\n\n## 设置页闪退\n\n两次崩溃都发生在加载“更多设置”时。标题已经加到了顶栏，旧代码又将它直接加进继承自 UIVisualEffectView 的 DualBackdrop，触发 UIKit 异常。现在标题和玻璃背景在顶栏里同级显示，保留无横杠样式。滚动列表放在顶栏下层，让返回按钮能接收点击。\n\n## 360° 全景\n\n- 开拍前可选超广角、主摄或长焦，提示条显示预计目标数。没有",
+          "minOSVersion": "15.0",
+          "buildVersion": "56",
+          "buildNumber": "56"
+        },
+        {
+          "version": "4.0.6",
+          "date": "2026-12-16T07:54:11Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.0.6/LucidaRebuild-unsigned.ipa",
+          "size": 2771508,
+          "localizedDescription": "# 4.0.6 更新说明（iOS）\n\n## 这一版做了什么：360° 全景补齐仰角缺口，并支持广角 / 长焦\n版本：4.0.6（build 55）。改动：`PanoCaptureViewController.swift`（拍摄流程）。拼接器没有改（它本来就按每张照片的朝向处理，任意姿态都支持）。\n\n### 1. 仰角缺口（4.0.5 发现的问题）已补\n拍摄目标从\"12 个水平位置 + 天顶 + 天底\"改为一张目标列表：\n- 水平一圈（仰角 0°）\n- 仰角 +45° 一圈（每圈 `nRing` 张，主摄默认 7 张）\n- 天顶\n- 俯角 −45° 一圈（同上）\n- 天底\n\n水平、±45°、天顶、天底覆盖的仰角带首尾相接，不再有 20–35° 的没人覆盖的带子。\n\n### 2. 广角和长焦\n- 张数由当前镜头的视角决定：`张数 = 360° / (视角 × 0.6)`（相邻照片约 40% 重叠），水平至少 12 张（与之前一致）。\n  - 超广角（约 120°）：水平 12 张，±45° 每圈 6 张。\n  - 主摄（约 65°）：水平 12 张，±45° 每圈 7 张。\n  - 长焦（约 25–30°）：水平约 24 张，±45° 每圈约 16 张，拍摄时间明显变长。\n- **修了一个会让长焦拼接出错的 bug**：读取镜头视角时要求 `视角 > 30°`，长焦视角常常低于 30°",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.0.5",
+          "date": "2026-12-16T04:25:45Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.0.5/LucidaRebuild-unsigned.ipa",
+          "size": 2769853,
+          "localizedDescription": "# 4.0.5 更新说明（iOS）\n\n## 这一版做了什么：审查 360° 全景拼接，修正两处确定的错误\n版本：4.0.5（build 54）。只改 `PanoStitcher.swift`（拼接）。拍摄流程没有改。\n\n### 审查范围与结论\n- **坐标与姿态约定**：拍摄时的朝向（镜头朝向、世界坐标 (x, y, z)→(x, z, −y)、起点经度）与拼接的等距柱状图经纬度、偏航旋转 `rotateYaw` 的符号，逐项推导核对，**一致，无误**。\n- **拍照回调与状态**：`capturing` 在所有路径上都会释放；撤销、完成、自动结束的逻辑一致。\n- **天顶 / 天底混合（已修）**：权重方向反了。`t = 1 − dy/r0` 在极点为 0、在接缝为 1，与注释和意图相反。结果接缝处是上下照片覆盖最差的地方却权重最大，并且接缝一侧是 50/50 混合、另一侧是纯水平结果，会留下一道线。现在接缝处 t = 0（完全用水平结果），极点处 t = 1，中间用平滑曲线过渡。\n- **极冠半径（已修）**：原来用的是照片竖直方向的视角，超出了照片实际覆盖的范围，`pixel()` 对超出的部分返回 nil，接缝会出现硬边。现在按短边方向的内切圆半径计算，并取 98%。\n\n### 没有改、但必须知道的：覆盖有缺口（需要你决定）\n水平一圈的镜头朝水平方向，只能覆盖竖直方向约 ",
           "minOSVersion": "15.0"
         }
       ]
@@ -7769,6 +8151,44 @@
           "size": 95870509,
           "localizedDescription": "适配iOS26",
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "铲研所",
+      "bundleIdentifier": "com.jcclab.app",
+      "developerName": "sereinibex",
+      "subtitle": "金铲铲阵容速查",
+      "localizedDescription": "金铲铲热门上分阵容、羁绊求解与解锁卡速查工具。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/sereinibex/jcc-lab/main/public/icons/icon-1024.png",
+      "tintColor": "#C0D32B",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-14T05:30:04Z",
+          "downloadURL": "https://github.com/sereinibex/jcc-lab/releases/download/v1.7.0/JccLab-unsigned.ipa",
+          "size": 9165920,
+          "localizedDescription": "## 本次更新（v1.7.0）\n\n- **智能对局助手（全新极简 UI）**：支持「这把玩什么」综合选阵与「装备反查阵容」，全面统一为 Antigravity 极简卡片风格，修正重复神器计分与带入试算器星级（2★）。\n- **意见反馈与进度查询**：顶部新增反馈入口，可随时提交 Bug、阵容勘误或功能建议（支持附截图）并在本机查看处理回复。\n- **全页面大屏自适应**：网页端移除大屏最大宽度限制，上分阵容、图鉴、解锁速查与智能对局助手在宽屏显示器下全幅铺满展示。\n- **奖励表补全正名**：完整展示 **「作弊码（I / II / III）」** 各阶段奖励表与 **「大明星（金色星光秀）」** 奖励表。\n- **全端体验与 OTA 升级优化**：修复原生壳版本号识别，恢复 Windows v1.7.0 桌面安装版与便携解压版同步发布，支持离线秒开与免重装热更新。\n\n## 下载说明\n- **Windows 安装版**：`JccLab-Setup-1.7.0.exe`（内置半透明游戏悬浮置顶窗，`Alt + Q` 一键显隐）\n- **Windows 便携解压版**：`JccLab-Win64.zip`\n- **Android / 鸿蒙 4.x**：`JccLab-Android.apk`（签名版，可直接覆盖安装）\n- **iOS 无签版**：`JccLab-unsigned.ipa",
+          "minOSVersion": "14.0",
+          "buildVersion": "23",
+          "buildNumber": "23"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-12-08T07:59:34Z",
+          "downloadURL": "https://github.com/sereinibex/jcc-lab/releases/download/v1.6.0/JccLab-unsigned.ipa",
+          "size": 9136578,
+          "localizedDescription": "## 铲研所 · JCC Lab v1.6.0（全端离线优先 OTA 热更新 + Android APK 正式上线）\n\n- **在线网页版（PWA 全离线）**：https://jcc.74759809.xyz\n- **全端免重装热更新（OTA）**：**Android APK**、**iOS IPA** 与 **Windows 桌面端** 均已内置离线优先 OTA 热更引擎（自动校验 SHA-256、异常启动自动回退），安装本版后，后续所有 UI、功能与新工具更新将直接通过 `https://jcc.74759809.xyz/ota/` 后台静默同步，不再需要反复重新安装。\n\n### 核心能力一览\n- **热门上分阵容 & 版主推荐**：每日同步金铲铲大数据实时榜单、官方 `【阵容码】`、4×7 六边形推荐站位、官方前期过渡与中文运营攻略、推荐海克斯符文；新增 **「版主推荐」** 全端秒级同步与 **2× 高清阵容分享图一键生成**（Android APK 与新版 iOS IPA 支持一键直接存入系统相册）。\n- **国内同步边缘加速**：榜单与官网公告同步优先走 Cloudflare 边缘缓存加速，告别直连卡顿。\n- **史密奇 9 羁绊求解器**：双策略（强度优先 / 好凑优先）、补牌与改阵双模式，精确覆盖 40 组「合奏」、K/DA 星级计数、纳什男爵占 2 格与 22 ",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-12-08T01:46:11Z",
+          "downloadURL": "https://github.com/sereinibex/jcc-lab/releases/download/v1.5.0/JccLab-unsigned.ipa",
+          "size": 8147580,
+          "localizedDescription": "## 铲研所 · JCC Lab v1.5.0\n\n- **在线网页版（Cloudflare Pages PWA 全离线直开）**：**[https://jcc.74759809.xyz](https://jcc.74759809.xyz)**（iPhone Safari 点击「分享 → 添加到主屏幕」即可免签永不掉签使用）。\n- **热门上分阵容深度重构**：\n  - 接入金铲铲大数据官方 `【阵容码】` 一键复制、**官方 4×7 六边形推荐站位棋盘（「成型站位 / 前期过渡」切换）**、**官方中文前期过渡弈子与运营思路**及 **推荐海克斯强化符文**。\n  - 移动端采用默认紧凑折叠手风琴卡片，一屏快速浏览并支持快捷复制阵容码；移除冗余的重复装备面板。\n- **官方更新与热修公告（每 4 小时自动同步）**：直连《金铲铲之战》官网同步热修 / 版本平衡调整公告，顶部铃铛支持未读红点提醒，上分阵容顶部附带最新公告入口，正文内置关键词搜索与 S19 弈子/羁绊点击查详情。\n- **S19 海克斯符文强度榜 & D 牌概率计算器**：图鉴符文库支持 `S / A / B / C / D` 强度评级筛选与排序；「概率与机制」内置精确 S19 D 牌概率计算器，可按卡池张数与同行竞争测算 2★ / 3★ 命中率与期望金币。\n- **21 张 S19 层数奖励表精校 & 史密奇 9 羁",
+          "minOSVersion": "14.0"
         }
       ]
     }

@@ -1,19 +1,234 @@
 {
   "name": "热门应用源④",
   "subtitle": "第 4 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 198 个，按更新频率分成 4 个源，这里是第 4 个（48 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 211 个，按更新频率分成 5 个源，这里是第 4 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.4",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
-    "com.sean.roamcontrol",
-    "com.burbn.instagram",
-    "ryuk2.anoxclan.com",
-    "app.scenebox.SceneBox",
-    "com.shirox.app"
+    "com.dtl21.Recon-Bolt",
+    "com.reelflow.app",
+    "com.wm0104.RepoPocket",
+    "com.neogamelab.neostation",
+    "pro.areu.rich4"
   ],
   "apps": [
+    {
+      "name": "Recon Bolt Revived",
+      "bundleIdentifier": "com.dtl21.Recon-Bolt",
+      "developerName": "TMaume",
+      "subtitle": "Open-source Valorant companion for iOS",
+      "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
+      "tintColor": "#BE2789",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.6",
+          "date": "2026-12-15T00:56:58Z",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-NoWidgets.ipa",
+          "size": 118769055,
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.6-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.6-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recomme",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.5.2",
+          "date": "2026-12-14T15:56:21Z",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.5.2/Recon_Bolt-v2.5.2-NoWidgets.ipa",
+          "size": 108724322,
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.5.2-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets and Live Activities extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.5.2-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Wi",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.5.1",
+          "date": "2026-12-09T00:22:47Z",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.5.1/Recon_Bolt-v2.5.1-NoWidgets.ipa",
+          "size": 105759872,
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.5.1-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available.\n> - **`Recon_Bolt-v2.5.1-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recommended for free Apple ID sideloading if you want to save App IDs within the 10-App-ID weekly limit.\n\nF",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/match-summary.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
+      ]
+    },
+    {
+      "name": "ReelFlow",
+      "bundleIdentifier": "com.reelflow.app",
+      "developerName": "Darklessing",
+      "subtitle": "影音娱乐 · 上游 Darklessing",
+      "localizedDescription": "reelflow player\n\n上游项目：https://github.com/Darklessing/ReelFlow\nIPA 直连该项目 GitHub Release 官方资产，需自行签名安装。",
+      "iconURL": "https://github.com/Darklessing.png?size=460",
+      "tintColor": "#2CB883",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "5.2.2",
+          "date": "2026-12-13T15:09:13Z",
+          "downloadURL": "https://github.com/Darklessing/ReelFlow/releases/download/v5.2.2%2B261213/ReelFlow-v5.2.2%2B261213-ios-unsigned.ipa",
+          "size": 64368162,
+          "buildVersion": "261213",
+          "buildNumber": "261213",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "5.2.1",
+          "date": "2026-12-10T17:49:31Z",
+          "downloadURL": "https://github.com/Darklessing/ReelFlow/releases/download/v5.2.1%2B261211/ReelFlow-v5.2.1%2B261211-ios-unsigned.ipa",
+          "size": 64266421,
+          "buildVersion": "261211",
+          "buildNumber": "261211",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-08T12:46:37Z",
+          "downloadURL": "https://github.com/Darklessing/ReelFlow/releases/download/v1.10%2B10/ReelFlow-v1.1.0%2B10-ios-unsigned.ipa",
+          "size": 63984731,
+          "buildVersion": "10",
+          "buildNumber": "10",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "RepoPocket",
+      "bundleIdentifier": "com.wm0104.RepoPocket",
+      "developerName": "wm0104",
+      "subtitle": "随身 GitHub 仓库管家",
+      "localizedDescription": "在 iPhone、iPad 上浏览 GitHub 与管理 Git 项目：浏览仓库与代码、编辑提交、管理发行版与 Actions，并支持本地 Git 操作。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp",
+      "tintColor": "#30D359",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.2.9",
+          "date": "2026-12-01T22:00:32Z",
+          "downloadURL": "https://github.com/wm0104/RepoPocket/releases/download/v1.2.9/RepoPocket.ipa",
+          "size": 13588573,
+          "localizedDescription": "新增相册照片上传\n\n支持仓库上传、本地项目导入和 Issue／PR 评论插图。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.2.8",
+          "date": "2026-11-25T07:40:38Z",
+          "downloadURL": "https://github.com/wm0104/RepoPocket/releases/download/v1.2.8/RepoPocket.ipa",
+          "size": 13507558,
+          "localizedDescription": "完善 1.2.8 分支与工作流操作\n\n修复分支同步、草稿发布、上传和工作流多选，优化本地 Git、编辑器与 IPA 校验。",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.2.7",
+          "date": "2026-11-23T05:01:00Z",
+          "downloadURL": "https://github.com/wm0104/RepoPocket/releases/download/v1.2.7/RepoPocket.ipa",
+          "size": 13453050,
+          "localizedDescription": "修复账号授权",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/app-home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/app-repository.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/app-release-detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/git-workspace.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/git-staging.webp"
+      ]
+    },
+    {
+      "name": "RewindBox",
+      "bundleIdentifier": "com.neogamelab.neostation",
+      "developerName": "TarbleFR",
+      "subtitle": "多内核游戏库",
+      "localizedDescription": "NeoStation 的 iOS 与 iPadOS 独立维护分支，提供手柄友好的主机式游戏库，内嵌 Libretro 内核、MeloNX、Dolphin、ARMSX2 与 RPCS3 运行时，支持 JIT 流程与自备固件。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/icon.webp",
+      "tintColor": "#BC2957",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.0.11",
+          "date": "2026-11-10T19:41:55Z",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
+          "size": 267033667,
+          "localizedDescription": "# RewindBox 0.0.11 — Build 721\r\n\r\nEverything since RewindBox 0.0.10 (Build 559), brought together in one update.\r\n\r\n## 🎮 PlayStation 3 — RPCS3\r\n\r\n- **Assassin’s Creed:** audio mixing corrections prevent audio periods from being discarded during waits.\r\n- Reduced redundant rendering interruptions and repeated graphics work, including changes to **Vulkan/MoltenVK**.\r\n- Improved texture caching to reuse more previously calculated results.\r\n- **Black Ops II:** corrections to SPU synchronization, memory reservations and waits involved in stalls.\r\n- **Black Ops II:** earlier submission of pending oc",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.0.10",
+          "date": "2026-10-26T23:06:26Z",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.10/RewindBox-.0.0.10.ipa",
+          "size": 188063063,
+          "localizedDescription": "## RewindBox 0.0.10 — Build 559\r\n\r\nEverything since 0.0.9-fix.1 (Build 530).\r\n\r\n### Interface\r\n- Refined Liquid Glass interface: one-line main header, a new \"NeoStation\" style (solid accent pill, matte surfaces, no blur), a working Interface preview with Apply/Revert, and floating side-menu bubbles in Settings and Scraper.\r\n- New options in 12 languages: status bar items, accent colour, controller focus style, LB/RB glyphs and side-menu panel.\r\n- ROM folder changes saved in quick succession no longer fail.\r\n\r\n### Nintendo Switch (embedded MeloNX)\r\n- Backend threading is now on by default, as i",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.0.9",
+          "date": "2026-10-25T03:10:45Z",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.9-fix.1/RewindBox-Build530.ipa",
+          "size": 186305438,
+          "localizedDescription": "## RewindBox iOS — fix 0.0.9 (Build 530)\n\nThis hotfix addresses the identified MeloNX crash path on iOS: Vulkan returned ErrorFeatureNotPresent during direct host-memory buffer import after a Nintendo Switch game began rendering. The embedded engine now avoids that unsupported import on iOS and uses its existing GPU buffer/readback fallback.\n\n- Rebuilt and source-verified embedded MeloNX NativeAOT engine.\n- Existing RPCS3 Core and other supported embedded emulators retained.\n- Ad-hoc signed for re-signing with SideStore/AltStore.\n- Automated native/iOS-simulator and packaging checks passed.\n\nP",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/images/settings.webp"
+      ]
+    },
+    {
+      "name": "Rich4Renew",
+      "bundleIdentifier": "pro.areu.rich4",
+      "developerName": "iam567",
+      "subtitle": "大富翁 4 重制版",
+      "localizedDescription": "基于 Vite、TypeScript 与 Capacitor 的大富翁 4 重制版。iOS 安装包约 1.79 GB，下载前请确认设备空间充足。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/icon.webp",
+      "tintColor": "#CF8939",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-08T15:01:47Z",
+          "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.4.2/rich4-1.4.2-unsigned.ipa",
+          "size": 1544522042,
+          "localizedDescription": "## 1.4.2 改了什么\n- **先说声抱歉：今天下午的 1.4 更新得比较匆忙，没有仔细检查，出了不少 bug，所以当天临时连着更新了两个版本（1.4.1、1.4.2）。给大家添麻烦了。**\n- **盛世起航：所有船都在海上时，每月 1 号不再弹出银行结算。** 电脑的船不留存款，那张榜除了自己全是 0，没有意义；10% 利息照发，有存款时会有一行「钱庄结息」提示。\n- **修正（1.4.1）：大富翁城赌馆里，扑克牌是一片白，筹码、牌背和按钮的图也没显示。**\n- 这个页面的六个安装包都是 1.4.2，其他内容和 1.4.0 一样。\n- **已经装了 1.4.0、1.4.1 的不用重新下载**：打开游戏，在标题画面点「更新」就是 1.4.2（只下载几 MB）。\n- 1.4.2 可以和 1.4.0、1.4.1 一起玩派对模式。\n\n## 谢谢大家\n1.4 来了。谢谢每一位在玩、在报 bug、在评论区出主意的朋友。\n\n这一版两件大事：\n\n- **新地图「盛世起航」**：大明永乐年间，从南京出发下西洋。这次不买地，改跑船——34 个港口低买高卖，找村庄、当村长、闯关口，第一艘绕完一圈回到南京的船获胜。\n- **大富翁城重做**：整座城只剩赌。拉霸机、轮盘、骰宝、比大小，加上牛牛、21 点、百家乐、德州扑克、炸金花五种赌馆，馆主是真人时可以亲自坐庄。\n\n**这个游戏属于每一位喜欢大富翁4",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-12-08T08:47:39Z",
+          "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.4.0/rich4-1.4.0-unsigned.ipa",
+          "size": 1544521670,
+          "localizedDescription": "> **这一版的大富翁城赌馆里扑克牌是一片白，请改下 [v1.4.2](https://github.com/iam567/rich4-renew-app/releases/tag/v1.4.2) 的安装包；已经装了 1.4.0 的，在游戏里点「更新」就可以。**\n\n## 谢谢大家\n1.4 来了。谢谢每一位在玩、在报 bug、在评论区出主意的朋友。\n\n这一版两件大事：\n\n- **新地图「盛世起航」**：大明永乐年间，从南京出发下西洋。这次不买地，改跑船——34 个港口低买高卖，找村庄、当村长、闯关口，第一艘绕完一圈回到南京的船获胜。\n- **大富翁城重做**：整座城只剩赌。拉霸机、轮盘、骰宝、比大小，加上牛牛、21 点、百家乐、德州扑克、炸金花五种赌馆，馆主是真人时可以亲自坐庄。\n\n**这个游戏属于每一位喜欢大富翁4的玩家：永远不收任何费用，也不做任何商业用途，大家尽管拿去玩、拿去分享。**\n\n- **装好 1.4.0 后，请在标题画面点「更新」升到 1.4.2**（只下载几 MB）：1.4.0 的大富翁城赌馆里扑克牌是一片白，1.4.1 已修好。\n- **想玩「盛世起航」，请下载这个页面的 1.4.0 安装包覆盖安装**，存档会保留（保险起见，可以先在「游戏设置 → 存档备份」导出一份）。\n- **国内下载慢**：在国内提供下载需要备案，我个人没办法申请，建议挂梯子下载，或者等网",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-11-25T06:52:08Z",
+          "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.3.0/rich4-1.3.0-unsigned.ipa",
+          "size": 1698625747,
+          "localizedDescription": "## 谢谢大家\n说好的 1.3 来了。谢谢每一位在玩、在报 bug、在评论区出主意的朋友，这一版等得比较久，谢谢大家的耐心。\n\n1.3 最大的心血是两张古代大地图：大唐长安的「开元盛世」，和北宋汴京的「清明上河」——还有八百里水泊梁山。城墙、楼阁、路人、音乐、小报、小游戏，一样一样全是重新做的。\n\n**这个游戏属于每一位喜欢大富翁4的玩家：永远不收任何费用，也不做任何商业用途，大家尽管拿去玩、拿去分享。**\n\n- **想玩两张新地图，请下载这个页面的 1.3.0 安装包覆盖安装**，存档会保留（保险起见，可以先在「游戏设置 → 存档备份」导出一份）。游戏内更新到的是「1.3.0 simple」版：只有几 MB，不含这两张地图，其他功能（私服、联机等）跟完整版一样，可以和完整版的玩家一起玩。iPhone 要连私服，需要装 1.3.0 安装包。\n- **国内下载慢**：在国内提供下载需要备案，我个人没办法申请，建议挂梯子下载，或者等网盘版。\n- **遇到 bug 或小问题**：可以在 [Issues](https://github.com/iam567/rich4-renew-app/issues) 提交，也可以在 B 站 UP 主 **TrustBox**、**阿姆西_MC** 发布的大富翁4 重制版视频下面留言，各个评论区我都会看，能修的一定会修。\n\n祝大家玩得开心，梁山见！\n\n#",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/01-title.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/02-classic-taiwan.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/03-tokyo.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/04-kabukicho.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/05-jiqing-tiananmen.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/06-lottery.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/07-missile-film.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/08-party-taunt.webp"
+      ]
+    },
     {
       "name": "Roam Control",
       "bundleIdentifier": "com.sean.roamcontrol",
@@ -225,6 +440,36 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/apps.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/browse.webp"
+      ]
+    },
+    {
+      "name": "Signer",
+      "bundleIdentifier": "com.llamajose.signer",
+      "developerName": "llamajose",
+      "subtitle": "本机 IPA 签名工具",
+      "localizedDescription": "本机 iOS 应用签名工具：用 Apple ID 或自己的 .p12 证书在 iPhone 上签名并安装 IPA。预发布版，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/llamajose/signer/main/app/Signer/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#2AC0A9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-12T07:38:34Z",
+          "downloadURL": "https://github.com/llamajose/signer/releases/download/v0.2.0/Signer-0.2.0-unsigned.ipa",
+          "size": 9213517,
+          "localizedDescription": "Unsigned, so sign it with your own Apple ID when you install it.\n\n> [!WARNING]\n> Vibecoded and tested by one person on their own devices. Read the [disclaimers](https://github.com/llamajose/signer#disclaimers) first. Use a secondary Apple ID.\n\n## What's new\n\n- **No LocalDevVPN needed.** Apple pulled LocalDevVPN from the App Store. Signer now has its own loopback for the free [WireGuard](https://apps.apple.com/app/id1441195209) app (Account › Connection), or works with Shadowrocket, Quantumult X, Surge or Egern set to loop 10.7.0.1. LocalDevVPN still works if you have it.\n- **Make a pairing fil",
+          "minOSVersion": "17.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-04T00:52:23Z",
+          "downloadURL": "https://github.com/llamajose/signer/releases/download/v0.1.0/Signer-0.1.0-unsigned.ipa",
+          "size": 8837950,
+          "localizedDescription": "First public build. Unsigned, so sign it with your own Apple ID when you install it.\n\n> [!WARNING]\n> Vibecoded and tested by one person on their own devices. Read the [disclaimers](https://github.com/llamajose/signer#disclaimers) first. Use a secondary Apple ID.\n\n**Install**\n\nSideload `Signer-0.1.0-unsigned.ipa` once with SideStore, AltStore, Sideloadly or iloader (iOS 17+). After that, Signer can sign and install apps on its own.\n\n**Setup on the iPhone**\n\n- [LocalDevVPN](https://apps.apple.com/app/id6755608044) running\n- A pairing file for your iPhone (from iloader, SideStore or idevice_pair)",
+          "minOSVersion": "17.0"
+        }
       ]
     },
     {
@@ -591,6 +836,36 @@
       ]
     },
     {
+      "name": "TailRemote",
+      "bundleIdentifier": "com.roysion.tailremote",
+      "developerName": "roysion",
+      "subtitle": "TailRemote iOS 客户端",
+      "localizedDescription": "TailRemote 的 iOS 客户端：扫码/设备码配对、局域网自动发现与在线状态。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/roysion/tailremote-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#62CF2F",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-16T16:51:05Z",
+          "downloadURL": "https://github.com/roysion/tailremote-ios/releases/download/v1.1.0/TailRemote-unsigned.ipa",
+          "size": 789514,
+          "localizedDescription": "## TailRemote iOS v1.1.0\n\n未签名的 iOS IPA。请使用你自己的 Apple ID 或证书签名后安装（Sideloadly、AltStore、zsign 等）。\n\n### 本次更新\n\n- **原生 SwiftUI 界面全面重做**：深色极光背景、玻璃卡片、品牌启动页；首页、配对、设置、查看器统一设计语言\n- **应用内检查更新**：启动后自动检查 GitHub Releases，发现新版本时弹出浮窗，展示版本号与更新日志\n- **浮窗下载 IPA**：下载进度、取消、重试；下载完成后用 SHA-256 校验文件\n- **自动系统分享**：校验通过后自动弹出系统分享菜单，选择签名 App（AltStore / ESign / Scarlet 等）或存储到文件即可安装\n- **设置页**：手动检查更新、自动检查开关、系统权限入口、使用说明 / 签名指南 / 上游项目链接\n- **设备在线状态**：首页自动探测每台主机的在线状态，支持手动刷新与下拉刷新\n- **设备管理升级**：重命名、更新设备码、复制地址、删除\n- **更安全的钥匙串写入**：先就地更新，失败不会丢失已有主机记录\n- **配对体验升级**：扫码 / 设备码 / 手动三种模式分栏引导，设备码自动发现兼容 macOS、Windows、Linux\n- **启动页与品牌资产**：透明矢量 Brand",
+          "minOSVersion": "16.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-16T13:21:32Z",
+          "downloadURL": "https://github.com/roysion/tailremote-ios/releases/download/v1.0.0/TailRemote-unsigned.ipa",
+          "size": 478690,
+          "localizedDescription": "## TailRemote iOS\n\n未签名的 iOS IPA。请使用你自己的 Apple ID 或证书签名后安装（Sideloadly、AltStore、zsign 等）。\n\n### 功能\n\n- 扫描 TailRemote 主机显示的分享二维码完成配对\n- 粘贴分享链接，或手动填写 IP、端口、访问令牌\n- 输入设备码（主机访问令牌）后，自动扫描当前 Wi-Fi 的 /24 网段找到主机（同时兼容 macOS/Windows 的 `tr_direct` 与 Omarchy/Linux 的 `tr_auth` Cookie）\n- 支持直接粘贴 Tailscale HTTPS 分享链接（`https://<machine>.ts.net:7443/`）\n- 多主机保存到钥匙串，支持重命名、删除\n- 使用主机自带的 Web 查看器（WebRTC 点对点直连），支持触控、键盘与音频\n\n### 安装\n\n1. 下载 `TailRemote-unsigned.ipa`。\n2. 用 Sideloadly / AltStore 以免费 Apple ID 签名安装（通常 7 天有效），或用自己的 Ad Hoc / 企业证书签名。\n3. 首次打开时允许“本地网络”；扫码时允许相机。\n\n### 使用前\n\n- 主机需开启 TailRemote 的“局域网 / Direct”模式。\n- iPhone / i",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "TDrive",
       "bundleIdentifier": "com.jeetraj.tdrive",
       "developerName": "ndgthuan",
@@ -747,6 +1022,42 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/thread.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/search.webp"
+      ]
+    },
+    {
+      "name": "TreeNB 树应用",
+      "bundleIdentifier": "com.openssai.app",
+      "developerName": "SheldonJoO",
+      "subtitle": "为侧载而生的树应用",
+      "localizedDescription": "TreeNewBee Ⅱ，为完美侧载而生的 iOS 应用管理工具。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/SheldonJoO/TreeNB/main/assets/treenb-app-icon.png",
+      "tintColor": "#D23694",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4.8",
+          "date": "2026-11-29T13:42:25Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.8/TreeNB-202611292115-unsigned.ipa",
+          "size": 21030483,
+          "localizedDescription": "## TreeNB 1.4.8 / 202611292115\n\n本版优先修复当前无法重置、导入 p12 证书的问题，并把 TreeNB 更新入口调整为「我的 → 关于 TreeNB → 更新树 App」。更新会锁定当前 TreeNB 的 App 身份与开发团队，在本机重签后覆盖安装，不新增第二个树 App。\n\n### 修复\n\n- 使用 CodeSignKit 兼容解析真实 p12，修复无 MAC 文件被 `SecPKCS12Import` 拒绝的问题。\n- 校验 p12 中证书与 RSA 私钥是否匹配；缺少私钥或不匹配时保留原证书。\n- 原始 p12 字节与密码原样保存，不重新导出、不修改密码、不吊销其他证书。\n- 修复「重置为当前账号证书」、手动导入 p12 与「一键自举中心」的证书导入失败。\n- TreeNB 更新入口从树 App 首页菜单迁移到「我的 → 关于 TreeNB」。\n\n### 覆盖更新\n\n- 更新包继续校验版本、大小、SHA256、IPA 结构、bundle identity、最低系统与 arm64 Mach-O。\n- 重签前确认当前 Apple ID 团队与 TreeNB 原签名团队一致；不一致时停止，避免装成另一个 App。\n- 重签后再次核对最终 bundle ID，再上传安装，确保覆盖现有 TreeNB。\n- 服务器只提供 unsigned IPA 和版本",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.4.6",
+          "date": "2026-11-28T06:29:28Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.6/TreeNB-202611281307-unsigned.ipa",
+          "size": 20940372,
+          "localizedDescription": "## TreeNB v1.4.6 — 1307\n\n本版聚焦侧载安装稳定性、Apple ID 多账号状态保持，以及错误自助排查。\n\n### 本版修复\n- 修复描述文件安装时把 C 整数错误码当作 Rust 错误对象读取导致的 SIGSEGV。\n- 为 FFI 错误对象增加地址与生命周期防护，并对齐上游错误结构 ABI。\n- 修复切换 Apple ID 时误清空已保存证书，避免 `TreeNB.OperationError 8 / Active certificate is missing.`。\n- 多账号凭据、团队、证书/私钥与 anisette 状态独立持久化；切换账号优先激活已保存状态。\n- 保留电脑侧载证书原样复用与手机独立签名两条路径。\n- 为树 APP / guest 容器加入独立启动错误日志。\n- 内置错误对照、自助排查、日志导出与开发者邮件反馈。\n\n### 构建与校验\n- 构建时间：2026-11-28 13:07\n- Xcode 26.6 / iOS 26.5 SDK / arm64\n- 主程序与 dSYM UUID 一致：`670A97AD-F843-3DB1-B03D-9298C4A51460`\n- IPA SHA256：`e44908407e6ef9219484d99519331421a76d9e71ce7c65d44ed3125bddcd8649`\n- dSY",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.4.5",
+          "date": "2026-11-26T17:22:06Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.5/TreeNB-202611270121-unsigned.ipa",
+          "size": 20544365,
+          "localizedDescription": "## 🌲 TreeNB v1.4.5 —— 免电脑首次安装\n\n一个 IPA，装完就是完整侧载环境：签名/续签 + 多 App 容器 + 小组件，零跳转。\n\n### 安装方式\n- **免电脑（推荐）**：打开 https://treenb-install.app.workbuddy.host/?sharecode=5Z4WZDFFYR ，按网页提示操作\n- **手动**：下载本页 IPA，用你常用的侧载工具安装\n\n### 本版要点\n- 首次安装全链路跑通：网页引导 → Apple ID 登录/2FA → 自配对 → 签名 → 安装\n- 修复安装失败 `0xe8008015`（签名前注册设备 UDID）\n- anisette 多服务器轮换，`ani.jkcoxson.com` 优先\n- 界面品牌归一、切前台闪屏抑制、APK 不支持原因细分\n\n### 校验\n- 文件：TreeNB-202611270121-unsigned.ipa\n- SHA256: `cb90689421bc49a1410799689c0a1446d2f04029d8496aa00b52493fc1a76eaa`\n\n> 未签名 IPA，需用你自己的 Apple ID 签名安装。",
+          "minOSVersion": "15.0"
+        }
       ]
     },
     {
@@ -1487,282 +1798,40 @@
       ]
     },
     {
-      "name": "ZFeed",
-      "bundleIdentifier": "com.mcxen.ZFeed",
-      "developerName": "mcxen",
-      "subtitle": "轻量、纯净的多源 RSS 阅读器",
-      "localizedDescription": "支持本地 RSS、Feedly 与 Inoreader 的多源 RSS 阅读器：原生富文本排版、离线公式、无图模式、e-ink 阅读、宽屏双栏，支持 OPML 导入导出与 PDF / Markdown 导出。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
-      "tintColor": "#2ED5D5",
-      "category": "entertainment",
+      "name": "ZEENO",
+      "bundleIdentifier": "local.zynpj.jihe",
+      "developerName": "85162262",
+      "subtitle": "极核 CarPlay 接收端",
+      "localizedDescription": "极核 AE5i Pro 的同机 CarPlay 接收端与仪表推流工具（iOS 16+）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/85162262/ZEENO/main/source/icon.png",
+      "tintColor": "#30BAAE",
+      "category": "utilities",
       "versions": [
         {
-          "version": "0.0.5",
-          "date": "2026-12-16T04:31:00Z",
-          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.5/zfeed-v0.0.5-unsigned.ipa",
-          "size": 16383437,
-          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\r\n\r\n<!-- Release notes generated using configuration in .github/release.yml at ed4783888172c4a58f9d89042e692b91c5b8ba4e -->\r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.4...v0.0.5",
-          "minOSVersion": "16.4"
+          "version": "1.0.8",
+          "date": "2026-12-17T01:43:53Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.8/ZEENO-1.0.8-unsigned.ipa",
+          "size": 15673373,
+          "localizedDescription": "# ZEENO 1.0.8\n\n## 优化\n- 蓝石（BlueStone / BST）蓝牙控制器改用独立协议驱动：连接后先发送官方 `55 70 06 ... 15 19 ...` 握手帧，再按 5Hz 发送 `55 70 06 ... 40 01 ...` 实时查询帧，替代此前误用的 SPD 0A55 指令。\n- 新增蓝石实时帧解析：校验和帧头、CRC-32 与物理量范围校验，解析车速、电机转速、母线电压、电流、相电流与控制器温度，并接入车速/功率遥测与峰值统计。\n- 控制器扫描与配置自动识别蓝石设备（BST 名称/2760 服务），旧版已选择 SPD 的蓝石目标会自动迁移到蓝石驱动。",
+          "minOSVersion": "16.0",
+          "buildVersion": "13",
+          "buildNumber": "13"
         },
         {
-          "version": "0.0.4",
-          "date": "2026-12-02T13:37:32Z",
-          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
-          "size": 16381006,
-          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\n\n<!-- Release notes generated using configuration in .github/release.yml at 0ef57326d263d5bfa67963fd9e77e9c6379b57c7 -->\n\n\n\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.3...v0.0.4",
-          "minOSVersion": "16.4"
+          "version": "1.0.7",
+          "date": "2026-12-16T16:15:49Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.7/ZEENO-1.0.7-unsigned.ipa",
+          "size": 15665186,
+          "localizedDescription": "# ZEENO 1.0.7\n\n## 新增\n- 投屏仪表自定义主题与壁纸：新增「仪表自定义壁纸与主题」设置入口，提供极夜青、烈焰橙、赛道绿、紫电蓝、极简白 5 套主题配色，支持从相册选择自定义壁纸并调节遮罩强度，投屏仪表同步生效。\n- OTA 推包新增「整车安全预检」：推送前检查车机 OBD 蓝牙、实时档位（P 档/静止）与动力电池电量（≥30%），并在页面展示预检结果。\n- OTA 刷写指引与独立触发：新增 AE5 / AE4 进入 OTA Update 的 10 秒长按指引与倒计时；升级包落盘后可直接发送独立 OTA 触发命令并二次确认，开始刷写。\n\n## 优化\n- OTA 刷写独占静默：进入 Wi-Fi OTA 推送或独立触发阶段时，自动暂停 CarPlay 投屏与 :10930 空闲探测，避免占用车机总线或网络，结束后自动恢复。",
+          "minOSVersion": "16.0"
         },
         {
-          "version": "0.0.3",
-          "date": "2026-12-01T09:07:11Z",
-          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.3/zfeed-v0.0.3-unsigned.ipa",
-          "size": 16377538,
-          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\n\n<!-- Release notes generated using configuration in .github/release.yml at 3d5feaf5a2a5ba28cb0f18be7b8a1dd0cc28d630 -->\n\n## What's Changed\n### Other changes\n* [ImgBot] Optimize images by @imgbot[bot] in https://github.com/mcxen/ZFeed/pull/1\n* chore(deps): bump the npm-patch-updates group across 1 directory with 175 updates by @dependabot[bot] in https://github.com/mcxen/ZFeed/pull/2\n\n## New Contr",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
-      ]
-    },
-    {
-      "name": "再漫画X",
-      "bundleIdentifier": "io.github.funkeyyou.zaix",
-      "developerName": "funkeyyou",
-      "subtitle": "再漫画第三方",
-      "localizedDescription": "再漫画（zaimanhua.com）第三方客户端（非官方）：漫画与轻小说阅读，支持 AI 搜索。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/funkeyyou/zaimanhua/zaimanhua/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "#2FCABD",
-      "category": "books",
-      "versions": [
-        {
-          "version": "2.6.1",
-          "date": "2026-11-17T08:58:09Z",
-          "downloadURL": "https://github.com/funkeyyou/zaimanhua/releases/download/v2.6.1/ZAI-X-ios-unsigned.ipa",
-          "size": 27540045,
-          "localizedDescription": "・上下滑动模式支持双指缩放功能＆连续阅读功能（[issue#7](https://github.com/funkeyyou/zaimanhua/issues/7)）",
-          "minOSVersion": "15.0",
-          "buildVersion": "26100",
-          "buildNumber": "26100"
-        },
-        {
-          "version": "2.5.0",
-          "date": "2026-11-16T18:24:28Z",
-          "downloadURL": "https://github.com/funkeyyou/zaimanhua/releases/download/v2.5.0/ZAI-X-ios-unsigned.ipa",
-          "size": 27528605,
-          "localizedDescription": "照顾一下折叠机用户看条漫的体验。",
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "小浣熊阅读",
-      "bundleIdentifier": "com.epiboly.legado",
-      "developerName": "Aminark",
-      "subtitle": "开源小说阅读器",
-      "localizedDescription": "开源 iOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持搜书、书架、本地 TXT/EPUB、离线听书与漫画。应用不提供书源，书源需自行导入。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#28B85F",
-      "category": "books",
-      "versions": [
-        {
-          "version": "0.1.25",
-          "date": "2026-12-15T16:46:16Z",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.25/legado-ios-v0.1.25-build40-unsigned.ipa",
-          "size": 32118834,
-          "localizedDescription": "小浣熊阅读 0.1.25（构建 40），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读设置和外观面板在半屏时可直接滚动，改善快速下滑时的回弹和卡顿。修复章节标题上方间距设置不生效的问题。\n- 修复本地 EPUB 点击右边缘时误开菜单的问题。EPUB 阅读现可设置点击区域、翻页动画、外设和音量键翻页。\n- 优化横向滑动和仿真翻页的流畅度，改善高刷新率屏幕上的翻页体验。\n- 修复部分书源登录时提示消息挡住验证码或浏览器弹窗的问题。书源深度测试新增全选、选中失败项和批量删除功能。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.24",
-          "date": "2026-12-12T20:45:44Z",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.24/legado-ios-v0.1.24-build39-unsigned.ipa",
-          "size": 31960557,
-          "localizedDescription": "小浣熊阅读 0.1.24（构建 39），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 正文支持简繁转换。长按选中文字后，可以划线、写批注，或为本书添加净化规则。\n- 有声书可以调节播放倍速、定时关闭，也可以按书设置跳过片头和片尾的时长。\n- 在阅读统计的热力图上点选日期，可查看当天的阅读时间轴。\n- 支持用键盘、翻页器或手柄翻页。漫画可选上下滚动、从左往右或从右往左翻页。\n- 改进书源兼容性，支持通过阅读口令导入书源和净化规则。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。此版本尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "minOSVersion": "15.0",
-          "buildVersion": "39",
-          "buildNumber": "39"
-        },
-        {
-          "version": "0.1.23",
-          "date": "2026-12-12T12:12:17Z",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.23/legado-ios-v0.1.23-build38-unsigned.ipa",
-          "size": 30903779,
-          "localizedDescription": "小浣熊阅读 0.1.23（构建 38），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 适配 iPhone Duo（#29）。进入「外观 → 阅读布局」可选自动、单页或双页。横向半折时，上屏显示正文，下屏保留进度条和阅读工具。\n- 展开、合拢或调整窗口大小时保留阅读位置。双页适用于分页文字，空间不足时会回到单页。书架网格可按宽度自动显示 2 到 6 列，也可保留手动列数。\n- 新增多人朗读，可为不同角色分配音色。书架支持并发追更，正文加载失败时可直接换源。\n\n请下载未签名 IPA，用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已在 iPhone Duo 模拟器验证阅读流程，横折布局使用模拟折痕测试，尚未在真机上验证安装和开合。\n\n应用不提供书源或在线书库，在线阅读请自行导入书源。",
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "真果鉴",
-      "bundleIdentifier": "com.yingshib.xg",
-      "developerName": "Xanerix",
-      "subtitle": "多平台短剧影视客户端",
-      "localizedDescription": "Flutter 编写的短剧与影视客户端，包含全部站源并可在设置里逐个开关。支持追剧、观看记录、多用户、本地下载与备份。站源可用性取决于源站与网络状况。",
-      "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/app-v2.0.6-118/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "tintColor": "#3350D0",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.0.6",
-          "date": "2026-12-02T03:56:28Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
-          "size": 49682434,
-          "buildVersion": "118",
-          "buildNumber": "118",
-          "localizedDescription": "更新内容：\n\n- 修复 Android 使用 ExoPlayer 播放视频时自动息屏的问题。\n- 修复 Android ExoPlayer 在部分设备上将视频误判为纯音频仅显示封面、视频轨无法解码或未渲染画面时未自动回退 mpv，以及软解竖屏视频右侧出现绿边的问题（#292）。\n- Android 与 iOS 英文界面下新增「翻译站源内容」开关，使用 ML Kit 设备端翻译在标题和简介下方显示英文，iOS 最低版本升至 15.5（#291，iOS 为开发快照，需在 iOS 实机验证）。\n- 修复英文界面列表分隔符、站源安装失败信息冒号和备份恢复说明句间缺少空格（#291）。\n\n版本 2.0.6+118。安装包内置红果站源，其余站源在 设置 › 站源 › 模块管理 的模块商店安装。\n\nAndroid：\n- *-arm64-v8a.apk：适用于较新的安卓设备\n- *-armeabi-v7a.apk：适用于较老的安卓设备，电视推荐使用此版本\n- *-x86_64.apk：适用于模拟器\n\niOS：\n- *-ios-unsigned.ipa：未签名 IPA，可用相关工具安装\n\nWindows：\n- *-windows-x64-setup.exe：安装包，默认安装到当前用户，无需管理员权限；安装时可改为所有用户\n- *-windows-x64.zip：便携版，解压后运行 guoapp.ex",
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "2.0.5",
-          "date": "2026-11-30T18:26:21Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.5-117/guoapp-2.0.5%2B117-ios-unsigned.ipa",
-          "size": 34755551,
-          "buildVersion": "117",
-          "buildNumber": "117",
-          "localizedDescription": "更新内容：\n\n- 扩展通用站源账号登录接口，声明 `account` 能力的站源均可在模块页和播放页直接登录与退出，支持自定义表单字段及滑块验证（#280，开发快照，需在实机验证）。\n- 青空站源账号登录自动完成滑块验证，自动验证失败时回退手动拖动。\n- 安装或更新支持游客账号的站源（如青空）时若未登录，自动用设备号注册游客账号并登录，失败时可手动登录。\n- 修复 macOS 跨应用切回窗口单击直接穿透触发暂停/播放，以及播放页方向键与空格等快捷键因焦点丢失间歇失效的问题（#283，macOS 切窗交互为开发快照，需在 macOS 实机验证）。\n- Windows 设置 › 播放 的「窗口置顶」下方新增「小窗置顶」开关，可关闭小窗强制置顶（#273）。\n- 最近搜索保存上限由 20 条提高至 100 条，并纳入 WebDAV 多端双向同步（#278）。\n- 设置 › 外观 的「在主页显示模糊封面按钮」「模糊所有界面的封面」默认开启，「开屏自动模糊封面」默认设为「仅限制级」。\n- 普通用户新增「允许浏览发现与搜索」权限开关，关闭后隐藏发现页与搜索，仅可观看追剧和观看记录中的剧集；管理员可在剧集详情页直接「为其他用户追剧」（#285）。\n- Android 新增蓝牙鼠标与空中飞鼠右键及侧键返回支持，电视模式自动隐藏系统状态栏，电视模式播放页支持单击切换控制栏、双击暂停/播放与进度条点击",
-          "minOSVersion": "15.5"
-        },
-        {
-          "version": "2.0.4",
-          "date": "2026-11-27T01:29:07Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.4-116/guoapp-2.0.4%2B116-ios-unsigned.ipa",
-          "size": 34334761,
-          "buildVersion": "116",
-          "buildNumber": "116",
-          "localizedDescription": "更新内容：\n\n- 优化桌面端和平板的有声书详情页与音频播放页布局，支持左右独立滚动、分段选择、常驻选集栏、就近浮层和音量条（#219）。\n- 优化桌面端 Esc 键返回，并新增鼠标后退侧键返回（#196）。\n- 启动时检查已安装站源的新版本，可选择更新、稍后或此版本不再提醒（#230）。\n- 模块仓库新增多组 jsDelivr 与 GitHub 镜像源，提升直连拉取与安装成功率。\n- Android 手机播放页新增「返回主页」按钮，竖屏和横屏均可一键返回，免去逐层后退（#242）。\n- iPhone 和 iPad 支持系统画中画，进入系统小窗后隐藏页内播放器画面，可在播放器手动打开或在设置 › 播放 开启「离开应用时自动小窗」（#238、#243）。\n- iOS 默认启用 VideoToolbox 原始帧硬解直通播放，可在设置 › 播放 切换解码方式（#243）。\n- 修复 iOS 暂停后锁屏一段时间，回到 App 换集或重试失败（#241，开发快照，需在 iOS 上实测）。\n- 修复追剧页和历史页没有内容时，上滑仍会收起底栏。\n- 修复未开启「后台播放」时，Windows 小窗贴边自动暂停和桌面端老板键暂停不生效（#249）。\n- 修复从正常界面点小窗时偶发暂停播放（#249）。\n- 红果站源收回为私有，撤出在线仓库，安装包内置并支持应用内静默云更新。\n\n版本 2.0.4+116",
-          "minOSVersion": "15.5"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
-      "name": "知乎--",
-      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
-      "developerName": "huamurui",
-      "subtitle": "轻量无广告的第三方知乎客户端",
-      "localizedDescription": "知乎--（zhihu-minus-minus）是一款轻量、简洁的第三方知乎客户端，去掉了广告与推荐干扰，只看问题和回答。用 React Native 开发，支持 iOS 与 Android，源码以 GPL 开源。",
-      "iconURL": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/6c5efefaaaf748f15f79d8d4e067424ec0d77ecd/src/assets/images/icon.png",
-      "tintColor": "#84D42F",
-      "category": "social",
-      "versions": [
-        {
-          "version": "0.10.3",
-          "date": "2026-12-16T15:01:43Z",
-          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
-          "size": 15361147,
-          "localizedDescription": "✨ 新增\r\n\r\n- 设置中新增「知乎网页版」，支持在应用内浏览知乎，并拦截外部应用跳转。\r\n\r\n🔧 优化与修复\r\n\r\n- 优化 iOS 底部导航栏交互，回滚时自动展开，避免横向翻页误触发。\r\n- 补充 iOS 点击首页标签刷新时的触感反馈。\r\n- 优化回答预览加载失败时的错误提示，方便排查代理及去广告规则导致的问题。\r\n- 修复话题「精华」和「等待回答」列表加载异常。\r\n- 修复 Android 打开知乎网页版时可能出现的闪退。\r\n- 更新部分依赖及 README，补充更多界面截图。\r\n- 正文图片加载失败后自动重试一次，仍然失败时可点击占位图重新加载。\r\n\r\n❤️ 感谢贡献\r\n\r\n感谢 @hhh2210、@NobetaSena 的贡献！\r\n\r\n完整更新记录：v0.10.2...v0.10.3\r\n\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.2...v0.10.3",
-          "minOSVersion": "16.4",
-          "buildVersion": "1",
-          "buildNumber": "1"
-        },
-        {
-          "version": "0.10.2",
-          "date": "2026-12-15T06:32:09Z",
-          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
-          "size": 14945592,
-          "localizedDescription": "### What's Changed\r\n\r\n* fix: 点赞按钮接入已有震动反馈 by @hhh2210 in https://github.com/huamurui/zhihu-minus-minus/pull/234\r\n* fix: Android 上内容操作栏改为不透明，悬浮栏里的赞同胶囊去掉中性灰底 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/214\r\n* fix: 收起问题描述后让下方内容留在原处，避免整页空白 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/215\r\n* fix: 用户主页简介按 HTML 显示可见文本，不再出现 <br/> by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/241\r\n* fix: 段落评论数以段落评论接口为准，并修正段落评论分页参数 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/242\r\n* fix: 收藏夹显示修正：已收藏状态、按钮顺序与私密标记 by @NobetaSena",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.10.1",
-          "date": "2026-11-25T07:00:41Z",
-          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
-          "size": 14916202,
-          "localizedDescription": "uiux小调整；安卓低版本登录修复与性能优化；安卓14+预测性返回（可关闭）；ios 换 xcode27 打包。\r\n\r\n### What's Changed\r\n\r\n* Android 单栏预测性返回与设备圆角（v0.10.1） by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/212\r\n* fix(android): 修复回答横滑误返回，让预览从起手侧露出 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/218\r\n* 增加可切换的信息流性能模式，并记录 Android 8.1 实测 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/223\r\n* 修复 Windows 本地 Release 包冷启动时的 Sentry 模块缺失 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/220\r\n* 修复 Android 8 平板冷启动后无法恢复登录的问题 by @huamurui in https://github.com/huamurui/zhihu-min",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSCameraUsageDescription": "Allow app to access your camera",
-          "NSFaceIDUsageDescription": "Allow app to access your Face ID biometric data.",
-          "NSMicrophoneUsageDescription": "Allow app to access your microphone",
-          "NSPhotoLibraryAddUsageDescription": "Allow app to save photos",
-          "NSPhotoLibraryUsageDescription": "允许知乎--访问你的照片，以便在评论和正文中上传图片。"
-        }
-      }
-    },
-    {
-      "name": "红果独立版",
-      "bundleIdentifier": "com.ooiua.hongguo.ios",
-      "developerName": "OOIUa",
-      "subtitle": "在 iPhone 上发现好剧，随时接着看",
-      "localizedDescription": "基于 SwiftUI 与 AVFoundation 构建的原生 iOS 短剧客户端。请求签名、媒体解密、缓存与播放均在本机完成，无需部署服务器或配置 API key。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
-      "tintColor": "#3D5CCB",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.2.2",
-          "date": "2026-12-16T15:32:44Z",
-          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
-          "size": 4545893,
-          "localizedDescription": "### 新增\n- 首页新增「真人剧」频道，发现页可左右滑动切换短剧、漫剧和 AI 剧。\n- 片单新增「概览」和「追更」，可查看连载更新、批量取消追更，并自定义四个频道的顺序。\n- 「我的」新增观看统计，可查看每日观看时长、连续观看天数和近 16 周热力图。\n- 播放器支持 0.5× 至 3× 无级调速，可按 0.01× 微调，并提供三种倍速面板。\n- 播放时可切换「原始比例」和「等比铺满」，下次播放沿用上次选择。\n- 支持境外手机号验证码登录，可直接粘贴带国际区号的号码。\n\n### 优化\n- 沉浸暗场首页可按观看进度续播，开启自动连播后可接着看下一集。推荐预加载可单独关闭。\n- 优化首页竖屏试看画幅。横屏时评论从右侧展开，按住亮度或音量按钮上下滑动即可调节。\n- 改进云端收藏和取消收藏，支持在预约榜直接预约或取消预约真人剧，也可从新剧日历、剧集详情和「我的预约」取消预约。\n- 提升深色模式下搜索框、上新日历和热门榜单的文字辨识度。\n\n### 修复\n- 修复部分分集因播放信息为空而无法开始播放的问题。\n- 修复部分剧集在首页试看和正片播放时声音偏小的问题。\n- 修复返回首页后试看进度丢失、顶部频道偶尔无法点击的问题。",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.2.1",
-          "date": "2026-12-10T05:01:44Z",
-          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
-          "size": 3727769,
-          "localizedDescription": "### 新增\n- 新增横屏「左 / 中 / 右」三分区手势设置与可视化分区示意图（默认左亮度、中切集、右音量），并支持横屏跟手上下拖拽切集。\n- 新增竖屏横向滑动调节播放进度手势，避让屏幕边缘系统手势区并兼容切集操作。\n- 新增应用内「参与 Beta 版本更新」开关与 gh.monlor 国内加速线路，支持检查预发布测试版与四线路自动切换。\n- 新增「新剧上新」日历「今日上新」筛选与公开「官方预约榜」，支持分页查看及直接预约待上线新剧。\n- 新增搜索页「热门搜剧榜」横滑海报条与更多热搜剧名推荐。\n\n### 优化\n- 优化整体视觉与交互风格，重绘 4 枚圆角矢量底部导航图标，统一发现、搜索、热门榜单（短剧榜与演员榜新增 Top 3 领奖台）及新剧日历的影院编辑风格界面。\n- 优化弹幕设置面板为「样式 / 屏蔽词」双页签布局，新增 5 格可视化屏占比选择、步进滑块与文字效果实时预览。\n- 优化冷启动速度与「猜你喜欢」推荐体验，新增匿名播放/推荐设备身份本地持久化、首页未看推荐缓存秒开、首集直接起播（后台并行补全详情）、延迟启动更新检查，以及推荐会话跨启动续接与曝光过滤上报。\n- 优化播放器自动画质选流策略（最高分辨率优先、同档优先 H.264，并按设备 HEVC 硬解能力智能调度）、右侧栏展示真实收藏数与本集评论数，以及「我的」页继续观看卡片直接续播。\n- 优化短信登录的设备身份加密持",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.2.0",
-          "date": "2026-12-06T07:13:33Z",
-          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.0/Hongguo-iOS-0.2.0-unsigned.ipa",
-          "size": 3299604,
-          "localizedDescription": "### 新增\n- 适配 iOS 16.0，保留沉浸首页与上下滑动切集体验。\n- 新增分集评论面板，支持查看当前分集评论、分页加载与登录后发表评论。\n- 新增定时关闭功能，支持播完本集关闭、常用预设、自定义时长或关闭时刻及计时结束播完当前集。\n- 新增后台播放（息屏听剧）功能，退后台自动解绑视频层保持音频续播并支持锁屏控制。\n- 新增竖屏沉浸模式与「竖屏默认隐藏状态栏」开关，支持双指放大进入、双指捏合退出且切集保持。\n- 新增弹幕屏蔽词功能，支持最多 200 条关键词、批量添加与实时过滤。\n- 新增国际及港澳台手机号区号登录，内置常用区号并支持自定义区号。\n- 新增「新剧上新」日历模块，支持查看官方近 7/14 天上新及账号预约待上线排期倒计时。\n- 新增本地搜索历史记录（保留最近 15 条），支持一键快搜、单条删除与清空。\n\n### 优化\n- 优化竖屏播放页与「更多」面板布局，采用官方风格界面与控制中心式面板。\n- 优化倍速播放人声清晰度，所有播放项启用频谱级时间拉伸算法。\n- 优化预约列表分页同步与预计上线时间补全，按上线时间先后排序。\n\n### 修复\n- 修复画中画（PiP）手动开启超时及与后台播放共存时的冲突问题。\n- 修复收藏列表批量拉取元数据失败导致显示占位剧名与无封面的问题，并增加自动补拉与下拉/手动刷新。\n- 修复收藏写入核对慢、遇风控或拒绝码长期卡在待核对状态及缺少",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/theater.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/my.webp"
-      ]
-    },
-    {
-      "name": "豆瓣",
-      "bundleIdentifier": "com.douban.frodo.dddd",
-      "developerName": "TouchFriend",
-      "subtitle": "去广告版豆瓣客户端",
-      "localizedDescription": "基于官方豆瓣 App 逆向分析修改的无广告版本，保留广播、小组、书影音标记等全部原有功能，去掉开屏广告与信息流广告。包名带 .dddd 后缀，可以和官方版同时安装。仅修改客户端本地逻辑，不涉及服务器行为。",
-      "iconURL": "https://raw.githubusercontent.com/TouchFriend/DoubanMApp/main/DoubanMApp/icon.png",
-      "tintColor": "#8DD930",
-      "category": "social",
-      "versions": [
-        {
-          "version": "1.2.0",
-          "date": "2026-10-24T08:15:45Z",
-          "downloadURL": "https://github.com/TouchFriend/DoubanMApp/releases/download/1.2.0/douban-7.134.0.v1.2.0.ipa",
-          "size": 103252086,
-          "localizedDescription": "适配豆瓣 7.134.0",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-05-24T05:45:17Z",
-          "downloadURL": "https://github.com/TouchFriend/DoubanMApp/releases/download/1.1.0/douban-7.109.0.v1.1.0.ipa",
-          "size": 95870836,
-          "localizedDescription": "去除底栏市集",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.1",
-          "date": "2025-12-26T07:58:33Z",
-          "downloadURL": "https://github.com/TouchFriend/DoubanMApp/releases/download/1.0.1/douban-7.109.0.v1.0.1.ipa",
-          "size": 95870509,
-          "localizedDescription": "适配iOS26",
-          "minOSVersion": "15.0"
+          "version": "1.0.6",
+          "date": "2026-12-16T13:55:48Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.6/ZEENO-1.0.6-unsigned.ipa",
+          "size": 15540727,
+          "localizedDescription": "# ZEENO 1.0.6\n\n## 新增\n- 支持蓝石 / BlueStone 控制器：SPD 控制器驱动新增蓝石服务 UUID、通知/写入特征与蓝牙名称识别（BST- / LANSHI / 蓝石），可自动发现并读取实时数据。\n\n## 优化\n- 外接控制器蓝牙连接与特征发现超时由 6 秒延长到 25 秒，改善响应较慢设备的连接成功率与重连稳定性。",
+          "minOSVersion": "16.0"
         }
       ]
     }

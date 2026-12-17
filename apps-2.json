@@ -1,19 +1,41 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 198 个，按更新频率分成 4 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 211 个，按更新频率分成 5 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "me.oatmealdome.DolphiniOS-njb-patreon-beta",
     "me.rrmm.douduo",
     "com.guomu.huangguo",
     "io.github.ccch1mneyyy.dshgo",
-    "com.iky.dsmgr",
-    "com.mafty.dukex"
+    "com.iky.dsmgr"
   ],
   "apps": [
+    {
+      "name": "DolphiniOS",
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "developerName": "OatmealDome",
+      "subtitle": "NGC/Wii 模拟器",
+      "localizedDescription": "GameCube 与 Wii 模拟器（Dolphin 的 iOS 移植），免越狱版。稳定版已停更，现为 beta 通道版本。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DolphiniOS/icon.webp",
+      "tintColor": "#D5BF2E",
+      "category": "games",
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "buildVersion": "26",
+          "date": "2026-06-20T07:09:18Z",
+          "localizedDescription": "beta 通道 5.0.0b6。",
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+          "size": 17963367,
+          "minOSVersion": "14.0",
+          "buildNumber": "26"
+        }
+      ]
+    },
     {
       "name": "DouDuo",
       "bundleIdentifier": "me.rrmm.douduo",
@@ -976,6 +998,44 @@
       ]
     },
     {
+      "name": "Harbor",
+      "bundleIdentifier": "io.github.dynnx.harbor",
+      "developerName": "dynnx",
+      "subtitle": "Stremio 影音客户端",
+      "localizedDescription": "iPhone/iPad 影音应用：用自己的 Stremio 插件看电影、剧集、动漫与直播，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dynnx/Harbor-iOS/main/docs/images/icon.png",
+      "tintColor": "#27D72D",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-16T02:43:23Z",
+          "downloadURL": "https://github.com/dynnx/Harbor-iOS/releases/download/v1.2.0/Harbor-iOS.ipa",
+          "size": 24411522,
+          "localizedDescription": "**New in 1.2.0**\n\n- **Sports:** figure skating and snow sports calendars, playoffs and Christmas games, and more leagues to follow (UFL, NRL, Six Nations, Premiership Rugby, DP World Tour, lacrosse and women's college hockey).\n- **Streams inside Harbor:** official Twitch and YouTube broadcasts play in the app, two at a time if you like. Harbor can tell you when a Twitch channel goes live.\n- **Scores outside the app:** a \"Next game\" widget for the Home Screen, and a game's score on the Lock Screen.\n- **Trailers** play inside Harbor instead of opening YouTube.\n- **Player:** leaving the app and c",
+          "minOSVersion": "26.0",
+          "buildVersion": "3",
+          "buildNumber": "3"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-14T02:46:49Z",
+          "downloadURL": "https://github.com/dynnx/Harbor-iOS/releases/download/v1.1.0/Harbor-iOS.ipa",
+          "size": 24013083,
+          "localizedDescription": "**New in 1.1.0**\n\n- **Offline mode:** download movies, episodes and whole seasons with their subtitles. Without a connection, Harbor says you're offline and shows what's saved on this device, manga included. You can also turn it on yourself in **Settings > Data & downloads**.\n- **Sports:** pick your teams and sports for live scores, game, team and player pages, and esports. Games on your own Live TV channels show up there too.\n- **Manga:** suggestions, checks for new chapters and a rebuilt reader. With Harbor on Apple TV, your reading list and place can follow you between the two.\n- **Live TV:",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-13T18:18:36Z",
+          "downloadURL": "https://github.com/dynnx/Harbor-iOS/releases/download/v1.0.0/Harbor-iOS.ipa",
+          "size": 21392501,
+          "localizedDescription": "The first public version of Harbor for iPhone and iPad.\n\n**[Install guide](https://github.com/dynnx/Harbor-iOS#install)** · **[Add to AltStore](https://altstore.io/source/raw.githubusercontent.com/dynnx/Harbor-iOS/main/altstore.json)**\n\n`Harbor-iOS.ipa` is for AltStore, SideStore or Sideloadly. It isn't signed, so it can't be opened on the iPhone directly. Needs iOS or iPadOS 26.\n\nGot an Apple TV? Get [Harbor for Apple TV](https://github.com/dynnx/HarborTV) and use your iPhone as its remote.",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Henge",
       "bundleIdentifier": "com.henge.app",
       "developerName": "Leviidev",
@@ -1322,6 +1382,28 @@
           "size": 13048963,
           "localizedDescription": "## What's Changed\n\n- feat(desktop,files): add video wallpaper, iPhone folder mount, and smoother drag input\n\n## Install\n\n1. Download **iDesk-0.7.5.ipa** below. It is unsigned.\n2. Open it in your signing app, sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [IPA Apps](https://github.com/Kryvanta/iDesk#ipa-apps).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.5.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký IPA của bạn, ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sa",
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Impostor",
+      "bundleIdentifier": "cz.radys.impostor",
+      "developerName": "radys-s",
+      "subtitle": "免费派对小游戏",
+      "localizedDescription": "免费捷克派对小游戏（Flutter）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/radys-s/impostor/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#D32BCB",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-14T19:35:52Z",
+          "downloadURL": "https://github.com/radys-s/impostor/releases/download/v1.0.0/impostor-1.0.0-unsigned.ipa",
+          "size": 7608779,
+          "localizedDescription": "First release of Impostor: a free Czech party game for one phone passed around the table. Everyone sees the secret word except the impostor. No ads, no in-app purchases, no account.\n\n### Highlights\n- **Pick the crowd on launch:** family, friends (13+), a mix (18+) or \"Freaky\" (18+). The choice filters the word packs and recolors the app.\n- **34 built-in Czech packs** with 2,300+ words, plus custom packs you can create, edit or copy.\n- **Variants:** impostor hint, undercover (a similar word), several or a random number of impostors, chaos mode and a discussion timer.\n- **Round events, special r",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
         }
       ]
     },
@@ -1880,6 +1962,28 @@
       ]
     },
     {
+      "name": "Klover",
+      "bundleIdentifier": "com.AnRomanianGuy.FOSS.Clover",
+      "developerName": "AnRomanianGuy",
+      "subtitle": "Kavita 阅读客户端",
+      "localizedDescription": "原生 iOS Kavita 客户端：读漫画、EPUB 与 PDF，支持离线下载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/AnRomanianGuy/Klover-Kavita-IOS/main/Klover/Assets.xcassets/IconMark.imageset/IconMark.png",
+      "tintColor": "#AFB62F",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T23:26:06Z",
+          "downloadURL": "https://github.com/AnRomanianGuy/Klover-Kavita-IOS/releases/download/v1.0/Klover-1.0.ipa",
+          "size": 9370050,
+          "localizedDescription": "First release of Klover for iOS: a native client for [Kavita](https://www.kavitareader.com/) servers. It reads manga, comics, webtoons, EPUB books and PDFs, syncs your progress, works offline, and has tabletop and book layouts for foldable iPhones. No server? Tap **Try the Demo Library** on the sign-in screen.\n\n**Install.** `Klover-1.0.ipa` is **not signed**. Put it on your iPhone with a sideloading tool that signs it with your own Apple ID, such as [AltStore](https://altstore.io/), [Sideloadly](https://sideloadly.io/) or Xcode's *Devices and Simulators* window. A free Apple ID's apps stop ope",
+          "minOSVersion": "18.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "KMusic",
       "bundleIdentifier": "com.macxk.KMusic",
       "developerName": "Mac-XK",
@@ -1918,161 +2022,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/recommendation.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/playlist.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/play.webp"
-      ]
-    },
-    {
-      "name": "Ksign",
-      "bundleIdentifier": "nya.asami.ksign",
-      "developerName": "Nagata Asami",
-      "subtitle": "证书签名安装工具",
-      "localizedDescription": "Ksign 是 ESign 的干净版签名工具：导入开发者证书后在本机签名并安装 IPA，支持注入插件、批量安装与应用扩展注入。证书签名路线，需自备证书，免费 Apple ID 不能用。",
-      "iconURL": "https://raw.githubusercontent.com/Nyasami/Ksign/v1.5/Ksign/Resources/Assets.xcassets/AppIcon.appiconset/Ksign-default.png",
-      "tintColor": "#C63346",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.6",
-          "date": "2026-05-24T22:10:32Z",
-          "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa",
-          "size": 16394645,
-          "localizedDescription": "Hawoo everywan its been half a year since the last release I'm really sorry because ever since beta build I got lazy from release a new version, anyways \r\n\r\n## What's Changed\r\n* fix: handle empty display name in info.plist\r\n* fix: url scheme for ksign\r\n* fix: signing on a few apps with weird bundles\r\n* feat: injection path & inject into extensions\r\n* feat: optimized for iOS 26 by @Nyasami in https://github.com/Nyasami/Ksign/pull/87\r\n* feat: bulk install by @Nyasami in https://github.com/Nyasami/Ksign/pull/88\r\n* feat: idevice installation method by @Nyasami in https://github.com/Nyasami/Ksign/p",
-          "minOSVersion": "16.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
-        },
-        {
-          "version": "1.5.1",
-          "date": "2025-12-18T06:21:59Z",
-          "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/v1.5.1/Ksign.ipa",
-          "size": 14029179,
-          "localizedDescription": "Hawwo everywan its been a while since last update so here's a small update for this time !\r\n\r\n## What's Changed\r\n* Notification when finished downloading in background (you can enable in App Features settings) \r\n* Button that filled bundle ID with certificate's App ID\r\n* add share button to export in logs tab by @Am1nCmd in https://github.com/Nyasami/Ksign/pull/59\r\n* remove support of ksign certificate file\r\n* prefix / suffix for app name in signing config\r\n* refactored the IPA Downloader to just Downloads and new features\r\n* some UI changes and better UX\r\n\r\n## New Contributors\r\n* @Am1nCmd mad",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.5",
-          "date": "2025-10-11T20:16:06Z",
-          "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/v1.5/Ksign.ipa",
-          "size": 14045394,
-          "localizedDescription": "Hawwo everywan! The next big update is here, thank you for all your feature request!\r\n\r\n## What's Changed\r\n* Bulk Signing (select multiple apps and click on the sign icon)\r\n* Ksign can be run in background now finally! (helpful with downloading ipas and installing them) \r\n* Logs tab so you can see what's going on under the hood!\r\n* Added experiments signing option from Feather\r\n* Reset cache and storage in reset tab\r\n* Ability to bundle default certificate with app\r\n* Ability to edit text files and make a new one in file manager\r\n* A few small UI changes\r\n##\r\n> [!TIP]\r\n> If you ever wanted to ",
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Kumone",
-      "bundleIdentifier": "sb.moe.kumone-ios",
-      "developerName": "missuo",
-      "subtitle": "网易云第三方客户端",
-      "localizedDescription": "原生网易云音乐客户端，直连官方接口，不经第三方服务器。支持扫码登录、灰色歌曲解锁、带翻译的同步歌词，以及随封面染色的沉浸式播放界面。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/icon.webp",
-      "tintColor": "#C5A725",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.4.2",
-          "date": "2026-12-12T09:20:32Z",
-          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
-          "size": 4772249,
-          "localizedDescription": "### Fixed\n\n- **AutoMix**: with smart transitions on, back-to-back tracks from the same album played in order hand over gapless instead of being crossfaded, so albums made to flow from one track into the next play as intended (#263).\n\n---\n\n### 修复\n\n- **AutoMix**：开着智能过渡时，同一张专辑里按顺序相邻的两首歌改为无缝衔接，不再交叉淡入，前后连成一体的专辑能按原样听完（#263）。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.4.1",
-          "date": "2026-12-11T14:03:53Z",
-          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.1/Kumone-iOS-0.4.1.ipa",
-          "size": 4771288,
-          "localizedDescription": "### Added\n\n- **Downloads**: a separate download quality (by default the playback quality), and songs NetEase won't let you download can come from your enabled audio sources, checked before they are kept (#260, #256).\n- **Downloads**: export downloaded songs as “Artist - Title” files — to a folder on macOS, through the share sheet on iOS (#260, #256).\n\n### Fixed\n\n- **Lyrics**: after relaunching, lyrics appear right away instead of after 4–5 seconds (#254).\n- **macOS**: switches in Settings use the app's red instead of the system blue, and the Spatial Audio description uses the full row width (#",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.4.0",
-          "date": "2026-12-10T16:18:47Z",
-          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.0/Kumone-iOS-0.4.0.ipa",
-          "size": 4738627,
-          "localizedDescription": "### Added\n\n- **App**: the whole interface is rebuilt in native AppKit on macOS and UIKit on iOS/iPadOS, with Liquid Glass on macOS 26 / iOS 26 and the previous look on earlier systems; scrolling, page transitions and Now Playing are smoother (#248).\n- **Podcasts**: a Podcasts page with your subscribed shows plus featured and popular ones, podcast pages with subscribe, play all, oldest/newest order and paged episodes, and a Podcasts tab in search (#133).\n- **Custom sources**: import LX Music–style custom source scripts from a file, link or pasted text; they join the built-in sources in one orde",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/search.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/featured.webp"
-      ]
-    },
-    {
-      "name": "LaunchShield",
-      "bundleIdentifier": "com.sociart.launchshield",
-      "developerName": "soci-art",
-      "subtitle": "让各应用的开屏广告不再弹出来",
-      "localizedDescription": "LaunchShield 是 iOS 去开屏广告工具：找出各应用缓存的开屏广告素材，先备份、再原地清零并冻结，让开屏广告出不来；清掉的素材随时可以还原。广告规则由服务器下发、在线更新，无需更新应用。正式版支持 iOS 26/27，iOS 17/18 请用内核专用版（同仓库发行）；iOS 27.3 beta 2 起系统不再支持该通道。免费 Apple ID 签名可用，带可用 App Group 时效果最佳。",
-      "iconURL": "https://raw.githubusercontent.com/soci-art/LaunchShield/main/LaunchShield/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
-      "tintColor": "#CE307C",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.4.3",
-          "date": "2026-12-14T20:29:13Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.3/LaunchShield-0.4.3-unsigned.ipa",
-          "size": 3335519,
-          "localizedDescription": "LaunchShield 0.4.3 正式版\n构建号：2\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.3-unsigned.ipa\n\n【公告】\n0.4.3 正式版：hotd0g 去掉系统版本上限\n本版重点：\nhotd0g 版本判断只留下限（iOS 15.0 及以上），不再卡在 27.3\niOS 27.3 正式版已确认漏洞未修复，hotd0g 可以照常用\n27.4 及以后同样放行，能不能通由运行时探针决定\n「自动」的优先级不变：worse_query / bad_query → hotd0g → kernel\n【/公告】\n\n- hotd0g 版本上限移除：以前 hotd0g 的版本判断卡在 iOS 27.3（upstream 的 RC 说明），27.3 之后一律按「不支持」处理。现经 27.3 正式版验证，漏洞没有被修复，hotd0g 照常可用；判断只保留下限——iOS 15.0 及以上全部放行（含 27.4 及以后），实际能不能通由运行时探针判定。\n- 界面上的通道可用性判断同步放开（不再把 27.3 之后的 hotd0g 选项置灰），提示文案同步改为「需要 iOS 15.0 及以上」。\n- 「自动」优先级不变：worse_query / bad_query → hotd0g → kernel，kernel 排最后，仅作 iOS 17/18 的",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.2",
-          "date": "2026-12-14T15:56:36Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.2/LaunchShield-0.4.2-unsigned.ipa",
-          "size": 3334694,
-          "localizedDescription": "LaunchShield 0.4.2 正式版\n构建号：1\n\n本次发布由 main 分支手动构建。\nIPA：LaunchShield-0.4.2-unsigned.ipa\n\n【公告】\n0.4.2 正式版：内存收紧了，扫描不再越跑越吃内存\n本版重点：\n底层日志内存也有上限了：以前只截磁盘那份，内存里只增不减，扫描多了会被系统按内存超限杀掉\n授权失败的路径不再反复重试：失败后 15 秒内直接跳过，不再一失败就刷一行日志\n进「选择应用」页不再每次强制重读整个应用列表：两分钟内直接用已有列表，主页「刷新」仍可强制刷新\n扫描和图标加载逐项释放临时内存：512px 图标缩到 120px 之后立刻丢掉原图\n【/公告】\n\n- 底层日志内存上限：通道日志原来只在磁盘文件上按 1 MiB 截断，内存里那份只增不减；拒权扫描时授权失败刷屏最快，正是 0.4.1 被系统按内存超限杀掉的根因之一。现在内存里同样按 1 MiB 在换行处裁掉旧行。\n- 授权失败负缓存：同一路径授权失败后 15 秒内不再重试、也不再重复记日志（原来每次访问都重新申请一次、失败一次、记一行）。清除授权句柄时一并清空。\n- 「选择应用」页不再每次强制全量刷新：以前每次打开都会清掉容器缓存、应用名目录和共享扫描槽，把整轮枚举重走一遍。现在 2 分钟内刷新过就直接复用列表；刚装的应用要立刻看到时，用主页的「刷新」按钮强制刷新。\n- 临时内",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.1",
-          "date": "2026-12-13T06:17:47Z",
-          "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.1/LaunchShield-0.4.1-unsigned.ipa",
-          "size": 3333964,
-          "localizedDescription": "LaunchShield 0.4.1 正式版\r\n构建号：1\r\n\r\n\r\n<!-- ls-announce\r\n0.4.1 正式版：LaunchHack 能认广告配置文件了\r\n本版重点：\r\nLaunchHack 扫描新增「疑似广告配置文件」：小 json/plist 按信号挑出来（文件名、键名、广告素材 URL、所在目录），卡片上看键名结构（值打码），认准了点标记，同步到主页素材清单处理\r\n清除配置文件改写法：json 写成 {}、plist 写成空 plist 再冻结，不再留 0 字节坏文件，应用读到的是「配置为空」而不是损坏\r\n标记的广告配置随识别数据上传（只带路径、信号、键名，不带内容），攒起来以后进名单\r\n清除清单不再列 SQLite 数据库文件：以前看得见清不掉，现在出清单就过滤\r\n授权令牌存下来复用：通道服务抽风时，已经授权过的容器照样能读，不再刚能用就翻不可用\r\n主页全扫扫描挪到守护卡下面、目标应用上面，顺手就能点\r\n-->\r\n\r\n\r\n- LaunchHack 识别广告配置文件：扫描时在标准位置和已知广告目录里收集小 json/plist，按信号评分挑候选——已知确切文件名、文件名含 splash/launchad 等词、键名含广告字段、含广告素材 URL、位于已知广告目录，信号不足的不进列表，纯应用设置不会被误列。素材墙下方新增「疑似广告配置文件」一节，卡片显示文件名、位",
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "LightNovelShelf",
-      "bundleIdentifier": "app.lightnovel.shelf",
-      "developerName": "LightNovelShelf",
-      "subtitle": "轻书架官方客户端",
-      "localizedDescription": "轻书架的官方 Flutter 客户端，面向 iOS、iPadOS 与 Android，支持书架管理、在线阅读、翻页动画、双页阅读与自动更新。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/icon.webp",
-      "tintColor": "#43C133",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.13.3",
-          "date": "2026-11-25T03:28:26Z",
-          "downloadURL": "https://github.com/LightNovelShelf/Flutter/releases/download/v1.13.3/app-ios-unsigned.ipa",
-          "size": 11911212,
-          "localizedDescription": "**Full Changelog**: https://github.com/LightNovelShelf/Flutter/compare/v1.13.2...v1.13.3",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.13.2",
-          "date": "2026-10-18T10:47:40Z",
-          "downloadURL": "https://github.com/LightNovelShelf/Flutter/releases/download/v1.13.2/app-ios-unsigned.ipa",
-          "size": 11957867,
-          "localizedDescription": "- 支持自动更新。\n- 平板端新增侧边导航和左右分栏布局。\n- 阅读器默认开启双页显示。\n- 设置页新增重置所有设置。\n- 我的道具新增使用入口，支持使用改名卡。\n- 搜索页移除页码提示。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.13.1",
-          "date": "2026-10-16T08:29:42Z",
-          "downloadURL": "https://github.com/LightNovelShelf/Flutter/releases/download/v1.13.1/app-ios-unsigned.ipa",
-          "size": 11904336,
-          "localizedDescription": "**Full Changelog**: https://github.com/LightNovelShelf/Flutter/compare/v1.13.0...v1.13.1",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/images/community.webp"
       ]
     }
   ],
