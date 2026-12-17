@@ -36,7 +36,8 @@ exclude = [
   # 2026-12-10 下包实测：TiebaPure 真实包名 dev.infinityf4p.tiebapure，排除错误包名条目
   "com.infinityf4p.TiebaPure",
   "com.ios151.one",  # 作者 ios151 账号已删（2026-12-15 核实），链接全死
-  "com.ios151.insav",  # 同上
+  "com.ios151.insav",  # 同上,
+  "app.ouro.host",  # Ann 2026-12-17 令删：带自助证书中心卖证书
 ]
 
 # 源信息

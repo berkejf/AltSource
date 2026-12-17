@@ -799,26 +799,6 @@
       ]
     },
     {
-      "name": "Ouro",
-      "bundleIdentifier": "app.ouro.host",
-      "developerName": "mengangs",
-      "subtitle": "本机签名与容器",
-      "localizedDescription": "原生 iOS 本机签名与隔离应用容器工具（iOS 18+ 定位，包内最低 17.0），与 iPadn/Cloudn 同作者。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/mengangs/Ouro/main/docs/images/icon-moon.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.3.0",
-          "buildVersion": "5",
-          "date": "2026-12-15T01:12:27Z",
-          "downloadURL": "https://github.com/mengangs/Ouro/releases/download/v0.3.0/OuroApp.ipa",
-          "size": 14017669,
-          "minOSVersion": "17.0",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
-        }
-      ]
-    },
-    {
       "name": "TiebaArc",
       "bundleIdentifier": "com.tieba.arc",
       "developerName": "Tesget512",
