@@ -1,38 +1,10 @@
 # 我的软件源
 
-把多个上游软件源**去重合并**成自己的 AltStore 源，版本数据直接从各项目的官方 GitHub 仓库拉。共 **165 个应用**，全部中文简介，每天巡查新增热门侧载项目。
-
-因为 LiveContainer 的源列表最多只显示 50 个，所以按更新时间倒序，**每 50 个切一个源**。应用变多会自动多切一个，不用改配置。
+把多个上游软件源**去重合并**成自己的 AltStore 源，版本数据直接从各项目的官方 GitHub 仓库拉。共 **234 个应用**，全部中文简介，每天巡查新增热门侧载项目。
 
 ## 订阅地址
 
-**热门应用源①**（50 个，最近更新的）
-
-```
-https://raw.githubusercontent.com/vaeann/AltSource/main/apps.json
-```
-
-**热门应用源②**（50 个，次新的）
-
-```
-https://raw.githubusercontent.com/vaeann/AltSource/main/apps-2.json
-```
-
-**热门应用源③**（50 个）
-
-```
-https://raw.githubusercontent.com/vaeann/AltSource/main/apps-3.json
-```
-
-**热门应用源④**（15 个，最早更新的）
-
-```
-https://raw.githubusercontent.com/vaeann/AltSource/main/apps-4.json
-```
-
-四个都订阅就是全部 165 个。以后有第 5 批就是 `apps-5.json`，以此类推。
-
-**全量源**（165 个一口气全给，不受 50 个限制的客户端用这个）
+只有一个源，234 个应用全在里面：
 
 ```
 https://raw.githubusercontent.com/vaeann/AltSource/main/apps-all.json
@@ -43,7 +15,7 @@ https://raw.githubusercontent.com/vaeann/AltSource/main/apps-all.json
 国内直连不稳时，在前面加镜像前缀（下载慢一点但能通）：
 
 ```
-https://gh-proxy.com/https://raw.githubusercontent.com/vaeann/AltSource/main/apps.json
+https://gh-proxy.com/https://raw.githubusercontent.com/vaeann/AltSource/main/apps-all.json
 ```
 
 三行的实际效果：
@@ -77,8 +49,7 @@ Erosion-CN                          ← 应用名（客户端 16pt 粗体）
 
 | 文件 | 作用 |
 |---|---|
-| `apps.json` / `apps-2.json` / `apps-3.json` / `apps-4.json` | **最终产物**，每 50 个切一份，客户端拉的就是这些 |
-| `apps-all.json` | 全量版，165 个都在一个文件里 |
+| `apps-all.json` | **最终产物**，234 个应用都在这一个文件里，客户端拉的就是它 |
 | `sources.toml` | 上游源列表 + 源本身的信息 + 不收录名单 |
 | `manual/extra.json` | 手工登记的应用（没有现成源的项目） |
 | `zh.json` | bundle id → 中文简介 / 副标题 |
