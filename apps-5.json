@@ -653,10 +653,20 @@
       "developerName": "CyrilPeng",
       "subtitle": "Venera 分支，跨平台漫画",
       "localizedDescription": "Venera 的 fork，Flutter 跨平台漫画阅读器，覆盖 iOS、Android、Windows、Linux 与 macOS。长篇作品可用瀑布流跨章节连续阅读，支持收藏、追更、离线下载与 WebDAV 多设备同步。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/CyrilPeng/Venera-Next/v1.20.2/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "#257ABF",
-      "category": "entertainment",
+      "category": "books",
       "versions": [
+        {
+          "version": "1.20.2",
+          "date": "2026-12-18T04:50:27Z",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2%2B259.ipa",
+          "size": 22168163,
+          "buildVersion": "259",
+          "buildNumber": "259",
+          "localizedDescription": "### WebDAV 升级提醒\n\n- 旧版仍可能上传过期数据。请先分别备份本机和云端数据，**所有参与同步的设备都升级后再恢复同步**。\n- 升级后，请在首页确认一次同步方向。若某台设备的数据最全，先在该设备「上传」，成功后再用其他设备「下载」。若云端数据最全，各设备直接「下载」即可。下载会替换本机数据，不会自动合并。\n\n### 修复\n\n- 修复 WebDAV 自动同步可能用本机旧数据覆盖云端新备份的问题。两端都改过时会暂停同步，上传失败也会保留原备份。仅修改同步模式或间隔不再触发首次上传。\n- 修复新版本弹窗展开「更新内容」后，右侧滚动条遮住行末文字的问题。",
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.20.1",
           "date": "2026-12-17T07:20:16Z",
@@ -676,23 +686,12 @@
           "buildNumber": "257",
           "localizedDescription": "### 新增\n\n- 升级后新增「更新完成」提示，可查看本次更新、进入赞助页、打开 GitHub 或反馈问题。跳转返回后保留提示，主动关闭后本版本不再自动显示；首次安装和同版本重装不会提示。\n- 评论支持源定义的图文顺序、折叠剧透和图片放大，详情评论与阅读器章节评论使用相同的展示方式（#232）。\n- 漫画源可为缩略图提供加载失败恢复配置，在下载失败或空响应时切换地址进行有限重试（#220）。\n- 单源搜索结果支持多选已加载且未被屏蔽的漫画，并一次加入同一本地收藏夹。分页模式下可选择当前页的作品（#163）。\n- 应用、官网和项目说明同时提供爱发电、Ko-fi 赞助入口。\n- 单独鸣谢合并当前与历史记录，用分隔线区分置顶与普通名单；各组按最近赞助时间排序，续费后更新顺序，保留已有鸣谢权益。\n\n### 改进\n\n- 从升级提示打开更新日志时直接选中当前安装版本，离线也能查看；若该版本没有附带说明，会明确提示。\n- 安装包与分发信息中的作者统一显示为「Cyril Peng」；Windows 升级继续沿用原来的数据和缓存目录。\n- 支持源提供有序章节列表，保留章节与分组顺序（#232）。\n- 归档列表可先显示最近获取的名单并后台刷新，刷新失败时保留已有列表，减少反复进入大目录时的等待（#238）。\n- 探索和分类支持「下拉列表／横向标签」两种切换方式，分别记住本机选择；可按页面名或源名快速查",
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.19.0",
-          "date": "2026-12-03T05:31:37Z",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0%2B256.ipa",
-          "size": 22073920,
-          "buildVersion": "256",
-          "buildNumber": "256",
-          "localizedDescription": "### 新增\n\n- 支持在应用内下载新版本安装包，按平台、架构和手机／TV 版本选择。安装包下载遇到连接问题时自动使用公益 CDN，并用官方摘要验证文件。Android 可进入系统覆盖安装流程，Windows 安装版会先保存数据并退出，再启动安装程序。\n- 每次启动检查新版本，自动提醒默认开启，每个本地日历日最多提醒一次。可在「设置 → 关于」关闭自动提醒，手动检查随时可用。\n- 更新弹窗显示目标版本的更新内容，默认折叠；展开后可滚动查看，安装和取消按钮保持可见。\n- 连续与瀑布流阅读支持按本书手动裁剪左右白边，也可隔页交换两侧裁剪量，适配白边严格交替的扫描件。升级后停用旧自动裁剪设置（#139）。\n- 官网提供《春日车票》大窗试读，展示瀑布流、连续、画廊和跨页拆分，支持五种语言及示例漫画下载。\n\n### 改进\n\n- 应用和官网的赞助名单统一为「单独鸣谢」「集体鸣谢」，只显示昵称，去掉金额和皇冠。保留加粗与当前置顶权益，按首次赞助时间排序；集体鸣谢支持昵称搜索，改名、续费和小额赞助继续沿用同一账号的鸣谢记录。\n- 完善赞助者改名和爱心档同步，赞助名单通过 GitHub Pages 更新；应用、官网及项目说明统一采用自愿赞助口径。\n- 官网完善手机排版、安装说明和滚动转场，支持系统的「减少动态效果」偏好。\n\n### 修复\n\n- 修复详情页封面被首张正文图片或源站默认图标替换的问题，从",
-          "minOSVersion": "14.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/explorer.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/search.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "VeneraX",
@@ -1450,14 +1449,22 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.1.26",
+          "date": "2026-12-18T03:51:55Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa",
+          "size": 32155485,
+          "localizedDescription": "小浣熊阅读 0.1.26（构建 41），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复朗读定时停止超时仍继续播放的问题：朗读中修改按时间/按章节定时立即生效，改用墙钟截止时间防止后台与锁屏倒计时漂移，并在阅读器朗读工具栏新增定时状态显示与快捷设置。\n- 快速连续点击或使用外设翻页时平滑加速翻页动画（覆盖、滑动、仿真模式），不再丢弃动画期间的后续点击。\n- 强化 iOS / iPadOS 15 兼容层对弹窗退出阶段的防护，避免外观与设置面板点击「完成」时退出动画被打断。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "minOSVersion": "15.0",
+          "buildVersion": "41",
+          "buildNumber": "41"
+        },
+        {
           "version": "0.1.25",
           "date": "2026-12-15T16:46:16Z",
           "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.25/legado-ios-v0.1.25-build40-unsigned.ipa",
           "size": 32118834,
           "localizedDescription": "小浣熊阅读 0.1.25（构建 40），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读设置和外观面板在半屏时可直接滚动，改善快速下滑时的回弹和卡顿。修复章节标题上方间距设置不生效的问题。\n- 修复本地 EPUB 点击右边缘时误开菜单的问题。EPUB 阅读现可设置点击区域、翻页动画、外设和音量键翻页。\n- 优化横向滑动和仿真翻页的流畅度，改善高刷新率屏幕上的翻页体验。\n- 修复部分书源登录时提示消息挡住验证码或浏览器弹窗的问题。书源深度测试新增全选、选中失败项和批量删除功能。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "minOSVersion": "15.0",
-          "buildVersion": "40",
-          "buildNumber": "40"
+          "minOSVersion": "15.0"
         },
         {
           "version": "0.1.24",
@@ -1465,14 +1472,6 @@
           "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.24/legado-ios-v0.1.24-build39-unsigned.ipa",
           "size": 31960557,
           "localizedDescription": "小浣熊阅读 0.1.24（构建 39），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 正文支持简繁转换。长按选中文字后，可以划线、写批注，或为本书添加净化规则。\n- 有声书可以调节播放倍速、定时关闭，也可以按书设置跳过片头和片尾的时长。\n- 在阅读统计的热力图上点选日期，可查看当天的阅读时间轴。\n- 支持用键盘、翻页器或手柄翻页。漫画可选上下滚动、从左往右或从右往左翻页。\n- 改进书源兼容性，支持通过阅读口令导入书源和净化规则。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。此版本尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.23",
-          "date": "2026-12-12T12:12:17Z",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.23/legado-ios-v0.1.23-build38-unsigned.ipa",
-          "size": 30903779,
-          "localizedDescription": "小浣熊阅读 0.1.23（构建 38），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 适配 iPhone Duo（#29）。进入「外观 → 阅读布局」可选自动、单页或双页。横向半折时，上屏显示正文，下屏保留进度条和阅读工具。\n- 展开、合拢或调整窗口大小时保留阅读位置。双页适用于分页文字，空间不足时会回到单页。书架网格可按宽度自动显示 2 到 6 列，也可保留手动列数。\n- 新增多人朗读，可为不同角色分配音色。书架支持并发追更，正文加载失败时可直接换源。\n\n请下载未签名 IPA，用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已在 iPhone Duo 模拟器验证阅读流程，横折布局使用模拟折痕测试，尚未在真机上验证安装和开合。\n\n应用不提供书源或在线书库，在线阅读请自行导入书源。",
           "minOSVersion": "15.0"
         }
       ],
@@ -1653,29 +1652,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.0.0.31",
-          "date": "2026-12-18T02:19:03Z",
-          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.31/HongqiLINK-0.0.0.31-unsigned.ipa",
-          "size": 8796075,
-          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.30...v0.0.0.31",
-          "minOSVersion": "15.0",
-          "buildVersion": "31",
-          "buildNumber": "31"
-        },
-        {
-          "version": "0.0.0.30",
-          "date": "2026-12-18T01:19:47Z",
-          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.30/HongqiLINK-0.0.0.30-unsigned.ipa",
-          "size": 8794294,
-          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.29...v0.0.0.30",
+          "version": "0.0.0.35",
+          "date": "2026-12-18T05:35:40Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.35/HongqiLINK-0.0.0.35-unsigned.ipa",
+          "size": 8808663,
+          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.34...v0.0.0.35",
           "minOSVersion": "15.0"
         },
         {
-          "version": "0.0.0.29",
-          "date": "2026-12-18T00:57:24Z",
-          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.29/HongqiLINK-0.0.0.29-unsigned.ipa",
-          "size": 8792862,
-          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.28...v0.0.0.29",
+          "version": "0.0.0.34",
+          "date": "2026-12-18T05:29:46Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.34/HongqiLINK-0.0.0.34-unsigned.ipa",
+          "size": 8807548,
+          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.33...v0.0.0.34",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.0.0.33",
+          "date": "2026-12-18T04:53:59Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.33/HongqiLINK-0.0.0.33-unsigned.ipa",
+          "size": 8800677,
+          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.32...v0.0.0.33",
           "minOSVersion": "15.0"
         }
       ]

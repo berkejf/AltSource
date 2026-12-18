@@ -784,6 +784,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.7.2",
+          "date": "2026-12-18T04:32:32Z",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.2/Enji-0.7.2-ios.ipa",
+          "size": 12698344,
+          "localizedDescription": "## 本次更新\n\n- 升级底层框架至 Bern 0.7.0，同步升级 Rust 工具链至 1.100。\n- 优化高刷新率屏幕下的交互流畅度、页面切换响应与内存占用：减少冗余状态同步与列表重建，排行榜与热搜改为按需加载，显著降低 Windows 端运行与空闲时的内存占用。\n- 修复暂停状态下拖动播放进度条时，播放时间与歌词高亮不立即同步更新的问题。\n- Windows `.msi` 安装包新增原生安装目录向导，并自动记住自定义安装路径供后续覆盖升级直接复用。\n- 修复 Windows 端 Mini 窗口拖动卡死与松手粘滞跟随、切页转场动画丢失、窗口首次启动时标题栏图标误入失活半透明态以及覆盖页顶栏与顶部控制键错位等问题。\n\n## What's new\n\n- Upgraded the underlying framework to Bern 0.7.0 and aligned the Rust toolchain to 1.100.\n- Improved high-refresh-rate smoothness, page-switch latency, and memory footprint: reduced redundant state sync and list rebuilds, switched Charts and hot search to on-demand loa",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.7.1",
           "date": "2026-12-15T09:09:42Z",
           "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.1/Enji-0.7.1-ios.ipa",
@@ -798,16 +806,6 @@
           "size": 13744752,
           "localizedDescription": "## 本次更新\n\n- 新增歌曲与歌词复制菜单：所有歌曲右键菜单（列表、播放记录、听歌排行、播放队列等）新增「复制歌曲名」与「复制歌手名」；歌词页面支持右键或长按任意一句歌词，快速「复制歌词原文」或「复制歌词翻译」（当该句包含翻译时显示）。\n- 支持多账号切换、个人资料与歌单编辑，以及动态头像与动态歌单封面（全六端原生动态 WebP 播放与直传）（#53）。\n- 新增全平台与移动端定时关闭功能（#56）。\n- 外观设置新增封面光效开关并覆盖全部封面视图（#57）。\n- 修复 iPad 播放页顶栏按钮落入安全区与点击热区偏小的问题（#55）。\n- 修复切歌时歌词滚动索引与浏览态未同步复位的问题，并修复安卓端歌词列表初始定位死锁（#49）。\n- 修复响度归一化缓存复用、时长校验、192kHz 采样率处理与峰值软限幅问题（#54）。\n- 底层框架升级至 Bern 0.6.1：Windows 默认安装包切换为标准免 UAC 用户级 `.msi`（动态 CRT + App-Local 微软官方运行库 + 完整 PE 元数据），显著降低 Windows 安全中心误报；同步包含 Apple ImageIO 动态 WebP 帧游标修复、WinUI 3 浮层顶栏/工具栏对齐与多端稳定性优化。\n\n## What's new\n\n- Added copy context menus for songs an",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.6.0",
-          "date": "2026-12-10T04:42:28Z",
-          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.6.0/Enji-0.6.0-ios.ipa",
-          "size": 13526930,
-          "localizedDescription": "## 本次更新\n\n- 新增歌词外观调节与播放页宽屏布局优化：播放页新增「Aa」浮层，支持 5 档歌词字号与左 / 中 / 右 3 档水平对齐切换，并优化宽屏下的居中舞台展示（#52）。\n- 歌单页支持一键定位当前正在播放的歌曲位置（#51）。\n- 修复 Windows 非 ASCII 用户名下扫码登录二维码无法显示的问题（#48）。\n- 修复 Android 登录弹窗内容被横向挤压的问题。\n- 底层框架升级至 Bern 0.5.2：内置脚本引擎切换至 QuickJS-NG 并开启发布包体积优化（SwiftUI `-Osize` / WinUI 3 `/GR-`），补齐 tvOS 滚动锚点能力支持，同步修复 macOS 弹层深浅色背景错位、iOS 整窗滑入转场安全区边界、Web 弹层滚动塌缩与全局快捷键重复触发及竖向分隔线撑高等问题。\n\n## What's new\n\n- Added lyrics appearance controls and widescreen player stage layout: new \"Aa\" popover on the player page with 5 lyrics font size presets, left / center / right horizontal alignment, and a centered widescreen st",
-          "minOSVersion": "16.0",
-          "buildVersion": "0.6.0",
-          "buildNumber": "0.6.0"
         }
       ]
     },
@@ -1122,6 +1120,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.3.4",
+          "date": "2026-12-18T04:36:20Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.4/Getipa-unsigned.ipa",
+          "size": 2193605,
+          "localizedDescription": "Getipa v1.3.4 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.3.3",
           "date": "2026-12-17T16:28:16Z",
           "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.3/Getipa-unsigned.ipa",
@@ -1135,14 +1141,6 @@
           "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.2/Getipa-unsigned.ipa",
           "size": 2050001,
           "localizedDescription": "Getipa v1.3.2 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.3.1",
-          "date": "2026-12-17T05:09:58Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.1/Getipa-unsigned.ipa",
-          "size": 1805174,
-          "localizedDescription": "Getipa v1.3.1 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
           "minOSVersion": "16.0"
         }
       ],
@@ -1208,6 +1206,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.0.1",
+          "date": "2026-12-18T03:06:45Z",
+          "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v2.0.1/GlassData_v2.0.1.ipa",
+          "size": 1875226,
+          "localizedDescription": "Unsigned GlassData 2.0.1 build, made by GitHub Actions on a macOS runner.\nThe v2.0.0 and v1.6.0 releases stay as they were.\n\nWhat changed in 2.0.1:\n- The full daily brief now lives only on the Insights tab. Stats shows a\n  compact one-line link that opens Insights.\n- The Daily Brief and Weekly Report no longer repeat the same sentences.\n  The daily brief keeps today against usual, the prediction and the pace to\n  the cap. The weekly report keeps the last 7 days, the comparison, the\n  busiest day, the weekday pattern and the month line.\n- Percentage chips on the Notifications screen stay on one",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2.0.0",
           "date": "2026-12-18T02:14:20Z",
           "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v2.0.0/GlassData_v2.0.0.ipa",
@@ -1223,14 +1229,6 @@
           "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v1.6.0/GlassData-unsigned.ipa",
           "size": 1639423,
           "localizedDescription": "Unsigned GlassData build, made by GitHub Actions on a macOS runner.\n\n1.6 fixes the notification permission. The app asks iOS once for alert\npermission while it is on screen, so the system pop-up appears. Settings now\nshows the true status: not asked, blocked, on, or quiet delivery. A new card\nexplains why no pop-up appeared and holds one button: Enable notifications\nwhen iOS has not asked, or Open iPhone Settings when the answer was blocked.\nWhen permission is granted, the limit warnings, the daily summary and quiet\nhours are scheduled at once, with no relaunch. The counters, Diagnostics,\nStat",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.5.0",
-          "date": "2026-12-14T02:57:13Z",
-          "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v1.5.0/GlassData-unsigned.ipa",
-          "size": 1629803,
-          "localizedDescription": "Unsigned GlassData build, made by GitHub Actions on a macOS runner.\n\n1.5 counts more accurately. The app, the widget, a background refresh\nand a longer catch-up task all feed one shared sampler, which keeps every\ninterface apart and refuses an older sample, so nothing is counted twice.\nA counter that resets adds only its new value, a vanished interface starts\nclean when it returns, and a carrier figure can be kept beside the counted\ntotal without changing it. Diagnostics now shows how complete the count is.\nStatistics opens with an AI Overview written on the iPhone by Apple's\non-device model, ",
           "minOSVersion": "18.0"
         }
       ]

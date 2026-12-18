@@ -295,6 +295,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.5.0",
+          "date": "2026-12-18T05:28:34Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
+          "size": 13204286,
+          "localizedDescription": "## AltLoad 2.5.0\n\nInstall several apps in one go, search every source at once, and faster installs.\n\n### New\n- **Install queue.** In Sources, tap Select, pick several apps and install them in one go. You sign in once, and the next app downloads while the one before it installs.\n- **Search all sources.** One search box for the apps in every source you added.\n- **Faster installs.** AltLoad sends the app to your iPhone as one file instead of thousands of small ones. If iOS doesn't take it, AltLoad sends it the old way.\n- **Fix My Connection after a failed install.** When an install can't connect,",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.4.0",
           "date": "2026-12-14T17:18:48Z",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
@@ -308,14 +316,6 @@
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
           "size": 12843834,
           "localizedDescription": "## AltLoad 2.3.1\n\nA small update to AltServer. Updating is recommended for everyone.\n\n### Changed\n- **AltServer only answers this iPhone.** Apps on this iPhone, such as AltStore, can use AltLoad's AltServer. Other devices on the same Wi-Fi can't. There's nothing to set up.",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.3.0",
-          "date": "2026-12-13T10:44:34Z",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.0/AltLoad.ipa",
-          "size": 12843797,
-          "localizedDescription": "## AltLoad 2.3.0\n\nOne tunnel for every app, deactivated apps that really free their slot, and AltStore and SideStore signed in for you.\n\n### New\n- **One tunnel for all your apps.** AltLoad now uses the same WireGuard tunnel as SideStore, so one tunnel works for both, and for apps made for LocalDevVPN.\n- **Sign in once.** AltStore and SideStore get the Apple ID you install them with, so you don't type it again. Apple may still ask for a code once. Turn off **Sign in to … too** to leave that out. No other app gets it.\n- **Pause to switch VPNs.** If you need another VPN to reach Apple, turn this ",
           "minOSVersion": "17.4"
         }
       ]
@@ -504,6 +504,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.8.1",
+          "date": "2026-12-18T04:09:18Z",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.1/AnimeFlow-ios-2.8.1.ipa",
+          "size": 40083240,
+          "localizedDescription": "## 更新内容\n\n# 2.8.1 更新\n\n## 新增\n\n- Mpv、ExoPlayer(android)、AVPlayer(ios/macos)播放器新增更多挡位的超分辨率选择\n- 播放页数据源弹窗站点列表支持鼠标滚轮滑动 #148 #68\n- 弹幕显示区域调节支持更细挡位 #145\n- 优化数据源获取成功率 #145\n- 播放器添加屏幕锁定按钮 #145\n- 支持导入本地字体 #143\n- 新增制作人列表页面 #140\n- 播放页数据源弹窗支持别名搜索 #140\n\n## 优化\n\n- 播放页数据源弹窗支持鼠标滚轮横向滚动网站列表\n- 优化主页底部导航栏样式并支持拖动切换\n- 重新设计播放页剧集列表布局样式\n\n## 修复\n\n- 修复播放页简介区域部分设备滑动ui时的动画异常问题\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.8.0",
           "date": "2026-12-11T15:18:56Z",
           "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
@@ -517,14 +525,6 @@
           "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
           "size": 29762308,
           "localizedDescription": "## 更新内容\n\n## 2.7.1 更新\n\n## 新增\n\n- 播放页设置中新增播放器状态信息展示\n- 联网情况下播放下载的视频时也支持自动标记剧集观看状态 #135\n- 页面设置不在提供退回旧布局样式按钮\n- 播放页选择本地视频时只显示支持的视频文件\n\n## 优化\n\n- 全面优化下拉菜单动画效果\n- 优化番剧详情页头部信息布局\n- 调整详情页的吐槽按钮至吐槽列表位置\n- 优化收藏番剧状态的局部刷新范围避免整页刷新\n- 优化播放页推荐卡片内容布局溢出\n- 视频解析失败或播放错误会在播放器内显示，不在使用提示框展示\n- 优化用户收藏页面的整体布局\n- 改进字体库布局内容表现会更明确\n- 改进弹幕设置页面布局，更加清晰的分类效果\n- 改善设置页整体布局样式\n- 改进数据源弹窗的配色对比\n\n## 修复\n\n- 修复弹幕设置弹窗的密集模式按钮点击后ui未更新刷新问题\n- 修复mpv、mdk播放器内核切换数据源时没有立即清理播放画面问题\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.7.0",
-          "date": "2026-11-22T04:50:04Z",
-          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.0/AnimeFlow-ios-2.7.0.ipa",
-          "size": 29735422,
-          "localizedDescription": "### 🔄 更新内容\n\n## 2.7.0 更新\n\n## 新增\n\n- 在数据源弹窗右上角点击文件按钮支持导入播放本地视频进行播放\n- android(ExoPlayer)、ios(AVPlayer)原生播放器支持超分辨效率挡\n- 字体库支持多线路下载资源\n\n## 优化\n\n- 优化播放器亮度、音量调节ui效果\n\n## 修复\n\n- 修复切换播放源时没有立即结束当前正在播放的视频\n- 修复播放器亮度、音量调节ui抖动问题\n- 修复Linux平台在NVIDIA上窗口画面偏移问题\n\n---\n\n### 📦 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
           "minOSVersion": "15.0"
         }
       ],
@@ -858,14 +858,6 @@
           "downloadURL": "https://github.com/ARMSX2/ARMSX3/releases/download/ios-0.0.4/ARMSX3-0.0.4.ipa",
           "size": 46267291,
           "localizedDescription": "## Graphics and memory\r\n\r\n**Faster frame submission.** MoltenVK now turns each frame into Metal work on its own thread instead of on the graphics thread, so the graphics thread spends almost no time submitting a frame. Framebuffers are now freed only after the GPU has finished with them, which this needed. Thanks to RewindBox, whose work led to this.\r\n\r\n**Freed textures give their memory back.** Large texture allocations now get memory of their own, which goes back to iOS when the texture is freed. Before, one texture still in use kept a whole 64 MB block, and One Piece held 2.3 GB of blocks f",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "0.0.3",
-          "date": "2026-11-17T22:24:53Z",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX3/releases/download/ios-0.0.3/ARMSX3-0.0.3.ipa",
-          "size": 46182129,
-          "localizedDescription": "## XMB mode\r\n\r\n**The PS3's own menu.** ARMSX3 can now look and work like the PS3's XMB: the wave and sparkles, the boot, every column with its rows and settings, music with the Waves, Valley and Gaia visualizers, a video player, a photo viewer with slideshows, the XMB keyboard, and the in-game XMB with save states, Change Disc and Turn Off System. The icons, words, font and sounds come from your installed firmware, and a PS3 theme brings its own. Turn it on with the wave button in the library bar or in the last step of setup. On an iPhone it holds the screen in landscape, and while a game runs",
           "minOSVersion": "17.4"
         }
       ],

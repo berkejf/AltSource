@@ -839,13 +839,13 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11673",
-          "date": "2026-12-17",
-          "localizedDescription": "🧪 预发布 alpha（2026-12-17）\n\nAlpha Build 7434f3a\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | 7434f3a |\n| Built | 2026-12-17 00:05 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\n7434f3af9 [Agent] test: verify Dolphin CachedInterpreter CPU exceptions are dropped (ICUBE-12R) (#4043)\n94246f182 docs: give the 4031 changelog entry its number and correct the plan's store path (#4042)\n\nMerged PRs\n- #4042: docs: ",
+          "buildVersion": "11680",
+          "date": "2026-12-18",
+          "localizedDescription": "🧪 预发布 alpha（2026-12-18）\n\nAlpha Build e976e9f\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | e976e9f |\n| Built | 2026-12-18 05:02 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\ne976e9f25 feat(remote-library): open content-server libraries like the local library on iOS and Mac (#4051)\na9ee81c7a [Agent] fix(testflight): let Mac testers install iOS builds (#4048)\n24e9fb957 PVJIT: detect macOS and enable JIT",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798042704,
+          "size": 798197838,
           "minOSVersion": "17.0",
-          "buildNumber": "11673"
+          "buildNumber": "11680"
         }
       ],
       "appPermissions": {
@@ -1782,6 +1782,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.1",
+          "date": "2026-12-18T05:04:46Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.1/SteveCFDNS_v1.2.1.ipa",
+          "size": 14709381,
+          "localizedDescription": "## SteveCFDNS v1.2.1\n\n### 更新内容 / What's New\n\n- **核心网络、并发与存储性能全面优化**：\n  - `CloudflareAPIClient` 全面改用共享 HTTP/2 会话、后台线程 JSON 编解码、并发 GET 去重（coalescing）与路径严格编码校验，并实现多账户严格隔离的 SwiftData 与磁盘缓存。\n  - 小组件快照从 App Group `UserDefaults` 升级为共享容器分文件原子存储，引入 `WidgetSnapshotBundle` 单次加载 `O(1)` 查找并附带一次性旧数据自动迁移，消除跨组件重复解码开销。\n  - 启用 DNS 批量端点（`batchDNSRecords`）、Ruleset entrypoint 缓存、告警与小组件有界并发刷新，并将告警渠道密钥与 macOS 本地 MCP Bearer Token 迁移至系统 Keychain（TCP 请求缓冲支持 1 MiB 增量解析与超时保护）。\n- **AI 助手与端侧智能增强（`AssistantKit v0.3.3`）**：\n  - 为全部写工具强制校验会话级 `scopedZoneIDs` 范围、切换账户时自动清空旧域名缓存、增加 30 秒短 TTL 查询缓存、支持通过批处理原子修改 DNS 记录类型，并将冗余工具收敛至 `l",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.0",
           "date": "2026-12-12T02:41:55Z",
           "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.0/SteveCFDNS_v1.2.0.ipa",
@@ -1797,14 +1805,6 @@
           "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.1/SteveCFDNS_v1.1.1_b8.ipa",
           "size": 20049755,
           "localizedDescription": "## SteveCFDNS v1.1.1 (Build 8)\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.2.0`**：macOS 输入框切换为原生 AppKit `NSTextView` 多行编辑器，彻底修复中文 IME 组合态误提交、发送后草稿残留与 `⌘ + Return` 换行问题，支持自定义 `Return` / `⌘ + Return` 发送快捷键、剪贴板图片/文件粘贴与长文本自动转附件；新增 4 套 Cloudflare 运维对话模板、双端原生 `Speech` 语音输入（含 5 语种麦克风与语音识别权限说明）、macOS 助手偏好设置内置 HTTP/SSE MCP 客户端、ImageIO 图片归一化与 EXIF/GPS 隐私脱敏、PDF 导入、iOS `PhotosPicker`、按会话持久化草稿附件、非视觉模型发图护栏、15 分钟长推理流式超时、单条回复与整段对话 PNG 图片导出、macOS 快捷操作（`⌘N` / `⌘K` / `⌘.` / `⌘⇧C`），并修复 macOS Private Cloud Compute 权限检测。\n- **全项目 5 语种完整本地化（简体中文 · 繁體中文 · English · 日本語 · 한국어）**：将 iOS、macOS、桌面小组件、快捷指令、云平台工作区、告警中心、",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-12-07T01:54:54Z",
-          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.0/SteveCFDNS_v1.1.0_b7.ipa",
-          "size": 19769294,
-          "localizedDescription": "## SteveCFDNS v1.1.0 (Build 7)\n\n### 更新内容 / What's New\n- **Cloudflare 开发者平台工作区（iOS & macOS）**：双端新增「云平台」入口，覆盖账户免费额度仪表盘（Workers / D1 / Durable Objects 20:1 WebSocket 计费核算）、Workers 完整详情管理（Bindings / Cron / Custom Domains / Routes / 部署历史 / 实时 Tail / 删除）、D1 SQL 控制台、Workers KV 前缀搜索与键值编辑、R2 存储桶、Durable Objects、Cloudflare Pages（重试与回滚）、WAE SQL 控制台、Turnstile 与 Zero Trust Access。\n- **AI 运维助手升级**：工具扩展至 14 个只读工具 + 11 个内联审批写工具、3 个端侧 `FoundationModels` 工具及第 9 套内置 Skill（账户免费额度与平台资源巡检）；新增实时工作区上下文感知、作用域优先跨会话记忆、输入栏 `+` 一键附带域名快照/最近错误日志分析、1 小时免审批实时徽章与收回、Cloudflare 专属改写动作及 Markdown 代码块直达操作（`wirefilter` / `sql` / `wa",
           "minOSVersion": "17.0"
         }
       ]

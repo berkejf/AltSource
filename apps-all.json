@@ -295,6 +295,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.5.0",
+          "date": "2026-12-18T05:28:34Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
+          "size": 13204286,
+          "localizedDescription": "## AltLoad 2.5.0\n\nInstall several apps in one go, search every source at once, and faster installs.\n\n### New\n- **Install queue.** In Sources, tap Select, pick several apps and install them in one go. You sign in once, and the next app downloads while the one before it installs.\n- **Search all sources.** One search box for the apps in every source you added.\n- **Faster installs.** AltLoad sends the app to your iPhone as one file instead of thousands of small ones. If iOS doesn't take it, AltLoad sends it the old way.\n- **Fix My Connection after a failed install.** When an install can't connect,",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.4.0",
           "date": "2026-12-14T17:18:48Z",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
@@ -308,14 +316,6 @@
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
           "size": 12843834,
           "localizedDescription": "## AltLoad 2.3.1\n\nA small update to AltServer. Updating is recommended for everyone.\n\n### Changed\n- **AltServer only answers this iPhone.** Apps on this iPhone, such as AltStore, can use AltLoad's AltServer. Other devices on the same Wi-Fi can't. There's nothing to set up.",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.3.0",
-          "date": "2026-12-13T10:44:34Z",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.0/AltLoad.ipa",
-          "size": 12843797,
-          "localizedDescription": "## AltLoad 2.3.0\n\nOne tunnel for every app, deactivated apps that really free their slot, and AltStore and SideStore signed in for you.\n\n### New\n- **One tunnel for all your apps.** AltLoad now uses the same WireGuard tunnel as SideStore, so one tunnel works for both, and for apps made for LocalDevVPN.\n- **Sign in once.** AltStore and SideStore get the Apple ID you install them with, so you don't type it again. Apple may still ask for a code once. Turn off **Sign in to … too** to leave that out. No other app gets it.\n- **Pause to switch VPNs.** If you need another VPN to reach Apple, turn this ",
           "minOSVersion": "17.4"
         }
       ]
@@ -504,6 +504,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.8.1",
+          "date": "2026-12-18T04:09:18Z",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.1/AnimeFlow-ios-2.8.1.ipa",
+          "size": 40083240,
+          "localizedDescription": "## 更新内容\n\n# 2.8.1 更新\n\n## 新增\n\n- Mpv、ExoPlayer(android)、AVPlayer(ios/macos)播放器新增更多挡位的超分辨率选择\n- 播放页数据源弹窗站点列表支持鼠标滚轮滑动 #148 #68\n- 弹幕显示区域调节支持更细挡位 #145\n- 优化数据源获取成功率 #145\n- 播放器添加屏幕锁定按钮 #145\n- 支持导入本地字体 #143\n- 新增制作人列表页面 #140\n- 播放页数据源弹窗支持别名搜索 #140\n\n## 优化\n\n- 播放页数据源弹窗支持鼠标滚轮横向滚动网站列表\n- 优化主页底部导航栏样式并支持拖动切换\n- 重新设计播放页剧集列表布局样式\n\n## 修复\n\n- 修复播放页简介区域部分设备滑动ui时的动画异常问题\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.8.0",
           "date": "2026-12-11T15:18:56Z",
           "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
@@ -517,14 +525,6 @@
           "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
           "size": 29762308,
           "localizedDescription": "## 更新内容\n\n## 2.7.1 更新\n\n## 新增\n\n- 播放页设置中新增播放器状态信息展示\n- 联网情况下播放下载的视频时也支持自动标记剧集观看状态 #135\n- 页面设置不在提供退回旧布局样式按钮\n- 播放页选择本地视频时只显示支持的视频文件\n\n## 优化\n\n- 全面优化下拉菜单动画效果\n- 优化番剧详情页头部信息布局\n- 调整详情页的吐槽按钮至吐槽列表位置\n- 优化收藏番剧状态的局部刷新范围避免整页刷新\n- 优化播放页推荐卡片内容布局溢出\n- 视频解析失败或播放错误会在播放器内显示，不在使用提示框展示\n- 优化用户收藏页面的整体布局\n- 改进字体库布局内容表现会更明确\n- 改进弹幕设置页面布局，更加清晰的分类效果\n- 改善设置页整体布局样式\n- 改进数据源弹窗的配色对比\n\n## 修复\n\n- 修复弹幕设置弹窗的密集模式按钮点击后ui未更新刷新问题\n- 修复mpv、mdk播放器内核切换数据源时没有立即清理播放画面问题\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.7.0",
-          "date": "2026-11-22T04:50:04Z",
-          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.0/AnimeFlow-ios-2.7.0.ipa",
-          "size": 29735422,
-          "localizedDescription": "### 🔄 更新内容\n\n## 2.7.0 更新\n\n## 新增\n\n- 在数据源弹窗右上角点击文件按钮支持导入播放本地视频进行播放\n- android(ExoPlayer)、ios(AVPlayer)原生播放器支持超分辨效率挡\n- 字体库支持多线路下载资源\n\n## 优化\n\n- 优化播放器亮度、音量调节ui效果\n\n## 修复\n\n- 修复切换播放源时没有立即结束当前正在播放的视频\n- 修复播放器亮度、音量调节ui抖动问题\n- 修复Linux平台在NVIDIA上窗口画面偏移问题\n\n---\n\n### 📦 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
           "minOSVersion": "15.0"
         }
       ],
@@ -858,14 +858,6 @@
           "downloadURL": "https://github.com/ARMSX2/ARMSX3/releases/download/ios-0.0.4/ARMSX3-0.0.4.ipa",
           "size": 46267291,
           "localizedDescription": "## Graphics and memory\r\n\r\n**Faster frame submission.** MoltenVK now turns each frame into Metal work on its own thread instead of on the graphics thread, so the graphics thread spends almost no time submitting a frame. Framebuffers are now freed only after the GPU has finished with them, which this needed. Thanks to RewindBox, whose work led to this.\r\n\r\n**Freed textures give their memory back.** Large texture allocations now get memory of their own, which goes back to iOS when the texture is freed. Before, one texture still in use kept a whole 64 MB block, and One Piece held 2.3 GB of blocks f",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "0.0.3",
-          "date": "2026-11-17T22:24:53Z",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX3/releases/download/ios-0.0.3/ARMSX3-0.0.3.ipa",
-          "size": 46182129,
-          "localizedDescription": "## XMB mode\r\n\r\n**The PS3's own menu.** ARMSX3 can now look and work like the PS3's XMB: the wave and sparkles, the boot, every column with its rows and settings, music with the Waves, Valley and Gaia visualizers, a video player, a photo viewer with slideshows, the XMB keyboard, and the in-game XMB with save states, Change Disc and Turn Off System. The icons, words, font and sounds come from your installed firmware, and a PS3 theme brings its own. Turn it on with the wave button in the library bar or in the last step of setup. On an iPhone it holds the screen in landscape, and while a game runs",
           "minOSVersion": "17.4"
         }
       ],
@@ -2707,6 +2699,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.7.2",
+          "date": "2026-12-18T04:32:32Z",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.2/Enji-0.7.2-ios.ipa",
+          "size": 12698344,
+          "localizedDescription": "## 本次更新\n\n- 升级底层框架至 Bern 0.7.0，同步升级 Rust 工具链至 1.100。\n- 优化高刷新率屏幕下的交互流畅度、页面切换响应与内存占用：减少冗余状态同步与列表重建，排行榜与热搜改为按需加载，显著降低 Windows 端运行与空闲时的内存占用。\n- 修复暂停状态下拖动播放进度条时，播放时间与歌词高亮不立即同步更新的问题。\n- Windows `.msi` 安装包新增原生安装目录向导，并自动记住自定义安装路径供后续覆盖升级直接复用。\n- 修复 Windows 端 Mini 窗口拖动卡死与松手粘滞跟随、切页转场动画丢失、窗口首次启动时标题栏图标误入失活半透明态以及覆盖页顶栏与顶部控制键错位等问题。\n\n## What's new\n\n- Upgraded the underlying framework to Bern 0.7.0 and aligned the Rust toolchain to 1.100.\n- Improved high-refresh-rate smoothness, page-switch latency, and memory footprint: reduced redundant state sync and list rebuilds, switched Charts and hot search to on-demand loa",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.7.1",
           "date": "2026-12-15T09:09:42Z",
           "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.1/Enji-0.7.1-ios.ipa",
@@ -2721,16 +2721,6 @@
           "size": 13744752,
           "localizedDescription": "## 本次更新\n\n- 新增歌曲与歌词复制菜单：所有歌曲右键菜单（列表、播放记录、听歌排行、播放队列等）新增「复制歌曲名」与「复制歌手名」；歌词页面支持右键或长按任意一句歌词，快速「复制歌词原文」或「复制歌词翻译」（当该句包含翻译时显示）。\n- 支持多账号切换、个人资料与歌单编辑，以及动态头像与动态歌单封面（全六端原生动态 WebP 播放与直传）（#53）。\n- 新增全平台与移动端定时关闭功能（#56）。\n- 外观设置新增封面光效开关并覆盖全部封面视图（#57）。\n- 修复 iPad 播放页顶栏按钮落入安全区与点击热区偏小的问题（#55）。\n- 修复切歌时歌词滚动索引与浏览态未同步复位的问题，并修复安卓端歌词列表初始定位死锁（#49）。\n- 修复响度归一化缓存复用、时长校验、192kHz 采样率处理与峰值软限幅问题（#54）。\n- 底层框架升级至 Bern 0.6.1：Windows 默认安装包切换为标准免 UAC 用户级 `.msi`（动态 CRT + App-Local 微软官方运行库 + 完整 PE 元数据），显著降低 Windows 安全中心误报；同步包含 Apple ImageIO 动态 WebP 帧游标修复、WinUI 3 浮层顶栏/工具栏对齐与多端稳定性优化。\n\n## What's new\n\n- Added copy context menus for songs an",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.6.0",
-          "date": "2026-12-10T04:42:28Z",
-          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.6.0/Enji-0.6.0-ios.ipa",
-          "size": 13526930,
-          "localizedDescription": "## 本次更新\n\n- 新增歌词外观调节与播放页宽屏布局优化：播放页新增「Aa」浮层，支持 5 档歌词字号与左 / 中 / 右 3 档水平对齐切换，并优化宽屏下的居中舞台展示（#52）。\n- 歌单页支持一键定位当前正在播放的歌曲位置（#51）。\n- 修复 Windows 非 ASCII 用户名下扫码登录二维码无法显示的问题（#48）。\n- 修复 Android 登录弹窗内容被横向挤压的问题。\n- 底层框架升级至 Bern 0.5.2：内置脚本引擎切换至 QuickJS-NG 并开启发布包体积优化（SwiftUI `-Osize` / WinUI 3 `/GR-`），补齐 tvOS 滚动锚点能力支持，同步修复 macOS 弹层深浅色背景错位、iOS 整窗滑入转场安全区边界、Web 弹层滚动塌缩与全局快捷键重复触发及竖向分隔线撑高等问题。\n\n## What's new\n\n- Added lyrics appearance controls and widescreen player stage layout: new \"Aa\" popover on the player page with 5 lyrics font size presets, left / center / right horizontal alignment, and a centered widescreen st",
-          "minOSVersion": "16.0",
-          "buildVersion": "0.6.0",
-          "buildNumber": "0.6.0"
         }
       ]
     },
@@ -3045,6 +3035,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.3.4",
+          "date": "2026-12-18T04:36:20Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.4/Getipa-unsigned.ipa",
+          "size": 2193605,
+          "localizedDescription": "Getipa v1.3.4 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.3.3",
           "date": "2026-12-17T16:28:16Z",
           "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.3/Getipa-unsigned.ipa",
@@ -3058,14 +3056,6 @@
           "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.2/Getipa-unsigned.ipa",
           "size": 2050001,
           "localizedDescription": "Getipa v1.3.2 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.3.1",
-          "date": "2026-12-17T05:09:58Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.1/Getipa-unsigned.ipa",
-          "size": 1805174,
-          "localizedDescription": "Getipa v1.3.1 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
           "minOSVersion": "16.0"
         }
       ],
@@ -3131,6 +3121,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.0.1",
+          "date": "2026-12-18T03:06:45Z",
+          "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v2.0.1/GlassData_v2.0.1.ipa",
+          "size": 1875226,
+          "localizedDescription": "Unsigned GlassData 2.0.1 build, made by GitHub Actions on a macOS runner.\nThe v2.0.0 and v1.6.0 releases stay as they were.\n\nWhat changed in 2.0.1:\n- The full daily brief now lives only on the Insights tab. Stats shows a\n  compact one-line link that opens Insights.\n- The Daily Brief and Weekly Report no longer repeat the same sentences.\n  The daily brief keeps today against usual, the prediction and the pace to\n  the cap. The weekly report keeps the last 7 days, the comparison, the\n  busiest day, the weekday pattern and the month line.\n- Percentage chips on the Notifications screen stay on one",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2.0.0",
           "date": "2026-12-18T02:14:20Z",
           "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v2.0.0/GlassData_v2.0.0.ipa",
@@ -3146,14 +3144,6 @@
           "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v1.6.0/GlassData-unsigned.ipa",
           "size": 1639423,
           "localizedDescription": "Unsigned GlassData build, made by GitHub Actions on a macOS runner.\n\n1.6 fixes the notification permission. The app asks iOS once for alert\npermission while it is on screen, so the system pop-up appears. Settings now\nshows the true status: not asked, blocked, on, or quiet delivery. A new card\nexplains why no pop-up appeared and holds one button: Enable notifications\nwhen iOS has not asked, or Open iPhone Settings when the answer was blocked.\nWhen permission is granted, the limit warnings, the daily summary and quiet\nhours are scheduled at once, with no relaunch. The counters, Diagnostics,\nStat",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.5.0",
-          "date": "2026-12-14T02:57:13Z",
-          "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v1.5.0/GlassData-unsigned.ipa",
-          "size": 1629803,
-          "localizedDescription": "Unsigned GlassData build, made by GitHub Actions on a macOS runner.\n\n1.5 counts more accurately. The app, the widget, a background refresh\nand a longer catch-up task all feed one shared sampler, which keeps every\ninterface apart and refuses an older sample, so nothing is counted twice.\nA counter that resets adds only its new value, a vanished interface starts\nclean when it returns, and a carrier figure can be kept beside the counted\ntotal without changing it. Diagnostics now shows how complete the count is.\nStatistics opens with an AI Overview written on the iPhone by Apple's\non-device model, ",
           "minOSVersion": "18.0"
         }
       ]
@@ -4085,6 +4075,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.26.2",
+          "date": "2026-12-18T03:43:15Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.26.2%2B145-geaad8c226276/Jellume-1.26.2-ios-unsigned.ipa",
+          "size": 22552501,
+          "buildVersion": "145",
+          "buildNumber": "145",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.26.2+145-geaad8c226276",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.25.2",
           "date": "2026-12-17T13:29:21Z",
           "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.25.2%2B141-ga5e20df3b204/Jellume-1.25.2-ios-unsigned.ipa",
@@ -4102,16 +4102,6 @@
           "buildVersion": "131",
           "buildNumber": "131",
           "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.23.0+131-gd27e13a8f0e5",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.21.0",
-          "date": "2026-12-16T15:06:22Z",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.21.0%2B129-g51e1e3e524a6/Jellume-1.21.0-ios-unsigned.ipa",
-          "size": 22258298,
-          "buildVersion": "129",
-          "buildNumber": "129",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.21.0+129-g51e1e3e524a6",
           "minOSVersion": "15.0"
         }
       ],
@@ -4749,29 +4739,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.1.6",
-          "date": "2026-12-17T02:54:37Z",
-          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.6/LoopSign-unsigned.ipa",
-          "size": 3316449,
-          "localizedDescription": "真机验证通过：备用 Apple ID 登录成功，团队列表正常读取。\r\n\r\n## 修复\r\n- anisette v3：修复 client_info 解析失败（补 snake_case 字段映射），远程 v3 本机配给可用；本机 AuthKit 兜底不再掩盖真实失败原因；配给请求改空 Header；失效服务器降级\r\n- 双重认证：补全 complete 响应 au 路由（设备推送 / 短信 / 验证码已发送），校验流程对齐参考实现，2FA 通过后重新登录申请令牌；验证码输错留在界面重试\r\n- 登录日志记录 au/hsc 便于诊断\r\n\r\n## 验证\r\n- CI：15 个单测全过（SRP 向量、登录熔断、anisette 状态、2FA 路由）+ IPA 内容校验\r\n- 真机：anisette 配给成功 → SRP → 双重认证 → 令牌 → 团队列表全链路通过\r\n\r\n安装：用证书签 LoopSign 本体（不占免费 ID 名额），在设置里测 anisette 后用 Apple ID 登录。安装已签名 App 的 RSD 通道（M2）尚未接入，签名后安装步骤会提示未连接，属预期。",
+          "version": "0.1.17",
+          "date": "2026-12-18T05:14:13Z",
+          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.17/LoopSign-unsigned.ipa",
+          "size": 3555240,
+          "localizedDescription": "M2d：CDTunnel 上的用户态 TCP（IPv6 包泵 + TCP 客户端，jktcp 语义）。真机验证（2026-12-18）：RSD 端口 TCP 连接成功，首包 34 字节为 HTTP/2 SETTINGS 帧（MAX_CONCURRENT_STREAMS=100），M2d 自检通过。安装仍为 M2f，未完成前安装步骤提示 M2 未连接。",
           "minOSVersion": "17.0"
         },
         {
-          "version": "0.1.4",
-          "date": "2026-12-17T00:55:29Z",
-          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.4/LoopSign-unsigned.ipa",
-          "size": 3313253,
-          "localizedDescription": "批次 A：登录修复与范围收窄。\r\n\r\n- 登录：anisette 换 v3 本机配给（Windows ADI），停用被 Apple 拒绝的 v1 共享身份；登录熔断（拒绝 2 次暂停 15 分钟、锁号立即暂停）；2FA 后补申请开发者令牌并保存密码；令牌过期自动重登；常开日志可导出。\r\n- 外部回环：删除内置 VPN 扩展，LoopSign 本体可用证书签安装；隧道由 LocalDevVPN 等外部软件提供，LoopSign 只探测 10.7.0.1:49152 并自动续签。\r\n- 导入：系统文件夹选 IPA、文件里点 IPA 用回环签打开。\r\n- 验证：SRP 离线向量单测与独立实现对拍一致，CI 全绿。\r\n\r\n已知未完成：RSD 安装通道（M2）尚未接入，签名可完成，安装最后一步会报 M2 未接入；登录请先用备用 Apple ID 验证。\r\n\r\nIPA SHA-256：c1d8a38ba7aeb419137c6828d347a93fb6452fc1dd6b3b78e6db04ccbfe4b40d",
-          "minOSVersion": "17.0",
-          "buildVersion": "5",
-          "buildNumber": "5"
+          "version": "0.1.16",
+          "date": "2026-12-18T03:26:12Z",
+          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.16/LoopSign-unsigned.ipa",
+          "size": 3506052,
+          "localizedDescription": "M2c：TLS 1.2-PSK 隧道（0x00AF/0x008C，PSK=pair-verify 原始共享密钥）+ CDTunnel 握手。真机验证（2026-12-18）：pair-verify → createListener → TLS-PSK（AES256-CBC-SHA384，Finished 校验通过）→ CDTunnel（本机 fde8:b3d7:ad99::2 / 服务端 ::1，RSD 端口 60944，MTU 16000），M2c 自检通过。安装仍为 M2f，未完成前安装步骤提示 M2 未连接。",
+          "minOSVersion": "17.0"
         },
         {
-          "version": "0.1.3",
-          "date": "2026-12-15T14:00:39Z",
-          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.3-m1/LoopSign-unsigned.ipa",
-          "size": 3258612,
-          "localizedDescription": "修复登录成功但读取开发团队 HTTP 401：\n\n- 登录（SRP）成功后新增 apptokens 步骤：用解密 spd 里的 sk / c 向 GrandSlam 申请 com.apple.gs.xcode.auth 令牌（checksum=HMAC-SHA256(sk, \"apptokens\"+adsid+app)，响应 et 用 AES-256-GCM 解密），这才是开发者服务要的 X-Apple-GS-Token\n- DeveloperServicesClient 按 AltSign 协议重写：QH65B2 action 接口 + Xcode 请求头（X-Apple-App-Info / X-Apple-I-Identity-Id / X-Apple-GS-Token / X-Xcode-Version），证书列表走 v1 JSON:API\n- 旧版会话令牌自动失效并静默重登（tokenVersion=2）\n- 版本 0.1.3 (build 4)，来源 Cloud Build run 49556607426",
+          "version": "0.1.15",
+          "date": "2026-12-18T02:57:27Z",
+          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.15/LoopSign-unsigned.ipa",
+          "size": 3447929,
+          "localizedDescription": "M2a+M2b+M2b2：配对编解码、RPPairing 控制通道、iOS 27 设备发起本机配对（responder）。真机验证（2026-12-18）：本机配对 → SRP → M5/M6 → pair-verify → createListener 全链路通过，M2b 自检通过。修复：SRP-3072 素数常量校正、连接超时误关、配对广播保持到配对结束。安装仍为 M2f，未完成前安装步骤提示 M2 未连接。",
           "minOSVersion": "17.0"
         }
       ]
@@ -5514,14 +5502,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.4.3",
+          "date": "2026-12-18T04:38:14Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.3/mydouyin-ios-0.4.3-unsigned.ipa",
+          "size": 19358342,
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.3-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.3-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **iOS 统一插件架构与原生小红书图文笔记页** iOS 端将封闭模式枚举升级为内核驱动的开放插件注册体系，完整支持小红书、微信读书、央视直播、网络电台及社区插件的瀑布流、图文笔记、阅读器、音频播放器与账号扫码/Cookie 登录（支持保存二维码到相册）。为图文笔记打造独立的原生小红书风页面 `PhotoNoteViewController`（顶部作者/关注/分享栏、全宽自适应图集轮播与缩放存图、话题清洗可点击与红书表情渲染、正文下直接",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
           "version": "0.4.2",
           "date": "2026-12-17T13:50:34Z",
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.2/mydouyin-ios-0.4.2-unsigned.ipa",
           "size": 19151008,
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.2-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.2-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 红果短剧体验恢复与悬浮窗修复** 手机端进入红果短剧时恢复底部导航栏（「发现、搜索、片库、设置」）可见且进度条自动避让底栏，新增「设置 → 红果默认进入页」（可选刷剧 / 推荐 / 榜单 / 最近观看）；播放页底栏恢复「选集 / 画质倍速 / 详情 ›」完整入口与自动连播开关；榜单页补充真实用户评分与热度同显（#960）。修复 Android 悬浮窗 / 多窗口模式下点击播放页横屏按钮导致竖屏与横屏无限循环切换的问题，",
-          "minOSVersion": "17.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
+          "minOSVersion": "17.0"
         },
         {
           "version": "0.4.1",
@@ -5529,14 +5525,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.1/mydouyin-ios-0.4.1-unsigned.ipa",
           "size": 19113654,
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.1-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.1-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音多视频网格、红果双频道与直播优化** Android 手机与平板端抖音「推荐」页新增多视频网格与沉浸单列双视图切换，网格卡片支持长按标记「不感兴趣」（#936）。Android 手机、Android TV 与 iOS 端红果短剧拆分为独立「刷剧」上下滑短剧流与「推荐」多列发现网格双频道（#935）。优化 Android 红果横屏分享面板为紧凑单行与可滚动正文，并在播放器顶部预留边缘手势排除区避免下拉系统通知栏误切集（#882）。红",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.0",
-          "date": "2026-12-16T15:08:03Z",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.0/mydouyin-ios-0.4.0-unsigned.ipa",
-          "size": 19012694,
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.0-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.0-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **移动端独立版本线、iOS 未签名 IPA 与 iOS 全面打磨** 正式拆分移动端独立版本线（`mobile-v0.4.0`）与 `mobile-latest.json` 自更新清单，首发支持侧载的 iOS 未签名 `.ipa`（适用于 TrollStore / SideStore / AltStore / Sideloadly）。iOS 客户端全面升级播放流畅度、代理路由、手势交互与统一评论抽屉。\n- **Android 手机 / ",
           "minOSVersion": "17.0"
         }
       ],
@@ -6742,13 +6730,13 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11673",
-          "date": "2026-12-17",
-          "localizedDescription": "🧪 预发布 alpha（2026-12-17）\n\nAlpha Build 7434f3a\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | 7434f3a |\n| Built | 2026-12-17 00:05 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\n7434f3af9 [Agent] test: verify Dolphin CachedInterpreter CPU exceptions are dropped (ICUBE-12R) (#4043)\n94246f182 docs: give the 4031 changelog entry its number and correct the plan's store path (#4042)\n\nMerged PRs\n- #4042: docs: ",
+          "buildVersion": "11680",
+          "date": "2026-12-18",
+          "localizedDescription": "🧪 预发布 alpha（2026-12-18）\n\nAlpha Build e976e9f\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | e976e9f |\n| Built | 2026-12-18 05:02 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\ne976e9f25 feat(remote-library): open content-server libraries like the local library on iOS and Mac (#4051)\na9ee81c7a [Agent] fix(testflight): let Mac testers install iOS builds (#4048)\n24e9fb957 PVJIT: detect macOS and enable JIT",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798042704,
+          "size": 798197838,
           "minOSVersion": "17.0",
-          "buildNumber": "11673"
+          "buildNumber": "11680"
         }
       ],
       "appPermissions": {
@@ -7685,6 +7673,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.1",
+          "date": "2026-12-18T05:04:46Z",
+          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.1/SteveCFDNS_v1.2.1.ipa",
+          "size": 14709381,
+          "localizedDescription": "## SteveCFDNS v1.2.1\n\n### 更新内容 / What's New\n\n- **核心网络、并发与存储性能全面优化**：\n  - `CloudflareAPIClient` 全面改用共享 HTTP/2 会话、后台线程 JSON 编解码、并发 GET 去重（coalescing）与路径严格编码校验，并实现多账户严格隔离的 SwiftData 与磁盘缓存。\n  - 小组件快照从 App Group `UserDefaults` 升级为共享容器分文件原子存储，引入 `WidgetSnapshotBundle` 单次加载 `O(1)` 查找并附带一次性旧数据自动迁移，消除跨组件重复解码开销。\n  - 启用 DNS 批量端点（`batchDNSRecords`）、Ruleset entrypoint 缓存、告警与小组件有界并发刷新，并将告警渠道密钥与 macOS 本地 MCP Bearer Token 迁移至系统 Keychain（TCP 请求缓冲支持 1 MiB 增量解析与超时保护）。\n- **AI 助手与端侧智能增强（`AssistantKit v0.3.3`）**：\n  - 为全部写工具强制校验会话级 `scopedZoneIDs` 范围、切换账户时自动清空旧域名缓存、增加 30 秒短 TTL 查询缓存、支持通过批处理原子修改 DNS 记录类型，并将冗余工具收敛至 `l",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.0",
           "date": "2026-12-12T02:41:55Z",
           "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.0/SteveCFDNS_v1.2.0.ipa",
@@ -7700,14 +7696,6 @@
           "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.1/SteveCFDNS_v1.1.1_b8.ipa",
           "size": 20049755,
           "localizedDescription": "## SteveCFDNS v1.1.1 (Build 8)\n\n### 更新内容 / What's New\n\n- **升级至 `AssistantKit v0.2.0`**：macOS 输入框切换为原生 AppKit `NSTextView` 多行编辑器，彻底修复中文 IME 组合态误提交、发送后草稿残留与 `⌘ + Return` 换行问题，支持自定义 `Return` / `⌘ + Return` 发送快捷键、剪贴板图片/文件粘贴与长文本自动转附件；新增 4 套 Cloudflare 运维对话模板、双端原生 `Speech` 语音输入（含 5 语种麦克风与语音识别权限说明）、macOS 助手偏好设置内置 HTTP/SSE MCP 客户端、ImageIO 图片归一化与 EXIF/GPS 隐私脱敏、PDF 导入、iOS `PhotosPicker`、按会话持久化草稿附件、非视觉模型发图护栏、15 分钟长推理流式超时、单条回复与整段对话 PNG 图片导出、macOS 快捷操作（`⌘N` / `⌘K` / `⌘.` / `⌘⇧C`），并修复 macOS Private Cloud Compute 权限检测。\n- **全项目 5 语种完整本地化（简体中文 · 繁體中文 · English · 日本語 · 한국어）**：将 iOS、macOS、桌面小组件、快捷指令、云平台工作区、告警中心、",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-12-07T01:54:54Z",
-          "downloadURL": "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.1.0/SteveCFDNS_v1.1.0_b7.ipa",
-          "size": 19769294,
-          "localizedDescription": "## SteveCFDNS v1.1.0 (Build 7)\n\n### 更新内容 / What's New\n- **Cloudflare 开发者平台工作区（iOS & macOS）**：双端新增「云平台」入口，覆盖账户免费额度仪表盘（Workers / D1 / Durable Objects 20:1 WebSocket 计费核算）、Workers 完整详情管理（Bindings / Cron / Custom Domains / Routes / 部署历史 / 实时 Tail / 删除）、D1 SQL 控制台、Workers KV 前缀搜索与键值编辑、R2 存储桶、Durable Objects、Cloudflare Pages（重试与回滚）、WAE SQL 控制台、Turnstile 与 Zero Trust Access。\n- **AI 运维助手升级**：工具扩展至 14 个只读工具 + 11 个内联审批写工具、3 个端侧 `FoundationModels` 工具及第 9 套内置 Skill（账户免费额度与平台资源巡检）；新增实时工作区上下文感知、作用域优先跨会话记忆、输入栏 `+` 一键附带域名快照/最近错误日志分析、1 小时免审批实时徽章与收回、Cloudflare 专属改写动作及 Markdown 代码块直达操作（`wirefilter` / `sql` / `wa",
           "minOSVersion": "17.0"
         }
       ]
@@ -8458,10 +8446,20 @@
       "developerName": "CyrilPeng",
       "subtitle": "Venera 分支，跨平台漫画",
       "localizedDescription": "Venera 的 fork，Flutter 跨平台漫画阅读器，覆盖 iOS、Android、Windows、Linux 与 macOS。长篇作品可用瀑布流跨章节连续阅读，支持收藏、追更、离线下载与 WebDAV 多设备同步。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/CyrilPeng/Venera-Next/v1.20.2/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "#257ABF",
-      "category": "entertainment",
+      "category": "books",
       "versions": [
+        {
+          "version": "1.20.2",
+          "date": "2026-12-18T04:50:27Z",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2%2B259.ipa",
+          "size": 22168163,
+          "buildVersion": "259",
+          "buildNumber": "259",
+          "localizedDescription": "### WebDAV 升级提醒\n\n- 旧版仍可能上传过期数据。请先分别备份本机和云端数据，**所有参与同步的设备都升级后再恢复同步**。\n- 升级后，请在首页确认一次同步方向。若某台设备的数据最全，先在该设备「上传」，成功后再用其他设备「下载」。若云端数据最全，各设备直接「下载」即可。下载会替换本机数据，不会自动合并。\n\n### 修复\n\n- 修复 WebDAV 自动同步可能用本机旧数据覆盖云端新备份的问题。两端都改过时会暂停同步，上传失败也会保留原备份。仅修改同步模式或间隔不再触发首次上传。\n- 修复新版本弹窗展开「更新内容」后，右侧滚动条遮住行末文字的问题。",
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.20.1",
           "date": "2026-12-17T07:20:16Z",
@@ -8481,23 +8479,12 @@
           "buildNumber": "257",
           "localizedDescription": "### 新增\n\n- 升级后新增「更新完成」提示，可查看本次更新、进入赞助页、打开 GitHub 或反馈问题。跳转返回后保留提示，主动关闭后本版本不再自动显示；首次安装和同版本重装不会提示。\n- 评论支持源定义的图文顺序、折叠剧透和图片放大，详情评论与阅读器章节评论使用相同的展示方式（#232）。\n- 漫画源可为缩略图提供加载失败恢复配置，在下载失败或空响应时切换地址进行有限重试（#220）。\n- 单源搜索结果支持多选已加载且未被屏蔽的漫画，并一次加入同一本地收藏夹。分页模式下可选择当前页的作品（#163）。\n- 应用、官网和项目说明同时提供爱发电、Ko-fi 赞助入口。\n- 单独鸣谢合并当前与历史记录，用分隔线区分置顶与普通名单；各组按最近赞助时间排序，续费后更新顺序，保留已有鸣谢权益。\n\n### 改进\n\n- 从升级提示打开更新日志时直接选中当前安装版本，离线也能查看；若该版本没有附带说明，会明确提示。\n- 安装包与分发信息中的作者统一显示为「Cyril Peng」；Windows 升级继续沿用原来的数据和缓存目录。\n- 支持源提供有序章节列表，保留章节与分组顺序（#232）。\n- 归档列表可先显示最近获取的名单并后台刷新，刷新失败时保留已有列表，减少反复进入大目录时的等待（#238）。\n- 探索和分类支持「下拉列表／横向标签」两种切换方式，分别记住本机选择；可按页面名或源名快速查",
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.19.0",
-          "date": "2026-12-03T05:31:37Z",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0%2B256.ipa",
-          "size": 22073920,
-          "buildVersion": "256",
-          "buildNumber": "256",
-          "localizedDescription": "### 新增\n\n- 支持在应用内下载新版本安装包，按平台、架构和手机／TV 版本选择。安装包下载遇到连接问题时自动使用公益 CDN，并用官方摘要验证文件。Android 可进入系统覆盖安装流程，Windows 安装版会先保存数据并退出，再启动安装程序。\n- 每次启动检查新版本，自动提醒默认开启，每个本地日历日最多提醒一次。可在「设置 → 关于」关闭自动提醒，手动检查随时可用。\n- 更新弹窗显示目标版本的更新内容，默认折叠；展开后可滚动查看，安装和取消按钮保持可见。\n- 连续与瀑布流阅读支持按本书手动裁剪左右白边，也可隔页交换两侧裁剪量，适配白边严格交替的扫描件。升级后停用旧自动裁剪设置（#139）。\n- 官网提供《春日车票》大窗试读，展示瀑布流、连续、画廊和跨页拆分，支持五种语言及示例漫画下载。\n\n### 改进\n\n- 应用和官网的赞助名单统一为「单独鸣谢」「集体鸣谢」，只显示昵称，去掉金额和皇冠。保留加粗与当前置顶权益，按首次赞助时间排序；集体鸣谢支持昵称搜索，改名、续费和小额赞助继续沿用同一账号的鸣谢记录。\n- 完善赞助者改名和爱心档同步，赞助名单通过 GitHub Pages 更新；应用、官网及项目说明统一采用自愿赞助口径。\n- 官网完善手机排版、安装说明和滚动转场，支持系统的「减少动态效果」偏好。\n\n### 修复\n\n- 修复详情页封面被首张正文图片或源站默认图标替换的问题，从",
-          "minOSVersion": "14.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/explorer.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/search.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "VeneraX",
@@ -9255,14 +9242,22 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.1.26",
+          "date": "2026-12-18T03:51:55Z",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa",
+          "size": 32155485,
+          "localizedDescription": "小浣熊阅读 0.1.26（构建 41），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复朗读定时停止超时仍继续播放的问题：朗读中修改按时间/按章节定时立即生效，改用墙钟截止时间防止后台与锁屏倒计时漂移，并在阅读器朗读工具栏新增定时状态显示与快捷设置。\n- 快速连续点击或使用外设翻页时平滑加速翻页动画（覆盖、滑动、仿真模式），不再丢弃动画期间的后续点击。\n- 强化 iOS / iPadOS 15 兼容层对弹窗退出阶段的防护，避免外观与设置面板点击「完成」时退出动画被打断。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "minOSVersion": "15.0",
+          "buildVersion": "41",
+          "buildNumber": "41"
+        },
+        {
           "version": "0.1.25",
           "date": "2026-12-15T16:46:16Z",
           "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.25/legado-ios-v0.1.25-build40-unsigned.ipa",
           "size": 32118834,
           "localizedDescription": "小浣熊阅读 0.1.25（构建 40），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读设置和外观面板在半屏时可直接滚动，改善快速下滑时的回弹和卡顿。修复章节标题上方间距设置不生效的问题。\n- 修复本地 EPUB 点击右边缘时误开菜单的问题。EPUB 阅读现可设置点击区域、翻页动画、外设和音量键翻页。\n- 优化横向滑动和仿真翻页的流畅度，改善高刷新率屏幕上的翻页体验。\n- 修复部分书源登录时提示消息挡住验证码或浏览器弹窗的问题。书源深度测试新增全选、选中失败项和批量删除功能。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "minOSVersion": "15.0",
-          "buildVersion": "40",
-          "buildNumber": "40"
+          "minOSVersion": "15.0"
         },
         {
           "version": "0.1.24",
@@ -9270,14 +9265,6 @@
           "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.24/legado-ios-v0.1.24-build39-unsigned.ipa",
           "size": 31960557,
           "localizedDescription": "小浣熊阅读 0.1.24（构建 39），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 正文支持简繁转换。长按选中文字后，可以划线、写批注，或为本书添加净化规则。\n- 有声书可以调节播放倍速、定时关闭，也可以按书设置跳过片头和片尾的时长。\n- 在阅读统计的热力图上点选日期，可查看当天的阅读时间轴。\n- 支持用键盘、翻页器或手柄翻页。漫画可选上下滚动、从左往右或从右往左翻页。\n- 改进书源兼容性，支持通过阅读口令导入书源和净化规则。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。此版本尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.23",
-          "date": "2026-12-12T12:12:17Z",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.23/legado-ios-v0.1.23-build38-unsigned.ipa",
-          "size": 30903779,
-          "localizedDescription": "小浣熊阅读 0.1.23（构建 38），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 适配 iPhone Duo（#29）。进入「外观 → 阅读布局」可选自动、单页或双页。横向半折时，上屏显示正文，下屏保留进度条和阅读工具。\n- 展开、合拢或调整窗口大小时保留阅读位置。双页适用于分页文字，空间不足时会回到单页。书架网格可按宽度自动显示 2 到 6 列，也可保留手动列数。\n- 新增多人朗读，可为不同角色分配音色。书架支持并发追更，正文加载失败时可直接换源。\n\n请下载未签名 IPA，用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已在 iPhone Duo 模拟器验证阅读流程，横折布局使用模拟折痕测试，尚未在真机上验证安装和开合。\n\n应用不提供书源或在线书库，在线阅读请自行导入书源。",
           "minOSVersion": "15.0"
         }
       ],
@@ -9458,29 +9445,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.0.0.31",
-          "date": "2026-12-18T02:19:03Z",
-          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.31/HongqiLINK-0.0.0.31-unsigned.ipa",
-          "size": 8796075,
-          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.30...v0.0.0.31",
-          "minOSVersion": "15.0",
-          "buildVersion": "31",
-          "buildNumber": "31"
-        },
-        {
-          "version": "0.0.0.30",
-          "date": "2026-12-18T01:19:47Z",
-          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.30/HongqiLINK-0.0.0.30-unsigned.ipa",
-          "size": 8794294,
-          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.29...v0.0.0.30",
+          "version": "0.0.0.35",
+          "date": "2026-12-18T05:35:40Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.35/HongqiLINK-0.0.0.35-unsigned.ipa",
+          "size": 8808663,
+          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.34...v0.0.0.35",
           "minOSVersion": "15.0"
         },
         {
-          "version": "0.0.0.29",
-          "date": "2026-12-18T00:57:24Z",
-          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.29/HongqiLINK-0.0.0.29-unsigned.ipa",
-          "size": 8792862,
-          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.28...v0.0.0.29",
+          "version": "0.0.0.34",
+          "date": "2026-12-18T05:29:46Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.34/HongqiLINK-0.0.0.34-unsigned.ipa",
+          "size": 8807548,
+          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.33...v0.0.0.34",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.0.0.33",
+          "date": "2026-12-18T04:53:59Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.33/HongqiLINK-0.0.0.33-unsigned.ipa",
+          "size": 8800677,
+          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.32...v0.0.0.33",
           "minOSVersion": "15.0"
         }
       ]

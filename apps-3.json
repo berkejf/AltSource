@@ -154,6 +154,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.26.2",
+          "date": "2026-12-18T03:43:15Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.26.2%2B145-geaad8c226276/Jellume-1.26.2-ios-unsigned.ipa",
+          "size": 22552501,
+          "buildVersion": "145",
+          "buildNumber": "145",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.26.2+145-geaad8c226276",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.25.2",
           "date": "2026-12-17T13:29:21Z",
           "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.25.2%2B141-ga5e20df3b204/Jellume-1.25.2-ios-unsigned.ipa",
@@ -171,16 +181,6 @@
           "buildVersion": "131",
           "buildNumber": "131",
           "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.23.0+131-gd27e13a8f0e5",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.21.0",
-          "date": "2026-12-16T15:06:22Z",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.21.0%2B129-g51e1e3e524a6/Jellume-1.21.0-ios-unsigned.ipa",
-          "size": 22258298,
-          "buildVersion": "129",
-          "buildNumber": "129",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.21.0+129-g51e1e3e524a6",
           "minOSVersion": "15.0"
         }
       ],
@@ -818,29 +818,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.1.6",
-          "date": "2026-12-17T02:54:37Z",
-          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.6/LoopSign-unsigned.ipa",
-          "size": 3316449,
-          "localizedDescription": "真机验证通过：备用 Apple ID 登录成功，团队列表正常读取。\r\n\r\n## 修复\r\n- anisette v3：修复 client_info 解析失败（补 snake_case 字段映射），远程 v3 本机配给可用；本机 AuthKit 兜底不再掩盖真实失败原因；配给请求改空 Header；失效服务器降级\r\n- 双重认证：补全 complete 响应 au 路由（设备推送 / 短信 / 验证码已发送），校验流程对齐参考实现，2FA 通过后重新登录申请令牌；验证码输错留在界面重试\r\n- 登录日志记录 au/hsc 便于诊断\r\n\r\n## 验证\r\n- CI：15 个单测全过（SRP 向量、登录熔断、anisette 状态、2FA 路由）+ IPA 内容校验\r\n- 真机：anisette 配给成功 → SRP → 双重认证 → 令牌 → 团队列表全链路通过\r\n\r\n安装：用证书签 LoopSign 本体（不占免费 ID 名额），在设置里测 anisette 后用 Apple ID 登录。安装已签名 App 的 RSD 通道（M2）尚未接入，签名后安装步骤会提示未连接，属预期。",
+          "version": "0.1.17",
+          "date": "2026-12-18T05:14:13Z",
+          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.17/LoopSign-unsigned.ipa",
+          "size": 3555240,
+          "localizedDescription": "M2d：CDTunnel 上的用户态 TCP（IPv6 包泵 + TCP 客户端，jktcp 语义）。真机验证（2026-12-18）：RSD 端口 TCP 连接成功，首包 34 字节为 HTTP/2 SETTINGS 帧（MAX_CONCURRENT_STREAMS=100），M2d 自检通过。安装仍为 M2f，未完成前安装步骤提示 M2 未连接。",
           "minOSVersion": "17.0"
         },
         {
-          "version": "0.1.4",
-          "date": "2026-12-17T00:55:29Z",
-          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.4/LoopSign-unsigned.ipa",
-          "size": 3313253,
-          "localizedDescription": "批次 A：登录修复与范围收窄。\r\n\r\n- 登录：anisette 换 v3 本机配给（Windows ADI），停用被 Apple 拒绝的 v1 共享身份；登录熔断（拒绝 2 次暂停 15 分钟、锁号立即暂停）；2FA 后补申请开发者令牌并保存密码；令牌过期自动重登；常开日志可导出。\r\n- 外部回环：删除内置 VPN 扩展，LoopSign 本体可用证书签安装；隧道由 LocalDevVPN 等外部软件提供，LoopSign 只探测 10.7.0.1:49152 并自动续签。\r\n- 导入：系统文件夹选 IPA、文件里点 IPA 用回环签打开。\r\n- 验证：SRP 离线向量单测与独立实现对拍一致，CI 全绿。\r\n\r\n已知未完成：RSD 安装通道（M2）尚未接入，签名可完成，安装最后一步会报 M2 未接入；登录请先用备用 Apple ID 验证。\r\n\r\nIPA SHA-256：c1d8a38ba7aeb419137c6828d347a93fb6452fc1dd6b3b78e6db04ccbfe4b40d",
-          "minOSVersion": "17.0",
-          "buildVersion": "5",
-          "buildNumber": "5"
+          "version": "0.1.16",
+          "date": "2026-12-18T03:26:12Z",
+          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.16/LoopSign-unsigned.ipa",
+          "size": 3506052,
+          "localizedDescription": "M2c：TLS 1.2-PSK 隧道（0x00AF/0x008C，PSK=pair-verify 原始共享密钥）+ CDTunnel 握手。真机验证（2026-12-18）：pair-verify → createListener → TLS-PSK（AES256-CBC-SHA384，Finished 校验通过）→ CDTunnel（本机 fde8:b3d7:ad99::2 / 服务端 ::1，RSD 端口 60944，MTU 16000），M2c 自检通过。安装仍为 M2f，未完成前安装步骤提示 M2 未连接。",
+          "minOSVersion": "17.0"
         },
         {
-          "version": "0.1.3",
-          "date": "2026-12-15T14:00:39Z",
-          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.3-m1/LoopSign-unsigned.ipa",
-          "size": 3258612,
-          "localizedDescription": "修复登录成功但读取开发团队 HTTP 401：\n\n- 登录（SRP）成功后新增 apptokens 步骤：用解密 spd 里的 sk / c 向 GrandSlam 申请 com.apple.gs.xcode.auth 令牌（checksum=HMAC-SHA256(sk, \"apptokens\"+adsid+app)，响应 et 用 AES-256-GCM 解密），这才是开发者服务要的 X-Apple-GS-Token\n- DeveloperServicesClient 按 AltSign 协议重写：QH65B2 action 接口 + Xcode 请求头（X-Apple-App-Info / X-Apple-I-Identity-Id / X-Apple-GS-Token / X-Xcode-Version），证书列表走 v1 JSON:API\n- 旧版会话令牌自动失效并静默重登（tokenVersion=2）\n- 版本 0.1.3 (build 4)，来源 Cloud Build run 49556607426",
+          "version": "0.1.15",
+          "date": "2026-12-18T02:57:27Z",
+          "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.1.15/LoopSign-unsigned.ipa",
+          "size": 3447929,
+          "localizedDescription": "M2a+M2b+M2b2：配对编解码、RPPairing 控制通道、iOS 27 设备发起本机配对（responder）。真机验证（2026-12-18）：本机配对 → SRP → M5/M6 → pair-verify → createListener 全链路通过，M2b 自检通过。修复：SRP-3072 素数常量校正、连接超时误关、配对广播保持到配对结束。安装仍为 M2f，未完成前安装步骤提示 M2 未连接。",
           "minOSVersion": "17.0"
         }
       ]
@@ -1583,14 +1581,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.4.3",
+          "date": "2026-12-18T04:38:14Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.3/mydouyin-ios-0.4.3-unsigned.ipa",
+          "size": 19358342,
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.3-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.3-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **iOS 统一插件架构与原生小红书图文笔记页** iOS 端将封闭模式枚举升级为内核驱动的开放插件注册体系，完整支持小红书、微信读书、央视直播、网络电台及社区插件的瀑布流、图文笔记、阅读器、音频播放器与账号扫码/Cookie 登录（支持保存二维码到相册）。为图文笔记打造独立的原生小红书风页面 `PhotoNoteViewController`（顶部作者/关注/分享栏、全宽自适应图集轮播与缩放存图、话题清洗可点击与红书表情渲染、正文下直接",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
           "version": "0.4.2",
           "date": "2026-12-17T13:50:34Z",
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.2/mydouyin-ios-0.4.2-unsigned.ipa",
           "size": 19151008,
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.2-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.2-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 红果短剧体验恢复与悬浮窗修复** 手机端进入红果短剧时恢复底部导航栏（「发现、搜索、片库、设置」）可见且进度条自动避让底栏，新增「设置 → 红果默认进入页」（可选刷剧 / 推荐 / 榜单 / 最近观看）；播放页底栏恢复「选集 / 画质倍速 / 详情 ›」完整入口与自动连播开关；榜单页补充真实用户评分与热度同显（#960）。修复 Android 悬浮窗 / 多窗口模式下点击播放页横屏按钮导致竖屏与横屏无限循环切换的问题，",
-          "minOSVersion": "17.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
+          "minOSVersion": "17.0"
         },
         {
           "version": "0.4.1",
@@ -1598,14 +1604,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.1/mydouyin-ios-0.4.1-unsigned.ipa",
           "size": 19113654,
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.1-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.1-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音多视频网格、红果双频道与直播优化** Android 手机与平板端抖音「推荐」页新增多视频网格与沉浸单列双视图切换，网格卡片支持长按标记「不感兴趣」（#936）。Android 手机、Android TV 与 iOS 端红果短剧拆分为独立「刷剧」上下滑短剧流与「推荐」多列发现网格双频道（#935）。优化 Android 红果横屏分享面板为紧凑单行与可滚动正文，并在播放器顶部预留边缘手势排除区避免下拉系统通知栏误切集（#882）。红",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.0",
-          "date": "2026-12-16T15:08:03Z",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.0/mydouyin-ios-0.4.0-unsigned.ipa",
-          "size": 19012694,
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.0-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.0-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **移动端独立版本线、iOS 未签名 IPA 与 iOS 全面打磨** 正式拆分移动端独立版本线（`mobile-v0.4.0`）与 `mobile-latest.json` 自更新清单，首发支持侧载的 iOS 未签名 `.ipa`（适用于 TrollStore / SideStore / AltStore / Sideloadly）。iOS 客户端全面升级播放流畅度、代理路由、手势交互与统一评论抽屉。\n- **Android 手机 / ",
           "minOSVersion": "17.0"
         }
       ],
