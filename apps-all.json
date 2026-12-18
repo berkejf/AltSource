@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，212 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "description": "精挑细选的 iOS 侧载应用合集，235 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -9,9 +9,9 @@
   "featuredApps": [
     "com.qingtang.3106",
     "dev.huichen.atlas",
+    "app.molinete.aerio",
     "com.aether.ps4ios",
-    "app.aidoku.Aidoku",
-    "com.linkpass888.airbeep"
+    "app.aidoku.Aidoku"
   ],
   "apps": [
     {
@@ -82,6 +82,48 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/images/wallet.webp"
       ]
+    },
+    {
+      "name": "AerioTV",
+      "bundleIdentifier": "app.molinete.aerio",
+      "developerName": "jonzey231",
+      "subtitle": "IPTV 播放器",
+      "localizedDescription": "播放用户自行配置的 IPTV 服务和播放列表。\n\n上游项目：https://github.com/jonzey231/AerioTV",
+      "iconURL": "https://github.com/jonzey231.png",
+      "tintColor": "#2F9CCF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.45",
+          "date": "2026-11-16T15:34:03Z",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa",
+          "size": 24910598,
+          "localizedDescription": "AerioTV 1.8.45\n\n## Highlights\n\n- **Profiles.** Everyone in the house gets their own favorites, Watchlist, watch progress, and reminders, and each profile signs in as its own Dispatcharr user. Profiles have roles (Admin, Standard, or Child), PINs, and a Device Admin PIN; once a Child profile exists, every Admin and Standard profile needs a PIN, and a Child sees only Live TV, Player, Appearance, and About in Settings, with Manage Profiles behind a PIN. Switch profiles from the Live TV header on iPhone, the Live TV bar on iPad, or the tab bar on Apple TV. With two or more profiles, Apple TV opens",
+          "minOSVersion": "18.0",
+          "buildVersion": "4",
+          "buildNumber": "4"
+        },
+        {
+          "version": "1.8.44",
+          "date": "2026-10-16T19:29:33Z",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.44/Aerio_iOS_1.8.44.ipa",
+          "size": 22052718,
+          "localizedDescription": "AerioTV 1.8.44\n## Added\n- Radio Mode by Default: a setting in Settings > Player that opens every channel in Radio Mode, with its own Sync Categories row (off by default). Watch in the long-press menu still plays video. Requested by Glitzbr on Discord.\n- Dispatcharr radio flag: AerioTV reads the radio flag on every backend. Declared radio channels start as audio at once and open Radio Mode, and admins can Mark as Radio Channel or Unmark as Radio Channel from the long-press menu.\n- Radio Mode shows Channel Unavailable with a 5 s retry, and failed channels are not kept live.\n- Apple TV: Back is a",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.8.43",
+          "date": "2026-10-14T21:21:17Z",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.43/Aerio_iOS_1.8.43.ipa",
+          "size": 21966240,
+          "localizedDescription": "AerioTV 1.8.43\n## Radio Mode\n- Audio Only mode was renamed and revamped as Radio Mode: listen to a channel with no video, and it keeps playing in the background (jonzey231/AerioTV-Android#127). Thanks @PsykoRider.\n- A Radio Mode card sits in the cast card's slot and opens a full sheet: Channel Up and Down, Back 5s, Play/Pause, and Forward 60s on the Live Rewind buffer, plus Options with Switch Stream, Record Current Program, Audio Track, Stream Info, Switch to Video Mode, and Stop.\n- The lock screen shows the channel, the program, and the logo.\n- No video surface or Picture in Picture while Ra",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "AetherPS4",
@@ -651,6 +693,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.2.2",
+          "date": "2026-12-18T00:47:00Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
+          "size": 75436904,
+          "localizedDescription": "```js\r\n\r\n1.新增：新增一些交互动画\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/23a449da-3b7e-44e6-8611-aad485cc757d\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b8224b9c-e8ae-45c5-9c3a-128f7355f0b6\" />",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "3.2.1",
           "date": "2026-12-17T12:59:40Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
@@ -665,14 +715,6 @@
           "size": 75200140,
           "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```",
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "3.1.9",
-          "date": "2026-12-15T19:09:24Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
-          "size": 75021634,
-          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2408\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8447bc59-a1c1-4d3d-be11-05ecae2bdf76\" />",
-          "minOSVersion": "16.4"
         }
       ],
       "screenshots": [
@@ -681,6 +723,48 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/3.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/4.webp"
       ]
+    },
+    {
+      "name": "AppDB",
+      "bundleIdentifier": "it.ned.appdb-ios",
+      "developerName": "n3d1117",
+      "subtitle": "非官方 AppDB 客户端",
+      "localizedDescription": "用于浏览和管理 AppDB 软件目录；服务及目录内容由其各维护方提供。该客户端长期未发布新版，服务端变动可能影响连接。\n\n上游项目：https://github.com/n3d1117/appdb",
+      "iconURL": "https://github.com/n3d1117.png",
+      "tintColor": "#9838D0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2023-08-24T09:47:30Z",
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.6/appdb-v1.1.6-stev3fvcks.ipa",
+          "size": 23229778,
+          "localizedDescription": "Update to latest appdb API version, fix bugs, replace old PLUS options",
+          "minOSVersion": "12.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "1.1.5",
+          "date": "2023-04-06T07:51:45Z",
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.5/appdb-v1.1.5-stev3fvcks.ipa",
+          "size": 24408468,
+          "localizedDescription": "* Switch between available Free Enterprise Signing certificates\r\n* Support for listing and deleting IPA Cache files\r\n* Show download statistics on app detail page\r\n* Fix the bug on status page not showing some values\r\n* Add black icon\r\n* Add translations for icon chooser\r\n* Make disabling ads easy and disabled by default\r\n* Completely remove old \"PRO\" stuff",
+          "minOSVersion": "12.0"
+        },
+        {
+          "version": "1.1.4",
+          "date": "2023-04-03T23:37:27Z",
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.4/appdb_1.1.4.ipa",
+          "size": 24356196,
+          "localizedDescription": "* Support for Free Enterprise Signing\r\n* Support for appdb PLUS\r\n* Full support for latest appdb features\r\n* Support for injecting dylibs, frameworks and debs into apps - Make sure to enable \"Ask for installation options\" in Settings!\r\n* Support for AltStore repos\r\n* Support for displaying link reports and link compatibility\r\n* Various UI and bug fixes",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "Applesauce",
@@ -926,6 +1010,37 @@
           "size": 23481585,
           "minOSVersion": "15.3",
           "buildNumber": "2030303"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Azula",
+      "bundleIdentifier": "Lilliana.AzulaApp",
+      "developerName": "Paisseon",
+      "subtitle": "IPA 调整工具",
+      "localizedDescription": "面向开发和测试的本地 IPA 调整工具；改动会使原有签名失效。\n\n上游项目：https://github.com/Paisseon/Azula",
+      "iconURL": "https://github.com/Paisseon.png",
+      "tintColor": "#29C56D",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2023-03-16T20:43:47Z",
+          "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.1/Azula.ipa",
+          "size": 1532047,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2023-03-14T15:40:53Z",
+          "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.0/Azula.ipa",
+          "size": 1529010,
+          "localizedDescription": "First release for iOS and macOS",
+          "minOSVersion": "14.0"
         }
       ],
       "appPermissions": {
@@ -1206,6 +1321,14 @@
       "tintColor": "#2BCE33",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.3",
+          "date": "2026-12-18T00:13:37Z",
+          "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3/BitChord-1.3-10.ipa",
+          "size": 58283576,
+          "localizedDescription": "BitChord has relocated. Add this new source (to AltStore, SideStore etc) and then delete the old source:\nhttps://bitchord.zolsia.com/source.json\n\nThis update adds amongst other things – access to your Spotify playlists, a re-designed lyrics display, touch and hold to open menus, Best Part functionality, new widgets and numerous music related improvements.\n\nSpotify\n- Log in to Spotify to access both your playlists and Liked Songs in BitChord (see under account settings). Once logged in, these will appear in your Library.\n- Open and play any playlist – BitChord locates songs on YouTube Music. Th",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.2",
           "date": "2026-11-13T12:21:05Z",
@@ -1598,6 +1721,48 @@
       ]
     },
     {
+      "name": "Code App",
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "developerName": "thebaselab",
+      "subtitle": "移动代码编辑器",
+      "localizedDescription": "提供代码编辑、终端和本地语言运行环境，适合 iPhone 和 iPad 上的开发工作。\n\n上游项目：https://github.com/thebaselab/codeapp",
+      "iconURL": "https://github.com/thebaselab.png",
+      "tintColor": "#D42F50",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.12.4",
+          "date": "2026-11-23T09:58:13Z",
+          "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+          "size": 386723038,
+          "localizedDescription": "- Persian language support\r\n- Various bug fixes\r\n- Special thanks to @YONN2222 for contribution\r\n\r\n## What's Changed\r\n* Fix typos in README by @NabilMx99 in https://github.com/thebaselab/codeapp/pull/1336\r\n* Register Turkish localization in Settings and bump app version to 1.12.3 by @bummoblizard with @Copilot in https://github.com/thebaselab/codeapp/pull/1338\r\n* Fix malformed Turkish localization string causing Xcode plist parse failure by @bummoblizard with @Copilot in https://github.com/thebaselab/codeapp/pull/1339\r\n* feat(localization): add French language support by @NabilMx99 in https://",
+          "minOSVersion": "16.0",
+          "buildVersion": "336",
+          "buildNumber": "336"
+        },
+        {
+          "version": "1.10.2",
+          "date": "2025-04-06T02:46:31Z",
+          "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.10.2/Code.ipa",
+          "size": 393239699,
+          "localizedDescription": "- Russian localization\r\n\r\n## What's Changed\r\n* Russian Localization by @kraineff in https://github.com/thebaselab/codeapp/pull/1223\r\n\r\n## New Contributors\r\n* @kraineff made their first contribution in https://github.com/thebaselab/codeapp/pull/1223\r\n\r\n**Full Changelog**: https://github.com/thebaselab/codeapp/compare/1.10.1...1.10.2",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.7.1",
+          "date": "2024-03-16T15:11:34Z",
+          "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.7.1/Code.ipa",
+          "size": 298817113,
+          "localizedDescription": "- Ability to terminate running C program (#612)\r\n\r\n**Full Changelog**: https://github.com/thebaselab/codeapp/compare/1.7.0...1.7.1",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "CoolapkDesktop",
       "bundleIdentifier": "com.coolapk.desktop",
       "developerName": "coolapk-desktop",
@@ -1812,6 +1977,48 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/anime.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/manga.webp"
       ]
+    },
+    {
+      "name": "DebToIPA",
+      "bundleIdentifier": "net.sourceloc.DebToIPA",
+      "developerName": "sourcelocation",
+      "subtitle": "安装包格式转换",
+      "localizedDescription": "将兼容的 Debian 软件包转换为 IPA，供检查和整理软件包使用。\n\n上游项目：https://github.com/sourcelocation/DebToIPA",
+      "iconURL": "https://github.com/sourcelocation.png",
+      "tintColor": "#2C8BC3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2022-10-18T21:37:30Z",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.1.1/DebToIPA-1.1.1.ipa",
+          "size": 1238055,
+          "localizedDescription": "- Parallel conversion support (#10)\r\n- .ipa files are now saved to app storage. They will be stored and ready to be shared until manually removed.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2022-10-15T15:02:32Z",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.0.2/DebToIPA-1.0.2.ipa",
+          "size": 2014426,
+          "localizedDescription": "- Add support for symbolic links #5 \r\n- More helpful error & info messages",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "1.0",
+          "date": "2022-10-15T10:20:19Z",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.0/DebToIPA-1.0.1.ipa",
+          "size": 2025694,
+          "localizedDescription": "- Added support for bzip2 and xz archives, so more apps are now supported\r\n- Added progress label to indicate at what stage the app is currently on\r\n- New switch to toggle cleanup on and off\r\n\r\nHappy hacking!",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "Delta",
@@ -2204,6 +2411,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.0.4",
+          "date": "2026-12-18T00:11:13Z",
+          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa",
+          "size": 37094188,
+          "localizedDescription": "**Player-facing**:\r\n\r\n* **Added**: Infinite Epona stamina cheat. ([PR](https://github.com/TwilitRealm/dusklight/pull/2644))\r\n* **Added**: Setting to disable hit stun freeze frames ([PR](https://github.com/TwilitRealm/dusklight/pull/2697))\r\n* **Added**: Setting to disable culling objects by distance ([Commit](https://github.com/TwilitRealm/dusklight/commit/cc279a3f3098c91caedced0031e3462bdfa2373b))\r\n* **Fixed**: Crash when entering Malo Mart after completing the side-quest ([PR](https://github.com/TwilitRealm/dusklight/pull/2867))\r\n* **Fixed**: Crash for people in certain time zones. ([PR](http",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "2.0.3",
           "date": "2026-09-30T07:06:44Z",
           "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-ios-arm64.ipa",
@@ -2217,14 +2432,6 @@
           "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.2/Dusklight-v2.0.2-ios-arm64.ipa",
           "size": 37085037,
           "localizedDescription": "**What's new:**\r\n\r\n* **Added:** Save Manager can now import saves between different regions, and between GC/Wii. ([#2529](https://github.com/TwilitRealm/dusklight/pull/2529), [`97ca92a056`](https://github.com/TwilitRealm/dusklight/commit/97ca92a056d1499d4183e78f9c9e74f863e1ef2f))\r\n* **Added:** Speedrun Mode now displays enabled mods. ([`7b917f20d1`](https://github.com/TwilitRealm/dusklight/commit/7b917f20d19acaace0f0b9421d5b5115328aa9ba))\r\n* **Fixed:** Mouse buttons not working for Custom Action Bindings, such as First Person. ([`3a1b863dc6`](https://github.com/TwilitRealm/dusklight/commit/3a1",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-09-20T00:36:12Z",
-          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.1/Dusklight-v2.0.1-ios-arm64.ipa",
-          "size": 37057767,
-          "localizedDescription": "Thank you all for the incredible response to our v2 release! 24 hours later, we already have **18 mods** on our [mod site](https://twilitrealm.dev/mods/), and that number is growing steadily. As with every big release, there's some bugs that slip through the cracks, and we've done our best to knock them out quick. Enjoy!\r\n\r\n**What's new:**\r\n\r\n* **Added:** Option to change a save's region when importing `.gci` or `.dusksave` files in Save Manager. ([`422d7bb1b6`](https://github.com/TwilitRealm/dusklight/commit/422d7bb1b6c8d973cccf8b3d0b226a57ac3cc8c7))\r\n* **Fixed:** Restored \"Show Shader Compil",
           "minOSVersion": "14.0"
         }
       ],
@@ -2709,6 +2916,58 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Player.webp"
       ]
+    },
+    {
+      "name": "Flectar Mail",
+      "bundleIdentifier": "com.flectar.mail",
+      "developerName": "Flectar",
+      "subtitle": "邮件客户端测试版",
+      "localizedDescription": "Flectar 的 iOS 邮件客户端预览版。用于实际邮箱前请核对上游支持和隐私说明。\n\n上游项目：https://github.com/flectar/mail",
+      "iconURL": "https://github.com/flectar.png",
+      "tintColor": "#38C133",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-03T22:38:06Z",
+          "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
+          "size": 50212147,
+          "localizedDescription": "Beta 1 is the first beta of Flectar Mail. It brings Flectar Mail Sync to keep your setup the same on every device, tabs and windows for everything you have open, a far more capable composer, rules, search, translation and opt-in AI, new platforms, and fixes for the security issues described below.\n\nThis release includes 2,173 commits since alpha 7. Here are the changes you'll notice most.\n\n## Your setup on every device\n\n- **Flectar Mail Sync.** Keep your accounts, preferences, templates, snoozes and reply reminders the same on all your devices. Everything is end-to-end encrypted, so not even F",
+          "minOSVersion": "17.0",
+          "buildVersion": "1001001",
+          "buildNumber": "1001001"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "FullGram",
+      "bundleIdentifier": "com.shermanko.FullGram",
+      "developerName": "shermanko / FullGram",
+      "subtitle": "非官方 Telegram 客户端",
+      "localizedDescription": "FullGram 社区维护的 Telegram 客户端；登录前请考虑会话数据与账号安全。\n\n上游项目：https://github.com/shermanko/FullGram",
+      "iconURL": "https://github.com/shermanko.png",
+      "tintColor": "#2EC03D",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "13.3",
+          "buildVersion": "3861",
+          "date": "2026-12-05",
+          "localizedDescription": "FullGram 1.7.1 — обновление с исправлениями, сборка 3861.\n\n- Исправлена отмена загрузки миниатюр рамок при быстром переключении и прокрутке.\n- Сокращена повторная загрузка миниатюр эффектов профиля.\n- Убраны лишние обновления подсветки ника при повторной разметке интерфейса.\n- Таймер сна обновляется при смене минуты и завершении отсчёта вместо ежесекундного опроса.\n- Снижено потребление памяти при упаковке IPA и проверке артефакта сборки.\n\nСборка GitHub Actions и проверки исходников завершились успешно. Проверка на реальном iPhone не проводилась.\n\nСкачать FullGram 1.7.1 — IPA",
+          "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa",
+          "size": 83210313,
+          "minOSVersion": "15.0",
+          "buildNumber": "3861"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "GestaltEdit",
@@ -3403,10 +3662,10 @@
     {
       "name": "IPA Watch",
       "bundleIdentifier": "org.ipawatch.app",
-      "developerName": "ahalotaibi",
+      "developerName": "Amer Alotaibi",
       "subtitle": "侧载应用更新追踪",
       "localizedDescription": "追踪 GitHub 上侧载 iOS 应用的发行更新，在 iPhone 上查看新版提醒。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/main/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#2934CB",
       "category": "utilities",
       "versions": [
@@ -3416,7 +3675,9 @@
           "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
           "size": 6921220,
           "localizedDescription": "## What's New\nGeneral fixes and improvements.\n\n## الجديد\nإصلاحات عامة وتحسينات.",
-          "minOSVersion": "16.0"
+          "minOSVersion": "16.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
         },
         {
           "version": "1.3.5",
@@ -3432,11 +3693,13 @@
           "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
           "size": 6591045,
           "localizedDescription": "- **Your Photo:** use a picture from your library as the backdrop, with light or dark glass. Pictures stay on your device.\n- Glass counters and My Apps/Sources in every theme. Aurora color choices now recolor the scene, and Lighthouse is the starting theme for new installs.\n- A clearer theme chooser and a floating Add menu that keeps search and results in place.\n- Check All shows progress and verified completion, and highlights newly found updates.\n\nThe IPA is unsigned and must be signed before installation. To keep your tracked apps and settings, install over your existing copy using the same",
-          "minOSVersion": "16.0",
-          "buildVersion": "90",
-          "buildNumber": "90"
+          "minOSVersion": "16.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "iPadn",
@@ -3617,6 +3880,32 @@
           "buildNumber": "10"
         }
       ]
+    },
+    {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "iSH contributors",
+      "subtitle": "Alpine Linux 终端",
+      "localizedDescription": "通过用户态 x86 模拟提供 Alpine Linux 命令行。\n\n上游项目：https://github.com/ish-app/ish",
+      "iconURL": "https://github.com/ish-app.png",
+      "tintColor": "#2DA9B7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.3",
+          "buildVersion": "813",
+          "date": "2026-08-22",
+          "localizedDescription": "🧪 预发布 builds/813（2026-08-22）\n\nAutomated daily build",
+          "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
+          "size": 4602446,
+          "minOSVersion": "11.0",
+          "buildNumber": "813"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "iTorrent",
@@ -4131,6 +4420,40 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "LBox",
+      "bundleIdentifier": "Lolendor.LBox",
+      "developerName": "Lolendor",
+      "subtitle": "LiveContainer 源管理",
+      "localizedDescription": "管理 LiveContainer 的应用源和订阅，需要搭配 LiveContainer 使用。\n\n上游项目：https://github.com/Lolendor/LBox",
+      "iconURL": "https://github.com/Lolendor.png",
+      "tintColor": "#BD2852",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2025-12-08T02:13:43Z",
+          "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
+          "size": 614768,
+          "localizedDescription": "### 📥 Installation\r\n\r\n> **Recommendation:** Please install this IPA using **[LiveContainer](https://github.com/khanhduytran0/LiveContainer)**.\r\n\r\n_Automated build #5_\r\n\r\n## 🚀 What's New in This Update\r\n\r\nThis update focuses on stability, data persistence, and refining the user experience within the app.\r\n\r\n### 🔔 In-App Notifications\r\nExperience a smoother interface.\r\n*   **Custom UI Alerts:** added a new notification system. When you are active inside the app, you will now see custom interface notifications instead of standard system banners.\r\n\r\n### 💾 Comprehensive Data Saving\r\nYour configurat",
+          "minOSVersion": "17.6",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "1.1",
+          "date": "2025-12-06T07:07:39Z",
+          "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.1/LBox.ipa",
+          "size": 603138,
+          "localizedDescription": "### 📥 Installation\r\n\r\n> **Recommendation:** Please install this IPA using **[LiveContainer](https://github.com/khanhduytran0/LiveContainer)**.\r\n\r\n_Automated build #3_\r\n\r\n## 🚀 What's New in This Update\r\n\r\nThis update brings major improvements to app management and repository organization!\r\n\r\n### ✨ Smart App Updates\r\nStay up to date effortlessly.\r\n*   Update Checker: LBox now automatically compares your installed apps with your repositories. Apps with new versions will show an \"UPDATE\" badge and a red notification dot.\r\n*   Seamless Updating: You can now update an installed app directly! LBox wi",
+          "minOSVersion": "17.6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "LightNovelShelf",
@@ -4802,6 +5125,87 @@
       ]
     },
     {
+      "name": "Mirarr",
+      "bundleIdentifier": "com.example.Mirarr",
+      "developerName": "Mirarr App",
+      "subtitle": "电影与剧集浏览",
+      "localizedDescription": "用于浏览电影和剧集信息及管理观看记录；内容可用性由所接入服务决定。\n\n上游项目：https://github.com/mirarr-app/mirarr",
+      "iconURL": "https://github.com/mirarr-app.png",
+      "tintColor": "#8D2AD4",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.3.6",
+          "date": "2026-12-09T11:35:47Z",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa",
+          "size": 11801168,
+          "localizedDescription": "- fix some unreadable text here and there\r\n- add a retro design theme",
+          "minOSVersion": "13.0",
+          "buildVersion": "3.3.6",
+          "buildNumber": "3.3.6"
+        },
+        {
+          "version": "3.3.5",
+          "date": "2026-12-02T06:49:35Z",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa",
+          "size": 11733270,
+          "localizedDescription": "- removed Supabase because it paused projects every week and added cloudflare R1 database instead.\r\n- auto switch region ( can be disabled from settings )",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "3.3.4",
+          "date": "2026-11-22T12:41:47Z",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.4/mirarr.ipa",
+          "size": 11809610,
+          "localizedDescription": "- filter by ranges in discover tab.\r\n- updated sources.",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "ModMyIPA",
+      "bundleIdentifier": "com.powen.ModMyIPA",
+      "developerName": "powenn",
+      "subtitle": "IPA 包管理工具",
+      "localizedDescription": "可调整 IPA 的应用标识等信息，修改后可能影响登录、扩展和数据共享。\n\n上游项目：https://github.com/powenn/ModMyIPA",
+      "iconURL": "https://github.com/powenn.png",
+      "tintColor": "#BF38CB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2022-10-26T07:34:08Z",
+          "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.2/ModMyIPA-1.0.2.ipa",
+          "size": 2447058,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2022-10-26T05:02:47Z",
+          "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.1/ModMyIPA-1.0.1.ipa",
+          "size": 2447038,
+          "localizedDescription": "Now you can enjoy with TrollStore\r\n\r\nInstall through sideload method works too (Esign having issues , AltStore works , AppSync Unified works)",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2022-10-25T22:37:59Z",
+          "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.0/ModMyIPA-1.0.0.ipa",
+          "size": 2411651,
+          "localizedDescription": "Known issue : The app won't work if install through TrollStore (File importer not working) , but modded ipa files still work fine with TrollStore",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
@@ -4979,6 +5383,48 @@
       ]
     },
     {
+      "name": "MusicDL",
+      "bundleIdentifier": "com.guohuiyuan.musicdl",
+      "developerName": "guohuiyuan",
+      "subtitle": "音乐搜索与下载",
+      "localizedDescription": "提供多来源音乐搜索与下载，请仅获取获授权的内容。\n\n上游项目：https://github.com/guohuiyuan/go-music-dl",
+      "iconURL": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
+      "tintColor": "#6B2AC0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.1.10",
+          "date": "2026-12-15T14:15:26Z",
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+          "size": 15638047,
+          "localizedDescription": "## Changelog\n* 46eaa110a5e7931387efb52a5001456b375fb23d chore：更新应用版本至 1.1.10\n* 74ced73cdf37279d76700e9f00dc2d09898d722d feat(web): 独立「AI 接口需要密钥」开关 (#303)\n* e00f3f5b1b492216cc7e038a8a347d9a383e762e feat: select platform music folders and open native file browsers\n* ae7a6e380fdba358bb47f7cdcfa4306d4d985fbb fix(core): inspect payload after ID3v2 header and validate MPEG sync in DetectAudioExtBySignature (#304)\n* d01843f3aea8d6a86249804aee6a9c804178eb0e fix(ios): confirm directory opening after picker presentation\n* cb7b5a99290cc1b4c923d16332e5a8136685845c fix(ios): recover stalled WebViews on for",
+          "minOSVersion": "13.0",
+          "buildVersion": "496",
+          "buildNumber": "496"
+        },
+        {
+          "version": "1.1.9",
+          "date": "2026-12-05T15:34:44Z",
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa",
+          "size": 15530502,
+          "localizedDescription": "## Changelog\n* cd90f1c1df233eecb990c992b8c57e67db849e66 功能：WebDAV 直传模式，音频不落本地直接上传云端 (#279)\n* 3590cf238b390a9b518ae685cfab093dcadbd643 新增功能：支持 WebDAV 直传模式，优化下载记录处理逻辑，添加相关测试\n* d5e3fe30bcdc86c6dad01d3e2413c152a3dd5125 新增功能：支持蓝牙歌词显示，优化媒体会话同步逻辑，添加相关设置和测试\n* 098b8800d29f5c5bcbb36c64804f2886b6228824 更新版本号至 1.1.9，调整依赖项版本",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.1.8",
+          "date": "2026-12-04T16:32:36Z",
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa",
+          "size": 15520999,
+          "localizedDescription": "## Changelog\n* f67ed6516018612134da8825110792e68b38a368 chore: credit YupenBob for NetEase client identity fix\n* a987a3ded81704d7f05dac4c21f9825a3c62fcfa fix(netease): 自动降级跳过 AV3A 音质，避免下载到无法播放的 M4A (#276)\n* 8779d1fb40a4d01fcce908a229c93b6966ddc110 功能：新增桌面局域网控制设置并优化界面 - 在modals.html模板中新增桌面局域网设置板块，支持用户配置最小化到托盘、开机自启以及局域网远程控制相关选项。 - 更新CSS样式以适配新增的局域网控制界面元素，包含链接与提示横幅的布局和样式。 - 扩充JavaScript逻辑用于处理新增设置，支持复制局域网访问地址，以及在局域网接入时展示控制横幅。 - 将新增设置并入现有网页设置体系，保证配置持久保存并与界面同步更新。\n* 375192549b8b9a0461dd3724f5c285528bf79405 搜索源自动记忆 (#282)\n* 5951764639dc12bf15994b12db1afce9cc6d164b 新功能：增加导航进度条与品牌标题交互效果，优化界面\n* b1c2b73697",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "Musly",
       "bundleIdentifier": "com.dddevid.musly",
       "developerName": "dddevid",
@@ -5018,6 +5464,48 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/images/detail.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/images/player.webp"
       ]
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "subtitle": "抖音内容浏览",
+      "localizedDescription": "margbug01 维护的抖音内容浏览客户端；服务变化可能影响功能。\n\n上游项目：https://github.com/margbug01/MyDouyin",
+      "iconURL": "https://github.com/margbug01.png",
+      "tintColor": "#C027D7",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.4.2",
+          "date": "2026-12-17T13:50:34Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.2/mydouyin-ios-0.4.2-unsigned.ipa",
+          "size": 19151008,
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.2-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.2-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 红果短剧体验恢复与悬浮窗修复** 手机端进入红果短剧时恢复底部导航栏（「发现、搜索、片库、设置」）可见且进度条自动避让底栏，新增「设置 → 红果默认进入页」（可选刷剧 / 推荐 / 榜单 / 最近观看）；播放页底栏恢复「选集 / 画质倍速 / 详情 ›」完整入口与自动连播开关；榜单页补充真实用户评分与热度同显（#960）。修复 Android 悬浮窗 / 多窗口模式下点击播放页横屏按钮导致竖屏与横屏无限循环切换的问题，",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "0.4.1",
+          "date": "2026-12-17T04:22:15Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.1/mydouyin-ios-0.4.1-unsigned.ipa",
+          "size": 19113654,
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.1-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.1-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音多视频网格、红果双频道与直播优化** Android 手机与平板端抖音「推荐」页新增多视频网格与沉浸单列双视图切换，网格卡片支持长按标记「不感兴趣」（#936）。Android 手机、Android TV 与 iOS 端红果短剧拆分为独立「刷剧」上下滑短剧流与「推荐」多列发现网格双频道（#935）。优化 Android 红果横屏分享面板为紧凑单行与可滚动正文，并在播放器顶部预留边缘手势排除区避免下拉系统通知栏误切集（#882）。红",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2026-12-16T15:08:03Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.0/mydouyin-ios-0.4.0-unsigned.ipa",
+          "size": 19012694,
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.0-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.0-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **移动端独立版本线、iOS 未签名 IPA 与 iOS 全面打磨** 正式拆分移动端独立版本线（`mobile-v0.4.0`）与 `mobile-latest.json` 自更新清单，首发支持侧载的 iOS 未签名 `.ipa`（适用于 TrollStore / SideStore / AltStore / Sideloadly）。iOS 客户端全面升级播放流畅度、代理路由、手势交互与统一评论抽屉。\n- **Android 手机 / ",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "NeoFreeBird",
@@ -5188,6 +5676,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.3.0",
+          "date": "2026-12-18T02:01:31Z",
+          "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.3.0/OnsideTV_V3.3.0.ipa",
+          "size": 54684638,
+          "localizedDescription": "### **Install it over your current version**\n- **Coming from Onside TV V3.0.0 or newer?** Sideload this one on top and keep your login, favorites, recordings and settings.\n- **Coming from Nebulo?** Onside TV installs as a new app, so you'll have to log in again.\n- **You need iOS 26 or newer.**\n\n### **Recording**\n- **Auto-record your teams:** Pick teams in Settings and every game they play gets recorded on the channel showing it. It keeps the last few and deletes older ones.\n- **Series recording:** Tap the bell on a show and choose Record Series to get every new episode. Repeats are skipped whe",
+          "minOSVersion": "26"
+        },
+        {
           "version": "3.2.1",
           "date": "2026-12-16T04:49:53Z",
           "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.2.1/OnsideTV_V3.2.1.ipa",
@@ -5204,14 +5700,6 @@
           "minOSVersion": "26",
           "buildVersion": "1",
           "buildNumber": "1"
-        },
-        {
-          "version": "3.1.0",
-          "date": "2026-11-25T04:41:14Z",
-          "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.1.0/OnsideTV_V3.1.0.ipa",
-          "size": 53455882,
-          "localizedDescription": "### **Install it over your current version**\n- **Coming from Onside TV V3.0.0?** Sideload this one on top and keep your login, favorites and settings.\n- **Coming from Nebulo?** Onside TV installs as a new app, so you'll have to log in again.\n- **You need iOS 26 or newer.**\n\n### **What's New**\n- **Player pages:** Tap anyone in a team's squad to see their season, average rating, recent games and stats.\n- **App icons:** 12 new icons to pick from in Settings. The original is still there too.\n- **Picture in Picture for recordings:** It starts from where you are and picks up from the same spot when ",
-          "minOSVersion": "26"
         }
       ]
     },
@@ -5402,6 +5890,45 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/images/main.webp"
       ]
+    },
+    {
+      "name": "Paperback",
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "developerName": "Paperback-iOS",
+      "subtitle": "漫画阅读器",
+      "localizedDescription": "支持以扩展添加内容源、下载离线阅读和同步阅读进度。\n\n上游项目：https://github.com/Paperback-iOS/app",
+      "iconURL": "https://github.com/Paperback-iOS.png",
+      "tintColor": "#BDB828",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.8.11",
+          "date": "2025-05-20T13:56:35Z",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+          "size": 13597210,
+          "minOSVersion": "13.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "0.8.6",
+          "date": "2023-11-06T05:51:18Z",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.6-r2/Paperback-0.8.6r2.ipa",
+          "size": 10915503,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.7",
+          "date": "2023-11-06T05:50:19Z",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.7-r51/Paperback-0.7r51.ipa",
+          "size": 11913739,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "Photos Backup",
@@ -5860,6 +6387,132 @@
       ]
     },
     {
+      "name": "Pocket8",
+      "bundleIdentifier": "com.jevon.pocket8",
+      "developerName": "Jevon Lipsey",
+      "subtitle": "PICO-8 卡带播放器",
+      "localizedDescription": "在 iOS 上浏览和运行 PICO-8 虚拟主机卡带。\n\n上游项目：https://github.com/jevonlipsey/pico-ios",
+      "iconURL": "https://github.com/jevonlipsey.png",
+      "tintColor": "#8E2FB1",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.6.2",
+          "date": "2026-01-22T23:33:34Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+          "size": 19479747,
+          "localizedDescription": "- fixed BBS button not opening on iOS\r\n- fixed scopedstorage for BBS games on Android",
+          "minOSVersion": "15.0",
+          "buildVersion": "11",
+          "buildNumber": "11"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-01-22T02:52:25Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.1/pocket8.ipa",
+          "size": 19479442,
+          "localizedDescription": "# Release Notes: v1.6.1\r\n\r\n<p align=\"center\">\r\n  <img\r\n    width=\"256\"\r\n    height=\"256\"\r\n    alt=\"icon\"\r\n    src=\"https://github.com/user-attachments/assets/dc4871de-e270-44f6-9a7d-97c92b666e9e\"\r\n  />\r\n</p>\r\n\r\n\r\n## What's New\r\n\r\n- controller support tested and working on both platforms for gameplay, test out the app on your android handhelds now!\r\n- fixed rescan library on every home page visit\r\n- added manual rescan library to settings (try this if 1.6 messed with your library)\r\n- added pull from top to refresh in library. \r\n- File transparency: All app files will be stored in 'Documents/Poc",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.5",
+          "date": "2025-12-30T07:37:04Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.5/pocket8.ipa",
+          "size": 5281979,
+          "localizedDescription": "[[IMPORTANT]] Android has been sunsetted until further notice. see [the future of pocket8.](https://www.reddit.com/r/Pocket8/comments/1rerp4t/the_future_of_pocket8_important/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)\r\n\r\nOne of my biggest updates so far. Pocket8 is now officially running on Android!\r\n\r\n**New Features:**\r\n- **Android Support:** There was a huge demand for this. I'm listening! I don't have an Android device to test on currently, so please leave feedback.\r\n- **Multicart Support:** .p8.png Multi-Cart titles are now supported. **Note: .",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "PojavLauncher",
+      "bundleIdentifier": "net.kdt.pojavlauncher",
+      "developerName": "PojavLauncherTeam",
+      "subtitle": "Java 版 Minecraft 启动器",
+      "localizedDescription": "启动 Minecraft Java 版，需要有权使用的游戏账号；性能与设备和 JIT 条件有关。原项目已进入维护尾声，继任 Amethyst 的 iOS 开发包另由其团队发布。\n\n上游项目：https://github.com/PojavLauncherTeam/PojavLauncher_iOS",
+      "iconURL": "https://github.com/PojavLauncherTeam.png",
+      "tintColor": "#7EB52A",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2023-05-06T20:56:25Z",
+          "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
+          "size": 108175347,
+          "localizedDescription": "_Added in Minecraft 1.17, Deepslate makes up the foundation of a Minecraft world, just above bedrock. We chose this name because of the majority of changes in this version targeting core changes._\r\n\r\n----\r\nWith this release of PojavLauncher, we refined features, fixed bugs, and implemented small additions to existing ones to buff user experience. While there are not many notable changes to discuss here, there are some we can show:\r\n- Implemented a controller configurator\r\n- Increased reliability in various places\r\n- Added haptics to the on-screen controls\r\n- Switched to new input methods to sp",
+          "minOSVersion": "12.2",
+          "buildVersion": "2.2",
+          "buildNumber": "2.2"
+        },
+        {
+          "version": "2.1.3",
+          "date": "2023-01-17T15:55:35Z",
+          "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.1.3/net.kdt.pojavlauncher-2.1.3.ipa",
+          "size": 109654128,
+          "localizedDescription": "This release of PojavLauncher contains bug fixes and improvements for our users:\r\n\r\n- **FIX** Minecraft Realms unable to register or log into existing Realms\r\n- **FIX** Unable to paste from clipboard with three-finger tap\r\n- **FIX** Modified version library priority\r\n- **FIX** Incorrect time zone\r\n- **FIX** Java Native Access library overrides and checksum verification\r\n- **FIX** Added fallback for AppSync Unified installation sandboxing issue\r\n- **FIX** Jailbroken iOS 15+ packaging\r\n\r\nThe rootless package attached to this release is designed for jailbreaks in /var/jb on iOS 15 and later, such",
+          "minOSVersion": "12.2"
+        },
+        {
+          "version": "2.1.2",
+          "date": "2023-01-02T09:42:57Z",
+          "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.1.2/net.kdt.pojavlauncher-2.1.2.ipa",
+          "size": 109652551,
+          "localizedDescription": "This release of PojavLauncher contains bug fixes and improvements for our users. We recommend immediately updating to be on a proper and stable code base.",
+          "minOSVersion": "12.2"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "developerName": "Henrik Rydgård",
+      "subtitle": "PSP 模拟器",
+      "localizedDescription": "运行自备的 PSP 游戏，支持分辨率增强、外接手柄和即时存档。\n\n上游项目：https://github.com/hrydgard/ppsspp",
+      "iconURL": "https://github.com/hrydgard.png",
+      "tintColor": "#7C32D6",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-16T20:55:29Z",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+          "size": 20507061,
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.0",
+          "date": "2026-12-09T13:58:58Z",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+          "size": 20422762,
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.\r\n\r\nNOTE: It's recommended to use the official downloads on https://www.ppsspp.org/download/ instead of these.\r\n\r\nNOTE: If you still want to run the Mac DMG from here:\r\n\r\n```\r\nxattr -dr com.apple.quarantine PPSSPPSDL.app.\r\n```\r\n\r\nThis will be fixed for future releases.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.20.4",
+          "date": "2026-05-16T12:35:08Z",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
+          "size": 31124277,
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.",
+          "minOSVersion": "11.0",
+          "buildVersion": "1.20.4",
+          "buildNumber": "1.20.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "Prisim",
       "bundleIdentifier": "com.alzaden.prisim",
       "developerName": "Alzaden",
@@ -5936,6 +6589,32 @@
           "size": 33978209,
           "minOSVersion": "13.0",
           "buildNumber": "2795"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance Emu",
+      "subtitle": "多系统模拟器预览版",
+      "localizedDescription": "Provenance 的 Alpha 构建，采用独立 Bundle ID 的无扩展 iOS 包；预览版可能出现回归。\n\n上游项目：https://github.com/Provenance-Emu/Provenance",
+      "iconURL": "https://github.com/Provenance-Emu.png",
+      "tintColor": "#8532BD",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11673",
+          "date": "2026-12-17",
+          "localizedDescription": "🧪 预发布 alpha（2026-12-17）\n\nAlpha Build 7434f3a\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | 7434f3a |\n| Built | 2026-12-17 00:05 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\n7434f3af9 [Agent] test: verify Dolphin CachedInterpreter CPU exceptions are dropped (ICUBE-12R) (#4043)\n94246f182 docs: give the 4031 changelog entry its number and correct the plan's store path (#4042)\n\nMerged PRs\n- #4042: docs: ",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 798042704,
+          "minOSVersion": "17.0",
+          "buildNumber": "11673"
         }
       ],
       "appPermissions": {
@@ -6154,6 +6833,48 @@
       ]
     },
     {
+      "name": "Reynard Browser",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "subtitle": "Gecko 浏览器",
+      "localizedDescription": "基于 Gecko 的 iOS 浏览器，部分站点或系统集成功能可能受限。\n\n上游项目：https://github.com/minh-ton/reynard-browser",
+      "iconURL": "https://github.com/minh-ton.png",
+      "tintColor": "#35BFC9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.25.1",
+          "date": "2026-12-15T15:21:21Z",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
+          "size": 111193083,
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.25.1\r\n\r\nThis is a minor release that fixes issues found in 0.25.0. For the complete list of changes, see the [0.25.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0).\r\n\r\n### Bug Fixes\r\n\r\n- Fixed an issue where some iOS built-in fonts would appear blank or use the wrong glyphs on webpages.\r\n- Fixed an issue where iCloud Passwords autofill would enter the password twice on iOS 18 and earlier.",
+          "minOSVersion": "13.0",
+          "buildVersion": "b23e5be",
+          "buildNumber": "b23e5be"
+        },
+        {
+          "version": "0.25.0",
+          "date": "2026-12-13T09:56:25Z",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-Jailbroken.ipa",
+          "size": 111195074,
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.3...0.25.0\r\n\r\n### New Features\r\n- You can now receive notifications from websites in active tabs.\r\n- You can now drag files from other apps, such as Files, and drop them onto webpages to upload them.\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the app would freeze when switching to another app on iOS 15 - 17.\r\n- Fixed an issue where tabs would occasionally disappear after closing the app on iPhone.\r\n- Fixed an issue where third-party keyboards would switch back to the system keyboard in text ",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.24.3",
+          "date": "2026-12-06T23:57:57Z",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard-Jailbroken.ipa",
+          "size": 115490665,
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.2...0.24.3\r\n\r\nThis is a minor release that fixes issues found in 0.24.2. For the complete list of changes, see the [0.24.2 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.24.2).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where background and Picture-in-Picture playback would stop when leaving the app or locking the screen on iOS 15 - 18.",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "Rich4Renew",
       "bundleIdentifier": "pro.areu.rich4",
       "developerName": "iam567",
@@ -6299,6 +7020,48 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/images/main.webp"
       ]
+    },
+    {
+      "name": "S2Arm",
+      "bundleIdentifier": "io.s2arm.games",
+      "developerName": "jhaizhou-ops",
+      "subtitle": "Switch 模拟器测试版",
+      "localizedDescription": "用于运行自备的 Switch 游戏；兼容性因游戏和设备而异。\n\n上游项目：https://github.com/jhaizhou-ops/S2Arm",
+      "iconURL": "https://github.com/jhaizhou-ops.png",
+      "tintColor": "#CC284E",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.8.3",
+          "date": "2026-12-14T04:29:05Z",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+          "size": 75903170,
+          "localizedDescription": "# S2Arm v0.8.3\n\n热修版：修复 0.8.0–0.8.2 在 Windows 上出包时，部分游戏缺少提前编好的着色器的问题。\n***Hotfix: some games built on Windows with 0.8.0–0.8.2 were missing most of their precompiled shaders.***\n\n## 升级须知\n\n- **用 0.8.0、0.8.1 或 0.8.2 在 Windows 上出过包的，升级后请看一下要不要更新。** 那几版在 Windows 上出包时，部分游戏会漏掉大部分提前准备的着色器，却照样显示成功；缺的要在游戏里现编，玩的时候会更卡。也有游戏不受影响。只更新 App 补不上。iPhone / iPad 包：电脑版会在「建议更新」里列出来，照着点「更新这款」即可。更新会补上缺的着色器；个别画面第一次出现时仍可能卡一下，想连这步也补上，就重新出一次包。**安卓包不会自动提示，请重新出一次包。** 在 Mac、Linux 和 iPhone 上出的包，没有这个问题。\n  *If you built games on Windows with 0.8.0, 0.8.1 or 0.8.2, please check whether they need an update. On Windows, those versio",
+          "minOSVersion": "18.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "0.8.2",
+          "date": "2026-12-13T23:36:37Z",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.2/S2Arm.ipa",
+          "size": 75901048,
+          "localizedDescription": "# S2Arm v0.8.2\n\n这一版主要补齐 **iPhone 上直接出包** 漏掉的按款数据，并修复 0.8.0 / 0.8.1 里大家报得最多的出包、推送和存档问题。\n***This release mainly restores the per-game data that **building directly on iPhone** was leaving out, and fixes the packaging, install and save problems reported most in 0.8.0 / 0.8.1.***\n\n## 升级须知\n\n- **用 0.8.0 或 0.8.1 在 iPhone 上出过包的，请在手机上重新出一次。** 旧包里缺按款数据（缺陷修补、帧率、宽屏和界面布局），只更新 App 补不上，App 也不会自动提示。在电脑上出的包不受这条影响。\n  *If you built games on your iPhone with 0.8.0 or 0.8.1, please build them again on the phone. Those builds are missing per-game data (fix-ups, frame rate, widescreen and interface layout); updating",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.8.1",
+          "date": "2026-12-13T12:15:39Z",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
+          "size": 75449277,
+          "localizedDescription": "# S2Arm v0.8.1\n\n**iPhone 上直接出包**和 **Linux 电脑出包**（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。\n***Building packages directly on iPhone** and **building packages on a Linux PC** (iPhone / iPad packages, Android packages in Beta) have passed acceptance, and from this release the entry points are open to all players.*\n\n## 入口在哪\n\n- **iPhone 上直接出包**：先把 iPhone 上的 S2Arm 更新到 0.8.1（电脑端启动器里更新 S2Arm，或用发布页的 S2Arm.ipa 自签安装），然后在游戏库右上角齿轮的设置里点「在这台 iPhone 上出包」。\n  *Building on iPhone: first update S2Arm on your iPhone to 0.8.1 (update S2Arm from the desktop launcher, or sideload S2Arm.ipa from the release page), ",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "SceneBox",
@@ -6587,13 +7350,13 @@
       ]
     },
     {
-      "name": "Spotube",
-      "bundleIdentifier": "org.spotube.spotube.Spotube",
-      "developerName": "team-spotube",
-      "subtitle": "开源音乐流媒体",
-      "localizedDescription": "Spotube 是跨平台开源音乐播放器，用 Spotify 的元数据配你自己的音源，通过社区插件扩展音源，界面清爽，支持歌词与下载。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
-      "tintColor": "#C32C54",
+      "name": "Spotube 5 (Legacy)",
+      "bundleIdentifier": "oss.krtirtho.spotube.stable",
+      "developerName": "KRTirtho / Spotube Team",
+      "subtitle": "旧版开源音乐客户端",
+      "localizedDescription": "保留 Spotube 5 系列的 iOS 版本，适合旧系统；上游服务或插件变更可能影响使用。\n\n上游项目：https://github.com/team-spotube/spotube",
+      "iconURL": "https://github.com/KRTirtho.png",
+      "tintColor": "#3952CF",
       "category": "entertainment",
       "versions": [
         {
@@ -6602,7 +7365,7 @@
           "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
           "size": 47659467,
           "localizedDescription": "# **Spotube 6.2.0 is out** 🎧\r\n\r\n## Highlights\r\n\r\n🎚 **Crossfade**: blend tracks into each other (2–12 s). Off by default, under Settings › Playback.\r\n⚡ **Smart transitions**: skips silence between tracks, follows a track's own fade-out and plays albums without gaps. On by default.\r\n🔊 **Loudness normalization**: Quiet, Normal or Loud, so tracks play at a similar volume. Off by default.\r\n🎛 **10-band equalizer** with presets, the same on every platform\r\n🔈 **Audio output picker**: choose where the sound goes, with a separate EQ curve per output\r\n📤 **Playlist import/export**: M3U8, JSPF and CSV\r\n🔌 *",
-          "minOSVersion": "18.2"
+          "minOSVersion": "14.0"
         },
         {
           "version": "6.1.0",
@@ -6610,7 +7373,7 @@
           "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
           "size": 46848748,
           "localizedDescription": "# 🎉 Spotube 6.1.0 is here!\r\n\r\n### Features\r\n\r\n- **homebrew**: Add Homebrew support for Spotube with Apple silicon DMG\r\n- **publishing**: Enhance packaging version handling for releases and improve tag management\r\n- **macos**: Add Intel mac DMG build\r\n- **player**: Add copy button for the matched track URL in track details\r\n- **shortcuts**: Add in-app keyboard shortcuts\r\n- **theming**: Installable JSON theme packages with fonts, icons and full brush control\r\n- **theming**: Add the built-in Modern theme and warn about unknown theme properties\r\n- **theming**: Flat Modern hover/dock/dropdown/dialo",
-          "minOSVersion": "18.2"
+          "minOSVersion": "14.0"
         },
         {
           "version": "6.0.0",
@@ -6618,16 +7381,39 @@
           "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0/Spotube-ios.ipa",
           "size": 45020424,
           "localizedDescription": "## Spotube V6 is here 🎉🚀\r\n\r\n### 🔥Highlights\r\n\r\n- Migration from Flutter to Compose Multiplatform, [learn why we did it](https://spotube.cc/blog/compose-multiplatform-migration/)\r\n- UI redesign, introducing [Millennium](https://github.com/team-spotube/millennium/) UI. 2000s look and feel with 2026's modernity\r\n- Jam sessions, play music with friends and family in sync. Runs on a new dedicated room server, with host-only controls and device bans to keep rooms safe\r\n- Full Android Auto integration. Browse, Library, Search all are there now, not just queue\r\n- iOS now plays audio through VLC, so ev",
-          "minOSVersion": "18.2"
+          "minOSVersion": "14.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-1.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-2.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-3.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-4.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-5.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Spotube 6",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "Spotube Team",
+      "subtitle": "开源音乐流媒体",
+      "localizedDescription": "Spotube 是跨平台开源音乐播放器，用 Spotify 的元数据配你自己的音源，通过社区插件扩展音源，界面清爽，支持歌词与下载。",
+      "iconURL": "https://github.com/team-spotube.png",
+      "tintColor": "#C32C54",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-14",
+          "localizedDescription": "🧪 预发布 nightly（2026-12-14）\n\n上游在 IPA 中使用固定的版本与构建字段。发行轨道、标签和时间以本版的上游记录为准。",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa",
+          "size": 47898311,
+          "minOSVersion": "15.0",
+          "buildNumber": "1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "Stats",
@@ -7195,29 +7981,72 @@
       ]
     },
     {
+      "name": "TwitchAdBlock",
+      "bundleIdentifier": "tv.twitch",
+      "developerName": "gunnerkidBT / TwitchAdBlock contributors",
+      "subtitle": "社区改版 Twitch 客户端",
+      "localizedDescription": "TwitchAdBlock 维护者发布的无额外插件修改版；使用第三方改包登录有账号及隐私风险。\n\n上游项目：https://github.com/gunnerkidBT/TwitchAdBlock",
+      "iconURL": "https://github.com/gunnerkidBT.png",
+      "tintColor": "#38CB55",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "32.4",
+          "date": "2026-12-16T15:06:39Z",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.35/tv.twitch-32.4-TwitchAdBlock-0.1.35-no-plugins.ipa",
+          "size": 188716432,
+          "localizedDescription": "## What's New\r\n\r\n**New Belarus server with full quality.** The built-in servers are now Portugal and Belarus (both up to 1080p), with Russia and Serbia kept as backups. This already reached your app through the server list.\r\n\r\n**Server menu shows which servers are capped at 720p.** Twitch only offers up to 720p through some servers (Russia and Serbia); they're now marked \"up to 720p\" in the country menu.\r\n\r\n**Faster server picked when you open a stream.** The app could stay on a server that had become much slower than the others (for example one it picked before it had finished checking them a",
+          "minOSVersion": "16.4",
+          "buildVersion": "263380538299241802",
+          "buildNumber": "263380538299241802"
+        },
+        {
+          "version": "32.3",
+          "date": "2026-12-06T06:10:24Z",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.31/tv.twitch-32.3-TwitchAdBlock-0.1.31-no-plugins.ipa",
+          "size": 187050211,
+          "localizedDescription": "## What's New\r\n\r\n**Settings in pages.** TwitchMods settings now open on a short list: Ad Blocking, Chat, Playback, Past Broadcasts, Declutter and General. Tap one to see its settings. Chat is grouped into Emotes, Messages and Channel Points, and Community Highlights has its own page under Declutter.\r\n\r\n**Crash opening some channels.** With Default Quality set, channels that stream in both landscape and portrait (like FoxieKT and F1NN5TER) crashed the app as soon as the stream opened. They open normally now.\r\n\r\n**Animated emotes in sync.** When the same animated 7TV, BTTV or FFZ emote is in cha",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "32.2",
+          "date": "2026-12-01T01:19:32Z",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.2-0.1.29/tv.twitch-32.2-TwitchAdBlock-0.1.29-no-plugins.ipa",
+          "size": 184461510,
+          "localizedDescription": "## What's New\n\n**Unlisted broadcasts are labeled.** With Recover VODs on, the unlisted and deleted past broadcasts it finds start with \"[Unlisted]\" in the list and the player, and the player now shows their own title instead of another video's. Their chat replay stays empty, because Twitch doesn't provide it for them.\n\n**Fixed a crash when opening an unlisted or deleted past broadcast.** With 3rd-Party Emotes on, the app could close when its chat replay loaded.\n\n**Fixed some past broadcasts being blocked by Block Tracking.** One of the servers Twitch keeps past broadcasts on is also used for a",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "Unbound",
       "bundleIdentifier": "com.hammerandchisel.discord",
-      "developerName": "Unbound Team",
-      "subtitle": "A client modification for Discord on mobile.",
-      "localizedDescription": "A client modification for the official Discord mobile app. Install plugins, themes, fonts, and icon packs on Discord without patching the app manually.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/icon.webp",
+      "developerName": "marioparaschiv / Unbound contributors",
+      "subtitle": "社区改版 Discord 客户端",
+      "localizedDescription": "Unbound 维护方提供的 Discord 修改版，与原客户端使用同一个应用标识；可能触发平台风控。收录维护方公开的常规 iOS Loader。\n\n上游项目：https://github.com/marioparaschiv/unbound",
+      "iconURL": "https://github.com/marioparaschiv.png",
       "tintColor": "#D0BE33",
-      "category": "social",
+      "category": "entertainment",
       "versions": [
         {
           "version": "355.0_1.13.2",
-          "date": "2026-11-26T19:39:30Z",
+          "buildVersion": "124114",
+          "date": "2026-12-09",
           "localizedDescription": "The most recent stable loader, currently discord-355.0-ios and discord-355.10-android-loader-1.13.0.",
           "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
           "size": 85561973,
-          "minOSVersion": "16.0"
+          "minOSVersion": "16.0",
+          "buildNumber": "124114"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/images/icons.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/images/plugins.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/images/themes.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "UTM",
@@ -7747,6 +8576,42 @@
       ]
     },
     {
+      "name": "Yattee",
+      "bundleIdentifier": "stream.yattee.app",
+      "developerName": "Yattee contributors",
+      "subtitle": "开源视频客户端",
+      "localizedDescription": "连接兼容的视频前端服务观看影片；功能取决于配置的服务实例。\n\n上游项目：https://github.com/yattee/yattee",
+      "iconURL": "https://github.com/yattee.png",
+      "tintColor": "#953BCE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-10-31T19:49:09Z",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa",
+          "size": 39795855,
+          "localizedDescription": "## What's Changed\n\n### Bug fixes\n* Log and alert when hardware decoding falls back to software mid-playback\n* Reload the avfoundation audio output when it restarts while paused\n* Keep the display link paused while the app is in the background\n* Open SwiftData and TipKit stores after didFinishLaunching on iOS",
+          "minOSVersion": "18.0",
+          "buildVersion": "278",
+          "buildNumber": "278"
+        },
+        {
+          "version": "1.5.2",
+          "date": "2026-04-18T17:56:14Z",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/1.5.2-257/Yattee-1.5.2-iOS.ipa",
+          "size": 26740047,
+          "buildVersion": "257",
+          "buildNumber": "257",
+          "localizedDescription": "## Build 257 (v1.5.2)\n\n## What's Changed\n* Fixed Finnish, Indonesian, Korean, Dutch and Swedish translations\n\n### Dependencies\n* Update dependencies\n\n## Previous builds\n\n## Build 241\n\n### iOS Fixes\n* Fix menu text disappearing in navigation headers and playback settings\n* Fix fullscreen gesture collision with notification center by adding 60pt safe zone at top\n* Fix comments scrolling issue - comments at bottom of video details view are now fully accessible\n* Restrict orientation locking to iPhone only (hide on iPad)\n\n### tvOS Fixes\n* Improve controls overlay with single-press menus for qualit",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "YouProEXTRA",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "alibusut",
@@ -8067,27 +8932,27 @@
       "category": "photo-video",
       "versions": [
         {
-          "version": "5.0.0",
-          "date": "2026-12-17T22:11:16Z",
-          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v5.0.0/LucidaRebuild-ios-5.0.0-unsigned.ipa",
-          "size": 3461299,
-          "localizedDescription": "# 5.0.0 更新说明（iOS，build 62）\n\n## 方案与取景器\n- 在「设置 → 个人方案」分类，点方案可用当前取景设置本机封面、分享配方卡片与 JSON、导出带皮肤和 LUT 的完整 .pack.json。完整包包含自定义素材，仅分享有权分发的素材。封面不外传。旧方案缺少非核心参数时按默认值补齐。\n- 在取景器右上「方案」左右滑动切换，点开可撤销上次应用、查看输出规格和估算等效焦距、切换发热时的帧率策略。可添加并拖动快门、翻转、调色盘、手电筒浮钮。\n- 新增设置搜索。首次引导可实时预览画幅、网格、水平仪和实况标识的示意图，无需提前获取相机权限。\n- 双击主画面翻转镜头，双击双摄小窗仍调整大小。横持时部分按钮和参数跟随转向。主相机使用 iOS 17.2 起支持的系统拍摄事件，短按音量键或兼容的相机控制键触发快门，照片模式长按智能选帧。具体按键由系统和机型决定。\n- iOS 16 及以上提供 3 个桌面与锁屏小组件入口。在个人方案中先绑定入口编号，再添加相应小组件。锁屏进入可能需要解锁。\n\n## 拍摄与保存\n- 专业模式保留对焦峰值、斑马纹、亮度与 RGB 直方图、包围曝光、RAW。支持的机型可另选 Apple ProRAW。增加等效焦距估算，支持系统几何畸变校正的主相机镜头自动启用。\n- 专业模式选择 JPEG，关闭间隔与包围曝光，可拍三焦点独立照片或合成长曝光。柔水 ",
+          "version": "6.0.3",
+          "date": "2026-12-18T02:25:37Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v6.0.3/LucidaRebuild-ios-6.0.3-unsigned.ipa",
+          "size": 3680416,
+          "localizedDescription": "# 6.0.3 更新说明（iOS，build 66）\n\n## 实况翻页短预览\n\n- 在全屏相册里，打开或翻到一张实况照片后，默认静音播放拍照帧前后各 0.5 秒。比如一张 3 秒实况的拍照帧在 1.5 秒处，预览区间就是第 1 秒到第 2 秒。\n- 轻点橙黄色「实况」标记，或按住照片，仍可完整播放。下载时点过标记，加载完成后会直接完整播放。快速连续翻页时只预览停下来的那张。\n- 前往「设置 → 拍摄工作室 → 快门与操作 → 实况翻页预览」可选择居中 1 秒、居中 1.5 秒、系统短预览、完整播放或关闭。选择会随个人方案保存。原有拍摄时长、帧率、音频和调色设置不变。\n\n## 预览规则\n\n- 优先读取实况视频中的静帧时间标记。标记缺失或无效时取视频中点。遇到靠近开头或结尾的拍照帧会把预览区间移入有效范围，居中预览最多播放短片时长的 75%。\n- 只为当前页临时读取已加载实况的本地视频资源，不修改原片，不另存到相册。找不到配对资源、临时数据超过 64 MiB 或准备超时时，使用苹果的静音短预览。关闭系统视频自动播放或启用「减弱动态效果」时仍支持手动播放。\n- [苹果实况照片说明](https://support.apple.com/zh-cn/104966)给出的前后各 1.5 秒是拍摄时长。[系统短预览接口](https://developer.apple.com/documenta",
           "minOSVersion": "15.0"
         },
         {
-          "version": "4.4.0",
-          "date": "2026-12-17T18:04:21Z",
-          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.4.0/LucidaRebuild-ios-4.4.0-unsigned.ipa",
-          "size": 3280015,
-          "localizedDescription": "# 4.4.0 更新说明（iOS，build 61）\n\n## 首次使用引导\n\n- 首次安装打开澄影时，可以选择日常拍摄、流畅运动或高清细节，再设置画幅、照片格式、网格线、水平仪、实况和界面风格。相机和麦克风权限在进入相机时申请。\n- 每一步右上角都能「跳过」。只有点「保存并开始拍摄」才会写入本轮选择，跳过使用默认设置。已完成或跳过后，正常启动和覆盖升级不再显示。\n- 旧版用户通过本机设置或运行记录识别。彻底删除应用和数据后重新安装会再次引导。iOS 的「卸载 App」会保留数据，重新安装后也会保留引导状态。\n- 已有方案的用户可以在引导首页直接导入 JSON，选择「保存并应用」后进入相机。\n\n## 个人方案\n\n- 进入「设置 → 个人方案」可保存多套具名方案。点选方案可以应用、更新、重命名、导出 JSON 或删除。删除方案不改变当前相机设置。\n- 可直接导出当前设置，或从「文件」选择澄影 JSON。导入前检查格式、大小、设置范围和排列顺序，并预览主要拍摄规格。同名方案会自动另存，支持「仅保存」和「保存并应用」。\n- 方案包含拍摄规格、单摄与双摄配置、实况、取景辅助、前后摄调色、滤镜、电影强度、防抖、锐化、外观、面板与调色盘顺序，以及已保存的兼容专业预设。应用含专业预设的方案会替换本机专业预设。\n- JSON 不包含照片、视频、日志、权限、更新地址或引导状态。自定义皮肤和 LUT 只",
+          "version": "6.0.2",
+          "date": "2026-12-18T02:10:58Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v6.0.2/LucidaRebuild-ios-6.0.2-unsigned.ipa",
+          "size": 3662406,
+          "localizedDescription": "# 6.0.2 更新说明（iOS，build 65）\n\n## 调色盘\n- 保留原有底色、调色板、质感、颗粒、前后摄独立调节和原有重置按钮。相机调色面板右上角新增「高级」，可叠加 HSL、曲线、参考照片色彩、胶片和细节调节。高级调色作用于整幅合成画面。\n- 「清空高级调色」只还原高级参数。取消会放弃此次高级修改。相册里的高级调色入口仍在调色盘的「更多」中。\n\n## 实况播放\n- 打开一张实况照片，轻点左上角的橙黄色实况图标或文字，即可从头播放。翻到实况时仍自动播一次，也可以长按画面播放。缩略图的实况标记同步改为橙黄色。\n- 在「设置 → 拍摄工作室 → 快门与操作 → 实况标记位置」可选左上、顶部居中、右上、工具栏上方或居中带长按提示。加载失败可以点标记重试，快速翻页时只播放当前页。\n\n## 玻璃材质\n- 默认沿用系统优先，iOS 26 使用系统液态玻璃，较旧系统使用系统毛玻璃。\n- 使用液态玻璃界面风格时，可在「拍摄工作室 → 玻璃材质 → 玻璃效果」选择「经典折射 · 5.0」，恢复取景控件和设置页标题的经典效果。只在本机处理，系统降低透明度设置优先。位置和玻璃选项可保存到个人方案。\n\n## 安装和验证\n- 从 Assets 下载未签名 IPA 或工程源码 ZIP。安装前主程序和小组件需要签名。建议先导出个人方案。\n- 真机待验项目包括基础预设前后对比、单独清空高级参数、iClo",
           "minOSVersion": "15.0"
         },
         {
-          "version": "4.3.1",
-          "date": "2026-12-17T16:46:36Z",
-          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v4.3.1/LucidaRebuild-ios-4.3.1-unsigned.ipa",
-          "size": 3202577,
-          "localizedDescription": "# 4.3.1 更新说明（iOS，build 60）\n\n## 专业模式\n\n- 取景区右上角新增常驻「重置」。清除手动曝光、焦点、白平衡、变焦、辅助叠层、间隔和包围拍摄等设置，已保存的预设保留。\n- 修复手动白平衡偏绿。按相机实际白平衡增益换算色温与色调，对焦和白平衡可分别恢复自动。切换曝光档位不再同时锁定对焦和白平衡。\n- P 使用自动曝光，EV 调补偿，S 固定快门并依据测光调整 ISO，M 手调快门和 ISO。滑块按设备范围和档位启用。新增中央和点按取景测光，调整预设恢复、格式限制及 120 fps 模式切换。\n\n## 360° 全景\n\n- 取景圆圈平滑跟随，相机实际拍摄方向独立记录。降低手抖造成的跳动，收紧自动快门的稳定条件。\n- 拼接前对重叠区域做纹理匹配，联合校正各张照片的角度。天顶和天底只融合一次。排除极暗及过曝像素对曝光匹配的干扰，颜色冲突明显的区域优先保留较居中的画面，减少双影。\n- 高质量拼接需要更多时间。近距离物体、移动人物和大面积白墙仍可能错位。建议尽量绕镜头中心转动，保持拍摄位置不变。\n\n## 界面和相册\n\n- 更新说明改为分段滚动列表，标题和操作按钮固定。移除玻璃透明度、折射强度和宽度调节，支持的系统优先使用苹果原生液态玻璃。\n- 移除多功能面板的「空间重构」「AI 扩图」和相册底栏的立方体按钮。相册「更多」里的扩图工具保留。\n- 模型下载显示进度条、百分",
+          "version": "6.0.1",
+          "date": "2026-12-18T00:19:29Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v6.0.1/LucidaRebuild-ios-6.0.1-unsigned.ipa",
+          "size": 3644050,
+          "localizedDescription": "# 6.0.1 更新说明（iOS，build 64）\n\n## 本次修正\n- 清理旧的液态玻璃取景采样和设置页截图代码。原生玻璃按键由 UIKit 提供按压反馈，避免与手动拉伸叠加。材质预览提示当前系统与界面风格可用的选项。\n- 降低透明度时取景按钮改用深色背景。减弱动效时减少波浪、面板展开及快门动画，保留系统返回方式。极简取景可双指轻点恢复，也可用旁白的快门自定义操作退出。\n- 左手模式镜像排列底部工具和默认浮钮，手动位置在旋转和切换设备时限制在取景区内。保留手动设置，避免布局突然改变。\n- 修正快门前时长改变后实况进度显示不准。方案作品相册显示独立标题，不再显示与该方案无关的导入入口。\n\n## 包含 6.0.0 的主要功能\n\n## 取景与个人方案\n- 保留原有取景布局。在「设置 → 拍摄工作室」或取景器右上角「方案 → 拍摄工作室」中预览并选择快门颜色、形状、尺寸、左右手、触觉和简化动效。支持工具显隐、已有的工具排序及四个浮动按钮位置。极简取景时双指轻点恢复。\n- iOS 26 的液态玻璃使用系统 UIGlassEffect，旧系统使用 UIBlurEffect。色调、材质厚度按系统能力生效，高光跟随默认关闭。折射和模糊半径由系统控制，保留系统返回手势与转场。\n- 个人方案支持导出参数二维码，在左上角从相册选择二维码，校验后再决定是否应用。可用 JSON 或完整包分享较大的方案和",
           "minOSVersion": "15.0"
         }
       ]

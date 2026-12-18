@@ -1,19 +1,262 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 212 个，按更新频率分成 5 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 235 个，按更新频率分成 5 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
-    "me.oatmealdome.DolphiniOS-njb-patreon-beta",
-    "me.rrmm.douduo",
-    "com.guomu.huangguo",
-    "io.github.ccch1mneyyy.dshgo",
-    "com.iky.dsmgr"
+    "ani.aayush262.dartotsu",
+    "net.sourceloc.DebToIPA",
+    "com.rileytestut.Delta",
+    "com.ahmedbafkir.dlipa",
+    "com.naine.doer"
   ],
   "apps": [
+    {
+      "name": "Dartotsu",
+      "bundleIdentifier": "ani.aayush262.dartotsu",
+      "developerName": "aayush2622",
+      "subtitle": "动漫追踪与观看",
+      "localizedDescription": "Dartotsu 是开源的动漫管理与观看客户端，通过 AniList 同步追番进度，支持在线观看、下载离线、记录已看集数与评分。跨 iOS、Android 与桌面端。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp",
+      "tintColor": "#5E23BC",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-11-24T18:50:07Z",
+          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.2/Dartotsu-iOS-v1.2.2.ipa",
+          "size": 88947089,
+          "localizedDescription": "### 🎉 New Features\n* [7a7659c7](https://github.com/aayush2622/Dartotsu/commit/7a7659c7): feat: custom download amount and bulk select in the episode and chapter list\n* [a06bdbd4](https://github.com/aayush2622/Dartotsu/commit/a06bdbd4): feat: animated SVGs play in a web view layer so SMIL, CSS animations and external images work\n* [f6933146](https://github.com/aayush2622/Dartotsu/commit/f6933146): feat(mangabaka): add recommended section to home layout (#193)\n* [9e8a9275](https://github.com/aayush2622/Dartotsu/commit/9e8a9275): feat: Simkl home rows split into anime and movies & series, restore",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.2.1",
+          "date": "2026-11-10T09:17:52Z",
+          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.1/Dartotsu-iOS-v1.2.1.ipa",
+          "size": 86846398,
+          "localizedDescription": "### 🎉 New Features\n* [4ac32da0](https://github.com/aayush2622/Dartotsu/commit/4ac32da0): feat: editable keyboard shortcuts for the app, player and reader with a settings screen and per group switches\n* [51b1a2d7](https://github.com/aayush2622/Dartotsu/commit/51b1a2d7): feat: community lists, disable skips, hoster grouping, Simkl movies & series mode\n* [5d387f41](https://github.com/aayush2622/Dartotsu/commit/5d387f41): feat: add Anime-Planet service, private-aware list sync and prequel/sequel cards\n* [5a5a3731](https://github.com/aayush2622/Dartotsu/commit/5a5a3731): feat: finished videos move ",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-10-31T20:23:41Z",
+          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.0/Dartotsu-iOS-v1.2.0.ipa",
+          "size": 86452665,
+          "localizedDescription": "### 🎉 New Features\n* [b47c79f8](https://github.com/aayush2622/Dartotsu/commit/b47c79f8): feat: installing an extension manager lists the Java runtime, core and manager as steps, and the runtime is an addon\n* [5333f288](https://github.com/aayush2622/Dartotsu/commit/5333f288): feat: the image sheet shows the file size of the page or image\n* [8554063c](https://github.com/aayush2622/Dartotsu/commit/8554063c): feat: a clearance is only sent with the user agent that earned it, the source settings sheet shows why a Cloudflare check failed, and the extension installer sheet shows progress, errors and ",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/anime.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/manga.webp"
+      ]
+    },
+    {
+      "name": "DebToIPA",
+      "bundleIdentifier": "net.sourceloc.DebToIPA",
+      "developerName": "sourcelocation",
+      "subtitle": "安装包格式转换",
+      "localizedDescription": "将兼容的 Debian 软件包转换为 IPA，供检查和整理软件包使用。\n\n上游项目：https://github.com/sourcelocation/DebToIPA",
+      "iconURL": "https://github.com/sourcelocation.png",
+      "tintColor": "#2C8BC3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2022-10-18T21:37:30Z",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.1.1/DebToIPA-1.1.1.ipa",
+          "size": 1238055,
+          "localizedDescription": "- Parallel conversion support (#10)\r\n- .ipa files are now saved to app storage. They will be stored and ready to be shared until manually removed.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2022-10-15T15:02:32Z",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.0.2/DebToIPA-1.0.2.ipa",
+          "size": 2014426,
+          "localizedDescription": "- Add support for symbolic links #5 \r\n- More helpful error & info messages",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "1.0",
+          "date": "2022-10-15T10:20:19Z",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.0/DebToIPA-1.0.1.ipa",
+          "size": 2025694,
+          "localizedDescription": "- Added support for bzip2 and xz archives, so more apps are now supported\r\n- Added progress label to indicate at what stage the app is currently on\r\n- New switch to toggle cleanup on and off\r\n\r\nHappy hacking!",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Delta",
+      "bundleIdentifier": "com.rileytestut.Delta",
+      "developerName": "Riley Testut",
+      "subtitle": "全能复古游戏模拟器",
+      "localizedDescription": "GBA4iOS 的后继者，一个应用内支持 GBA、Nintendo DS、SNES、N64、Genesis 等多款主机的游戏模拟，支持即时存档、金手指、外接手柄与云同步。",
+      "iconURL": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
+      "tintColor": "#A1D435",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "buildVersion": "178",
+          "date": "2026-10-22T09:00:00-04:00",
+          "localizedDescription": "iPhone Duo\n• Delta unfolds in all new ways to take full advantage of iPhone Duo\n• Optimized controller skins for every pose in both portrait and landscape\n• Supports Split View multitasking with other apps\n• Folding Duo puts DS games to sleep, just like closing the lid of a real DS\n\nSega Genesis\n• Delta does what Nintendon’t!\n• Sega Genesis games are now playable in Delta\n• New controller skins for iPhone and iPad recreate the classic Genesis controller look\n• Built-in support for Action Replay and GameGenie cheats\n\nLiquid Glass UI\n• Fresh new UI designed from the ground up for Liquid Glass\n• ",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/2_0_1.ipa",
+          "size": 207457043,
+          "minOSVersion": "17.4",
+          "buildNumber": "178"
+        },
+        {
+          "version": "1.7.1",
+          "buildVersion": "139",
+          "date": "2025-04-08T14:00:00-05:00",
+          "localizedDescription": "This update fixes compatibility with certain N64 games.\n\nPREVIOUS UPDATE\n\nNEW\n\nOnline Multiplayer\n• Play online-compatible Nintendo DS games with friends around the world!\n• Connect via community Nintendo WFC servers\n• Choose one of the default servers (Wiimmfi, WiiLink WFC, or AltWFC), or provide a custom DNS\n\nUpdated N64 Core\n• Uses OpenGL ES 3.0 to render games\n• Fixes many graphical issues (e.g. black textures)\n• Optionally switch back to OpenGL ES 2.0 on per-game basis\n• Custom resolutions by editing `mupen64plus.cfg` file\n• Custom texture packs via Mupen64Plus `hires_texture` directory\n\n",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/1_7_1.ipa",
+          "size": 196023694,
+          "minOSVersion": "14.0",
+          "buildNumber": "139"
+        },
+        {
+          "version": "1.7",
+          "buildVersion": "137",
+          "date": "2025-03-31T12:00:00-05:00",
+          "localizedDescription": "NEW\n\nOnline Multiplayer\n• Play online-compatible Nintendo DS games with friends around the world!\n• Connect via community Nintendo WFC servers\n• Choose one of the default servers (Wiimmfi, WiiLink WFC, or AltWFC), or provide a custom DNS\n\nUpdated N64 Core\n• Uses OpenGL ES 3.0 to render games\n• Fixes many graphical issues (e.g. black textures)\n• Optionally switch back to OpenGL ES 2.0 on per-game basis\n• Custom resolutions by editing `mupen64plus.cfg` file\n• Custom texture packs via Mupen64Plus `hires_texture` directory\n\nGame Screenshots (thanks Chris Rittenhouse!)\n• New pause menu option to ta",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/1_7.ipa",
+          "size": 196022883,
+          "minOSVersion": "14.0",
+          "buildNumber": "137"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "get-task-allow"
+          },
+          {
+            "name": "com.apple.developer.game-center"
+          }
+        ],
+        "privacy": [
+          {
+            "name": "Microphone",
+            "usageDescription": "Delta uses your microphone to emulate the Nintendo DS microphone."
+          },
+          {
+            "name": "LocalNetwork",
+            "usageDescription": "Delta uses the local network to communicate with AltServer and enable JIT."
+          },
+          {
+            "name": "PhotoLibrary",
+            "usageDescription": "Allows Delta to use images from your Photo Library as game artwork."
+          }
+        ]
+      },
+      "screenshots": [
+        "https://user-images.githubusercontent.com/705880/277049094-8458028c-92e0-4e73-99de-5dd865b76487.PNG",
+        "https://user-images.githubusercontent.com/705880/277049686-975b9d37-140a-481e-8668-765acdd1dedb.PNG",
+        {
+          "imageURL": "https://user-images.githubusercontent.com/705880/277049716-5d043eac-4cf2-46c9-8dfe-daefc40d0325.PNG",
+          "width": 2556,
+          "height": 1179
+        },
+        "https://user-images.githubusercontent.com/705880/277049074-15aabbaf-58f3-4609-b578-60ac7539ced0.PNG",
+        "https://user-images.githubusercontent.com/705880/277049050-e0d90f06-1f38-4736-8c1b-d41ec45d201b.PNG",
+        "https://user-images.githubusercontent.com/705880/277049040-a4dcc9d0-561d-4f1e-87cb-ff03e542a6d7.png"
+      ]
+    },
+    {
+      "name": "DLiPA",
+      "bundleIdentifier": "com.ahmedbafkir.dlipa",
+      "developerName": "Ahmed Bafkir",
+      "subtitle": "从 App Store 下载 IPA",
+      "localizedDescription": "受 ipatool 启发的 iOS 应用。用你自己的 Apple ID 登录，搜索 App Store、把任意应用下载成 IPA（含旧版本），并直接安装或分享，无需越狱。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/icon.webp",
+      "tintColor": "#2AC04D",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-08-03T08:46:29Z",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa",
+          "size": 534245,
+          "localizedDescription": "## What's Changed \r\n\r\n- Fixed authentication issues\r\n- Multi-language support (AI translations):\r\n  - Chinese, Simplified\r\n  - French\r\n  - German\r\n  - Hindi\r\n  - Indonesian\r\n  - Italian\r\n  - Japanese\r\n  - Korean\r\n  - Russian\r\n  - Spanish\r\n  - Turkish\r\n  - Vietnamese\r\n\r\n## Support the app ♡\r\nIf you find this project useful, I would be very grateful for your support in its continuation and development.\r\n\r\n[![Support DLiPA](https://img.shields.io/badge/PayPal-Support_DLiPA-blue?logo=paypal)](https://www.paypal.com/ncp/payment/RLKKWBYSKSPVU)",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.3",
+          "date": "2026-06-17T01:22:52Z",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.3/DLiPA_v1.3.ipa",
+          "size": 479107,
+          "localizedDescription": "## What's Changed\r\n\r\n### New Feature\r\n- Ability to download a specific version of any app using the Version ID.\r\n- Access your last 15 searches instantly just by tapping the search bar for quick navigation.\r\n\r\n### Fixes\r\n- Resolved the login issue.\r\n- Resolved the \"An unknown error occurred\" issue when downloading certain popular apps, including Google and Microsoft apps and others.\r\n- Fixed an issue that caused the app to crash when searching after setting a search limit.\r\n- Fixed a bug where downloaded data was not automatically deleted when selecting \"Delete account with files\".\r\n\r\n### Impr",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.2",
+          "date": "2026-02-22T21:04:04Z",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.2/DLiPA_v1.2.ipa",
+          "size": 471971,
+          "localizedDescription": "### What's Changed\r\n\r\n- Fixed login issue.\r\n- Fixed other general issues.",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/search.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/versions.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/downloads.webp"
+      ]
+    },
+    {
+      "name": "Doer",
+      "bundleIdentifier": "com.naine.doer",
+      "developerName": "moliango",
+      "subtitle": "Linux.do 原生客户端",
+      "localizedDescription": "Linux.do 论坛的原生 iOS 客户端，UIKit 与 Swift 编写，主应用不使用 SwiftUI。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
+      "tintColor": "#D39326",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.8.8.1",
+          "date": "2026-11-17T09:01:54Z",
+          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8.1/doer-unsigned.ipa",
+          "size": 28504713,
+          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.8...v1.8.8.1",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.8.8",
+          "date": "2026-11-16T07:28:33Z",
+          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8/doer-unsigned.ipa",
+          "size": 28479268,
+          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.7.1...v1.8.8",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.8.7.1",
+          "date": "2026-11-16T02:41:22Z",
+          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.7.1/doer-unsigned.ipa",
+          "size": 28438599,
+          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.7...v1.8.7.1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/me.webp"
+      ]
+    },
     {
       "name": "DolphiniOS",
       "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
@@ -245,6 +488,14 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.0.4",
+          "date": "2026-12-18T00:11:13Z",
+          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa",
+          "size": 37094188,
+          "localizedDescription": "**Player-facing**:\r\n\r\n* **Added**: Infinite Epona stamina cheat. ([PR](https://github.com/TwilitRealm/dusklight/pull/2644))\r\n* **Added**: Setting to disable hit stun freeze frames ([PR](https://github.com/TwilitRealm/dusklight/pull/2697))\r\n* **Added**: Setting to disable culling objects by distance ([Commit](https://github.com/TwilitRealm/dusklight/commit/cc279a3f3098c91caedced0031e3462bdfa2373b))\r\n* **Fixed**: Crash when entering Malo Mart after completing the side-quest ([PR](https://github.com/TwilitRealm/dusklight/pull/2867))\r\n* **Fixed**: Crash for people in certain time zones. ([PR](http",
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "2.0.3",
           "date": "2026-09-30T07:06:44Z",
           "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-ios-arm64.ipa",
@@ -258,14 +509,6 @@
           "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.2/Dusklight-v2.0.2-ios-arm64.ipa",
           "size": 37085037,
           "localizedDescription": "**What's new:**\r\n\r\n* **Added:** Save Manager can now import saves between different regions, and between GC/Wii. ([#2529](https://github.com/TwilitRealm/dusklight/pull/2529), [`97ca92a056`](https://github.com/TwilitRealm/dusklight/commit/97ca92a056d1499d4183e78f9c9e74f863e1ef2f))\r\n* **Added:** Speedrun Mode now displays enabled mods. ([`7b917f20d1`](https://github.com/TwilitRealm/dusklight/commit/7b917f20d19acaace0f0b9421d5b5115328aa9ba))\r\n* **Fixed:** Mouse buttons not working for Custom Action Bindings, such as First Person. ([`3a1b863dc6`](https://github.com/TwilitRealm/dusklight/commit/3a1",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-09-20T00:36:12Z",
-          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.1/Dusklight-v2.0.1-ios-arm64.ipa",
-          "size": 37057767,
-          "localizedDescription": "Thank you all for the incredible response to our v2 release! 24 hours later, we already have **18 mods** on our [mod site](https://twilitrealm.dev/mods/), and that number is growing steadily. As with every big release, there's some bugs that slip through the cracks, and we've done our best to knock them out quick. Enjoy!\r\n\r\n**What's new:**\r\n\r\n* **Added:** Option to change a save's region when importing `.gci` or `.dusksave` files in Save Manager. ([`422d7bb1b6`](https://github.com/TwilitRealm/dusklight/commit/422d7bb1b6c8d973cccf8b3d0b226a57ac3cc8c7))\r\n* **Fixed:** Restored \"Show Shader Compil",
           "minOSVersion": "14.0"
         }
       ],
@@ -750,6 +993,58 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Player.webp"
       ]
+    },
+    {
+      "name": "Flectar Mail",
+      "bundleIdentifier": "com.flectar.mail",
+      "developerName": "Flectar",
+      "subtitle": "邮件客户端测试版",
+      "localizedDescription": "Flectar 的 iOS 邮件客户端预览版。用于实际邮箱前请核对上游支持和隐私说明。\n\n上游项目：https://github.com/flectar/mail",
+      "iconURL": "https://github.com/flectar.png",
+      "tintColor": "#38C133",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-03T22:38:06Z",
+          "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
+          "size": 50212147,
+          "localizedDescription": "Beta 1 is the first beta of Flectar Mail. It brings Flectar Mail Sync to keep your setup the same on every device, tabs and windows for everything you have open, a far more capable composer, rules, search, translation and opt-in AI, new platforms, and fixes for the security issues described below.\n\nThis release includes 2,173 commits since alpha 7. Here are the changes you'll notice most.\n\n## Your setup on every device\n\n- **Flectar Mail Sync.** Keep your accounts, preferences, templates, snoozes and reply reminders the same on all your devices. Everything is end-to-end encrypted, so not even F",
+          "minOSVersion": "17.0",
+          "buildVersion": "1001001",
+          "buildNumber": "1001001"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "FullGram",
+      "bundleIdentifier": "com.shermanko.FullGram",
+      "developerName": "shermanko / FullGram",
+      "subtitle": "非官方 Telegram 客户端",
+      "localizedDescription": "FullGram 社区维护的 Telegram 客户端；登录前请考虑会话数据与账号安全。\n\n上游项目：https://github.com/shermanko/FullGram",
+      "iconURL": "https://github.com/shermanko.png",
+      "tintColor": "#2EC03D",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "13.3",
+          "buildVersion": "3861",
+          "date": "2026-12-05",
+          "localizedDescription": "FullGram 1.7.1 — обновление с исправлениями, сборка 3861.\n\n- Исправлена отмена загрузки миниатюр рамок при быстром переключении и прокрутке.\n- Сокращена повторная загрузка миниатюр эффектов профиля.\n- Убраны лишние обновления подсветки ника при повторной разметке интерфейса.\n- Таймер сна обновляется при смене минуты и завершении отсчёта вместо ежесекундного опроса.\n- Снижено потребление памяти при упаковке IPA и проверке артефакта сборки.\n\nСборка GitHub Actions и проверки исходников завершились успешно. Проверка на реальном iPhone не проводилась.\n\nСкачать FullGram 1.7.1 — IPA",
+          "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa",
+          "size": 83210313,
+          "minOSVersion": "15.0",
+          "buildNumber": "3861"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "GestaltEdit",
@@ -1444,10 +1739,10 @@
     {
       "name": "IPA Watch",
       "bundleIdentifier": "org.ipawatch.app",
-      "developerName": "ahalotaibi",
+      "developerName": "Amer Alotaibi",
       "subtitle": "侧载应用更新追踪",
       "localizedDescription": "追踪 GitHub 上侧载 iOS 应用的发行更新，在 iPhone 上查看新版提醒。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/main/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#2934CB",
       "category": "utilities",
       "versions": [
@@ -1457,7 +1752,9 @@
           "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
           "size": 6921220,
           "localizedDescription": "## What's New\nGeneral fixes and improvements.\n\n## الجديد\nإصلاحات عامة وتحسينات.",
-          "minOSVersion": "16.0"
+          "minOSVersion": "16.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
         },
         {
           "version": "1.3.5",
@@ -1473,11 +1770,13 @@
           "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
           "size": 6591045,
           "localizedDescription": "- **Your Photo:** use a picture from your library as the backdrop, with light or dark glass. Pictures stay on your device.\n- Glass counters and My Apps/Sources in every theme. Aurora color choices now recolor the scene, and Lighthouse is the starting theme for new installs.\n- A clearer theme chooser and a floating Add menu that keeps search and results in place.\n- Check All shows progress and verified completion, and highlights newly found updates.\n\nThe IPA is unsigned and must be signed before installation. To keep your tracked apps and settings, install over your existing copy using the same",
-          "minOSVersion": "16.0",
-          "buildVersion": "90",
-          "buildNumber": "90"
+          "minOSVersion": "16.0"
         }
-      ]
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "iPadn",
@@ -1660,6 +1959,32 @@
       ]
     },
     {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "iSH contributors",
+      "subtitle": "Alpine Linux 终端",
+      "localizedDescription": "通过用户态 x86 模拟提供 Alpine Linux 命令行。\n\n上游项目：https://github.com/ish-app/ish",
+      "iconURL": "https://github.com/ish-app.png",
+      "tintColor": "#2DA9B7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.3",
+          "buildVersion": "813",
+          "date": "2026-08-22",
+          "localizedDescription": "🧪 预发布 builds/813（2026-08-22）\n\nAutomated daily build",
+          "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
+          "size": 4602446,
+          "minOSVersion": "11.0",
+          "buildNumber": "813"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "iTorrent",
       "bundleIdentifier": "com.xitrix.iTorrent2",
       "developerName": "XITRIX",
@@ -1704,317 +2029,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/detail.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/player.webp"
-      ]
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "多源短剧与视频聚合播放器",
-      "localizedDescription": "i短剧 是一款免费开源的 iOS 聚合播放器，一个 App 里看短剧、视频、漫画，也能浏览 Telegram 频道内容。SwiftUI 编写，通过 QuickJS 插件沙箱接入各类内容源，播放内核为 AetherEngine（自带 FFmpeg、dav1d 等解码组件）。项目以 GPL-3.0 开源，作者明确禁止任何形式的付费分发与售卖。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
-      "tintColor": "#8E2DB7",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.0.36",
-          "date": "2026-12-16T11:47:10Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-          "size": 55789135,
-          "localizedDescription": "### 更新内容\n\n- **全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）**：\n  - iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 `User-Agent` 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n  - Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n  - Desktop（Rust）：在插件运行时 `http.fetch` 中补齐 Cloudflare 挑战页检测与 `E_CF_REQUIRED` 结构化错误透传，统一三端验证触发行为。\n- **修复 PC 与 Android 自动连播重复播放同一集的问题**：\n  - PC 端恢复 `mpv` `keep-open=yes` 确保 `stream.completed` 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。",
-          "minOSVersion": "16.0",
-          "buildVersion": "37",
-          "buildNumber": "37"
-        },
-        {
-          "version": "1.0.35",
-          "date": "2026-12-16T09:15:43Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
-          "size": 55745077,
-          "localizedDescription": "### 更新内容\n\n- **全三端原生支持 `type: \"live\"` 直播插件（iOS / Android 含 TV / Desktop）**：\n  - 将已启用的 `type: \"live\"` 插件纳入首页来源、发现/分类、搜索及 Android TV 片源与分组，同时排除出点播「换源」流程。\n  - 兼容带完整 `detail` 频道列表与省略 `detail` 直出播放的直播插件；播放直播插件时自动进入直播态（锁定 `1.0×` 倍速、禁用自动连播队列/跳过片头/断点续播与进度条，保留频道抽屉与线路切换）。\n- **三端滑动卡顿专项优化与 iOS 26/27 底栏返回修复**：\n  - 修复 iOS 26/27 滚动收起原生液态玻璃底栏后进入二级页返回、底栏展开卡死不再随滚动收起的问题（返回稳定后与首次触控自动重装 `tabBarMinimizeBehavior` 并重绑纵向 `UIScrollView`）。\n  - iOS 隔离 `HomeView` 顶栏收起状态、修复 KVO 异步回弹竞态、拆分后台听书/歌词时钟避免打断根树、移除短剧切集主线程 `drawHierarchy` 与重复 `AVAudioSession` IPC、限制插件封面反条纹并发；Android 消除双层全屏离屏玻璃捕获并补齐 Coil 磁盘缓存、反条纹下采样与 Compose 稳定模型配置；PC ",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.34",
-          "date": "2026-12-15T12:42:01Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
-          "size": 55438470,
-          "localizedDescription": "### 更新内容\n\n- **iOS 26/27 顶栏与原生液态玻璃底栏同步修复**：\n  - 修复 `HomeTabBarScrollBinder` / `TopBarScrollCollapseObserver` 重绑滚动视图时状态归零失步导致顶栏偶发卡死隐藏的问题，并将上滑展开阈值对齐原生底栏、增加停滚自动吸附与全链路底栏展开联动（二级页返回、点击收起态 Dock、音乐迷你条展开、回顶等均同步展开顶栏）。\n  - 消除 iOS 26/27 透明安全区占位触发的系统 `UIScrollEdgeEffect` 雾化横带（修复播放音乐时迷你条与底栏之间的发白截断条及顶栏收起后的状态栏模糊重影），并动态提升带音乐/听书迷你条时的底部可滚留白。\n- **插件详情二级列表真分页与上限放开（iOS / Android / Desktop）**：\n  - 将 `detail({ mode: \"list\", items })` 单页条目上限由写死的 `120` 条放宽至 `2000` 条，解决超 120 部作品的合集/标签详情被截断的问题。\n  - 新增真分页支持：请求透传 `page` 与可选游标 `cursor`，返回解析 `hasMore`、`total` / `totalCount`、`nextPage` 与 `nextCursor` / `cursor`，跨页自动去重并内置零新增防死循",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/01-home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/02-channels.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/04-detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/05-player.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/07-danmaku.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/08-plugins.webp"
-      ]
-    },
-    {
-      "name": "Jasmine",
-      "bundleIdentifier": "opensource.jasmine",
-      "developerName": "ComicSparks",
-      "subtitle": "JM 漫画全平台客户端",
-      "localizedDescription": "Jasmine 是 JM 漫画的第三方全平台客户端，支持 iOS、macOS、Android、Windows 与 Linux。浏览、搜索、下载离线阅读，中文界面，开源免费。未签名 IPA，需自签安装。",
-      "iconURL": "https://raw.githubusercontent.com/ComicSparks/jasmine/master/images/ic.png",
-      "tintColor": "#A1B530",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.8.2",
-          "date": "2026-12-14T20:34:17Z",
-          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.8.2/jasmine-v1.8.2-nosign.ipa",
-          "size": 18103532,
-          "localizedDescription": "## 这次是强制更新, 因为通信协议变了, 不更新就无法使用。如果是从较旧的版本升级上来, 安装后请更换或者刷新一下分流。\r\n\r\n更新内容: \r\n1. 升级了通信协议, 解决了不能登录的问题\r\n2. 增加了发电方式\r\n3. 图片超分\r\n4. 修复了删除单个浏览记录之后不能再次进入该漫画的问题\r\n5. 修复了软件体积越用越大\r\n\r\n分流都不行可以试试 手动输入分流 www.cdnhth.net  本不支持中日韩地区使用\r\n\r\n<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车, 显示不出来图片 分流用cdnhth 之后换别的漫画重试\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.8.1",
-          "date": "2026-12-14T09:28:21Z",
-          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.8.1/jasmine-v1.8.1-nosign.ipa",
-          "size": 18102704,
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.7.27",
-          "date": "2026-11-30T10:51:33Z",
-          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.7.27/jasmine-v1.7.27-nosign.ipa",
-          "size": 15453046,
-          "minOSVersion": "13.0",
-          "buildVersion": "54",
-          "buildNumber": "54"
-        }
-      ]
-    },
-    {
-      "name": "Jellume",
-      "bundleIdentifier": "app.altriayu.jellume",
-      "developerName": "Altria",
-      "subtitle": "Jellyfin 和 Emby 媒体库客户端",
-      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-      "tintColor": "#30BA34",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.25.2",
-          "date": "2026-12-17T13:29:21Z",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.25.2%2B141-ga5e20df3b204/Jellume-1.25.2-ios-unsigned.ipa",
-          "size": 22515473,
-          "buildVersion": "141",
-          "buildNumber": "141",
-          "localizedDescription": "## 用手机配置电视\n\n* 在 Android TV 或 Apple TV 上打开「设置 → 远程配置」。手机和电视连到同一个可信的局域网后，用手机扫码，核对六位配对码并在电视上确认。\n* 在手机上添加、测试和排序 Jellyfin 或 Emby 服务器，调整播放、字幕、弹幕等设置，保存后同步到电视。Apple TV 上的二维码、配对码和按钮也放大了。\n\n## 更新与播放\n\n* Android Direct 版可在「关于 → 检查更新」下载适合设备的安装包，校验通过后由系统提示安装。\n* 修复 Emby 缺少片长时无法从 Trakt 续播，以及起播时可能跳回服务器旧进度的问题。\n* 修复拖动进度条后仍重复请求旧视频片段的问题。正常播放时，如果服务器提前断开，播放器仍会尝试从断点续传。\n\n## 下载说明\n\nAndroid 设备通常选择 ARM64，仅支持 32 位 ARM 的设备请选择 ARMv7。iOS 的 IPA 未签名，安装前需自行签名。本页不含 tvOS 安装包。\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/compare/direct-v1.23.0%2B131-gd27e13a8f0e5...direct-v1.25.2%2B141-ga5e20df3b204",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.23.0",
-          "date": "2026-12-16T17:30:10Z",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.23.0%2B131-gd27e13a8f0e5/Jellume-1.23.0-ios-unsigned.ipa",
-          "size": 22365599,
-          "buildVersion": "131",
-          "buildNumber": "131",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.23.0+131-gd27e13a8f0e5",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.21.0",
-          "date": "2026-12-16T15:06:22Z",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.21.0%2B129-g51e1e3e524a6/Jellume-1.21.0-ios-unsigned.ipa",
-          "size": 22258298,
-          "buildVersion": "129",
-          "buildNumber": "129",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.21.0+129-g51e1e3e524a6",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
-      ]
-    },
-    {
-      "name": "JM Reader",
-      "bundleIdentifier": "com.denia.jmreader",
-      "developerName": "denia-dev",
-      "subtitle": "JMComic 阅读",
-      "localizedDescription": "JMComic 第三方阅读客户端（非官方）：简洁无广告。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/denia-dev/jmcomic-app/main/JMReader/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "#2FD4AE",
-      "category": "books",
-      "versions": [
-        {
-          "version": "2.37",
-          "date": "2026-12-15T04:36:53Z",
-          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.37/JMReader-unsigned.ipa",
-          "size": 3486230,
-          "localizedDescription": "- 修复收藏：登录失效时明确提示，不再点了没反应\n- 收藏加载提速并显示进度，最早收藏排序不再乱序\n- 收藏后立刻出现在收藏列表，切换收藏不再重复提交",
-          "minOSVersion": "16.0",
-          "buildVersion": "107",
-          "buildNumber": "107"
-        },
-        {
-          "version": "2.36",
-          "date": "2026-12-13T08:45:12Z",
-          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.36/JMReader-unsigned.ipa",
-          "size": 3459568,
-          "localizedDescription": "- 新增紳士漫畫源：首页可切换 JM / 紳士漫畫，收藏与历史独立保存\n- 紳士源支持分类、排行榜、换一批、搜索、标签\n- 每日签到卡改版：本周条显示，点开看整月\n- 更新提示显示更新内容\n- 以上同步到 Android 与网页版\n\niOS build 105 / Android vc35，网页版已同步上线。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.35",
-          "date": "2026-12-07T23:54:03Z",
-          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.35/JMReader-unsigned.ipa",
-          "size": 2720091,
-          "localizedDescription": "- 修复收藏排序：切到「最早收藏」时列表不动的问题\n- 屏蔽更干净：列表内容先检查再显示，不再先冒出来又消失\n- 以上修复同步到 Android 与网页版\n\niOS build 93 / Android vc29，网页版已同步上线。",
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "subtitle": "自定义规则追番",
-      "localizedDescription": "基于自定义规则的番剧采集应用，支持流媒体在线观看、弹幕与实时超分辨率。GPL-3.0 开源，需自行签名安装。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
-      "tintColor": "#37D42F",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-13T11:51:25Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-          "size": 30666036,
-          "localizedDescription": "- 现在追番页优先显示个人评分 (#2928) (@mority398)\r\n- 现在 windows 便携版支持自动更新 (#2437 #2744 #2881) (@liaman-li)\r\n- 新增 brotli 与 zstd 压缩流支持 (@Predidit)\r\n- 修复 Linux 平台的托盘功能 (@Predidit)\r\n- 修复倍速播放时弹幕缺失或重复的问题 (@Predidit)\r\n- 修复 Linux 平台部分视频源解析超时的问题 (@Predidit)\r\n- 修复部分使用站内代理地址的视频源无法播放的问题 (@koolcandy)",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "2.4.9",
-          "date": "2026-12-07T13:44:44Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
-          "size": 30514267,
-          "localizedDescription": "- 新增 android 平台计算着色器支持以加速超分辨率计算\r\n- 优化视频解析器",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "2.4.8",
-          "date": "2026-12-06T14:02:10Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
-          "size": 30473508,
-          "localizedDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题",
-          "minOSVersion": "13.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/timetable.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/details.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/selection.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/rules.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/rules_edit.webp"
-      ]
-    },
-    {
-      "name": "Kazumi-Swift",
-      "bundleIdentifier": "com.linkpass.kazumi",
-      "developerName": "LinkPass888",
-      "subtitle": "液态玻璃风追番客户端",
-      "localizedDescription": "基于自定义规则的番剧采集与在线观看客户端，原生 SwiftUI 实现，界面使用 iOS 26 的液态玻璃材质。内置 mpv 播放内核与 Anime4K 实时超分，支持弹弹play 弹幕、Bangumi 追番绑定、时间表、下载与 WebDAV 备份。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
-      "tintColor": "#CC3249",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "3.2.0",
-          "date": "2026-12-16T09:38:22Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
-          "size": 20629713,
-          "localizedDescription": "### 新增\n\n- Bangumi 加速拆成三项独立选线路：番剧条目（直连 / kazumi.fyi / agm.lat / chii.sarl）、时间表与榜单（直连 / kazumi.fyi）、搜索（直连 / agm.lat / chii.sarl），展开菜单显示各线路延迟。搜索、收藏榜与综合排名现在可以走公益镜像，默认 agm.lat；评论、开启 NSFW 后的搜索、受限条目与收藏同步仍直连官方\n- 强调色新增 11 种 iOS 系统配色（系统蓝、系统绿、系统靛蓝等）\n\n### 优化\n\n- 推荐页缓存跨线路兜底：换镜像或镜像拉不到时先用已有缓存顶上，不再整行消失；拉取失败时顶部横幅报错并可重新加载，提示更换镜像或检查网络\n- 加速菜单 60 秒内重复展开复用上次延迟结果，不再每次都发探测请求\n- 引导的欢迎与完成两屏重排为 iOS 原生欢迎页样式\n- 配色卡片三块改成实际在用的颜色：深色外观强调色、强调色淡底、浅色外观强调色\n\n### 修复\n\n- 修复菜单式按钮（如应用主题）切深浅色不实时变色、要退出重进才变\n- 修复深色模式下多处按钮白字盖浅色背景看不清\n- Bangumi 返回 403 时显示服务端给出的具体原因（如邮箱未验证），不再一律提示令牌被拒绝\n- 弹幕时钟硬对齐阈值随播放倍速缩放，倍速播放时弹幕不再频繁跳变对齐\n- 远程 m3u8 清单预取兼容 brotli / ",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.1.10",
-          "date": "2026-12-12T07:24:26Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
-          "size": 21486513,
-          "localizedDescription": "### 新增\n\n- 播放设置新增「手势设置」分组：双击快进/快退时长、双击播放/暂停、长按倍速播放、横向滑动调整进度、竖向滑动调音量和亮度都能单独开关，快进与倍速还多一个「关闭」档。默认行为不变，这些开关一并进入设置备份\n- 支持用 POST 等方式取播放列表的站点：这类 m3u8 拿不到可重放的地址，改为把内容存成临时列表再播放，起播和下载都能走通；规则 API 级别提升到 10\n- 下载分片改走后台会话：退到后台或锁屏时下载继续，单片停滞 60 秒才判超时重试\n\n### 优化\n\n- 播放页的弹幕设置、弹幕检索、投屏、一起看、播放信息改成右侧滑入的深色玻璃抽屉，与选集面板同一套观感；关闭按钮统一成右上角的 X，打开弹幕设置和弹幕检索不再自动暂停\n- 播放信息里的媒体地址移到顶部，点击即可复制\n- 弹幕输入改到键盘上方的附件栏，键盘弹起时画面不再缩小、不再被挤矮\n- 定时关闭到点后暂停并退出播放页，不再留在页面上\n- 推荐页刷新改成跟随季度和事件：热门番组每次冷启动拉一次最新清单，本季新番、综合排名与收藏榜进入新季度才重拉，不再按固定天数过期\n- 骨架屏只呼吸一次，并响应「减弱动态效果」，不再无限循环\n- 加载提示整块加阴影，纯白画面上也看得清\n- 轮播卡片的占位比例改回 2:3，与货架瓷砖一致\n- 横屏进出全屏改为点下立刻按目标尺寸重建一次，画面跟着转场连续放大，不再等转场落定后",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.1.9",
-          "date": "2026-12-08T09:08:42Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
-          "size": 21430046,
-          "localizedDescription": "### 新增\n\n- 新增多声道输出：片源带 5.1 / 7.1 声轨时保留原始声道布局，不再混成双声道。证书签名安装时把 bundle id（标识符）改为证书 id，或者直接用 AltStore 等自签，才能够使用耳机的空间音频\n\n### 优化\n\n- 超分辨率改用计算着色器，线条修复在相同档位下开销更低；效率档与质量档的含义不变\n- 重新分配解复用缓存：常规档前向缓存从 1500 MiB 降到 192 MiB，另给 64 MiB 后向缓存；低内存档前向缓存从 2 MiB 升到 16 MiB，后向 4 MiB。慢速源不再一停一停，也不容易撞 iOS 内存上限\n- 弹幕解析与渲染移出主线程，弹幕量大时拖动进度条和切换菜单不再卡顿；登录后注入 Cookie 改为并发写入，站点多时等待明显变短\n- 推荐页轮播卡片的尺寸在封面全部解码完之前按占位比例计算，不再随每张图加载完跳一次；占位比例调整为 3:4，定形时几乎看不出位移\n\n### 修复\n\n- 修复横屏退出全屏时先转竖屏再转回横屏的抖动：改为按退出那一刻的设备方向判断，设备竖着才转竖屏，横着或平放保持横屏；全屏期间开关方向锁定也能正确处理\n- 修复快速切集后被历史续播改回原来那一集\n- 修复弹幕在切换播放倍速时回跳抽搐\n- 修复结尾 5 秒内退出时历史进度被清零：历史页进度条和「已看完」状态恢复准确，下次起播仍从头开始\n\n### 已知问题",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/01-recommend.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/02-detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/03-player.webp"
-      ]
-    },
-    {
-      "name": "Kite Maps",
-      "bundleIdentifier": "app.kitemaps.ios",
-      "developerName": "MatteoFX1",
-      "subtitle": "开源离线导航",
-      "localizedDescription": "免费开源导航应用：实时路况、测速提醒与离线地图，无需账号、无追踪。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/MatteoFX1/kite-maps/main/docs/icon.png",
-      "tintColor": "#2F44CF",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.8.14",
-          "date": "2026-12-15T03:27:15Z",
-          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.14/Kite.ipa",
-          "size": 25334640,
-          "localizedDescription": "## What's new in 0.8.14\n\n\n- **Camera and police warnings you can see from the corner of your eye:** when a speed\n  camera, red light camera or police report is coming up, the road up to it is painted in its\n  colour (yellow for cameras, blue for police and speed traps) and the edge of the screen glows\n  in the same colour. The glow grows and beats faster as you get closer, then fades once you\n  pass, turning Kite's teal for a moment if you went past under the limit.\n- **Red means too fast:** over a camera's limit, the road, the glow and the speed box all turn\n  red. Inside an average speed che",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.8.13",
-          "date": "2026-12-14T17:31:47Z",
-          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.13/Kite.ipa",
-          "size": 25288351,
-          "localizedDescription": "## What's new in 0.8.13\n\n\n- **No more black screen while the map starts:** with a big offline map (like the whole UK) on\n  the phone, the map engine takes a few seconds to open its store when Kite starts. Kite now\n  shows the map's own colour with a faint Kite logo during that time, and it fades into the map.\n- **No signal: routes say so instead of loading for ever.** Kite plans routes online, so with\n  no signal it now says that at once, and looks again by itself when the signal is back.\n- **The map starts from the saved style straight away,** instead of waiting for a fresh copy\n  from the in",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.8.12",
-          "date": "2026-12-14T09:29:58Z",
-          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.12/Kite.ipa",
-          "size": 25284431,
-          "localizedDescription": "## What's new in 0.8.12\n\n\n- **Smart search is answered on the phone only:** the \"Google's AI\" choice is gone. Google\n  stopped letting new free keys use its AI with Google Maps, so it only ever said \"Google's AI\n  couldn't answer that.\" The phone now always answers (Apple Intelligence on iPhones that have\n  it, simple word matching otherwise), and any Google key saved in Kite is wiped from the phone.\n- **Fixed: a finished offline map looked like it was still downloading.** On iPhone, every launch\n  showed \"Downloading offline map 98%\" at the top and buzzed. Kite now only says it's\n  downloadin",
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Klover",
-      "bundleIdentifier": "com.AnRomanianGuy.FOSS.Clover",
-      "developerName": "AnRomanianGuy",
-      "subtitle": "Kavita 阅读客户端",
-      "localizedDescription": "原生 iOS Kavita 客户端：读漫画、EPUB 与 PDF，支持离线下载。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/AnRomanianGuy/Klover-Kavita-IOS/main/Klover/Assets.xcassets/IconMark.imageset/IconMark.png",
-      "tintColor": "#AFB62F",
-      "category": "books",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T23:26:06Z",
-          "downloadURL": "https://github.com/AnRomanianGuy/Klover-Kavita-IOS/releases/download/v1.0/Klover-1.0.ipa",
-          "size": 9370050,
-          "localizedDescription": "First release of Klover for iOS: a native client for [Kavita](https://www.kavitareader.com/) servers. It reads manga, comics, webtoons, EPUB books and PDFs, syncs your progress, works offline, and has tabletop and book layouts for foldable iPhones. No server? Tap **Try the Demo Library** on the sign-in screen.\n\n**Install.** `Klover-1.0.ipa` is **not signed**. Put it on your iPhone with a sideloading tool that signs it with your own Apple ID, such as [AltStore](https://altstore.io/), [Sideloadly](https://sideloadly.io/) or Xcode's *Devices and Simulators* window. A free Apple ID's apps stop ope",
-          "minOSVersion": "18.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
-        }
       ]
     }
   ],

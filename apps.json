@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 212 个，按更新频率分成 5 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 235 个，按更新频率分成 5 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -9,9 +9,9 @@
   "featuredApps": [
     "com.qingtang.3106",
     "dev.huichen.atlas",
+    "app.molinete.aerio",
     "com.aether.ps4ios",
-    "app.aidoku.Aidoku",
-    "com.linkpass888.airbeep"
+    "app.aidoku.Aidoku"
   ],
   "apps": [
     {
@@ -82,6 +82,48 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/images/wallet.webp"
       ]
+    },
+    {
+      "name": "AerioTV",
+      "bundleIdentifier": "app.molinete.aerio",
+      "developerName": "jonzey231",
+      "subtitle": "IPTV 播放器",
+      "localizedDescription": "播放用户自行配置的 IPTV 服务和播放列表。\n\n上游项目：https://github.com/jonzey231/AerioTV",
+      "iconURL": "https://github.com/jonzey231.png",
+      "tintColor": "#2F9CCF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.45",
+          "date": "2026-11-16T15:34:03Z",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa",
+          "size": 24910598,
+          "localizedDescription": "AerioTV 1.8.45\n\n## Highlights\n\n- **Profiles.** Everyone in the house gets their own favorites, Watchlist, watch progress, and reminders, and each profile signs in as its own Dispatcharr user. Profiles have roles (Admin, Standard, or Child), PINs, and a Device Admin PIN; once a Child profile exists, every Admin and Standard profile needs a PIN, and a Child sees only Live TV, Player, Appearance, and About in Settings, with Manage Profiles behind a PIN. Switch profiles from the Live TV header on iPhone, the Live TV bar on iPad, or the tab bar on Apple TV. With two or more profiles, Apple TV opens",
+          "minOSVersion": "18.0",
+          "buildVersion": "4",
+          "buildNumber": "4"
+        },
+        {
+          "version": "1.8.44",
+          "date": "2026-10-16T19:29:33Z",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.44/Aerio_iOS_1.8.44.ipa",
+          "size": 22052718,
+          "localizedDescription": "AerioTV 1.8.44\n## Added\n- Radio Mode by Default: a setting in Settings > Player that opens every channel in Radio Mode, with its own Sync Categories row (off by default). Watch in the long-press menu still plays video. Requested by Glitzbr on Discord.\n- Dispatcharr radio flag: AerioTV reads the radio flag on every backend. Declared radio channels start as audio at once and open Radio Mode, and admins can Mark as Radio Channel or Unmark as Radio Channel from the long-press menu.\n- Radio Mode shows Channel Unavailable with a 5 s retry, and failed channels are not kept live.\n- Apple TV: Back is a",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.8.43",
+          "date": "2026-10-14T21:21:17Z",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.43/Aerio_iOS_1.8.43.ipa",
+          "size": 21966240,
+          "localizedDescription": "AerioTV 1.8.43\n## Radio Mode\n- Audio Only mode was renamed and revamped as Radio Mode: listen to a channel with no video, and it keeps playing in the background (jonzey231/AerioTV-Android#127). Thanks @PsykoRider.\n- A Radio Mode card sits in the cast card's slot and opens a full sheet: Channel Up and Down, Back 5s, Play/Pause, and Forward 60s on the Live Rewind buffer, plus Options with Switch Stream, Record Current Program, Audio Track, Stream Info, Switch to Video Mode, and Stop.\n- The lock screen shows the channel, the program, and the logo.\n- No video surface or Picture in Picture while Ra",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "AetherPS4",
@@ -651,6 +693,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.2.2",
+          "date": "2026-12-18T00:47:00Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
+          "size": 75436904,
+          "localizedDescription": "```js\r\n\r\n1.新增：新增一些交互动画\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/23a449da-3b7e-44e6-8611-aad485cc757d\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b8224b9c-e8ae-45c5-9c3a-128f7355f0b6\" />",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "3.2.1",
           "date": "2026-12-17T12:59:40Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
@@ -665,14 +715,6 @@
           "size": 75200140,
           "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```",
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "3.1.9",
-          "date": "2026-12-15T19:09:24Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
-          "size": 75021634,
-          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2408\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8447bc59-a1c1-4d3d-be11-05ecae2bdf76\" />",
-          "minOSVersion": "16.4"
         }
       ],
       "screenshots": [
@@ -681,6 +723,48 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/3.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/4.webp"
       ]
+    },
+    {
+      "name": "AppDB",
+      "bundleIdentifier": "it.ned.appdb-ios",
+      "developerName": "n3d1117",
+      "subtitle": "非官方 AppDB 客户端",
+      "localizedDescription": "用于浏览和管理 AppDB 软件目录；服务及目录内容由其各维护方提供。该客户端长期未发布新版，服务端变动可能影响连接。\n\n上游项目：https://github.com/n3d1117/appdb",
+      "iconURL": "https://github.com/n3d1117.png",
+      "tintColor": "#9838D0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2023-08-24T09:47:30Z",
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.6/appdb-v1.1.6-stev3fvcks.ipa",
+          "size": 23229778,
+          "localizedDescription": "Update to latest appdb API version, fix bugs, replace old PLUS options",
+          "minOSVersion": "12.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "1.1.5",
+          "date": "2023-04-06T07:51:45Z",
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.5/appdb-v1.1.5-stev3fvcks.ipa",
+          "size": 24408468,
+          "localizedDescription": "* Switch between available Free Enterprise Signing certificates\r\n* Support for listing and deleting IPA Cache files\r\n* Show download statistics on app detail page\r\n* Fix the bug on status page not showing some values\r\n* Add black icon\r\n* Add translations for icon chooser\r\n* Make disabling ads easy and disabled by default\r\n* Completely remove old \"PRO\" stuff",
+          "minOSVersion": "12.0"
+        },
+        {
+          "version": "1.1.4",
+          "date": "2023-04-03T23:37:27Z",
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.4/appdb_1.1.4.ipa",
+          "size": 24356196,
+          "localizedDescription": "* Support for Free Enterprise Signing\r\n* Support for appdb PLUS\r\n* Full support for latest appdb features\r\n* Support for injecting dylibs, frameworks and debs into apps - Make sure to enable \"Ask for installation options\" in Settings!\r\n* Support for AltStore repos\r\n* Support for displaying link reports and link compatibility\r\n* Various UI and bug fixes",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "Applesauce",
@@ -926,6 +1010,37 @@
           "size": 23481585,
           "minOSVersion": "15.3",
           "buildNumber": "2030303"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Azula",
+      "bundleIdentifier": "Lilliana.AzulaApp",
+      "developerName": "Paisseon",
+      "subtitle": "IPA 调整工具",
+      "localizedDescription": "面向开发和测试的本地 IPA 调整工具；改动会使原有签名失效。\n\n上游项目：https://github.com/Paisseon/Azula",
+      "iconURL": "https://github.com/Paisseon.png",
+      "tintColor": "#29C56D",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2023-03-16T20:43:47Z",
+          "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.1/Azula.ipa",
+          "size": 1532047,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2023-03-14T15:40:53Z",
+          "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.0/Azula.ipa",
+          "size": 1529010,
+          "localizedDescription": "First release for iOS and macOS",
+          "minOSVersion": "14.0"
         }
       ],
       "appPermissions": {
@@ -1206,6 +1321,14 @@
       "tintColor": "#2BCE33",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.3",
+          "date": "2026-12-18T00:13:37Z",
+          "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3/BitChord-1.3-10.ipa",
+          "size": 58283576,
+          "localizedDescription": "BitChord has relocated. Add this new source (to AltStore, SideStore etc) and then delete the old source:\nhttps://bitchord.zolsia.com/source.json\n\nThis update adds amongst other things – access to your Spotify playlists, a re-designed lyrics display, touch and hold to open menus, Best Part functionality, new widgets and numerous music related improvements.\n\nSpotify\n- Log in to Spotify to access both your playlists and Liked Songs in BitChord (see under account settings). Once logged in, these will appear in your Library.\n- Open and play any playlist – BitChord locates songs on YouTube Music. Th",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.2",
           "date": "2026-11-13T12:21:05Z",
@@ -1598,6 +1721,48 @@
       ]
     },
     {
+      "name": "Code App",
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "developerName": "thebaselab",
+      "subtitle": "移动代码编辑器",
+      "localizedDescription": "提供代码编辑、终端和本地语言运行环境，适合 iPhone 和 iPad 上的开发工作。\n\n上游项目：https://github.com/thebaselab/codeapp",
+      "iconURL": "https://github.com/thebaselab.png",
+      "tintColor": "#D42F50",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.12.4",
+          "date": "2026-11-23T09:58:13Z",
+          "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+          "size": 386723038,
+          "localizedDescription": "- Persian language support\r\n- Various bug fixes\r\n- Special thanks to @YONN2222 for contribution\r\n\r\n## What's Changed\r\n* Fix typos in README by @NabilMx99 in https://github.com/thebaselab/codeapp/pull/1336\r\n* Register Turkish localization in Settings and bump app version to 1.12.3 by @bummoblizard with @Copilot in https://github.com/thebaselab/codeapp/pull/1338\r\n* Fix malformed Turkish localization string causing Xcode plist parse failure by @bummoblizard with @Copilot in https://github.com/thebaselab/codeapp/pull/1339\r\n* feat(localization): add French language support by @NabilMx99 in https://",
+          "minOSVersion": "16.0",
+          "buildVersion": "336",
+          "buildNumber": "336"
+        },
+        {
+          "version": "1.10.2",
+          "date": "2025-04-06T02:46:31Z",
+          "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.10.2/Code.ipa",
+          "size": 393239699,
+          "localizedDescription": "- Russian localization\r\n\r\n## What's Changed\r\n* Russian Localization by @kraineff in https://github.com/thebaselab/codeapp/pull/1223\r\n\r\n## New Contributors\r\n* @kraineff made their first contribution in https://github.com/thebaselab/codeapp/pull/1223\r\n\r\n**Full Changelog**: https://github.com/thebaselab/codeapp/compare/1.10.1...1.10.2",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.7.1",
+          "date": "2024-03-16T15:11:34Z",
+          "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.7.1/Code.ipa",
+          "size": 298817113,
+          "localizedDescription": "- Ability to terminate running C program (#612)\r\n\r\n**Full Changelog**: https://github.com/thebaselab/codeapp/compare/1.7.0...1.7.1",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "CoolapkDesktop",
       "bundleIdentifier": "com.coolapk.desktop",
       "developerName": "coolapk-desktop",
@@ -1770,207 +1935,6 @@
           "localizedDescription": "TrollSpeed for DarkSword\r\n**DarkSpeed 支持 DarkSword 所支持的全部设备。由于 MTE，DarkSpeed 无法在 M5、A19 和 A19 Pro 设备上工作。**\r\n\r\n### 使用提醒\r\n\r\n- IPA 需要签名后安装。\r\n- CH/A 设备首次弹出提示时，请允许网络权限。\r\n- DarkSpeed HUD 启动成功后，请勿关闭或强制结束 DarkSpeed。\r\n\r\n### 已知问题\r\n\r\n- iOS 18.7 与 18.7.1 在部分设备上可能仍有兼容性问题。\r\n\r\n感谢 Lara 提供 RemoteCall 参考，以及 i_82 / Lessica 的 TrollSpeed 项目。\r\n\r\n---\r\n\r\n**DarkSpeed supports all devices supported by DarkSword. It will not work on M5, A19, or A19 Pro devices due to MTE.**\r\n\r\n### Notes\r\n\r\n- The IPA must be signed before installation.\r\n- On CH/A devices, allow network access when prompted for the first time.\r\n- After th",
           "minOSVersion": "16.0"
         }
-      ]
-    },
-    {
-      "name": "Dartotsu",
-      "bundleIdentifier": "ani.aayush262.dartotsu",
-      "developerName": "aayush2622",
-      "subtitle": "动漫追踪与观看",
-      "localizedDescription": "Dartotsu 是开源的动漫管理与观看客户端，通过 AniList 同步追番进度，支持在线观看、下载离线、记录已看集数与评分。跨 iOS、Android 与桌面端。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp",
-      "tintColor": "#5E23BC",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.2.2",
-          "date": "2026-11-24T18:50:07Z",
-          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.2/Dartotsu-iOS-v1.2.2.ipa",
-          "size": 88947089,
-          "localizedDescription": "### 🎉 New Features\n* [7a7659c7](https://github.com/aayush2622/Dartotsu/commit/7a7659c7): feat: custom download amount and bulk select in the episode and chapter list\n* [a06bdbd4](https://github.com/aayush2622/Dartotsu/commit/a06bdbd4): feat: animated SVGs play in a web view layer so SMIL, CSS animations and external images work\n* [f6933146](https://github.com/aayush2622/Dartotsu/commit/f6933146): feat(mangabaka): add recommended section to home layout (#193)\n* [9e8a9275](https://github.com/aayush2622/Dartotsu/commit/9e8a9275): feat: Simkl home rows split into anime and movies & series, restore",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.2.1",
-          "date": "2026-11-10T09:17:52Z",
-          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.1/Dartotsu-iOS-v1.2.1.ipa",
-          "size": 86846398,
-          "localizedDescription": "### 🎉 New Features\n* [4ac32da0](https://github.com/aayush2622/Dartotsu/commit/4ac32da0): feat: editable keyboard shortcuts for the app, player and reader with a settings screen and per group switches\n* [51b1a2d7](https://github.com/aayush2622/Dartotsu/commit/51b1a2d7): feat: community lists, disable skips, hoster grouping, Simkl movies & series mode\n* [5d387f41](https://github.com/aayush2622/Dartotsu/commit/5d387f41): feat: add Anime-Planet service, private-aware list sync and prequel/sequel cards\n* [5a5a3731](https://github.com/aayush2622/Dartotsu/commit/5a5a3731): feat: finished videos move ",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-10-31T20:23:41Z",
-          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.0/Dartotsu-iOS-v1.2.0.ipa",
-          "size": 86452665,
-          "localizedDescription": "### 🎉 New Features\n* [b47c79f8](https://github.com/aayush2622/Dartotsu/commit/b47c79f8): feat: installing an extension manager lists the Java runtime, core and manager as steps, and the runtime is an addon\n* [5333f288](https://github.com/aayush2622/Dartotsu/commit/5333f288): feat: the image sheet shows the file size of the page or image\n* [8554063c](https://github.com/aayush2622/Dartotsu/commit/8554063c): feat: a clearance is only sent with the user agent that earned it, the source settings sheet shows why a Cloudflare check failed, and the extension installer sheet shows progress, errors and ",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/anime.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/manga.webp"
-      ]
-    },
-    {
-      "name": "Delta",
-      "bundleIdentifier": "com.rileytestut.Delta",
-      "developerName": "Riley Testut",
-      "subtitle": "全能复古游戏模拟器",
-      "localizedDescription": "GBA4iOS 的后继者，一个应用内支持 GBA、Nintendo DS、SNES、N64、Genesis 等多款主机的游戏模拟，支持即时存档、金手指、外接手柄与云同步。",
-      "iconURL": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
-      "tintColor": "#A1D435",
-      "category": "games",
-      "versions": [
-        {
-          "version": "2.0.1",
-          "buildVersion": "178",
-          "date": "2026-10-22T09:00:00-04:00",
-          "localizedDescription": "iPhone Duo\n• Delta unfolds in all new ways to take full advantage of iPhone Duo\n• Optimized controller skins for every pose in both portrait and landscape\n• Supports Split View multitasking with other apps\n• Folding Duo puts DS games to sleep, just like closing the lid of a real DS\n\nSega Genesis\n• Delta does what Nintendon’t!\n• Sega Genesis games are now playable in Delta\n• New controller skins for iPhone and iPad recreate the classic Genesis controller look\n• Built-in support for Action Replay and GameGenie cheats\n\nLiquid Glass UI\n• Fresh new UI designed from the ground up for Liquid Glass\n• ",
-          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/2_0_1.ipa",
-          "size": 207457043,
-          "minOSVersion": "17.4",
-          "buildNumber": "178"
-        },
-        {
-          "version": "1.7.1",
-          "buildVersion": "139",
-          "date": "2025-04-08T14:00:00-05:00",
-          "localizedDescription": "This update fixes compatibility with certain N64 games.\n\nPREVIOUS UPDATE\n\nNEW\n\nOnline Multiplayer\n• Play online-compatible Nintendo DS games with friends around the world!\n• Connect via community Nintendo WFC servers\n• Choose one of the default servers (Wiimmfi, WiiLink WFC, or AltWFC), or provide a custom DNS\n\nUpdated N64 Core\n• Uses OpenGL ES 3.0 to render games\n• Fixes many graphical issues (e.g. black textures)\n• Optionally switch back to OpenGL ES 2.0 on per-game basis\n• Custom resolutions by editing `mupen64plus.cfg` file\n• Custom texture packs via Mupen64Plus `hires_texture` directory\n\n",
-          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/1_7_1.ipa",
-          "size": 196023694,
-          "minOSVersion": "14.0",
-          "buildNumber": "139"
-        },
-        {
-          "version": "1.7",
-          "buildVersion": "137",
-          "date": "2025-03-31T12:00:00-05:00",
-          "localizedDescription": "NEW\n\nOnline Multiplayer\n• Play online-compatible Nintendo DS games with friends around the world!\n• Connect via community Nintendo WFC servers\n• Choose one of the default servers (Wiimmfi, WiiLink WFC, or AltWFC), or provide a custom DNS\n\nUpdated N64 Core\n• Uses OpenGL ES 3.0 to render games\n• Fixes many graphical issues (e.g. black textures)\n• Optionally switch back to OpenGL ES 2.0 on per-game basis\n• Custom resolutions by editing `mupen64plus.cfg` file\n• Custom texture packs via Mupen64Plus `hires_texture` directory\n\nGame Screenshots (thanks Chris Rittenhouse!)\n• New pause menu option to ta",
-          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/1_7.ipa",
-          "size": 196022883,
-          "minOSVersion": "14.0",
-          "buildNumber": "137"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          {
-            "name": "get-task-allow"
-          },
-          {
-            "name": "com.apple.developer.game-center"
-          }
-        ],
-        "privacy": [
-          {
-            "name": "Microphone",
-            "usageDescription": "Delta uses your microphone to emulate the Nintendo DS microphone."
-          },
-          {
-            "name": "LocalNetwork",
-            "usageDescription": "Delta uses the local network to communicate with AltServer and enable JIT."
-          },
-          {
-            "name": "PhotoLibrary",
-            "usageDescription": "Allows Delta to use images from your Photo Library as game artwork."
-          }
-        ]
-      },
-      "screenshots": [
-        "https://user-images.githubusercontent.com/705880/277049094-8458028c-92e0-4e73-99de-5dd865b76487.PNG",
-        "https://user-images.githubusercontent.com/705880/277049686-975b9d37-140a-481e-8668-765acdd1dedb.PNG",
-        {
-          "imageURL": "https://user-images.githubusercontent.com/705880/277049716-5d043eac-4cf2-46c9-8dfe-daefc40d0325.PNG",
-          "width": 2556,
-          "height": 1179
-        },
-        "https://user-images.githubusercontent.com/705880/277049074-15aabbaf-58f3-4609-b578-60ac7539ced0.PNG",
-        "https://user-images.githubusercontent.com/705880/277049050-e0d90f06-1f38-4736-8c1b-d41ec45d201b.PNG",
-        "https://user-images.githubusercontent.com/705880/277049040-a4dcc9d0-561d-4f1e-87cb-ff03e542a6d7.png"
-      ]
-    },
-    {
-      "name": "DLiPA",
-      "bundleIdentifier": "com.ahmedbafkir.dlipa",
-      "developerName": "Ahmed Bafkir",
-      "subtitle": "从 App Store 下载 IPA",
-      "localizedDescription": "受 ipatool 启发的 iOS 应用。用你自己的 Apple ID 登录，搜索 App Store、把任意应用下载成 IPA（含旧版本），并直接安装或分享，无需越狱。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/icon.webp",
-      "tintColor": "#2AC04D",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.4",
-          "date": "2026-08-03T08:46:29Z",
-          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa",
-          "size": 534245,
-          "localizedDescription": "## What's Changed \r\n\r\n- Fixed authentication issues\r\n- Multi-language support (AI translations):\r\n  - Chinese, Simplified\r\n  - French\r\n  - German\r\n  - Hindi\r\n  - Indonesian\r\n  - Italian\r\n  - Japanese\r\n  - Korean\r\n  - Russian\r\n  - Spanish\r\n  - Turkish\r\n  - Vietnamese\r\n\r\n## Support the app ♡\r\nIf you find this project useful, I would be very grateful for your support in its continuation and development.\r\n\r\n[![Support DLiPA](https://img.shields.io/badge/PayPal-Support_DLiPA-blue?logo=paypal)](https://www.paypal.com/ncp/payment/RLKKWBYSKSPVU)",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-06-17T01:22:52Z",
-          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.3/DLiPA_v1.3.ipa",
-          "size": 479107,
-          "localizedDescription": "## What's Changed\r\n\r\n### New Feature\r\n- Ability to download a specific version of any app using the Version ID.\r\n- Access your last 15 searches instantly just by tapping the search bar for quick navigation.\r\n\r\n### Fixes\r\n- Resolved the login issue.\r\n- Resolved the \"An unknown error occurred\" issue when downloading certain popular apps, including Google and Microsoft apps and others.\r\n- Fixed an issue that caused the app to crash when searching after setting a search limit.\r\n- Fixed a bug where downloaded data was not automatically deleted when selecting \"Delete account with files\".\r\n\r\n### Impr",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.2",
-          "date": "2026-02-22T21:04:04Z",
-          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.2/DLiPA_v1.2.ipa",
-          "size": 471971,
-          "localizedDescription": "### What's Changed\r\n\r\n- Fixed login issue.\r\n- Fixed other general issues.",
-          "minOSVersion": "13.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/search.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/versions.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/downloads.webp"
-      ]
-    },
-    {
-      "name": "Doer",
-      "bundleIdentifier": "com.naine.doer",
-      "developerName": "moliango",
-      "subtitle": "Linux.do 原生客户端",
-      "localizedDescription": "Linux.do 论坛的原生 iOS 客户端，UIKit 与 Swift 编写，主应用不使用 SwiftUI。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
-      "tintColor": "#D39326",
-      "category": "social",
-      "versions": [
-        {
-          "version": "1.8.8.1",
-          "date": "2026-11-17T09:01:54Z",
-          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8.1/doer-unsigned.ipa",
-          "size": 28504713,
-          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.8...v1.8.8.1",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.8.8",
-          "date": "2026-11-16T07:28:33Z",
-          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8/doer-unsigned.ipa",
-          "size": 28479268,
-          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.7.1...v1.8.8",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.8.7.1",
-          "date": "2026-11-16T02:41:22Z",
-          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.7.1/doer-unsigned.ipa",
-          "size": 28438599,
-          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.7...v1.8.7.1",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/me.webp"
       ]
     }
   ],
