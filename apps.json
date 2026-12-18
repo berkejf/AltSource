@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 242 个，按更新频率分成 5 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 234 个，按更新频率分成 5 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -968,37 +968,6 @@
       }
     },
     {
-      "name": "Azula",
-      "bundleIdentifier": "Lilliana.AzulaApp",
-      "developerName": "Paisseon",
-      "subtitle": "IPA 调整工具",
-      "localizedDescription": "面向开发和测试的本地 IPA 调整工具；改动会使原有签名失效。\n\n上游项目：https://github.com/Paisseon/Azula",
-      "iconURL": "https://github.com/Paisseon.png",
-      "tintColor": "#29C56D",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "date": "2023-03-16T20:43:47Z",
-          "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.1/Azula.ipa",
-          "size": 1532047,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.0.0",
-          "date": "2023-03-14T15:40:53Z",
-          "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.0/Azula.ipa",
-          "size": 1529010,
-          "localizedDescription": "First release for iOS and macOS",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
       "name": "Bangumi",
       "bundleIdentifier": "tv.bangumi.czy0729",
       "developerName": "czy0729",
@@ -1863,48 +1832,6 @@
       ]
     },
     {
-      "name": "DebToIPA",
-      "bundleIdentifier": "net.sourceloc.DebToIPA",
-      "developerName": "sourcelocation",
-      "subtitle": "安装包格式转换",
-      "localizedDescription": "将兼容的 Debian 软件包转换为 IPA，供检查和整理软件包使用。\n\n上游项目：https://github.com/sourcelocation/DebToIPA",
-      "iconURL": "https://github.com/sourcelocation.png",
-      "tintColor": "#2C8BC3",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.1.1",
-          "date": "2022-10-18T21:37:30Z",
-          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.1.1/DebToIPA-1.1.1.ipa",
-          "size": 1238055,
-          "localizedDescription": "- Parallel conversion support (#10)\r\n- .ipa files are now saved to app storage. They will be stored and ready to be shared until manually removed.",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.2",
-          "date": "2022-10-15T15:02:32Z",
-          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.0.2/DebToIPA-1.0.2.ipa",
-          "size": 2014426,
-          "localizedDescription": "- Add support for symbolic links #5 \r\n- More helpful error & info messages",
-          "minOSVersion": "15.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
-        },
-        {
-          "version": "1.0",
-          "date": "2022-10-15T10:20:19Z",
-          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.0/DebToIPA-1.0.1.ipa",
-          "size": 2025694,
-          "localizedDescription": "- Added support for bzip2 and xz archives, so more apps are now supported\r\n- Added progress label to indicate at what stage the app is currently on\r\n- New switch to toggle cleanup on and off\r\n\r\nHappy hacking!",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
       "name": "Delta",
       "bundleIdentifier": "com.rileytestut.Delta",
       "developerName": "Riley Testut",
@@ -1980,6 +1907,88 @@
         "https://user-images.githubusercontent.com/705880/277049074-15aabbaf-58f3-4609-b578-60ac7539ced0.PNG",
         "https://user-images.githubusercontent.com/705880/277049050-e0d90f06-1f38-4736-8c1b-d41ec45d201b.PNG",
         "https://user-images.githubusercontent.com/705880/277049040-a4dcc9d0-561d-4f1e-87cb-ff03e542a6d7.png"
+      ]
+    },
+    {
+      "name": "DLiPA",
+      "bundleIdentifier": "com.ahmedbafkir.dlipa",
+      "developerName": "Ahmed Bafkir",
+      "subtitle": "从 App Store 下载 IPA",
+      "localizedDescription": "受 ipatool 启发的 iOS 应用。用你自己的 Apple ID 登录，搜索 App Store、把任意应用下载成 IPA（含旧版本），并直接安装或分享，无需越狱。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/icon.webp",
+      "tintColor": "#2AC04D",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-08-03T08:46:29Z",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa",
+          "size": 534245,
+          "localizedDescription": "## What's Changed \r\n\r\n- Fixed authentication issues\r\n- Multi-language support (AI translations):\r\n  - Chinese, Simplified\r\n  - French\r\n  - German\r\n  - Hindi\r\n  - Indonesian\r\n  - Italian\r\n  - Japanese\r\n  - Korean\r\n  - Russian\r\n  - Spanish\r\n  - Turkish\r\n  - Vietnamese\r\n\r\n## Support the app ♡\r\nIf you find this project useful, I would be very grateful for your support in its continuation and development.\r\n\r\n[![Support DLiPA](https://img.shields.io/badge/PayPal-Support_DLiPA-blue?logo=paypal)](https://www.paypal.com/ncp/payment/RLKKWBYSKSPVU)",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.3",
+          "date": "2026-06-17T01:22:52Z",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.3/DLiPA_v1.3.ipa",
+          "size": 479107,
+          "localizedDescription": "## What's Changed\r\n\r\n### New Feature\r\n- Ability to download a specific version of any app using the Version ID.\r\n- Access your last 15 searches instantly just by tapping the search bar for quick navigation.\r\n\r\n### Fixes\r\n- Resolved the login issue.\r\n- Resolved the \"An unknown error occurred\" issue when downloading certain popular apps, including Google and Microsoft apps and others.\r\n- Fixed an issue that caused the app to crash when searching after setting a search limit.\r\n- Fixed a bug where downloaded data was not automatically deleted when selecting \"Delete account with files\".\r\n\r\n### Impr",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.2",
+          "date": "2026-02-22T21:04:04Z",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.2/DLiPA_v1.2.ipa",
+          "size": 471971,
+          "localizedDescription": "### What's Changed\r\n\r\n- Fixed login issue.\r\n- Fixed other general issues.",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/search.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/versions.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/downloads.webp"
+      ]
+    },
+    {
+      "name": "Doer",
+      "bundleIdentifier": "com.naine.doer",
+      "developerName": "moliango",
+      "subtitle": "Linux.do 原生客户端",
+      "localizedDescription": "Linux.do 论坛的原生 iOS 客户端，UIKit 与 Swift 编写，主应用不使用 SwiftUI。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
+      "tintColor": "#D39326",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.8.8.1",
+          "date": "2026-11-17T09:01:54Z",
+          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8.1/doer-unsigned.ipa",
+          "size": 28504713,
+          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.8...v1.8.8.1",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.8.8",
+          "date": "2026-11-16T07:28:33Z",
+          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8/doer-unsigned.ipa",
+          "size": 28479268,
+          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.7.1...v1.8.8",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.8.7.1",
+          "date": "2026-11-16T02:41:22Z",
+          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.7.1/doer-unsigned.ipa",
+          "size": 28438599,
+          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.7...v1.8.7.1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/me.webp"
       ]
     }
   ],

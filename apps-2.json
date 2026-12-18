@@ -1,101 +1,19 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 242 个，按更新频率分成 5 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 234 个，按更新频率分成 5 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
-    "com.ahmedbafkir.dlipa",
-    "com.naine.doer",
     "me.oatmealdome.DolphiniOS-njb-patreon-beta",
     "me.rrmm.douduo",
-    "com.guomu.huangguo"
+    "com.guomu.huangguo",
+    "io.github.ccch1mneyyy.dshgo",
+    "com.iky.dsmgr"
   ],
   "apps": [
-    {
-      "name": "DLiPA",
-      "bundleIdentifier": "com.ahmedbafkir.dlipa",
-      "developerName": "Ahmed Bafkir",
-      "subtitle": "从 App Store 下载 IPA",
-      "localizedDescription": "受 ipatool 启发的 iOS 应用。用你自己的 Apple ID 登录，搜索 App Store、把任意应用下载成 IPA（含旧版本），并直接安装或分享，无需越狱。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/icon.webp",
-      "tintColor": "#2AC04D",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.4",
-          "date": "2026-08-03T08:46:29Z",
-          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa",
-          "size": 534245,
-          "localizedDescription": "## What's Changed \r\n\r\n- Fixed authentication issues\r\n- Multi-language support (AI translations):\r\n  - Chinese, Simplified\r\n  - French\r\n  - German\r\n  - Hindi\r\n  - Indonesian\r\n  - Italian\r\n  - Japanese\r\n  - Korean\r\n  - Russian\r\n  - Spanish\r\n  - Turkish\r\n  - Vietnamese\r\n\r\n## Support the app ♡\r\nIf you find this project useful, I would be very grateful for your support in its continuation and development.\r\n\r\n[![Support DLiPA](https://img.shields.io/badge/PayPal-Support_DLiPA-blue?logo=paypal)](https://www.paypal.com/ncp/payment/RLKKWBYSKSPVU)",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.3",
-          "date": "2026-06-17T01:22:52Z",
-          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.3/DLiPA_v1.3.ipa",
-          "size": 479107,
-          "localizedDescription": "## What's Changed\r\n\r\n### New Feature\r\n- Ability to download a specific version of any app using the Version ID.\r\n- Access your last 15 searches instantly just by tapping the search bar for quick navigation.\r\n\r\n### Fixes\r\n- Resolved the login issue.\r\n- Resolved the \"An unknown error occurred\" issue when downloading certain popular apps, including Google and Microsoft apps and others.\r\n- Fixed an issue that caused the app to crash when searching after setting a search limit.\r\n- Fixed a bug where downloaded data was not automatically deleted when selecting \"Delete account with files\".\r\n\r\n### Impr",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.2",
-          "date": "2026-02-22T21:04:04Z",
-          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.2/DLiPA_v1.2.ipa",
-          "size": 471971,
-          "localizedDescription": "### What's Changed\r\n\r\n- Fixed login issue.\r\n- Fixed other general issues.",
-          "minOSVersion": "13.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/search.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/versions.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/downloads.webp"
-      ]
-    },
-    {
-      "name": "Doer",
-      "bundleIdentifier": "com.naine.doer",
-      "developerName": "moliango",
-      "subtitle": "Linux.do 原生客户端",
-      "localizedDescription": "Linux.do 论坛的原生 iOS 客户端，UIKit 与 Swift 编写，主应用不使用 SwiftUI。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
-      "tintColor": "#D39326",
-      "category": "social",
-      "versions": [
-        {
-          "version": "1.8.8.1",
-          "date": "2026-11-17T09:01:54Z",
-          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8.1/doer-unsigned.ipa",
-          "size": 28504713,
-          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.8...v1.8.8.1",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.8.8",
-          "date": "2026-11-16T07:28:33Z",
-          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8/doer-unsigned.ipa",
-          "size": 28479268,
-          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.7.1...v1.8.8",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.8.7.1",
-          "date": "2026-11-16T02:41:22Z",
-          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.7.1/doer-unsigned.ipa",
-          "size": 28438599,
-          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.7...v1.8.7.1",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/me.webp"
-      ]
-    },
     {
       "name": "DolphiniOS",
       "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
@@ -2008,6 +1926,88 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
+      ]
+    },
+    {
+      "name": "JM Reader",
+      "bundleIdentifier": "com.denia.jmreader",
+      "developerName": "denia-dev",
+      "subtitle": "JMComic 阅读",
+      "localizedDescription": "JMComic 第三方阅读客户端（非官方）：简洁无广告。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/denia-dev/jmcomic-app/main/JMReader/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2FD4AE",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.37",
+          "date": "2026-12-15T04:36:53Z",
+          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.37/JMReader-unsigned.ipa",
+          "size": 3486230,
+          "localizedDescription": "- 修复收藏：登录失效时明确提示，不再点了没反应\n- 收藏加载提速并显示进度，最早收藏排序不再乱序\n- 收藏后立刻出现在收藏列表，切换收藏不再重复提交",
+          "minOSVersion": "16.0",
+          "buildVersion": "107",
+          "buildNumber": "107"
+        },
+        {
+          "version": "2.36",
+          "date": "2026-12-13T08:45:12Z",
+          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.36/JMReader-unsigned.ipa",
+          "size": 3459568,
+          "localizedDescription": "- 新增紳士漫畫源：首页可切换 JM / 紳士漫畫，收藏与历史独立保存\n- 紳士源支持分类、排行榜、换一批、搜索、标签\n- 每日签到卡改版：本周条显示，点开看整月\n- 更新提示显示更新内容\n- 以上同步到 Android 与网页版\n\niOS build 105 / Android vc35，网页版已同步上线。",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.35",
+          "date": "2026-12-07T23:54:03Z",
+          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.35/JMReader-unsigned.ipa",
+          "size": 2720091,
+          "localizedDescription": "- 修复收藏排序：切到「最早收藏」时列表不动的问题\n- 屏蔽更干净：列表内容先检查再显示，不再先冒出来又消失\n- 以上修复同步到 Android 与网页版\n\niOS build 93 / Android vc29，网页版已同步上线。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "自定义规则追番",
+      "localizedDescription": "基于自定义规则的番剧采集应用，支持流媒体在线观看、弹幕与实时超分辨率。GPL-3.0 开源，需自行签名安装。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
+      "tintColor": "#37D42F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-13T11:51:25Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+          "size": 30666036,
+          "localizedDescription": "- 现在追番页优先显示个人评分 (#2928) (@mority398)\r\n- 现在 windows 便携版支持自动更新 (#2437 #2744 #2881) (@liaman-li)\r\n- 新增 brotli 与 zstd 压缩流支持 (@Predidit)\r\n- 修复 Linux 平台的托盘功能 (@Predidit)\r\n- 修复倍速播放时弹幕缺失或重复的问题 (@Predidit)\r\n- 修复 Linux 平台部分视频源解析超时的问题 (@Predidit)\r\n- 修复部分使用站内代理地址的视频源无法播放的问题 (@koolcandy)",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "2.4.9",
+          "date": "2026-12-07T13:44:44Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "size": 30514267,
+          "localizedDescription": "- 新增 android 平台计算着色器支持以加速超分辨率计算\r\n- 优化视频解析器",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "2.4.8",
+          "date": "2026-12-06T14:02:10Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+          "size": 30473508,
+          "localizedDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/timetable.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/details.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/selection.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/rules.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/rules_edit.webp"
       ]
     }
   ],

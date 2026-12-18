@@ -1,101 +1,19 @@
 {
   "name": "热门应用源③",
   "subtitle": "第 3 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 242 个，按更新频率分成 5 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 234 个，按更新频率分成 5 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.3",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
-    "com.denia.jmreader",
-    "com.example.kazumi",
     "com.linkpass.kazumi",
     "app.kitemaps.ios",
-    "com.AnRomanianGuy.FOSS.Clover"
+    "com.AnRomanianGuy.FOSS.Clover",
+    "com.macxk.KMusic",
+    "nya.asami.ksign"
   ],
   "apps": [
-    {
-      "name": "JM Reader",
-      "bundleIdentifier": "com.denia.jmreader",
-      "developerName": "denia-dev",
-      "subtitle": "JMComic 阅读",
-      "localizedDescription": "JMComic 第三方阅读客户端（非官方）：简洁无广告。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/denia-dev/jmcomic-app/main/JMReader/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "#2FD4AE",
-      "category": "books",
-      "versions": [
-        {
-          "version": "2.37",
-          "date": "2026-12-15T04:36:53Z",
-          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.37/JMReader-unsigned.ipa",
-          "size": 3486230,
-          "localizedDescription": "- 修复收藏：登录失效时明确提示，不再点了没反应\n- 收藏加载提速并显示进度，最早收藏排序不再乱序\n- 收藏后立刻出现在收藏列表，切换收藏不再重复提交",
-          "minOSVersion": "16.0",
-          "buildVersion": "107",
-          "buildNumber": "107"
-        },
-        {
-          "version": "2.36",
-          "date": "2026-12-13T08:45:12Z",
-          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.36/JMReader-unsigned.ipa",
-          "size": 3459568,
-          "localizedDescription": "- 新增紳士漫畫源：首页可切换 JM / 紳士漫畫，收藏与历史独立保存\n- 紳士源支持分类、排行榜、换一批、搜索、标签\n- 每日签到卡改版：本周条显示，点开看整月\n- 更新提示显示更新内容\n- 以上同步到 Android 与网页版\n\niOS build 105 / Android vc35，网页版已同步上线。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.35",
-          "date": "2026-12-07T23:54:03Z",
-          "downloadURL": "https://github.com/denia-dev/jmcomic-app/releases/download/v2.35/JMReader-unsigned.ipa",
-          "size": 2720091,
-          "localizedDescription": "- 修复收藏排序：切到「最早收藏」时列表不动的问题\n- 屏蔽更干净：列表内容先检查再显示，不再先冒出来又消失\n- 以上修复同步到 Android 与网页版\n\niOS build 93 / Android vc29，网页版已同步上线。",
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "subtitle": "自定义规则追番",
-      "localizedDescription": "基于自定义规则的番剧采集应用，支持流媒体在线观看、弹幕与实时超分辨率。GPL-3.0 开源，需自行签名安装。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
-      "tintColor": "#37D42F",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-13T11:51:25Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-          "size": 30666036,
-          "localizedDescription": "- 现在追番页优先显示个人评分 (#2928) (@mority398)\r\n- 现在 windows 便携版支持自动更新 (#2437 #2744 #2881) (@liaman-li)\r\n- 新增 brotli 与 zstd 压缩流支持 (@Predidit)\r\n- 修复 Linux 平台的托盘功能 (@Predidit)\r\n- 修复倍速播放时弹幕缺失或重复的问题 (@Predidit)\r\n- 修复 Linux 平台部分视频源解析超时的问题 (@Predidit)\r\n- 修复部分使用站内代理地址的视频源无法播放的问题 (@koolcandy)",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "2.4.9",
-          "date": "2026-12-07T13:44:44Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
-          "size": 30514267,
-          "localizedDescription": "- 新增 android 平台计算着色器支持以加速超分辨率计算\r\n- 优化视频解析器",
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "2.4.8",
-          "date": "2026-12-06T14:02:10Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
-          "size": 30473508,
-          "localizedDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题",
-          "minOSVersion": "13.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/timetable.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/details.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/selection.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/rules.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/rules_edit.webp"
-      ]
-    },
     {
       "name": "Kazumi-Swift",
       "bundleIdentifier": "com.linkpass.kazumi",
@@ -1095,45 +1013,6 @@
       }
     },
     {
-      "name": "ModMyIPA",
-      "bundleIdentifier": "com.powen.ModMyIPA",
-      "developerName": "powenn",
-      "subtitle": "IPA 包管理工具",
-      "localizedDescription": "可调整 IPA 的应用标识等信息，修改后可能影响登录、扩展和数据共享。\n\n上游项目：https://github.com/powenn/ModMyIPA",
-      "iconURL": "https://github.com/powenn.png",
-      "tintColor": "#BF38CB",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.2",
-          "date": "2022-10-26T07:34:08Z",
-          "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.2/ModMyIPA-1.0.2.ipa",
-          "size": 2447058,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.0.1",
-          "date": "2022-10-26T05:02:47Z",
-          "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.1/ModMyIPA-1.0.1.ipa",
-          "size": 2447038,
-          "localizedDescription": "Now you can enjoy with TrollStore\r\n\r\nInstall through sideload method works too (Esign having issues , AltStore works , AppSync Unified works)",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.0.0",
-          "date": "2022-10-25T22:37:59Z",
-          "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.0/ModMyIPA-1.0.0.ipa",
-          "size": 2411651,
-          "localizedDescription": "Known issue : The app won't work if install through TrollStore (File importer not working) , but modded ipa files still work fine with TrollStore",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
@@ -1800,45 +1679,6 @@
       ]
     },
     {
-      "name": "Paperback",
-      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
-      "developerName": "Paperback-iOS",
-      "subtitle": "漫画阅读器",
-      "localizedDescription": "支持以扩展添加内容源、下载离线阅读和同步阅读进度。\n\n上游项目：https://github.com/Paperback-iOS/app",
-      "iconURL": "https://github.com/Paperback-iOS.png",
-      "tintColor": "#BDB828",
-      "category": "books",
-      "versions": [
-        {
-          "version": "0.8.11",
-          "date": "2025-05-20T13:56:35Z",
-          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
-          "size": 13597210,
-          "minOSVersion": "13.0",
-          "buildVersion": "2",
-          "buildNumber": "2"
-        },
-        {
-          "version": "0.8.6",
-          "date": "2023-11-06T05:51:18Z",
-          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.6-r2/Paperback-0.8.6r2.ipa",
-          "size": 10915503,
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "0.7",
-          "date": "2023-11-06T05:50:19Z",
-          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.7-r51/Paperback-0.7r51.ipa",
-          "size": 11913739,
-          "minOSVersion": "13.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
       "name": "PicaComic",
       "bundleIdentifier": "com.github.pacalini.picaComic",
       "developerName": "ccbkv",
@@ -1965,6 +1805,169 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/bangumi.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/dynamic.webp"
+      ]
+    },
+    {
+      "name": "PiliPod",
+      "bundleIdentifier": "cn.bptpw.PiliPod",
+      "developerName": "BPTPW",
+      "subtitle": "哔哩哔哩第三方",
+      "localizedDescription": "哔哩哔哩第三方客户端（非官方，Swift 开发，需 iOS 26）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/BPTPW/PiliPod/main/PiliPod/AppIcon.icon/Assets/%E4%BA%AE%E8%89%B2icon.png",
+      "tintColor": "#CFA22F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-15T15:08:17Z",
+          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.4.1/PiliPod.0.4.1%2B470.ipa",
+          "size": 8930181,
+          "buildVersion": "470",
+          "buildNumber": "470",
+          "localizedDescription": "### ✨ 新功能\n- feat(视频播放页): 稍后再看按钮获取视频是否已添加的状态\n- feat: 增加用户等级显示\n- feat: 增加个人主页中的彩色昵称\n- feat(私信): 优化私信气泡效果。私信分享视频可以打开\n- feat(视频播放页): 底部推荐卡片在加载时增加占位卡片\n- feat: 大会员彩色昵称显示\n- feat: 优化视频操作按钮响应\n- feat: 共创视频显示多个作者\n- feat(视频播放页): 增加弹幕列表中显示“我发送的”弹幕。增加弹幕列表滚动到当前播放位置的支持\n- feat(视频播放页): 增加首屏加载耗时显示，移除已经弃用的高动态范围信息显示\n- feat(直播间): 增加首屏加载耗时显示\n\n### 🐛 问题修复\n- fix: 优化视频的首屏加载速度\n- fix: 修复视频链接在长时间间隔后，可能失效导致无法继续播放的问题\n- fix(本地化): 删除多余本地化文本\n- fix(视频播放页): 修复评论区IP属地显示为未知的问题\n- fix(视频播放页): 优化长按倍速手势的使用体验\n- fix(视频播放页): 修复长按手势在操作覆盖在视频上的控件时会出现冲突的问题\n- fix(视频播放页): 为弹幕列表中的“弹幕颜色”增加文本描边\n- fix(视频播放页): 修复视频收缩时不跟手的问题\n- fix(视频播放页): 对于较长视频，在滚动简",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2026-11-04T10:35:30Z",
+          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.4.0/PiliPod.0.4.0%2B441.ipa",
+          "size": 8753055,
+          "buildVersion": "441",
+          "buildNumber": "441",
+          "localizedDescription": "### ✨ 新功能\n- feat(本地化): 补充完整遗漏的本地化内容\n- feat(应用设置): 增加直播进度同步的设置项\n- feat: 增加直播进度同步功能\n- feat: 首页在应用启动加载首屏时增加占位卡片\n- feat: 增加收藏夹搜索功能\n- feat: 增加收藏夹的视频列表\n- feat: 增加收藏夹列表展示\n\n### 🐛 问题修复\n- fix: 修复调试日志可能输出登录凭据与完整请求 URL\n- fix: 优化关注列表搜索框的样式\n- fix: 视频与直播切换到后台时的小窗播放，在应用切换回前台时自动关闭\n- fix(视频播放页): 视频播放启动时，有播放记录的视频将不再从头开始加载来加快打开速度\n- fix: unblock detail tab paging and exercise native gestures in UI tests\n- fix: let like button holds yield to edge navigation and scrolling\n- fix: attach UIKit tab recognizer through supported SwiftUI gesture API\n- fix: coordinate video detail tab pan with native back navigation",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.7",
+          "date": "2026-09-23T06:18:40Z",
+          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.3.7/PiliPod.0.3.7%2B418.ipa",
+          "size": 20304724,
+          "buildVersion": "418",
+          "buildNumber": "418",
+          "localizedDescription": "### ✨ 新功能\n- feat: 私信对话界面\n- feat: 增加私信列表\n- feat: 听视频页面背景随音乐节奏闪烁功能以及相关设置项添加\n- feat: 听视频界面基础的流动背景效果\n- feat: 增加基础的“听视频“页面\n- feat: 增加回复/at/收到喜欢的详情列表\n- feat: 增加消息页面\n\n### 🐛 问题修复\n- fix: 视频播放页面与直播播放页面增加应用级方向掩码控制，并配合 requestGeometryUpdate 更新窗口场景。\n- fix: 固定听视频界面配色方案\n- fix: 优化听视频界面动画效果\n- fix: 优化听视频页面显示效果",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Pinna",
+      "bundleIdentifier": "io.github.zasaonsk.pinna",
+      "developerName": "ZASAonSK",
+      "subtitle": "Galaxy Buds 控制",
+      "localizedDescription": "在 iPhone 上控制三星 Galaxy Buds：降噪、通透与自适应模式、均衡器、手势、灯光与电量。非官方开源，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ZASAonSK/Pinna/main/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2EB2A0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.12.2.1",
+          "date": "2026-12-15T20:21:45Z",
+          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.2.1/Pinna.ipa",
+          "size": 1788514,
+          "localizedDescription": "## What's Changed\n* Add Simplified Chinese (zh-Hans) localization by @Clsital in https://github.com/ZASAonSK/Pinna/pull/6\n\n## New Contributors\n* @Clsital made their first contribution in https://github.com/ZASAonSK/Pinna/pull/6\n\n**Full Changelog**: https://github.com/ZASAonSK/Pinna/compare/v1.12.2...v1.12.2.1",
+          "minOSVersion": "16.0",
+          "buildVersion": "42",
+          "buildNumber": "42"
+        },
+        {
+          "version": "1.12.2",
+          "date": "2026-12-08T06:55:33Z",
+          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.2/Pinna.ipa",
+          "size": 1767628,
+          "localizedDescription": "- While *Choose your earbuds* is open, *Device → Diagnostics → Log* lists every Samsung broadcast and every device connected to the iPhone, so earbuds missing from the list (e.g. Galaxy Buds3 FE, issue #5) can be tracked down.",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.12.1",
+          "date": "2026-12-06T08:54:05Z",
+          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.1/Pinna.ipa",
+          "size": 1763967,
+          "localizedDescription": "- **Forget earbuds really disconnects.** Pinna used to pick up the earbuds connected to the iPhone straight away, so it looked as if nothing happened. Now it stays at *Earbuds are not connected* until you choose earbuds, tap *Reconnect* or restart the app.\n- Choosing **another pair** starts clean: the battery, broadcast key, identities and battery history of the previous pair are dropped, so the battery shown can't come from the old pair or other Samsung buds nearby.\n- Late replies from a dropped connection attempt are ignored, so settings can't go to the wrong connection; a connection without",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "PiPixiv",
+      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
+      "developerName": "darriousliu",
+      "subtitle": "Pixiv 第三方",
+      "localizedDescription": "Pixiv 第三方客户端（非官方，开源跨平台）：插画、漫画、动图与小说，支持 AI 翻译、多账号与免代理直连。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/darriousliu/PiPixiv/master/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "tintColor": "#31B12F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.9.1",
+          "date": "2026-12-15T02:51:51Z",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-ios.ipa",
+          "size": 24234251,
+          "localizedDescription": "## 🐛 问题修复与体验优化\n\n- 修复桌面端进入作品详情页时可能崩溃的问题。\n- 修复批量下载及动图保存时可能触发内存溢出（OOM）崩溃循环与取消残留问题。\n- 优化 iOS 26+ 漫画竖排识别与本地 OCR 状态判断，iOS 18 及以下改用双专用识别模型；统一漫画翻译模式命名为「文字翻译 / 识图翻译」。\n- 移除图片预览页滑动关闭手势，避免浏览缩放时误触退出。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.1-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.1-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.1-ios.ipa](https://github.com/darriousliu/PiPi",
+          "minOSVersion": "18.0",
+          "buildVersion": "20901",
+          "buildNumber": "20901"
+        },
+        {
+          "version": "2.9.0",
+          "date": "2026-12-14T07:27:07Z",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.0/PiPixiv-v2.9.0-ios.ipa",
+          "size": 24165195,
+          "localizedDescription": "## ✨ 新功能\n\n- 💬 **AI 漫画翻译。** 支持本地 OCR + 在线翻译与在线识图两种模式，提供气泡叠加层、译文列表、长条漫切片、整部批量翻译与译图导出，并支持在设置中管理本地识别模型。\n- 📖 **轻小说阅读器重构。** 宽屏改为独占全屏，新增 5 套护眼主题、浮动工具栏、更多排版选项、双视图目录、下一话预载、翻译术语表及独立阅读设置页。\n- 🔌 **AI 服务预设与局域网发现。** 重构服务预设弹层，支持扫描局域网模型网关与本地服务空 API Key 选项。\n- 📊 **翻译数据与 AI 用量统计。** 新增本地译文缓存管理与本机 Token / 模型用量统计。\n- 🌐 **ECH 优化与中国大陆默认启用。** 中国大陆全新安装默认启用 ECH，账号登录与默认图片源纳入 ECH 连接。\n- 🔍 **桌面端整体界面缩放。** 支持 75%–200% 缩放调节与 `Ctrl` / `Cmd` + `+` / `-` / `0` 快捷键。 [#183](https://github.com/darriousliu/PiPixiv/issues/183)\n- 📲 **iOS 侧载软件源。** 新增 SideStore / LiveContainer / AltStore 自动更新软件源及官网一键添加入口。\n\n## 🐛 问题修复与体验优化\n\n- 优化宽屏自适应双栏架构，修复双",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.8.4",
+          "date": "2026-12-09T02:11:35Z",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-ios.ipa",
+          "size": 22572535,
+          "localizedDescription": "## ✨ 新功能\n\n- 🔍 **重构网络自检页面。** 新增顶部总览卡展示检测结论与当前网络配置，端点检测与 DNS 详情改为分组可展开卡片，支持一键复制完整自检报告。\n\n## 🐛 问题修复与体验优化\n\n- 修复多列瀑布流列表数据缩容后滚动时可能触发越界崩溃的问题。\n- 过滤关注动态、推荐、排行、搜索、收藏、历史记录及作者页等列表中的已删除、非公开及已屏蔽占位作品；整页均为占位项时自动继续加载下一页，并拦截无效作品触发详情或作者页跳转。 [#179](https://github.com/darriousliu/PiPixiv/issues/179)\n\n## ✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| 🟡 已修复，待复测 | [#179](https://github.com/darriousliu/PiPixiv/issues/179) | 统一过滤动态与各列表中的已删除 / 非公开占位作品，并在详情页拦截无效 ID 跳转。待报告设备复测 |\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.4-android-default.apk](https://github.com/darriousliu/PiPixiv/relea",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端",
+      "localizedDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
+      "tintColor": "#B94C31",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.4.1",
+          "date": "2026-12-14T13:43:36Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
+          "size": 16942510,
+          "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n小版本修复与流畅度优化。\n\n- 修复历史记录收藏状态在重启或刷新后可能不同步的问题，并完善多账号切换隔离。\n- 修复从历史记录等入口进入作品详情页时偶尔不在页顶的问题。\n- 优化网络请求、动图播放与图片加载的稳定性及整体流畅度。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or r",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.4.0",
+          "date": "2026-12-13T17:14:43Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.0/PixAP-iOS.ipa",
+          "size": 16526416,
+          "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n**重要更新**：全面升级小说阅读、统一历史记录与底层流畅度。\n\n- **小说全新体验**：小说详情、连载目录与搜索界面焕新，自动记住每部连载读到哪一话，翻页和双语翻译更顺手。\n- **历史记录统一与上锁**：插画和小说历史合二为一，可按类型单独清空；新增「历史与统计锁」和「过滤历史记录」，隐私更安心。\n- **看图与搜索更顺手**：大图底栏直接点击翻译图片，详情页一键保存全部、长按单图单独保存；搜索栏常驻顶部，下翻出现一键回顶按钮。\n- **大幅提速与更稳**：长漫画滑动、动图播放、列表加载与缓存管理全面提速，长时间浏览更流畅稳定。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.3.9",
+          "date": "2026-12-12T14:38:40Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
+          "size": 15834359,
+          "localizedDescription": "## 简体中文\n\n> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### 更新内容\n\n- **作品详情滑动切换与边缘返回**：从任意列表打开作品后，可在中间区域顺滑左右切换相邻作品并在接近末尾时自动续载；「允许从右侧滑动返回」与滑动切换自然共存，左右边缘均支持即时响应与平滑缩放返回。\n- **大图查看器翻页优化**：提升未缩放及放大状态下的左右翻页灵敏度，保留放大浏览的顺滑惯性并优化触边翻页体验，切换页面后自动重置缩放。\n- **体验与稳定性提升**：加固版本升级时的偏好设置迁移与引导状态保留，优化多图详情页引导响应，并进一步精简设置与界面文案。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/D",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-01-home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-02-detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-03-search.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-04-ranking.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-05-profile.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-06-novel-bilingual.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-07-stats.webp"
       ]
     }
   ],

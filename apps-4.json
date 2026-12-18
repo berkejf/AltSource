@@ -1,182 +1,19 @@
 {
   "name": "热门应用源④",
   "subtitle": "第 4 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 242 个，按更新频率分成 5 个源，这里是第 4 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 234 个，按更新频率分成 5 个源，这里是第 4 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.4",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
-    "cn.bptpw.PiliPod",
-    "io.github.zasaonsk.pinna",
-    "com.mrl.pixiv.PiPixiv",
-    "com.duke486.pixez.ipad",
-    "org.eu.eslzzyl.Pixiv-SwiftUI"
+    "org.eu.eslzzyl.Pixiv-SwiftUI",
+    "me.ssus.placard",
+    "dev.playport.app",
+    "com.thatcube.Plozz.selfbuild",
+    "com.jevon.pocket8"
   ],
   "apps": [
-    {
-      "name": "PiliPod",
-      "bundleIdentifier": "cn.bptpw.PiliPod",
-      "developerName": "BPTPW",
-      "subtitle": "哔哩哔哩第三方",
-      "localizedDescription": "哔哩哔哩第三方客户端（非官方，Swift 开发，需 iOS 26）。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/BPTPW/PiliPod/main/PiliPod/AppIcon.icon/Assets/%E4%BA%AE%E8%89%B2icon.png",
-      "tintColor": "#CFA22F",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.4.1",
-          "date": "2026-12-15T15:08:17Z",
-          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.4.1/PiliPod.0.4.1%2B470.ipa",
-          "size": 8930181,
-          "buildVersion": "470",
-          "buildNumber": "470",
-          "localizedDescription": "### ✨ 新功能\n- feat(视频播放页): 稍后再看按钮获取视频是否已添加的状态\n- feat: 增加用户等级显示\n- feat: 增加个人主页中的彩色昵称\n- feat(私信): 优化私信气泡效果。私信分享视频可以打开\n- feat(视频播放页): 底部推荐卡片在加载时增加占位卡片\n- feat: 大会员彩色昵称显示\n- feat: 优化视频操作按钮响应\n- feat: 共创视频显示多个作者\n- feat(视频播放页): 增加弹幕列表中显示“我发送的”弹幕。增加弹幕列表滚动到当前播放位置的支持\n- feat(视频播放页): 增加首屏加载耗时显示，移除已经弃用的高动态范围信息显示\n- feat(直播间): 增加首屏加载耗时显示\n\n### 🐛 问题修复\n- fix: 优化视频的首屏加载速度\n- fix: 修复视频链接在长时间间隔后，可能失效导致无法继续播放的问题\n- fix(本地化): 删除多余本地化文本\n- fix(视频播放页): 修复评论区IP属地显示为未知的问题\n- fix(视频播放页): 优化长按倍速手势的使用体验\n- fix(视频播放页): 修复长按手势在操作覆盖在视频上的控件时会出现冲突的问题\n- fix(视频播放页): 为弹幕列表中的“弹幕颜色”增加文本描边\n- fix(视频播放页): 修复视频收缩时不跟手的问题\n- fix(视频播放页): 对于较长视频，在滚动简",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.4.0",
-          "date": "2026-11-04T10:35:30Z",
-          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.4.0/PiliPod.0.4.0%2B441.ipa",
-          "size": 8753055,
-          "buildVersion": "441",
-          "buildNumber": "441",
-          "localizedDescription": "### ✨ 新功能\n- feat(本地化): 补充完整遗漏的本地化内容\n- feat(应用设置): 增加直播进度同步的设置项\n- feat: 增加直播进度同步功能\n- feat: 首页在应用启动加载首屏时增加占位卡片\n- feat: 增加收藏夹搜索功能\n- feat: 增加收藏夹的视频列表\n- feat: 增加收藏夹列表展示\n\n### 🐛 问题修复\n- fix: 修复调试日志可能输出登录凭据与完整请求 URL\n- fix: 优化关注列表搜索框的样式\n- fix: 视频与直播切换到后台时的小窗播放，在应用切换回前台时自动关闭\n- fix(视频播放页): 视频播放启动时，有播放记录的视频将不再从头开始加载来加快打开速度\n- fix: unblock detail tab paging and exercise native gestures in UI tests\n- fix: let like button holds yield to edge navigation and scrolling\n- fix: attach UIKit tab recognizer through supported SwiftUI gesture API\n- fix: coordinate video detail tab pan with native back navigation",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.3.7",
-          "date": "2026-09-23T06:18:40Z",
-          "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.3.7/PiliPod.0.3.7%2B418.ipa",
-          "size": 20304724,
-          "buildVersion": "418",
-          "buildNumber": "418",
-          "localizedDescription": "### ✨ 新功能\n- feat: 私信对话界面\n- feat: 增加私信列表\n- feat: 听视频页面背景随音乐节奏闪烁功能以及相关设置项添加\n- feat: 听视频界面基础的流动背景效果\n- feat: 增加基础的“听视频“页面\n- feat: 增加回复/at/收到喜欢的详情列表\n- feat: 增加消息页面\n\n### 🐛 问题修复\n- fix: 视频播放页面与直播播放页面增加应用级方向掩码控制，并配合 requestGeometryUpdate 更新窗口场景。\n- fix: 固定听视频界面配色方案\n- fix: 优化听视频界面动画效果\n- fix: 优化听视频页面显示效果",
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Pinna",
-      "bundleIdentifier": "io.github.zasaonsk.pinna",
-      "developerName": "ZASAonSK",
-      "subtitle": "Galaxy Buds 控制",
-      "localizedDescription": "在 iPhone 上控制三星 Galaxy Buds：降噪、通透与自适应模式、均衡器、手势、灯光与电量。非官方开源，未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/ZASAonSK/Pinna/main/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "#2EB2A0",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.12.2.1",
-          "date": "2026-12-15T20:21:45Z",
-          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.2.1/Pinna.ipa",
-          "size": 1788514,
-          "localizedDescription": "## What's Changed\n* Add Simplified Chinese (zh-Hans) localization by @Clsital in https://github.com/ZASAonSK/Pinna/pull/6\n\n## New Contributors\n* @Clsital made their first contribution in https://github.com/ZASAonSK/Pinna/pull/6\n\n**Full Changelog**: https://github.com/ZASAonSK/Pinna/compare/v1.12.2...v1.12.2.1",
-          "minOSVersion": "16.0",
-          "buildVersion": "42",
-          "buildNumber": "42"
-        },
-        {
-          "version": "1.12.2",
-          "date": "2026-12-08T06:55:33Z",
-          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.2/Pinna.ipa",
-          "size": 1767628,
-          "localizedDescription": "- While *Choose your earbuds* is open, *Device → Diagnostics → Log* lists every Samsung broadcast and every device connected to the iPhone, so earbuds missing from the list (e.g. Galaxy Buds3 FE, issue #5) can be tracked down.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.12.1",
-          "date": "2026-12-06T08:54:05Z",
-          "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.1/Pinna.ipa",
-          "size": 1763967,
-          "localizedDescription": "- **Forget earbuds really disconnects.** Pinna used to pick up the earbuds connected to the iPhone straight away, so it looked as if nothing happened. Now it stays at *Earbuds are not connected* until you choose earbuds, tap *Reconnect* or restart the app.\n- Choosing **another pair** starts clean: the battery, broadcast key, identities and battery history of the previous pair are dropped, so the battery shown can't come from the old pair or other Samsung buds nearby.\n- Late replies from a dropped connection attempt are ignored, so settings can't go to the wrong connection; a connection without",
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "PiPixiv",
-      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
-      "developerName": "darriousliu",
-      "subtitle": "Pixiv 第三方",
-      "localizedDescription": "Pixiv 第三方客户端（非官方，开源跨平台）：插画、漫画、动图与小说，支持 AI 翻译、多账号与免代理直连。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/darriousliu/PiPixiv/master/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
-      "tintColor": "#31B12F",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.9.1",
-          "date": "2026-12-15T02:51:51Z",
-          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-ios.ipa",
-          "size": 24234251,
-          "localizedDescription": "## 🐛 问题修复与体验优化\n\n- 修复桌面端进入作品详情页时可能崩溃的问题。\n- 修复批量下载及动图保存时可能触发内存溢出（OOM）崩溃循环与取消残留问题。\n- 优化 iOS 26+ 漫画竖排识别与本地 OCR 状态判断，iOS 18 及以下改用双专用识别模型；统一漫画翻译模式命名为「文字翻译 / 识图翻译」。\n- 移除图片预览页滑动关闭手势，避免浏览缩放时误触退出。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.1-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.1-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.1-ios.ipa](https://github.com/darriousliu/PiPi",
-          "minOSVersion": "18.0",
-          "buildVersion": "20901",
-          "buildNumber": "20901"
-        },
-        {
-          "version": "2.9.0",
-          "date": "2026-12-14T07:27:07Z",
-          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.0/PiPixiv-v2.9.0-ios.ipa",
-          "size": 24165195,
-          "localizedDescription": "## ✨ 新功能\n\n- 💬 **AI 漫画翻译。** 支持本地 OCR + 在线翻译与在线识图两种模式，提供气泡叠加层、译文列表、长条漫切片、整部批量翻译与译图导出，并支持在设置中管理本地识别模型。\n- 📖 **轻小说阅读器重构。** 宽屏改为独占全屏，新增 5 套护眼主题、浮动工具栏、更多排版选项、双视图目录、下一话预载、翻译术语表及独立阅读设置页。\n- 🔌 **AI 服务预设与局域网发现。** 重构服务预设弹层，支持扫描局域网模型网关与本地服务空 API Key 选项。\n- 📊 **翻译数据与 AI 用量统计。** 新增本地译文缓存管理与本机 Token / 模型用量统计。\n- 🌐 **ECH 优化与中国大陆默认启用。** 中国大陆全新安装默认启用 ECH，账号登录与默认图片源纳入 ECH 连接。\n- 🔍 **桌面端整体界面缩放。** 支持 75%–200% 缩放调节与 `Ctrl` / `Cmd` + `+` / `-` / `0` 快捷键。 [#183](https://github.com/darriousliu/PiPixiv/issues/183)\n- 📲 **iOS 侧载软件源。** 新增 SideStore / LiveContainer / AltStore 自动更新软件源及官网一键添加入口。\n\n## 🐛 问题修复与体验优化\n\n- 优化宽屏自适应双栏架构，修复双",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.8.4",
-          "date": "2026-12-09T02:11:35Z",
-          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-ios.ipa",
-          "size": 22572535,
-          "localizedDescription": "## ✨ 新功能\n\n- 🔍 **重构网络自检页面。** 新增顶部总览卡展示检测结论与当前网络配置，端点检测与 DNS 详情改为分组可展开卡片，支持一键复制完整自检报告。\n\n## 🐛 问题修复与体验优化\n\n- 修复多列瀑布流列表数据缩容后滚动时可能触发越界崩溃的问题。\n- 过滤关注动态、推荐、排行、搜索、收藏、历史记录及作者页等列表中的已删除、非公开及已屏蔽占位作品；整页均为占位项时自动继续加载下一页，并拦截无效作品触发详情或作者页跳转。 [#179](https://github.com/darriousliu/PiPixiv/issues/179)\n\n## ✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| 🟡 已修复，待复测 | [#179](https://github.com/darriousliu/PiPixiv/issues/179) | 统一过滤动态与各列表中的已删除 / 非公开占位作品，并在详情页拦截无效 ID 跳转。待报告设备复测 |\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.4-android-default.apk](https://github.com/darriousliu/PiPixiv/relea",
-          "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端",
-      "localizedDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
-      "tintColor": "#B94C31",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.4.1",
-          "date": "2026-12-14T13:43:36Z",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
-          "size": 16942510,
-          "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n小版本修复与流畅度优化。\n\n- 修复历史记录收藏状态在重启或刷新后可能不同步的问题，并完善多账号切换隔离。\n- 修复从历史记录等入口进入作品详情页时偶尔不在页顶的问题。\n- 优化网络请求、动图播放与图片加载的稳定性及整体流畅度。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or r",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-12-13T17:14:43Z",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.0/PixAP-iOS.ipa",
-          "size": 16526416,
-          "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n**重要更新**：全面升级小说阅读、统一历史记录与底层流畅度。\n\n- **小说全新体验**：小说详情、连载目录与搜索界面焕新，自动记住每部连载读到哪一话，翻页和双语翻译更顺手。\n- **历史记录统一与上锁**：插画和小说历史合二为一，可按类型单独清空；新增「历史与统计锁」和「过滤历史记录」，隐私更安心。\n- **看图与搜索更顺手**：大图底栏直接点击翻译图片，详情页一键保存全部、长按单图单独保存；搜索栏常驻顶部，下翻出现一键回顶按钮。\n- **大幅提速与更稳**：长漫画滑动、动图播放、列表加载与缓存管理全面提速，长时间浏览更流畅稳定。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.9",
-          "date": "2026-12-12T14:38:40Z",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
-          "size": 15834359,
-          "localizedDescription": "## 简体中文\n\n> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### 更新内容\n\n- **作品详情滑动切换与边缘返回**：从任意列表打开作品后，可在中间区域顺滑左右切换相邻作品并在接近末尾时自动续载；「允许从右侧滑动返回」与滑动切换自然共存，左右边缘均支持即时响应与平滑缩放返回。\n- **大图查看器翻页优化**：提升未缩放及放大状态下的左右翻页灵敏度，保留放大浏览的顺滑惯性并优化触边翻页体验，切换页面后自动重置缩放。\n- **体验与稳定性提升**：加固版本升级时的偏好设置迁移与引导状态保留，优化多图详情页引导响应，并进一步精简设置与界面文案。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/D",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-01-home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-02-detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-03-search.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-04-ranking.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-05-profile.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-06-novel-bilingual.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-07-stats.webp"
-      ]
-    },
     {
       "name": "Pixiv-SwiftUI",
       "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
@@ -1351,46 +1188,6 @@
       ]
     },
     {
-      "name": "Spotube 5 (Legacy)",
-      "bundleIdentifier": "oss.krtirtho.spotube.stable",
-      "developerName": "KRTirtho / Spotube Team",
-      "subtitle": "旧版开源音乐客户端",
-      "localizedDescription": "保留 Spotube 5 系列的 iOS 版本，适合旧系统；上游服务或插件变更可能影响使用。\n\n上游项目：https://github.com/team-spotube/spotube",
-      "iconURL": "https://github.com/KRTirtho.png",
-      "tintColor": "#3952CF",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "6.2.0",
-          "date": "2026-12-08T03:28:41Z",
-          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
-          "size": 47659467,
-          "localizedDescription": "# **Spotube 6.2.0 is out** 🎧\r\n\r\n## Highlights\r\n\r\n🎚 **Crossfade**: blend tracks into each other (2–12 s). Off by default, under Settings › Playback.\r\n⚡ **Smart transitions**: skips silence between tracks, follows a track's own fade-out and plays albums without gaps. On by default.\r\n🔊 **Loudness normalization**: Quiet, Normal or Loud, so tracks play at a similar volume. Off by default.\r\n🎛 **10-band equalizer** with presets, the same on every platform\r\n🔈 **Audio output picker**: choose where the sound goes, with a separate EQ curve per output\r\n📤 **Playlist import/export**: M3U8, JSPF and CSV\r\n🔌 *",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "6.1.0",
-          "date": "2026-12-01T08:58:44Z",
-          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
-          "size": 46848748,
-          "localizedDescription": "# 🎉 Spotube 6.1.0 is here!\r\n\r\n### Features\r\n\r\n- **homebrew**: Add Homebrew support for Spotube with Apple silicon DMG\r\n- **publishing**: Enhance packaging version handling for releases and improve tag management\r\n- **macos**: Add Intel mac DMG build\r\n- **player**: Add copy button for the matched track URL in track details\r\n- **shortcuts**: Add in-app keyboard shortcuts\r\n- **theming**: Installable JSON theme packages with fonts, icons and full brush control\r\n- **theming**: Add the built-in Modern theme and warn about unknown theme properties\r\n- **theming**: Flat Modern hover/dock/dropdown/dialo",
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "6.0.0",
-          "date": "2026-11-10T03:40:12Z",
-          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0/Spotube-ios.ipa",
-          "size": 45020424,
-          "localizedDescription": "## Spotube V6 is here 🎉🚀\r\n\r\n### 🔥Highlights\r\n\r\n- Migration from Flutter to Compose Multiplatform, [learn why we did it](https://spotube.cc/blog/compose-multiplatform-migration/)\r\n- UI redesign, introducing [Millennium](https://github.com/team-spotube/millennium/) UI. 2000s look and feel with 2026's modernity\r\n- Jam sessions, play music with friends and family in sync. Runs on a new dedicated room server, with host-only controls and device bans to keep rooms safe\r\n- Full Android Auto integration. Browse, Library, Search all are there now, not just queue\r\n- iOS now plays audio through VLC, so ev",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
       "name": "Spotube 6",
       "bundleIdentifier": "org.spotube.spotube.Spotube",
       "developerName": "Spotube Team",
@@ -1414,55 +1211,6 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      }
-    },
-    {
-      "name": "Stats",
-      "bundleIdentifier": "com.ishtiaqsyed.StatsForIOS",
-      "developerName": "Ishtiaq Ul Haq Syed",
-      "subtitle": "手机上查看 Mac 状态",
-      "localizedDescription": "通过本地加密连接，在 iPhone 上查看 Mac 的 CPU、内存、网络等系统状态。原生本地优先，配一个轻量 Mac 端和一个手机仪表盘。",
-      "iconURL": "https://raw.githubusercontent.com/ishtiaq156/stats/main/Apps/Mobile/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#34CAA0",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.3.18",
-          "date": "2026-11-18T02:58:26Z",
-          "downloadURL": "https://github.com/ishtiaq156/stats/releases/download/v0.3.27/Stats-v0.3.18-iOS.ipa",
-          "size": 2881745,
-          "localizedDescription": "Stats for iPhone 0.3.18 adds interactive one-minute CPU and memory charts to the dashboard.\n\n## What's changed\n\n- Drag across either mini chart to see the sample's time and percentage. Light haptics follow the in-app setting.\n- The CPU chart adjusts its percentage scale to make small changes easier to see. The memory chart shows usage, with memory pressure shown separately.\n- The Mac card keeps the last update time and opens About This Mac when tapped. The dashboard refreshes automatically.\n\n## Download\n\n**Stats for iPhone 0.3.18 (build 21)** requires iOS 17 or later. The arm64 IPA is unsigned",
-          "minOSVersion": "17.0",
-          "buildVersion": "21",
-          "buildNumber": "21"
-        },
-        {
-          "version": "0.3.17",
-          "date": "2026-11-18T00:25:30Z",
-          "downloadURL": "https://github.com/ishtiaq156/stats/releases/download/v0.3.26/Stats-v0.3.17-iOS.ipa",
-          "size": 2861581,
-          "localizedDescription": "Stats for iPhone 0.3.17 makes the Mac device card more compact and adds a manual refresh.\n\n## What's changed\n\n- See more live metrics sooner with the shorter Mac card. The card keeps the device render, Mac name, chip, connection status, and alerts.\n- Tap the Mac card to open About This Mac. It is still available in Dashboard Settings.\n- Tap the refresh icon to request a new snapshot, recent history, and updated Mac details.\n\n## Download\n\n**Stats for iPhone 0.3.17 (build 20)** requires iOS 17 or later. The arm64 IPA is unsigned for AltStore, SideStore, and LiveContainer.\n\n**SHA-256** f9b77cb1a4",
-          "minOSVersion": "17.0",
-          "buildVersion": "20",
-          "buildNumber": "20"
-        },
-        {
-          "version": "0.3.16",
-          "date": "2026-11-17T23:55:32Z",
-          "downloadURL": "https://github.com/ishtiaq156/stats/releases/download/v0.3.25/Stats-v0.3.16-iOS.ipa",
-          "size": 2847721,
-          "localizedDescription": "Stats for iPhone 0.3.16 introduces a redesigned dashboard for your paired Mac.\n\n## What's changed\n\n- See your Mac's model, connection status, last update, and low-storage or memory-pressure warnings at a glance.\n- Follow one-minute CPU and memory trends, with temperatures and memory pressure when available.\n- Check remaining disk space, download and upload rates, and measured network latency from the overview.\n- Open any card for its detailed metrics. The dashboard supports light mode, dark mode, and larger text.\n\n## Download\n\n**Stats for iPhone 0.3.16 (build 19)** requires iOS 17 or later. Th",
-          "minOSVersion": "17.0",
-          "buildVersion": "19",
-          "buildNumber": "19"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "Allow nearby device support. Stats currently connects to your Mac over your local network.",
-          "NSLocalNetworkUsageDescription": "Find Stats Companion on your local network and connect to your Mac."
-        }
       }
     },
     {
@@ -1887,6 +1635,231 @@
           "size": 20544365,
           "localizedDescription": "## 🌲 TreeNB v1.4.5 —— 免电脑首次安装\n\n一个 IPA，装完就是完整侧载环境：签名/续签 + 多 App 容器 + 小组件，零跳转。\n\n### 安装方式\n- **免电脑（推荐）**：打开 https://treenb-install.app.workbuddy.host/?sharecode=5Z4WZDFFYR ，按网页提示操作\n- **手动**：下载本页 IPA，用你常用的侧载工具安装\n\n### 本版要点\n- 首次安装全链路跑通：网页引导 → Apple ID 登录/2FA → 自配对 → 签名 → 安装\n- 修复安装失败 `0xe8008015`（签名前注册设备 UDID）\n- anisette 多服务器轮换，`ani.jkcoxson.com` 优先\n- 界面品牌归一、切前台闪屏抑制、APK 不支持原因细分\n\n### 校验\n- 文件：TreeNB-202611270121-unsigned.ipa\n- SHA256: `cb90689421bc49a1410799689c0a1446d2f04029d8496aa00b52493fc1a76eaa`\n\n> 未签名 IPA，需用你自己的 Apple ID 签名安装。",
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "TumoCompanion",
+      "bundleIdentifier": "com.tumoflip.unleashedcompanion",
+      "developerName": "squazaryu",
+      "subtitle": "Flipper 伴侣应用",
+      "localizedDescription": "Tumoflip 与 Flipper Zero 的原生 iOS 伴侣应用：蓝牙/USB 文件、固件与 FAP 安装、屏幕控制、NFC/Sub-GHz 等。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/squazaryu/TumoCompanion/main/icon.png",
+      "tintColor": "#C72DA8",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.13.4",
+          "date": "2026-12-14T11:01:42Z",
+          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.4/TumoCompanion-unsigned.ipa",
+          "size": 26728088,
+          "localizedDescription": "# TumoCompanion 1.13.4 — Community transfer chunking\n\n- Storage writes now use **4 KiB** RPC frames instead of 512-byte frames. The\n  firmware drains its 1 KiB RPC stream while decoding a frame, so a 4 KiB\n  Storage frame is safe while cutting the per-file round-trip count by 8×.\n- The final-response stall allowance for a storage write is now 120 s. A large\n  FAP can reach 100% locally while the Flipper is still flushing its last block\n  to SD; the previous 60 s window turned that into a retry.\n- This targets large Community Pack installs, where 512-byte frames made a\n  multi-megabyte app tens",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.13.3",
+          "date": "2026-12-13T19:10:28Z",
+          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.3/TumoCompanion-unsigned.ipa",
+          "size": 26730768,
+          "localizedDescription": "# TumoCompanion 1.13.3 — Stale BLE recovery\n\n- **Settings → Connectivity → Saved Flipper:** new **Forget saved Flipper and scan** action. It removes the cached `lastFlipperID` used for automatic reconnection, drops the stale GATT link and starts a fresh BLE scan.\n- Automatic recovery now stops retrying a cached peripheral after two ready timeouts or three connect failures, clears the saved identifier and scans instead of looping on a dead link. This covers Flipper BLE key resets, replaced devices and stale iOS bonds.\n- No firmware, App Bridge protocol or file-format change. Existing Tumoflip f",
+          "minOSVersion": "17.0",
+          "buildVersion": "295",
+          "buildNumber": "295"
+        },
+        {
+          "version": "1.13.2",
+          "date": "2026-12-03T12:59:07Z",
+          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.2/TumoCompanion-unsigned.ipa",
+          "size": 27001778,
+          "localizedDescription": "# TumoCompanion 1.13.2 (294)\n\n- Исправлены неоднозначные названия в Firmware → Firmware releases: теперь **Dev 012-001** и **Stable 012** различимы даже при единственной сборке в списке.\n- В группах Dev сохраняется полный номер каждой сборки, включая старые трёхкомпонентные форматы. Группы также подписаны явно как Dev или Stable.\n- Верхняя карточка по-прежнему показывает фактически установленный идентификатор Flipper. Эта подпись не подменяется выбранным каналом каталога.\n\nИзменено только отображение. Теги/файлы прошивки, группировка, скачивание, подготовка установки, выбранный канал и совмест",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "Inuka Asith",
+      "subtitle": "手机与电脑共用键鼠",
+      "localizedDescription": "TwinDesk 让一套鼠标键盘同时控制多台电脑和 iPhone，屏幕、文件、剪贴板、通知、摄像头与短信互通。开源免费，不需要账号也不经过云端。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
+      "tintColor": "#B1BB2A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.3.5",
+          "date": "2026-12-15T04:14:39Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+          "size": 4517062,
+          "localizedDescription": "## TwinDesk 3.3.5: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\n\nTwinDesk 3.3 rebuilds **Multi-device** around what each device can do: drag any screen onto any monitor, jump the pointer to a monitor with a shortcut, let one computer manage the others, and unlock them with your phone's fingerprint. The **File Shelf** holds files on their way somewhere, the **Deck** turns into a desk dashboard with coding agents, usage and build status, and **controllers**, **photos** and the **phone's internet** can now be shared too. iPhones connect over a USB cable, and **TwinDesk TV** b",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.4",
+          "date": "2026-12-08T04:06:06Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+          "size": 4414945,
+          "localizedDescription": "## TwinDesk 3.3.4: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\nTwinDesk 3.3 rebuilds **Multi-device** around what each device can do: drag any screen onto any monitor, jump the pointer to a monitor with a shortcut, let one computer manage the others, and unlock them with your phone's fingerprint. The **File Shelf** holds files on their way somewhere, the **Deck** turns into a desk dashboard with coding agents, usage and build status, and **controllers**, **photos** and the **phone's internet** can now be shared too. iPhones connect over a USB cable, and **TwinDesk TV**",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.3",
+          "date": "2026-12-04T01:47:23Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+          "size": 4315769,
+          "localizedDescription": "## TwinDesk 3.3.3: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\nTwinDesk 3.3 rebuilds **Multi-device** around what each device can do: drag any screen onto any monitor, jump the pointer to a monitor with a shortcut, let one computer manage the others, and unlock them with your phone's fingerprint. The **File Shelf** holds files on their way somewhere, the **Deck** turns into a desk dashboard with coding agents, usage and build status, and **controllers**, **photos** and the **phone's internet** can now be shared too. iPhones connect over a USB cable, and **TwinDesk TV**",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-3.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-4.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-6.webp"
+      ]
+    },
+    {
+      "name": "TwitchAdBlock",
+      "bundleIdentifier": "tv.twitch",
+      "developerName": "gunnerkidBT / TwitchAdBlock contributors",
+      "subtitle": "社区改版 Twitch 客户端",
+      "localizedDescription": "TwitchAdBlock 维护者发布的无额外插件修改版；使用第三方改包登录有账号及隐私风险。\n\n上游项目：https://github.com/gunnerkidBT/TwitchAdBlock",
+      "iconURL": "https://github.com/gunnerkidBT.png",
+      "tintColor": "#38CB55",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "32.4",
+          "date": "2026-12-16T15:06:39Z",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.35/tv.twitch-32.4-TwitchAdBlock-0.1.35-no-plugins.ipa",
+          "size": 188716432,
+          "localizedDescription": "## What's New\r\n\r\n**New Belarus server with full quality.** The built-in servers are now Portugal and Belarus (both up to 1080p), with Russia and Serbia kept as backups. This already reached your app through the server list.\r\n\r\n**Server menu shows which servers are capped at 720p.** Twitch only offers up to 720p through some servers (Russia and Serbia); they're now marked \"up to 720p\" in the country menu.\r\n\r\n**Faster server picked when you open a stream.** The app could stay on a server that had become much slower than the others (for example one it picked before it had finished checking them a",
+          "minOSVersion": "16.4",
+          "buildVersion": "263380538299241802",
+          "buildNumber": "263380538299241802"
+        },
+        {
+          "version": "32.3",
+          "date": "2026-12-06T06:10:24Z",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.31/tv.twitch-32.3-TwitchAdBlock-0.1.31-no-plugins.ipa",
+          "size": 187050211,
+          "localizedDescription": "## What's New\r\n\r\n**Settings in pages.** TwitchMods settings now open on a short list: Ad Blocking, Chat, Playback, Past Broadcasts, Declutter and General. Tap one to see its settings. Chat is grouped into Emotes, Messages and Channel Points, and Community Highlights has its own page under Declutter.\r\n\r\n**Crash opening some channels.** With Default Quality set, channels that stream in both landscape and portrait (like FoxieKT and F1NN5TER) crashed the app as soon as the stream opened. They open normally now.\r\n\r\n**Animated emotes in sync.** When the same animated 7TV, BTTV or FFZ emote is in cha",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "32.2",
+          "date": "2026-12-01T01:19:32Z",
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.2-0.1.29/tv.twitch-32.2-TwitchAdBlock-0.1.29-no-plugins.ipa",
+          "size": 184461510,
+          "localizedDescription": "## What's New\n\n**Unlisted broadcasts are labeled.** With Recover VODs on, the unlisted and deleted past broadcasts it finds start with \"[Unlisted]\" in the list and the player, and the player now shows their own title instead of another video's. Their chat replay stays empty, because Twitch doesn't provide it for them.\n\n**Fixed a crash when opening an unlisted or deleted past broadcast.** With 3rd-Party Emotes on, the app could close when its chat replay loaded.\n\n**Fixed some past broadcasts being blocked by Block Tracking.** One of the servers Twitch keeps past broadcasts on is also used for a",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Unbound",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "marioparaschiv / Unbound contributors",
+      "subtitle": "社区改版 Discord 客户端",
+      "localizedDescription": "Unbound 维护方提供的 Discord 修改版，与原客户端使用同一个应用标识；可能触发平台风控。收录维护方公开的常规 iOS Loader。\n\n上游项目：https://github.com/marioparaschiv/unbound",
+      "iconURL": "https://github.com/marioparaschiv.png",
+      "tintColor": "#D0BE33",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "355.0_1.13.2",
+          "buildVersion": "124114",
+          "date": "2026-12-09",
+          "localizedDescription": "The most recent stable loader, currently discord-355.0-ios and discord-355.10-android-loader-1.13.0.",
+          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+          "size": 85561973,
+          "minOSVersion": "16.0",
+          "buildNumber": "124114"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "osy",
+      "subtitle": "iOS 虚拟机",
+      "localizedDescription": "功能完整的 iOS 虚拟机宿主，可以在 iPhone 与 iPad 上运行 Windows、Android 等系统。这个版本需要 AltJIT 配合；不想折腾 JIT 可以改用 UTM SE。",
+      "iconURL": "https://alt.getutm.app/icon.png",
+      "tintColor": "#D82B42",
+      "category": "other",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T09:03:04Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-HV.ipa",
+          "size": 150730267,
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "localizedDescription": "## Highlights\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Vi",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "5.0.8",
+          "date": "2026-10-17T02:44:56Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM-HV.ipa",
+          "size": 150556668,
+          "localizedDescription": "## Highlights\r\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\r\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\r\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "4.7.5",
+          "date": "2026-01-03T17:51:54Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v4.7.5/UTM-HV.ipa",
+          "size": 130058653,
+          "localizedDescription": "## Highlights\r\n* **QEMU v10.0.2**: The backend has been updated to the latest upstream QEMU which brings with it a variety of bug fixes and performance improvements.\r\n* **Liquid Glass**: UTM adopts the Liquid Glass design on *OS 26.\r\n* **App Intents**: New support for automation with Shortcuts.\r\n* **Keyboard Shortcuts**: Define custom key combinations (such as Ctrl+Alt+Del) that can be sent to the VM from the new Keyboard menu.\r\n* **Improved Wizard**: Simplify the creation of emulated machines by selecting from a list of well-supported configurations. The updated wizard can create more working",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "UTM SE",
+      "bundleIdentifier": "com.utmapp.UTM-SE",
+      "developerName": "osy",
+      "subtitle": "免 JIT 的虚拟机",
+      "localizedDescription": "UTM 的无 JIT 版本，在所有 iOS 设备上都能运行，速度比完整版慢一些，但不需要开启 JIT 也不需要连接电脑。可运行 Windows、Android 等系统。",
+      "iconURL": "https://alt.getutm.app/icon.png",
+      "tintColor": "#2CB34C",
+      "category": "other",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T09:03:04Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-HV.ipa",
+          "size": 150730267,
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "localizedDescription": "## Highlights\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Vi",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "5.0.8",
+          "date": "2026-10-17T02:44:56Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM-HV.ipa",
+          "size": 150556668,
+          "localizedDescription": "## Highlights\r\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\r\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\r\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple",
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "4.7.5",
+          "date": "2026-01-03T17:51:54Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v4.7.5/UTM-HV.ipa",
+          "size": 130058653,
+          "localizedDescription": "## Highlights\r\n* **QEMU v10.0.2**: The backend has been updated to the latest upstream QEMU which brings with it a variety of bug fixes and performance improvements.\r\n* **Liquid Glass**: UTM adopts the Liquid Glass design on *OS 26.\r\n* **App Intents**: New support for automation with Shortcuts.\r\n* **Keyboard Shortcuts**: Define custom key combinations (such as Ctrl+Alt+Del) that can be sent to the VM from the new Keyboard menu.\r\n* **Improved Wizard**: Simplify the creation of emulated machines by selecting from a list of well-supported configurations. The updated wizard can create more working",
+          "minOSVersion": "14.0"
         }
       ]
     }
