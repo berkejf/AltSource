@@ -1437,6 +1437,306 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "NinebotMirror",
+      "bundleIdentifier": "com.zyfzsi.ninebotmirror",
+      "developerName": "caihm98",
+      "subtitle": "九号仪表投屏",
+      "localizedDescription": "把手机屏幕投到九号电动车仪表，避开原车小组件并显示车辆信息。非官方开源项目，与九号公司无关联。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/363941119?v=4?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "3",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://github.com/caihm98/ninebot-mirror/releases/download/v1.1.0/NinebotMirror-1.1.0-build3-unsigned.ipa",
+          "size": 8746415,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "VelaIPA",
+      "bundleIdentifier": "com.qiusan.velaipa",
+      "developerName": "qiusan108",
+      "subtitle": "IPA 下载识别工具",
+      "localizedDescription": "识别 OTA 清单、itms-services 链接、直链 IPA 与 TestFlight 入口的下载工具；不是签名或破解工具。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/192176075?v=4?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.19",
+          "buildVersion": "20",
+          "date": "2026-09-20T00:00:00Z",
+          "downloadURL": "https://github.com/qiusan108/VelaIPA/releases/download/v0.1.19/VelaIPA-v0.1.19-unsigned.ipa",
+          "size": 356142,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "GlassData",
+      "bundleIdentifier": "com.tyty97299.glassdata",
+      "developerName": "Tyty97299",
+      "subtitle": "流量用量追踪",
+      "localizedDescription": "隐私优先的 iOS 数据用量追踪，液态玻璃界面带小组件。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/203925478?v=4?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "8",
+          "date": "2026-12-18T00:00:00Z",
+          "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v2.0.0/GlassData_v2.0.0.ipa",
+          "size": 1826358,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Yatse Remote",
+      "bundleIdentifier": "com.bpawnzz.yatseremote",
+      "developerName": "bpawnzZ",
+      "subtitle": "Kodi 遥控器",
+      "localizedDescription": "非官方 Kodi 遥控客户端（SwiftUI），浏览媒体库并控制播放。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/bpawnzZ/yatse-ios/main/YatseRemote/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://github.com/bpawnzZ/yatse-ios/releases/download/build-98/YatseRemote-unsigned.ipa",
+          "size": 3525639,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Plozz",
+      "bundleIdentifier": "com.thatcube.Plozz.selfbuild",
+      "developerName": "brandomoore",
+      "subtitle": "免费开源媒体播放器",
+      "localizedDescription": "免费开源媒体播放器，支持 iPhone/iPad/Mac/Apple TV，此为 iOS 自编译包。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/16313090?v=4?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2026.12.16",
+          "buildVersion": "7670",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/079.1/Plozz-ios-unsigned.ipa",
+          "size": 91247558,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "乌龙",
+      "bundleIdentifier": "oolong.client",
+      "developerName": "lengroo",
+      "subtitle": "贴吧第三方客户端",
+      "localizedDescription": "第三方百度贴吧客户端，SwiftUI 移植版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/lengroo/oolong-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "39",
+          "date": "2026-12-09T00:00:00Z",
+          "downloadURL": "https://github.com/lengroo/oolong-ios/releases/download/v1.0.4/Oolong-1.0.4.ipa",
+          "size": 2017753,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "知简",
+      "bundleIdentifier": "com.ggjff.zhijian",
+      "developerName": "ggjff",
+      "subtitle": "知乎第三方客户端",
+      "localizedDescription": "SwiftUI 原生知乎第三方客户端，需 iOS 18.4+。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/zhijian/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024-dark.png",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.7",
+          "buildVersion": "146",
+          "date": "2026-12-18T00:00:00Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.1.7/Zhijian.ipa",
+          "size": 1456759,
+          "minOSVersion": "18.4",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Roost",
+      "bundleIdentifier": "yes.computer.roost",
+      "developerName": "yescomputer",
+      "subtitle": "X 第三方客户端",
+      "localizedDescription": "原生 iOS/iPadOS Twitter/X 第三方客户端，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/61700481?v=4?size=256",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "buildVersion": "6",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.2.2/Roost-v1.2.2-unsigned.ipa",
+          "size": 23889835,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Swiss Knife",
+      "bundleIdentifier": "com.swissknife",
+      "developerName": "werpon2k16",
+      "subtitle": "系统定制工具箱",
+      "localizedDescription": "多漏洞系统定制工具箱（iOS 15.0–27.3），实验性工具，谨慎使用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/werpon2k16/swiss-knife/main/Swiss%20Knife/Resources/Assets.xcassets/AppIcon.appiconset/knifikblack.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "2",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://github.com/werpon2k16/swiss-knife/releases/download/v1.1/SwissKnife.ipa",
+          "size": 47556616,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "subtitle": "免越狱系统定制",
+      "localizedDescription": "免越狱定制工具箱（iOS 26–27.3）：图标主题、壁纸、状态栏等。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Mikasa-san/Samae/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.4",
+          "buildVersion": "1",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.4/Samae-v2.4.ipa",
+          "size": 6963445,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "MyVPN",
+      "bundleIdentifier": "com.myvpn.client",
+      "developerName": "sunshuaibo",
+      "subtitle": "sing-box 代理客户端",
+      "localizedDescription": "基于 sing-box 的原生 VPN 客户端，支持 VLESS Reality/Hysteria2/Trojan/Shadowsocks；作者说明需自备带相应权限的证书签名。未签名 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/sunshuaibo/myvpn/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.15",
+          "buildVersion": "16",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://github.com/sunshuaibo/myvpn/releases/download/v1.0.15/MyVPN-1.0.15-unsigned.ipa",
+          "size": 26931230,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "红旗LINK",
+      "bundleIdentifier": "com.hqlink.ios",
+      "developerName": "WhyWhySeeYa",
+      "subtitle": "红旗车主客户端",
+      "localizedDescription": "非官方红旗车主 iOS 客户端（WKWebView 移植）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/WhyWhySeeYa/HQLINK-iOS/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.0.0.31",
+          "buildVersion": "31",
+          "date": "2026-12-18T00:00:00Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.31/HongqiLINK-0.0.0.31-unsigned.ipa",
+          "size": 8796075,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "净窗",
+      "bundleIdentifier": "com.jingchuang.ios",
+      "developerName": "susbcd2007",
+      "subtitle": "防泄漏 SOCKS5 代理",
+      "localizedDescription": "防泄漏 SOCKS5 代理客户端，此为 iOS 完整版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/susbcd2007/jingchuang/main/ios/JingChuangApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://github.com/susbcd2007/jingchuang/releases/download/v2.8.0/JingChuang-iOS-v1.0.0-Full-Unsigned.ipa",
+          "size": 1445974,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "墨阅",
+      "bundleIdentifier": "com.moyue.inkreader",
+      "developerName": "Waymon11",
+      "subtitle": "自建服务器阅读器",
+      "localizedDescription": "连接自建服务器的阅读客户端，支持热更新与离线缓存，不内置书源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Waymon11/InkReader-ios/main/InkReader/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.1",
+          "buildVersion": "1",
+          "date": "2026-12-15T00:00:00Z",
+          "downloadURL": "https://github.com/Waymon11/InkReader-ios/releases/download/v0.1/InkReader.ipa",
+          "size": 496325,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "抖音极简版",
+      "bundleIdentifier": "io.github.yc2334756386.douglass",
+      "developerName": "yc2334756386-tech",
+      "subtitle": "抖音极简第三方版",
+      "localizedDescription": "基于 DouDuo 独立维护的抖音极简客户端，液态玻璃界面。第三方改版，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/yc2334756386-tech/DouGlass/main/docs/brand/icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.22.6",
+          "buildVersion": "232",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://github.com/yc2334756386-tech/DouGlass/releases/download/v0.22.6/DouGlass-0.22.6-unsigned.ipa",
+          "size": 8443603,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []

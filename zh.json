@@ -826,5 +826,65 @@
   "cz.radys.impostor": {
     "subtitle": "免费派对小游戏",
     "description": "免费捷克派对小游戏（Flutter）。未签名 IPA，需签名后安装。"
+  },
+  "com.zyfzsi.ninebotmirror": {
+    "subtitle": "九号仪表投屏",
+    "description": "把手机屏幕投到九号电动车仪表，避开原车小组件并显示车辆信息。非官方开源项目，与九号公司无关联。未签名 IPA，需签名后安装。"
+  },
+  "com.qiusan.velaipa": {
+    "subtitle": "IPA 下载识别工具",
+    "description": "识别 OTA 清单、itms-services 链接、直链 IPA 与 TestFlight 入口的下载工具；不是签名或破解工具。未签名 IPA，需签名后安装。"
+  },
+  "com.tyty97299.glassdata": {
+    "subtitle": "流量用量追踪",
+    "description": "隐私优先的 iOS 数据用量追踪，液态玻璃界面带小组件。未签名 IPA，需签名后安装。"
+  },
+  "com.bpawnzz.yatseremote": {
+    "subtitle": "Kodi 遥控器",
+    "description": "非官方 Kodi 遥控客户端（SwiftUI），浏览媒体库并控制播放。未签名 IPA，需签名后安装。"
+  },
+  "com.thatcube.Plozz.selfbuild": {
+    "subtitle": "免费开源媒体播放器",
+    "description": "免费开源媒体播放器，支持 iPhone/iPad/Mac/Apple TV，此为 iOS 自编译包。未签名 IPA，需签名后安装。"
+  },
+  "oolong.client": {
+    "subtitle": "贴吧第三方客户端",
+    "description": "第三方百度贴吧客户端，SwiftUI 移植版。未签名 IPA，需签名后安装。"
+  },
+  "com.ggjff.zhijian": {
+    "subtitle": "知乎第三方客户端",
+    "description": "SwiftUI 原生知乎第三方客户端，需 iOS 18.4+。未签名 IPA，需签名后安装。"
+  },
+  "yes.computer.roost": {
+    "subtitle": "X 第三方客户端",
+    "description": "原生 iOS/iPadOS Twitter/X 第三方客户端，需 iOS 26。未签名 IPA，需签名后安装。"
+  },
+  "com.swissknife": {
+    "subtitle": "系统定制工具箱",
+    "description": "多漏洞系统定制工具箱（iOS 15.0–27.3），实验性工具，谨慎使用。未签名 IPA，需签名后安装。"
+  },
+  "com.hitori.samae": {
+    "subtitle": "免越狱系统定制",
+    "description": "免越狱定制工具箱（iOS 26–27.3）：图标主题、壁纸、状态栏等。未签名 IPA，需签名后安装。"
+  },
+  "com.myvpn.client": {
+    "subtitle": "sing-box 代理客户端",
+    "description": "基于 sing-box 的原生 VPN 客户端，支持 VLESS Reality/Hysteria2/Trojan/Shadowsocks；作者说明需自备带相应权限的证书签名。未签名 IPA。"
+  },
+  "com.hqlink.ios": {
+    "subtitle": "红旗车主客户端",
+    "description": "非官方红旗车主 iOS 客户端（WKWebView 移植）。未签名 IPA，需签名后安装。"
+  },
+  "com.jingchuang.ios": {
+    "subtitle": "防泄漏 SOCKS5 代理",
+    "description": "防泄漏 SOCKS5 代理客户端，此为 iOS 完整版。未签名 IPA，需签名后安装。"
+  },
+  "com.moyue.inkreader": {
+    "subtitle": "自建服务器阅读器",
+    "description": "连接自建服务器的阅读客户端，支持热更新与离线缓存，不内置书源。未签名 IPA，需签名后安装。"
+  },
+  "io.github.yc2334756386.douglass": {
+    "subtitle": "抖音极简第三方版",
+    "description": "基于 DouDuo 独立维护的抖音极简客户端，液态玻璃界面。第三方改版，未签名 IPA，需签名后安装。"
   }
 }
