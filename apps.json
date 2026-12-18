@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 249 个，按更新频率分成 5 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 242 个，按更新频率分成 5 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1483,31 +1483,6 @@
       ]
     },
     {
-      "name": "Chance",
-      "bundleIdentifier": "com.moffatman.chan",
-      "developerName": "Callum Moffat",
-      "subtitle": "图板浏览器",
-      "localizedDescription": "Chance 是用 Flutter 写的图板（imageboard）浏览器，支持 iOS 与安卓，可以浏览、发帖、收藏与下载图片。内容由各图板站点自行提供。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/icon.webp",
-      "tintColor": "#85B12F",
-      "category": "social",
-      "versions": [
-        {
-          "version": "1.2.9",
-          "date": "2026-11-22T21:26:03Z",
-          "downloadURL": "https://github.com/moffatman/chan/releases/download/v1.2.9%2B126-forked-engine/Chance.ipa",
-          "size": 32818095,
-          "buildVersion": "126",
-          "buildNumber": "126",
-          "localizedDescription": "**You will not be able to downgrade from this version due to changes in the saved database format. Please backup before upgrading if you want to be able to downgrade**\r\n\r\n---\r\n\r\n## New Features\r\n\r\n- iPhone Duo interface\r\n  - Sidebar aligned with iOS standard\r\n  - Status bar handling\r\n  - New compact sidebar layout for different functions\r\n  - Swipe left/right at bottom of screen to switch tabs even with sidebar layout\r\n- AyaseQuart archive support\r\n- Rewrite of tree comment tracking\r\n  - For \"new posts inserted at bottom\" mode (default)\r\n  - Goal is that posts are never inserted into existing/",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/images/main.webp"
-      ]
-    },
-    {
       "name": "Chogumi",
       "bundleIdentifier": "io.github.touhougo.chogumi",
       "developerName": "TouhouGO",
@@ -1888,44 +1863,123 @@
       ]
     },
     {
-      "name": "Dartotsu",
-      "bundleIdentifier": "ani.aayush262.dartotsu",
-      "developerName": "aayush2622",
-      "subtitle": "动漫追踪与观看",
-      "localizedDescription": "Dartotsu 是开源的动漫管理与观看客户端，通过 AniList 同步追番进度，支持在线观看、下载离线、记录已看集数与评分。跨 iOS、Android 与桌面端。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp",
-      "tintColor": "#5E23BC",
-      "category": "entertainment",
+      "name": "DebToIPA",
+      "bundleIdentifier": "net.sourceloc.DebToIPA",
+      "developerName": "sourcelocation",
+      "subtitle": "安装包格式转换",
+      "localizedDescription": "将兼容的 Debian 软件包转换为 IPA，供检查和整理软件包使用。\n\n上游项目：https://github.com/sourcelocation/DebToIPA",
+      "iconURL": "https://github.com/sourcelocation.png",
+      "tintColor": "#2C8BC3",
+      "category": "utilities",
       "versions": [
         {
-          "version": "1.2.2",
-          "date": "2026-11-24T18:50:07Z",
-          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.2/Dartotsu-iOS-v1.2.2.ipa",
-          "size": 88947089,
-          "localizedDescription": "### 🎉 New Features\n* [7a7659c7](https://github.com/aayush2622/Dartotsu/commit/7a7659c7): feat: custom download amount and bulk select in the episode and chapter list\n* [a06bdbd4](https://github.com/aayush2622/Dartotsu/commit/a06bdbd4): feat: animated SVGs play in a web view layer so SMIL, CSS animations and external images work\n* [f6933146](https://github.com/aayush2622/Dartotsu/commit/f6933146): feat(mangabaka): add recommended section to home layout (#193)\n* [9e8a9275](https://github.com/aayush2622/Dartotsu/commit/9e8a9275): feat: Simkl home rows split into anime and movies & series, restore",
+          "version": "1.1.1",
+          "date": "2022-10-18T21:37:30Z",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.1.1/DebToIPA-1.1.1.ipa",
+          "size": 1238055,
+          "localizedDescription": "- Parallel conversion support (#10)\r\n- .ipa files are now saved to app storage. They will be stored and ready to be shared until manually removed.",
           "minOSVersion": "15.0"
         },
         {
-          "version": "1.2.1",
-          "date": "2026-11-10T09:17:52Z",
-          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.1/Dartotsu-iOS-v1.2.1.ipa",
-          "size": 86846398,
-          "localizedDescription": "### 🎉 New Features\n* [4ac32da0](https://github.com/aayush2622/Dartotsu/commit/4ac32da0): feat: editable keyboard shortcuts for the app, player and reader with a settings screen and per group switches\n* [51b1a2d7](https://github.com/aayush2622/Dartotsu/commit/51b1a2d7): feat: community lists, disable skips, hoster grouping, Simkl movies & series mode\n* [5d387f41](https://github.com/aayush2622/Dartotsu/commit/5d387f41): feat: add Anime-Planet service, private-aware list sync and prequel/sequel cards\n* [5a5a3731](https://github.com/aayush2622/Dartotsu/commit/5a5a3731): feat: finished videos move ",
-          "minOSVersion": "15.0"
+          "version": "1.0.2",
+          "date": "2022-10-15T15:02:32Z",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.0.2/DebToIPA-1.0.2.ipa",
+          "size": 2014426,
+          "localizedDescription": "- Add support for symbolic links #5 \r\n- More helpful error & info messages",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
         },
         {
-          "version": "1.2.0",
-          "date": "2026-10-31T20:23:41Z",
-          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.0/Dartotsu-iOS-v1.2.0.ipa",
-          "size": 86452665,
-          "localizedDescription": "### 🎉 New Features\n* [b47c79f8](https://github.com/aayush2622/Dartotsu/commit/b47c79f8): feat: installing an extension manager lists the Java runtime, core and manager as steps, and the runtime is an addon\n* [5333f288](https://github.com/aayush2622/Dartotsu/commit/5333f288): feat: the image sheet shows the file size of the page or image\n* [8554063c](https://github.com/aayush2622/Dartotsu/commit/8554063c): feat: a clearance is only sent with the user agent that earned it, the source settings sheet shows why a Cloudflare check failed, and the extension installer sheet shows progress, errors and ",
+          "version": "1.0",
+          "date": "2022-10-15T10:20:19Z",
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.0/DebToIPA-1.0.1.ipa",
+          "size": 2025694,
+          "localizedDescription": "- Added support for bzip2 and xz archives, so more apps are now supported\r\n- Added progress label to indicate at what stage the app is currently on\r\n- New switch to toggle cleanup on and off\r\n\r\nHappy hacking!",
           "minOSVersion": "15.0"
         }
       ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Delta",
+      "bundleIdentifier": "com.rileytestut.Delta",
+      "developerName": "Riley Testut",
+      "subtitle": "全能复古游戏模拟器",
+      "localizedDescription": "GBA4iOS 的后继者，一个应用内支持 GBA、Nintendo DS、SNES、N64、Genesis 等多款主机的游戏模拟，支持即时存档、金手指、外接手柄与云同步。",
+      "iconURL": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
+      "tintColor": "#A1D435",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "buildVersion": "178",
+          "date": "2026-10-22T09:00:00-04:00",
+          "localizedDescription": "iPhone Duo\n• Delta unfolds in all new ways to take full advantage of iPhone Duo\n• Optimized controller skins for every pose in both portrait and landscape\n• Supports Split View multitasking with other apps\n• Folding Duo puts DS games to sleep, just like closing the lid of a real DS\n\nSega Genesis\n• Delta does what Nintendon’t!\n• Sega Genesis games are now playable in Delta\n• New controller skins for iPhone and iPad recreate the classic Genesis controller look\n• Built-in support for Action Replay and GameGenie cheats\n\nLiquid Glass UI\n• Fresh new UI designed from the ground up for Liquid Glass\n• ",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/2_0_1.ipa",
+          "size": 207457043,
+          "minOSVersion": "17.4",
+          "buildNumber": "178"
+        },
+        {
+          "version": "1.7.1",
+          "buildVersion": "139",
+          "date": "2025-04-08T14:00:00-05:00",
+          "localizedDescription": "This update fixes compatibility with certain N64 games.\n\nPREVIOUS UPDATE\n\nNEW\n\nOnline Multiplayer\n• Play online-compatible Nintendo DS games with friends around the world!\n• Connect via community Nintendo WFC servers\n• Choose one of the default servers (Wiimmfi, WiiLink WFC, or AltWFC), or provide a custom DNS\n\nUpdated N64 Core\n• Uses OpenGL ES 3.0 to render games\n• Fixes many graphical issues (e.g. black textures)\n• Optionally switch back to OpenGL ES 2.0 on per-game basis\n• Custom resolutions by editing `mupen64plus.cfg` file\n• Custom texture packs via Mupen64Plus `hires_texture` directory\n\n",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/1_7_1.ipa",
+          "size": 196023694,
+          "minOSVersion": "14.0",
+          "buildNumber": "139"
+        },
+        {
+          "version": "1.7",
+          "buildVersion": "137",
+          "date": "2025-03-31T12:00:00-05:00",
+          "localizedDescription": "NEW\n\nOnline Multiplayer\n• Play online-compatible Nintendo DS games with friends around the world!\n• Connect via community Nintendo WFC servers\n• Choose one of the default servers (Wiimmfi, WiiLink WFC, or AltWFC), or provide a custom DNS\n\nUpdated N64 Core\n• Uses OpenGL ES 3.0 to render games\n• Fixes many graphical issues (e.g. black textures)\n• Optionally switch back to OpenGL ES 2.0 on per-game basis\n• Custom resolutions by editing `mupen64plus.cfg` file\n• Custom texture packs via Mupen64Plus `hires_texture` directory\n\nGame Screenshots (thanks Chris Rittenhouse!)\n• New pause menu option to ta",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/1_7.ipa",
+          "size": 196022883,
+          "minOSVersion": "14.0",
+          "buildNumber": "137"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "get-task-allow"
+          },
+          {
+            "name": "com.apple.developer.game-center"
+          }
+        ],
+        "privacy": [
+          {
+            "name": "Microphone",
+            "usageDescription": "Delta uses your microphone to emulate the Nintendo DS microphone."
+          },
+          {
+            "name": "LocalNetwork",
+            "usageDescription": "Delta uses the local network to communicate with AltServer and enable JIT."
+          },
+          {
+            "name": "PhotoLibrary",
+            "usageDescription": "Allows Delta to use images from your Photo Library as game artwork."
+          }
+        ]
+      },
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/anime.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/manga.webp"
+        "https://user-images.githubusercontent.com/705880/277049094-8458028c-92e0-4e73-99de-5dd865b76487.PNG",
+        "https://user-images.githubusercontent.com/705880/277049686-975b9d37-140a-481e-8668-765acdd1dedb.PNG",
+        {
+          "imageURL": "https://user-images.githubusercontent.com/705880/277049716-5d043eac-4cf2-46c9-8dfe-daefc40d0325.PNG",
+          "width": 2556,
+          "height": 1179
+        },
+        "https://user-images.githubusercontent.com/705880/277049074-15aabbaf-58f3-4609-b578-60ac7539ced0.PNG",
+        "https://user-images.githubusercontent.com/705880/277049050-e0d90f06-1f38-4736-8c1b-d41ec45d201b.PNG",
+        "https://user-images.githubusercontent.com/705880/277049040-a4dcc9d0-561d-4f1e-87cb-ff03e542a6d7.png"
       ]
     }
   ],
