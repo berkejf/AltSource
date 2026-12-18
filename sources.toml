@@ -39,35 +39,27 @@ exclude = [
   "com.ios151.insav",  # 同上,
   "app.ouro.host",  # Ann 2026-12-17 令删：带自助证书中心卖证书,
   "it.ned.appdb-ios",  # Ann 2026-12-18 令删：appdb 证书服务客户端,
-  "Lilliana.AzulaApp",  # Ann 2026-12-18 令删：Azula
 
   "com.moffatman.chan",  # Ann 2026-12-18 令删：Chance
 
   "ani.aayush262.dartotsu",  # Ann 2026-12-18 令删：Dartotsu
 
-  "net.sourceloc.DebToIPA",  # Ann 2026-12-18 令删：DebToIPA
 
   "nl.jknaapen.fladder",  # Ann 2026-12-18 令删：Fladder
 
-  "com.powen.ModMyIPA",  # Ann 2026-12-18 令删：ModMyIPA
 
   "com.dddevid.musly",  # Ann 2026-12-18 令删：Musly
 
   "com.nuvio.media",  # Ann 2026-12-18 令删：Nuvio
 
-  "dev.faizandurrani.moe.paperback.app",  # Ann 2026-12-18 令删：Paperback
 
   "com.g8row.photosbackup",  # Ann 2026-12-18 令删：Photos Backup
 
   "app.scenebox.SceneBox",  # Ann 2026-12-18 令删：SceneBox
 
-  "oss.krtirtho.spotube.stable",  # Ann 2026-12-18 令删：Spotube 5 (Legacy)
 
-  "com.ishtiaqsyed.StatsForIOS",  # Ann 2026-12-18 令删：Stats
 
-  "com.suwayomi.tachideskSorayomi",  # Ann 2026-12-18 令删：Tsumiru
 
-  "io.github.vrcmteam.vrcm",  # Ann 2026-12-18 令删：VRCM
 ]
 
 # 源信息
