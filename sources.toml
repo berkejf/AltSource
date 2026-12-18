@@ -55,11 +55,22 @@ exclude = [
 
   "com.g8row.photosbackup",  # Ann 2026-12-18 令删：Photos Backup
 
-  "app.scenebox.SceneBox",  # Ann 2026-12-18 令删：SceneBox
+  "app.scenebox.SceneBox",  # Ann 2026-12-18 令删：SceneBox,
+  "com.ishtiaqsyed.StatsForIOS",  # Ann 2026-12-18 令删：Stats
 
+  "com.suwayomi.tachideskSorayomi",  # Ann 2026-12-18 令删：Tsumiru
 
+  "io.github.vrcmteam.vrcm",  # Ann 2026-12-18 令删：VRCM
 
+  "net.sourceloc.DebToIPA",  # Ann 2026-12-18 令删：DebToIPA
 
+  "com.powen.ModMyIPA",  # Ann 2026-12-18 令删：ModMyIPA
+
+  "Lilliana.AzulaApp",  # Ann 2026-12-18 令删：Azula
+
+  "dev.faizandurrani.moe.paperback.app",  # Ann 2026-12-18 令删：Paperback
+
+  "oss.krtirtho.spotube.stable",  # Ann 2026-12-18 令删：Spotube 5 (Legacy)
 ]
 
 # 源信息
