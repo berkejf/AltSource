@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
-  "subtitle": "热门应用都在这里 · 按更新时间排序",
-  "description": "精挑细选的 iOS 侧载应用合集，234 个应用全在这一条源里，按更新时间倒序排列。\n\n注意：LiveContainer 的列表最多只显示 50 个，超出部分要搜索才能看到。如果只想看最近更新的，用「热门应用源①」；想看全部就用这个。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取。",
+  "subtitle": "热门应用都在这里 · 自动同步上游",
+  "description": "精挑细选的 iOS 侧载应用合集，234 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -55,6 +55,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.0.1",
+          "date": "2026-12-18T08:16:07Z",
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa",
+          "size": 8885860,
+          "localizedDescription": "## 更新内容\n\n- 3.0.1：iOS 切换深色/浅色不再黑屏（窗口底色只设在 App 自己的窗口，不再涂到系统的文字特效/键盘窗口；年报不再用 preferredColorScheme；截图失败时不再闪黑）；分享图与年报可直接保存到相册，iOS 分享的是图片本身（可存储图像），安卓年报分享图不再只有一个小点、分享带 ClipData；同步页可验证面容/指纹后查看并拷贝同步密码（iOS / 安卓）；安卓「我的」里外观、App 图标、重新锁定的菜单改在行右侧弹出。网页不变\n\n## 下载\n\n- **Atlas.apk**：安卓（Android 8.0+），直接安装；覆盖安装，数据保留。\n- **Atlas.ipa**：iPhone（iOS 17+），未签名，用 SideStore / 爱思助手 / Sideloadly / 全能签自签后安装。\n- 网页版：https://huichen.dev/account-atlas/\n\n完整改动：https://github.com/Ckxkx/account-atlas/compare/v3.0...v3.0.1",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0",
           "date": "2026-12-18T07:00:54Z",
           "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0/Atlas.ipa",
@@ -68,14 +76,6 @@
           "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
           "size": 4960117,
           "localizedDescription": "## 更新内容\n\n- 2.9 更新说明\n- 启动画面改为 Telegram 式（iOS / 安卓）：只有居中的 Logo，系统启动屏与 App 内启动画面同尺寸同位置无缝衔接；去掉星轨 / 星图连线和星点\n- iOS 关系图：点选 / 只看它的移动改为按值动画（挂在整张图上），卡片、App、组名不再一帧跳到位；CI 截图改为手动勾选才跑\n- iOS: Sync.FILE 默认参数改为字面量（去掉 Swift 6 isolation 警告）\n- 同步：关闭后记住连接（令牌/应用密码+同步密码存本机钥匙串），设置页一键重新连接、长按/左滑忘记；网站密码随加密同步端到端加密同步（独立文件 atlas.pw.enc.json，网页版不碰），修改/删除也同步，旧密码可一键加入；iOS + Android，PwSyncTest\n- iOS 关系图：卡片和 App 的外观拆成 Equatable 小视图，点选时只改位置 / 透明度 / 缩放，不再每次重建 ~60 个卡面——之前主线程卡住让卡片直接跳到终点、只有连线在滑；宽度在滚动视图外量一次\n- iOS 关系图：宽度改在滚动视图外量一次，地图内容不再包在 GeometryReader 里——选中卡片 / App 时高度变化不再让整张图每帧重算，动画更稳\n- 安卓：从关系图切回卡包时顶部闪一下——关系图离开时更快淡出（120 ms，先快后慢），不",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.8",
-          "date": "2026-12-04T08:38:26Z",
-          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.8/Atlas.ipa",
-          "size": 4875427,
-          "localizedDescription": "## 更新内容\n\n- 新 Logo「星轨」全面替换（三端），旧图标改为可选「经典」；卡包 ⇄ 全部 App 切换加滑动 + 淡入淡出动画；sw atlas-v41\n- iOS: content panels and 邮箱/手机号 bar drop live Liquid Glass (iOS 27 beta flashed black/white on tab switch and took down the render server); toast keeps it\n- iOS: split pictureTint hue-bin pick so swiftc type-checks it\n- 封面取色：灰黑为主的图取中性色，彩色图取主色相；iOS 邮箱/手机号切换去掉嵌套玻璃滑块（iOS 27 Beta 闪烁黑屏）；sw atlas-v40\n- 运营商: 国际号码不再查大陆号段，手机号可手动选运营商；邮箱/社交账号卡可存本机密码\n- 启动画面按 App 图标分两套：默认「星图点亮」，星轨「星轨划过」（iOS / 安卓）\n- Android: fix Check icon import and prefs ambiguity in flushPw\n- UX polish: password survives 撤销, multi-add 存密码 list, iOS show/hi",
           "minOSVersion": "17.0"
         }
       ],
@@ -2137,6 +2137,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.8.0",
+          "date": "2026-12-18T08:13:19Z",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.0/DSMgr-1.8.0.ipa",
+          "size": 16272853,
+          "localizedDescription": "### 全新重磅功能\n- **全 Registry 非固定版本镜像更新检测（全面支持 `ghcr.io` 等第三方镜像源）**：\n  - 内置纯 KMP **OCI Distribution Spec（Registry HTTP API v2）** 检测客户端，全面覆盖 `ghcr.io`、`lscr.io`、`quay.io`、`gcr.io`、`docker.io` 及自定义私有仓库；自动处理匿名 Bearer Token 鉴权、跳过多架构 attestation 清单并按 NAS 架构匹配远端 `config.digest` 与本地 `Image ID`，彻底补齐 DSM Container Manager 无法检测 `ghcr.io` 更新的短板；\n  - 默认聚焦浮动 Tag（`latest`、`stable`、`main`、`v1`、`alpine` 等），支持一键切换「包含固定版本号」；Docker Hub 镜像若已被 DSM 原生标记 `upgradable=true` 则直接快速命中，不浪费拉取配额。\n- **类似 Container Manager 的「一键无感更新镜像并自动重建容器 / Compose」**：\n  - 点击镜像页「一键更新 / 全部更新」或容器/Compose 卡片上的「有更新」徽章后，自动并发反查并展示受影响的 **Compose 项目** ",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.7.4",
           "date": "2026-12-14T08:48:45Z",
           "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.4/DSMgr-1.7.4.ipa",
@@ -2150,14 +2158,6 @@
           "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.3/DSMgr-1.7.3.ipa",
           "size": 18289779,
           "localizedDescription": "### 稳定性加固与相册细节修复\n- **全站 `BindPagerTabSync` 极端时序竞态消除**：引入 `PagerSyncTracker` 同步标记外部点击目标与来自 Pager 的回写来源，彻底消除惯性停稳瞬间点击 Tab 被弹回旧页、以及打断跨页动画继续拖拽时被反向抢占手势的问题；同步补齐 `LaunchedEffect(pagerState, selectedPage)` 与 `selectedPage >= 0` 保护。\n- **相册交互与状态一致性打磨**：\n  - **右侧时间轴滑块加固**：`TimelineEdgeScrubber` 改为 `.pointerInput(Unit)` + `try/finally` 复位 `isDragging`，避免拖动中容器高度变化导致气泡常驻；空闲态移除 26dp 单击拦截，解决 7–9 列高密度模式下最右列照片点击被误吞问题；\n  - **保留个人/共享空间各自滚动位置**：切回已缓存空间时不再强制滚回顶部，未命中缓存时在加载前调用非挂起 `requestScrollToItem(0)`，避免网络返回后打断用户滚动；\n  - **批量删除防串台与空态可下拉刷新**：批量删除期间禁止切换 Tab 并通过 `reloadSeq` 校验结果落盘；相册 3 处空态统一接入 `DsmgrEmptyState` 支持下拉刷新。",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.7.2",
-          "date": "2026-12-08T11:46:32Z",
-          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.2/DSMgr-1.7.2.ipa",
-          "size": 18288450,
-          "localizedDescription": "### 问题修复\n- **彻底修复相册滑动切换个人空间 / 共享空间后无法点击照片与无法滚动列表**：\n  - 将 `PhotosScreen` 的 `allPhotosGridState` 与 `foldersGridState` 拆分为各 Tab 独立实例，彻底消除 `HorizontalPager` 滑动切换时同一 `LazyGridState` 在相邻活跃页面间迁移导致的滚动与点击异常；\n  - `PhotosScreen.switchTab` 改为基于实时 `MutableState`（`activeTabName`）判重，消除快速往返滑动在重组前丢失切回回调的问题。\n- **全站 `HorizontalPager` 滑动同步可靠性加固（`BindPagerTabSync`）**：\n  - 通过原子快照（`PagerSyncSnapshot`）同步监听 `currentPage`、`settledPage`、`isScrollInProgress` 与 `programmaticTargetPage`，滑动中实时响应、静止后强制按 `settledPage` 兜底对齐，防止相册卡在不可交互的 `PhotosTabPeekPlaceholder`，并同步加固首页根 Tab、控制面板、Docker、下载中心、日志中心与套件中心共 7 个滑动分页页面。",
           "minOSVersion": "15.0"
         }
       ],
