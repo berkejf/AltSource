@@ -37,7 +37,8 @@ exclude = [
   "com.infinityf4p.TiebaPure",
   "com.ios151.one",  # 作者 ios151 账号已删（2026-12-15 核实），链接全死
   "com.ios151.insav",  # 同上,
-  "app.ouro.host",  # Ann 2026-12-17 令删：带自助证书中心卖证书
+  "app.ouro.host",  # Ann 2026-12-17 令删：带自助证书中心卖证书,
+  "it.ned.appdb-ios",  # Ann 2026-12-18 令删：appdb 证书服务客户端
 ]
 
 # 源信息
