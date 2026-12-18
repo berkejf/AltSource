@@ -1,44 +1,19 @@
 {
   "name": "热门应用源⑤",
   "subtitle": "第 5 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 250 个，按更新频率分成 5 个源，这里是第 5 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 249 个，按更新频率分成 5 个源，这里是第 5 个（49 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.5",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
-    "io.nekohasekai.swipt",
     "com.swissknife",
     "com.roysion.tailremote",
     "com.jeetraj.tdrive",
-    "com.vsvirskyi.phoneshare"
+    "com.vsvirskyi.phoneshare",
+    "com.tieba.arc"
   ],
   "apps": [
-    {
-      "name": "Swipt",
-      "bundleIdentifier": "io.nekohasekai.swipt",
-      "developerName": "nekohasekai",
-      "subtitle": "用 JS 自动化操作设备",
-      "localizedDescription": "用 JavaScript 编写的 swiplet 脚本，自动化操作 iPhone 或 iPad。上游只提供 nightly 预发布构建，版本每日更新。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
-      "tintColor": "#2ED5B7",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-12-13T01:25:46Z",
-          "localizedDescription": "* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support ja",
-          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65666672,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/swiplets.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/developer.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/pair.webp"
-      ]
-    },
     {
       "name": "Swiss Knife",
       "bundleIdentifier": "com.swissknife",
@@ -1652,27 +1627,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.0.0.35",
-          "date": "2026-12-18T05:35:40Z",
-          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.35/HongqiLINK-0.0.0.35-unsigned.ipa",
-          "size": 8808663,
-          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.34...v0.0.0.35",
+          "version": "0.0.0.43",
+          "date": "2026-12-18T07:05:57Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.43/HongqiLINK-0.0.0.43-unsigned.ipa",
+          "size": 8814199,
+          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.42...v0.0.0.43",
           "minOSVersion": "15.0"
         },
         {
-          "version": "0.0.0.34",
-          "date": "2026-12-18T05:29:46Z",
-          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.34/HongqiLINK-0.0.0.34-unsigned.ipa",
-          "size": 8807548,
-          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.33...v0.0.0.34",
+          "version": "0.0.0.42",
+          "date": "2026-12-18T06:39:04Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.42/HongqiLINK-0.0.0.42-unsigned.ipa",
+          "size": 8812629,
+          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.41...v0.0.0.42",
           "minOSVersion": "15.0"
         },
         {
-          "version": "0.0.0.33",
-          "date": "2026-12-18T04:53:59Z",
-          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.33/HongqiLINK-0.0.0.33-unsigned.ipa",
-          "size": 8800677,
-          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.32...v0.0.0.33",
+          "version": "0.0.0.41",
+          "date": "2026-12-18T06:27:16Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.41/HongqiLINK-0.0.0.41-unsigned.ipa",
+          "size": 8812304,
+          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.40...v0.0.0.41",
           "minOSVersion": "15.0"
         }
       ]

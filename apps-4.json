@@ -1,60 +1,19 @@
 {
   "name": "热门应用源④",
   "subtitle": "第 4 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 250 个，按更新频率分成 5 个源，这里是第 4 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 249 个，按更新频率分成 5 个源，这里是第 4 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.4",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
-    "com.thm.orcaios",
     "com.makr.orchard",
     "dev.faizandurrani.moe.paperback.app",
     "com.g8row.photosbackup",
-    "com.github.pacalini.picaComic"
+    "com.github.pacalini.picaComic",
+    "opensource.pikapika"
   ],
   "apps": [
-    {
-      "name": "Orca",
-      "bundleIdentifier": "com.thm.orcaios",
-      "developerName": "huami1314",
-      "subtitle": "手机上的 AI 编码代理",
-      "localizedDescription": "Orca 的 iPhone 客户端，用手机连接 Orca 编码代理环境，随时查看任务进度、审阅改动、收发指令，让 AI 在电脑上干活、你在手机上盯进度。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
-      "tintColor": "#CE6D30",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "0.1.10",
-          "date": "2026-12-08T17:12:32Z",
-          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
-          "size": 15354937,
-          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.9...v0.1.10",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.9",
-          "date": "2026-12-08T11:45:03Z",
-          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.9/Orca-iOS-v0.1.9-unsigned.ipa",
-          "size": 15351637,
-          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.8...v0.1.9",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.8",
-          "date": "2026-12-04T06:15:20Z",
-          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.8/Orca-iOS-v0.1.8-unsigned.ipa",
-          "size": 15340743,
-          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.7...v0.1.8",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/main.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/work.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/notification.webp"
-      ]
-    },
     {
       "name": "Orchard",
       "bundleIdentifier": "com.makr.orchard",
@@ -839,13 +798,13 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11680",
+          "buildVersion": "11682",
           "date": "2026-12-18",
-          "localizedDescription": "🧪 预发布 alpha（2026-12-18）\n\nAlpha Build e976e9f\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | e976e9f |\n| Built | 2026-12-18 05:02 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\ne976e9f25 feat(remote-library): open content-server libraries like the local library on iOS and Mac (#4051)\na9ee81c7a [Agent] fix(testflight): let Mac testers install iOS builds (#4048)\n24e9fb957 PVJIT: detect macOS and enable JIT",
+          "localizedDescription": "🧪 预发布 alpha（2026-12-18）\n\nAlpha Build a6edee2\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | a6edee2 |\n| Built | 2026-12-18 06:52 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\na6edee287 feat(mac): menu-bar item, ask on first close, Open Recent (#4050)\nba1b1bfec chore(changelog): absorb 1 pending fragment(s) (#4053)\n\nMerged PRs\n- #4050: feat(mac): menu-bar item, ask on first close, Open Recent\n- #4053: c",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798197838,
+          "size": 798120722,
           "minOSVersion": "17.0",
-          "buildNumber": "11680"
+          "buildNumber": "11682"
         }
       ],
       "appPermissions": {
@@ -1914,6 +1873,31 @@
           "buildVersion": "1",
           "buildNumber": "1"
         }
+      ]
+    },
+    {
+      "name": "Swipt",
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "developerName": "nekohasekai",
+      "subtitle": "用 JS 自动化操作设备",
+      "localizedDescription": "用 JavaScript 编写的 swiplet 脚本，自动化操作 iPhone 或 iPad。上游只提供 nightly 预发布构建，版本每日更新。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
+      "tintColor": "#2ED5B7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-13T01:25:46Z",
+          "localizedDescription": "* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support ja",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "size": 65666672,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/swiplets.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/developer.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/pair.webp"
       ]
     }
   ],

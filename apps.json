@@ -1,7 +1,7 @@
 {
   "name": "热门应用源①",
   "subtitle": "第 1 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 250 个，按更新频率分成 5 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 249 个，按更新频率分成 5 个源，这里是第 1 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -55,6 +55,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.0",
+          "date": "2026-12-18T07:00:54Z",
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0/Atlas.ipa",
+          "size": 8878372,
+          "localizedDescription": "## 更新内容\n\n- 3.0 更新说明\n- 安卓跟进 iOS 3.0：设置改为第 4 个标签页「我的」（星图头卡：头像昵称、扇形卡片、App 总数、邮箱/手机号/社交账号数量、绑定身份数和相伴天数、分享；年报横条；设置式分组，备份与恢复收进二级页；去掉 ⋯ 按钮）；头像与昵称（23 个 Noto 动态 emoji 或相册照片）；分享卡改为环形星图海报（加头像昵称和数量，导出仍为满版）；年报内容居中、翻页和打开关闭改为淡入淡出；全部 App 每个分类一组圆角容器+细分割线、排列方式（按分类/按身份/最近添加）和搜索无结果提示；关系图轻按压、聚焦放大 1.015、移动放慢到约 0.62s（连线同步）；移除动画时标签页、关系图、主题切换改为短淡入淡出。iOS / 安卓：昵称和动态头像加入加密同步（profile + profileAt，后改的一方为准，照片只留在本机；iOS 首次启动把原本机保存的昵称头像迁入数据）。网页不变\n- iOS / 安卓：分享图导出为满版不透明（去掉分享后四角的白边，星图分享卡与年报卡都是）；iOS 连续更换 App 图标不再失败（排队执行、只换到最后选的、失败自动重试两次）；iOS 切换页面不再闪黑（整个 TabView 下垫同一层背景，窗口底色改为页面色）。网页不变\n- 支付宝登录身份（网页 / iOS / 安卓）：provider \"alipay\"，和微信",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.9",
           "date": "2026-12-07T08:20:35Z",
           "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
@@ -68,14 +76,6 @@
           "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.8/Atlas.ipa",
           "size": 4875427,
           "localizedDescription": "## 更新内容\n\n- 新 Logo「星轨」全面替换（三端），旧图标改为可选「经典」；卡包 ⇄ 全部 App 切换加滑动 + 淡入淡出动画；sw atlas-v41\n- iOS: content panels and 邮箱/手机号 bar drop live Liquid Glass (iOS 27 beta flashed black/white on tab switch and took down the render server); toast keeps it\n- iOS: split pictureTint hue-bin pick so swiftc type-checks it\n- 封面取色：灰黑为主的图取中性色，彩色图取主色相；iOS 邮箱/手机号切换去掉嵌套玻璃滑块（iOS 27 Beta 闪烁黑屏）；sw atlas-v40\n- 运营商: 国际号码不再查大陆号段，手机号可手动选运营商；邮箱/社交账号卡可存本机密码\n- 启动画面按 App 图标分两套：默认「星图点亮」，星轨「星轨划过」（iOS / 安卓）\n- Android: fix Check icon import and prefs ambiguity in flushPw\n- UX polish: password survives 撤销, multi-add 存密码 list, iOS show/hi",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.7",
-          "date": "2026-12-02T10:43:44Z",
-          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.7/Atlas.ipa",
-          "size": 4780507,
-          "localizedDescription": "## 更新内容\n\n- 可更换 App 图标：新增「星轨」图标（iOS / Android）\n- 密码（iOS / 安卓，仅本机）：网站与 App 的详情页加「密码」——可以存一个密码，只放在这台设备的系统钥匙串里，查看和复制都要先验证面容 / 指纹或锁屏密码，复制 30 秒后自动清除；不同步、不备份、不导出。同时去掉 dev 上还没发布的「密码存在哪」（选择密码管理器 + 一键打开）\n- iOS：卡包 AppGrid 拆出的 grid 加 @ViewBuilder，修复「不透明返回类型没有 return 语句」导致 iOS 编译失败\n- 卡包：选中卡片下面的网站与 App 最多显示两行——超过 8 个时显示 7 个加一个「+N 全部」，8 个以内全部显示、不加「+N」（原来最多三行：11 个加「+N 全部」）\n- 卡包：滑到最后一张虚线「添加邮箱 / 添加手机号 / 添加微信或 QQ」卡片时，下面不再突然换成「全部网站与 App」和全部 App，改成一行灰色小字「添加后，它注册过的网站会出现在这里」，淡入淡出切换；「最近添加」不变\n- 关系图：右边的 App 也能点一下聚焦——第一次点 App 只聚焦它（放大一点、只亮它的连线和它连着的邮箱 / 手机号 / 微信或 QQ 卡片，其他都变暗），再点一次才打开详情，和左边卡片一样；点卡片会把聚焦换到卡片，点空白处取消；网页缓存 atla",
           "minOSVersion": "17.0"
         }
       ],
@@ -586,6 +586,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.10.0",
+          "date": "2026-12-17T13:54:36Z",
+          "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.0/ApexDrama-1.10.0_ios_unsigned.ipa",
+          "size": 20812586,
+          "localizedDescription": "## 本次更新\n\n- **桌面播放画面旋转**：Windows / macOS 播放页点一下顺时针转 90°，配合显示器竖放看竖屏\n- **更高倍速** @cqc0101：新增 4、5、6 倍速，Windows 高倍速下声音正常\n- **更新下载校验**：安装包落盘前先校验完整性，不合格的包不会被安装\n- **错误提示自动清除** @Fs2qFtoS：网络恢复且播放正常后，残留的错误遮罩自动消失\n- **iOS 播放发热修复**：改用硬件纹理渲染，播放更凉快\n- **签名服务自动恢复**：服务短暂失败只熔断一小会，随后自动探测恢复，不再整场会话都播不了\n- **覆盖安装**：收藏与观看记录不受影响\n\n## What's Changed\n* feat(player): 桌面播放页画面旋转（issue #67） by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/117\n* fix(build): macOS SDK ref 漂移修复 + 本地构建文档 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/118\n* feat(player): 支持 4、5、6 倍速并保持 Windows 高倍速有声 by @",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.9.2",
           "date": "2026-12-14T14:57:32Z",
           "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.9.2/ApexDrama-1.9.2_ios_unsigned.ipa",
@@ -601,14 +609,6 @@
           "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.9.1/ApexDrama-1.9.1_ios_unsigned.ipa",
           "size": 20743931,
           "localizedDescription": "## 本次更新\n\n- **修复 macOS / iOS 视频黑屏**：v1.9.0 误把视频插件打成了空实现，画面全黑；本版已恢复，播放与弹幕正常\n- 增加发布包校验，防止同类问题再次进入正式版\n\n## What's Changed\n* feat(update): Linux 接入应用内更新与一键安装脚本 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/107\n\n\n## 多平台下载\n\n[![Android arm64](https://img.shields.io/badge/Android-arm64%20v8a-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.9.1/ApexDrama-v1.9.1-arm64-v8a.apk) [![Android armv7](https://img.shields.io/badge/Android-armeabi%20v7a-3DDC84?style=for-the-badge&logo=android&logoColor=white)](htt",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.8.2",
-          "date": "2026-12-06T17:02:17Z",
-          "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.8.2/ApexDrama-1.8.2_ios_unsigned.ipa",
-          "size": 20733516,
-          "localizedDescription": "## 本次更新\r\n\r\n**桌面端体验修复**\r\n\r\n- 移除桌面端误显示的电视焦点红框：它原本是给电视遥控器准备的，键鼠用户看着突兀，现在改为「电视遥控模式」开关控制\r\n- 电视 / 盒子首次启动自动开启该模式，手机与电脑默认关闭\r\n- 开关在「设置 → 外观与通用」和播放页的「播放设置」里都有，随时切换，立即生效\r\n\r\n**长按临时倍速修复**\r\n\r\n- 长按 → 临时倍速时，顶部指示器的时间现在会跟着播放实时走动，不再停在长按起点\r\n- 控制栏显示、焦点停在音量条上时，按住 → 恢复正常进入临时倍速，不会再把音量一路拉满\r\n\r\n**说明**\r\n\r\n- 支持直接覆盖安装，收藏与观看记录不受影响\r\n- 电视端默认开启依赖设备探测，个别机型未自动开启时可在设置中手动打开\r\n- iOS 包仍为未签名，首次打开需按包内说明操作",
           "minOSVersion": "15.0"
         }
       ]
@@ -723,48 +723,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/3.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/4.webp"
       ]
-    },
-    {
-      "name": "AppDB",
-      "bundleIdentifier": "it.ned.appdb-ios",
-      "developerName": "n3d1117",
-      "subtitle": "非官方 AppDB 客户端",
-      "localizedDescription": "用于浏览和管理 AppDB 软件目录；服务及目录内容由其各维护方提供。该客户端长期未发布新版，服务端变动可能影响连接。\n\n上游项目：https://github.com/n3d1117/appdb",
-      "iconURL": "https://github.com/n3d1117.png",
-      "tintColor": "#9838D0",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.1.6",
-          "date": "2023-08-24T09:47:30Z",
-          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.6/appdb-v1.1.6-stev3fvcks.ipa",
-          "size": 23229778,
-          "localizedDescription": "Update to latest appdb API version, fix bugs, replace old PLUS options",
-          "minOSVersion": "12.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
-        },
-        {
-          "version": "1.1.5",
-          "date": "2023-04-06T07:51:45Z",
-          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.5/appdb-v1.1.5-stev3fvcks.ipa",
-          "size": 24408468,
-          "localizedDescription": "* Switch between available Free Enterprise Signing certificates\r\n* Support for listing and deleting IPA Cache files\r\n* Show download statistics on app detail page\r\n* Fix the bug on status page not showing some values\r\n* Add black icon\r\n* Add translations for icon chooser\r\n* Make disabling ads easy and disabled by default\r\n* Completely remove old \"PRO\" stuff",
-          "minOSVersion": "12.0"
-        },
-        {
-          "version": "1.1.4",
-          "date": "2023-04-03T23:37:27Z",
-          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.4/appdb_1.1.4.ipa",
-          "size": 24356196,
-          "localizedDescription": "* Support for Free Enterprise Signing\r\n* Support for appdb PLUS\r\n* Full support for latest appdb features\r\n* Support for injecting dylibs, frameworks and debs into apps - Make sure to enable \"Ask for installation options\" in Settings!\r\n* Support for AltStore repos\r\n* Support for displaying link reports and link compatibility\r\n* Various UI and bug fixes",
-          "minOSVersion": "12.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
     },
     {
       "name": "Applesauce",
@@ -1927,6 +1885,47 @@
           "localizedDescription": "TrollSpeed for DarkSword\r\n**DarkSpeed 支持 DarkSword 所支持的全部设备。由于 MTE，DarkSpeed 无法在 M5、A19 和 A19 Pro 设备上工作。**\r\n\r\n### 使用提醒\r\n\r\n- IPA 需要签名后安装。\r\n- CH/A 设备首次弹出提示时，请允许网络权限。\r\n- DarkSpeed HUD 启动成功后，请勿关闭或强制结束 DarkSpeed。\r\n\r\n### 已知问题\r\n\r\n- iOS 18.7 与 18.7.1 在部分设备上可能仍有兼容性问题。\r\n\r\n感谢 Lara 提供 RemoteCall 参考，以及 i_82 / Lessica 的 TrollSpeed 项目。\r\n\r\n---\r\n\r\n**DarkSpeed supports all devices supported by DarkSword. It will not work on M5, A19, or A19 Pro devices due to MTE.**\r\n\r\n### Notes\r\n\r\n- The IPA must be signed before installation.\r\n- On CH/A devices, allow network access when prompted for the first time.\r\n- After th",
           "minOSVersion": "16.0"
         }
+      ]
+    },
+    {
+      "name": "Dartotsu",
+      "bundleIdentifier": "ani.aayush262.dartotsu",
+      "developerName": "aayush2622",
+      "subtitle": "动漫追踪与观看",
+      "localizedDescription": "Dartotsu 是开源的动漫管理与观看客户端，通过 AniList 同步追番进度，支持在线观看、下载离线、记录已看集数与评分。跨 iOS、Android 与桌面端。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp",
+      "tintColor": "#5E23BC",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-11-24T18:50:07Z",
+          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.2/Dartotsu-iOS-v1.2.2.ipa",
+          "size": 88947089,
+          "localizedDescription": "### 🎉 New Features\n* [7a7659c7](https://github.com/aayush2622/Dartotsu/commit/7a7659c7): feat: custom download amount and bulk select in the episode and chapter list\n* [a06bdbd4](https://github.com/aayush2622/Dartotsu/commit/a06bdbd4): feat: animated SVGs play in a web view layer so SMIL, CSS animations and external images work\n* [f6933146](https://github.com/aayush2622/Dartotsu/commit/f6933146): feat(mangabaka): add recommended section to home layout (#193)\n* [9e8a9275](https://github.com/aayush2622/Dartotsu/commit/9e8a9275): feat: Simkl home rows split into anime and movies & series, restore",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.2.1",
+          "date": "2026-11-10T09:17:52Z",
+          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.1/Dartotsu-iOS-v1.2.1.ipa",
+          "size": 86846398,
+          "localizedDescription": "### 🎉 New Features\n* [4ac32da0](https://github.com/aayush2622/Dartotsu/commit/4ac32da0): feat: editable keyboard shortcuts for the app, player and reader with a settings screen and per group switches\n* [51b1a2d7](https://github.com/aayush2622/Dartotsu/commit/51b1a2d7): feat: community lists, disable skips, hoster grouping, Simkl movies & series mode\n* [5d387f41](https://github.com/aayush2622/Dartotsu/commit/5d387f41): feat: add Anime-Planet service, private-aware list sync and prequel/sequel cards\n* [5a5a3731](https://github.com/aayush2622/Dartotsu/commit/5a5a3731): feat: finished videos move ",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-10-31T20:23:41Z",
+          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.0/Dartotsu-iOS-v1.2.0.ipa",
+          "size": 86452665,
+          "localizedDescription": "### 🎉 New Features\n* [b47c79f8](https://github.com/aayush2622/Dartotsu/commit/b47c79f8): feat: installing an extension manager lists the Java runtime, core and manager as steps, and the runtime is an addon\n* [5333f288](https://github.com/aayush2622/Dartotsu/commit/5333f288): feat: the image sheet shows the file size of the page or image\n* [8554063c](https://github.com/aayush2622/Dartotsu/commit/8554063c): feat: a clearance is only sent with the user agent that earned it, the source settings sheet shows why a Cloudflare check failed, and the extension installer sheet shows progress, errors and ",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/anime.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/manga.webp"
       ]
     }
   ],
