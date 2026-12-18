@@ -1,7 +1,7 @@
 {
   "name": "热门应用源②",
   "subtitle": "第 2 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 235 个，按更新频率分成 5 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 250 个，按更新频率分成 5 个源，这里是第 2 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.2",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1198,6 +1198,44 @@
       ]
     },
     {
+      "name": "GlassData",
+      "bundleIdentifier": "com.tyty97299.glassdata",
+      "developerName": "Tyty97299",
+      "subtitle": "流量用量追踪",
+      "localizedDescription": "隐私优先的 iOS 数据用量追踪，液态玻璃界面带小组件。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/203925478?v=4?size=256",
+      "tintColor": "#CED727",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-18T02:14:20Z",
+          "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v2.0.0/GlassData_v2.0.0.ipa",
+          "size": 1826358,
+          "localizedDescription": "Unsigned GlassData 2.0.0 build, made by GitHub Actions on a macOS runner.\nThe v1.6.0 release stays as it was.\n\nWhat is new in 2.0.0:\n- Insights tab with daily and weekly briefs, today against usual, predictions,\n  unusual days, and learning status.\n- On-device patterns: weekday baselines, time-of-day profile, month comparison,\n  today and month forecasts. All from stored days and hours only.\n- Apple Intelligence briefs through Foundation Models on iOS 26, with a plain\n  template fallback when Apple Intelligence is off or not supported. On-device\n  only: no cloud AI, no network calls for AI, no",
+          "minOSVersion": "18.0",
+          "buildVersion": "8",
+          "buildNumber": "8"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-12-14T20:53:45Z",
+          "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v1.6.0/GlassData-unsigned.ipa",
+          "size": 1639423,
+          "localizedDescription": "Unsigned GlassData build, made by GitHub Actions on a macOS runner.\n\n1.6 fixes the notification permission. The app asks iOS once for alert\npermission while it is on screen, so the system pop-up appears. Settings now\nshows the true status: not asked, blocked, on, or quiet delivery. A new card\nexplains why no pop-up appeared and holds one button: Enable notifications\nwhen iOS has not asked, or Open iPhone Settings when the answer was blocked.\nWhen permission is granted, the limit warnings, the daily summary and quiet\nhours are scheduled at once, with no relaunch. The counters, Diagnostics,\nStat",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-12-14T02:57:13Z",
+          "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v1.5.0/GlassData-unsigned.ipa",
+          "size": 1629803,
+          "localizedDescription": "Unsigned GlassData build, made by GitHub Actions on a macOS runner.\n\n1.5 counts more accurately. The app, the widget, a background refresh\nand a longer catch-up task all feed one shared sampler, which keeps every\ninterface apart and refuses an older sample, so nothing is counted twice.\nA counter that resets adds only its new value, a vanished interface starts\nclean when it returns, and a carrier figure can be kept beside the counted\ntotal without changing it. Diagnostics now shows how complete the count is.\nStatistics opens with an AI Overview written on the iPhone by Apple's\non-device model, ",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "GlobalRefresh",
       "bundleIdentifier": "com.yoroin.globalrefresh",
       "developerName": "Yoroin",
@@ -1983,53 +2021,6 @@
         "entitlements": [],
         "privacy": {}
       }
-    },
-    {
-      "name": "iTorrent",
-      "bundleIdentifier": "com.xitrix.iTorrent2",
-      "developerName": "XITRIX",
-      "subtitle": "iOS 种子下载器",
-      "localizedDescription": "iOS 上的种子客户端，支持「文件」App、后台下载、实时活动与灵动岛进度条、外接硬盘下载、顺序下载等。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/icon.webp",
-      "tintColor": "#315DD7",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-12-01T13:25:01Z",
-          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
-          "size": 25073464,
-          "buildVersion": "1",
-          "buildNumber": "1",
-          "localizedDescription": "## What’s new:\r\n- iPhone Duo support.\r\n- iPhone Duo oriented VLC mode, in tabletop mode, watch on the top half and keep VLC’s playback controls within reach on the bottom half.\r\n- Pinch to fill. Pinch out in VLC to fill the screen, then pinch in to fit the whole picture again.\r\n- Tamil and Turkish are now available in iTorrent.\r\n\r\n## Improvements:\r\n- Polished navigation and toolbars for iOS 27.\r\n- Refreshed download Live Activities on the Lock Screen.\r\n- Updated libtorrent to 2.1.2 \r\n- Improved Picture in Picture and AirPlay playback in VLC.\r\n- Refreshed the Patreon supporters list.\r\n\r\n## Fixe",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-07-19T09:59:41Z",
-          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
-          "size": 24288935,
-          "buildVersion": "1",
-          "buildNumber": "1",
-          "localizedDescription": "## What's new:\r\n* Meet the new built-in VLC player. Play compatible video and audio files directly in iTorrent, even while they are still downloading.\r\n* Enjoy Picture in Picture, playback speeds from 0.5x to 2x, audio and subtitle track selection, precise seeking, and system media controls.\r\n* Take playback to a bigger screen with AirPlay or a compatible player discovered on your local network.\r\n* Choose how pieces are downloaded with Sequential and First & Last priority modes, making it easier to start watching sooner.\r\n* Select and share multiple completed files or entire folders in one go.",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.1.1",
-          "date": "2025-12-18T09:43:35Z",
-          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.1-1/iTorrent.ipa",
-          "size": 8362011,
-          "buildVersion": "1",
-          "buildNumber": "1",
-          "localizedDescription": "## What’s new\r\n* Import/Export of RSS channels\r\n\r\n## Improvements\r\n* Files thumbnails now looks properly\r\n* Minor UI changes\r\n\r\n## Fixes\r\n* HTTPS trackers now works!\r\n* App crash on launch fixed\r\n* RSS magnet links now works\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.1.0-1...v2.1.1-1",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/player.webp"
-      ]
     }
   ],
   "news": []

@@ -1,19 +1,66 @@
 {
   "name": "热门应用源③",
   "subtitle": "第 3 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 235 个，按更新频率分成 5 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 250 个，按更新频率分成 5 个源，这里是第 3 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.3",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.xitrix.iTorrent2",
     "com.local.STV",
     "opensource.jasmine",
     "app.altriayu.jellume",
-    "com.denia.jmreader",
-    "com.example.kazumi"
+    "com.denia.jmreader"
   ],
   "apps": [
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "developerName": "XITRIX",
+      "subtitle": "iOS 种子下载器",
+      "localizedDescription": "iOS 上的种子客户端，支持「文件」App、后台下载、实时活动与灵动岛进度条、外接硬盘下载、顺序下载等。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/icon.webp",
+      "tintColor": "#315DD7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-01T13:25:01Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "size": 25073464,
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "localizedDescription": "## What’s new:\r\n- iPhone Duo support.\r\n- iPhone Duo oriented VLC mode, in tabletop mode, watch on the top half and keep VLC’s playback controls within reach on the bottom half.\r\n- Pinch to fill. Pinch out in VLC to fill the screen, then pinch in to fit the whole picture again.\r\n- Tamil and Turkish are now available in iTorrent.\r\n\r\n## Improvements:\r\n- Polished navigation and toolbars for iOS 27.\r\n- Refreshed download Live Activities on the Lock Screen.\r\n- Updated libtorrent to 2.1.2 \r\n- Improved Picture in Picture and AirPlay playback in VLC.\r\n- Refreshed the Patreon supporters list.\r\n\r\n## Fixe",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-07-19T09:59:41Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
+          "size": 24288935,
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "localizedDescription": "## What's new:\r\n* Meet the new built-in VLC player. Play compatible video and audio files directly in iTorrent, even while they are still downloading.\r\n* Enjoy Picture in Picture, playback speeds from 0.5x to 2x, audio and subtitle track selection, precise seeking, and system media controls.\r\n* Take playback to a bigger screen with AirPlay or a compatible player discovered on your local network.\r\n* Choose how pieces are downloaded with Sequential and First & Last priority modes, making it easier to start watching sooner.\r\n* Select and share multiple completed files or entire folders in one go.",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2025-12-18T09:43:35Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.1-1/iTorrent.ipa",
+          "size": 8362011,
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "localizedDescription": "## What’s new\r\n* Import/Export of RSS channels\r\n\r\n## Improvements\r\n* Files thumbnails now looks properly\r\n* Minor UI changes\r\n\r\n## Fixes\r\n* HTTPS trackers now works!\r\n* App crash on launch fixed\r\n* RSS magnet links now works\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.1.0-1...v2.1.1-1",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/player.webp"
+      ]
+    },
     {
       "name": "i短剧",
       "bundleIdentifier": "com.local.STV",
@@ -1568,6 +1615,28 @@
       }
     },
     {
+      "name": "MyVPN",
+      "bundleIdentifier": "com.myvpn.client",
+      "developerName": "sunshuaibo",
+      "subtitle": "sing-box 代理客户端",
+      "localizedDescription": "基于 sing-box 的原生 VPN 客户端，支持 VLESS Reality/Hysteria2/Trojan/Shadowsocks；作者说明需自备带相应权限的证书签名。未签名 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/sunshuaibo/myvpn/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#C4962B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.15",
+          "date": "2026-12-17T16:21:53Z",
+          "downloadURL": "https://github.com/sunshuaibo/myvpn/releases/download/v1.0.15/MyVPN-1.0.15-unsigned.ipa",
+          "size": 26931230,
+          "localizedDescription": "﻿## MyVPN 最新安装包\n\n### iOS 1.0.15 (16)\n- 补全英文模式残留中文\n- 节点延迟测速改为绑定物理网卡直连，不再经已连接节点转发\n- 未签名 IPA，安装前需用带 NetworkExtension / App Group 的证书重新签名\n- SHA-256: d2b3491f2f01d8684a3881b8963df5ae4b4a4897c7a34965cf435e700c2b023b\n\n### Android 1.0.20 (21)\n- arm64-v8a，39.66 MB\n- 修复连接闪退/卡死、网卡 CIDR、主线程启动问题\n- 使用官方 SFA arm64 Libbox，16KB 页对齐\n- 加入崩溃与连接阶段上报\n- SHA-256: 205dbedecfe0137e0c634e5a2ccb428b90afb415f1245752ab37a5ea8dc2722b",
+          "minOSVersion": "16.0",
+          "buildVersion": "16",
+          "buildNumber": "16"
+        }
+      ]
+    },
+    {
       "name": "NeoFreeBird",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "NeoFreeBird",
@@ -1607,6 +1676,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline3.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline4.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline5.webp"
+      ]
+    },
+    {
+      "name": "NinebotMirror",
+      "bundleIdentifier": "com.zyfzsi.ninebotmirror",
+      "developerName": "caihm98",
+      "subtitle": "九号仪表投屏",
+      "localizedDescription": "把手机屏幕投到九号电动车仪表，避开原车小组件并显示车辆信息。非官方开源项目，与九号公司无关联。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/363941119?v=4?size=256",
+      "tintColor": "#7AC827",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-18T02:39:45Z",
+          "downloadURL": "https://github.com/caihm98/ninebot-mirror/releases/download/v1.1.1/NinebotMirror-1.1.1-build4-unsigned.ipa",
+          "size": 8745558,
+          "localizedDescription": "## NinebotMirror 1.1.1（iOS + Android）\n\n### 修复\n- **竖屏转横屏画面倒置**：ReplayKit 在界面旋转后可能已经把像素缓冲旋转为横向；此时不再重复应用方向附件，横向原始帧直接保持正向显示。\n- 纵向原始帧仍会按四分之一转方向附件转换为横屏；如果附件缺失/为 0°，使用宿主 App 发布的设备物理方向作为兜底。\n- 宿主 App 现在持续监听 `UIDevice.orientation` 并实时同步给广播扩展，方便正确判断当前横竖方向。\n- **旧版手动翻转残留**：在自动方向模式下清理旧版本留下的 90°/180° 手动旋转，避免升级后自动方向仍然倒着；切回「自动」时也会把手动旋转归零。\n\n### 版本\n- iOS：1.1.1（build 4），未签名 IPA\n- Android：1.1.1（build 4），可直接安装 APK\n- 1.1.0 的 HUD 演示、多车辆档案、画面微调、连接检查、检查更新、中英文界面等功能全部保留。\n\n### 校验\n- iOS：`NinebotMirror-1.1.1-build4-unsigned.ipa`（SHA-256 `17696849afaca1412e83de18c2fa2a549c5e90ad4a24e988ce57bc315d418b96`）\n- Android：`NinebotMi",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-17T16:55:17Z",
+          "downloadURL": "https://github.com/caihm98/ninebot-mirror/releases/download/v1.1.0/NinebotMirror-1.1.0-build3-unsigned.ipa",
+          "size": 8746415,
+          "localizedDescription": "## NinebotMirror 1.1.0（iOS + Android）\n\n### 方向与画面\n- 新增手动旋转：↺ 90°、↻ 90°、翻转 180°，可叠加在自动/强制方向之后使用。\n- 新增「重置画面」一键恢复自动方向、旋转 0°、缩放 100%、无偏移。\n- 新增「锁定当前方向 / 恢复自动方向」，记住横屏/竖屏选择。\n- 新增画面微调：缩放 50%–250%，左右/上下偏移 ±35%，可重置；预览同步显示。\n\n### HUD 演示模式\n- 功能设置新增「HUD 演示模式（模拟数据）」：不连接车辆也能显示随时间变化的模拟车速、功率、电量、胎压等数据。\n- 适合测试布局和录制宣传视频；不读取车辆数据，不会与真实遥测混合。\n- 原有安全提示保留：真实数据 HUD 仍需车辆蓝牙凭证在线。\n\n### 多车辆档案\n- 首页凭证卡片支持多个车辆档案：保存多辆车的 SN + 密钥，每辆独立加密保存（iOS Keychain / Android Keystore）。\n- 点档案名即可切换，支持「另存档案 / 删除档案」；切换会自动断开上一辆车的蓝牙。\n- 原单凭证会自动迁移为「我的九号」档案。\n\n### 连接检查与检查更新\n- 设置新增「连接检查」：检查蓝牙凭证、车辆蓝牙、手机与仪表是否同一网段、投屏状态、HUD 显示条件，并给出排查顺序。\n- 设置首页可检查 GitHub 最新 Rel",
+          "minOSVersion": "16.0",
+          "buildVersion": "3",
+          "buildNumber": "3"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-17T14:53:13Z",
+          "downloadURL": "https://github.com/caihm98/ninebot-mirror/releases/download/v1.0.1/NinebotMirror-1.0.1-build2-unsigned.ipa",
+          "size": 8654116,
+          "localizedDescription": "## NinebotMirror 1.0.1（iOS + Android）\n\n### iOS 1.0.1（build 2）\n- 修复 ReplayKit 方向附件读取：自动模式现在跟随手机横竖屏；手动横屏不再出现反向、需要转手机的问题。\n- HUD 默认不再因车辆静止自动隐藏；HUD 仍在原车右上角小组件正下方，显示 1–3 个自选信息小组件。\n- 首页右上角新增设置齿轮，首页精简为「屏幕镜像 / 车辆蓝牙凭证 / 附近蓝牙」。\n- 设置拆分为蓝牙凭证功能、帧率设置、功能设置与高级选项（目标仪表/IP、旋转方向、自动化、动态帧率、日志等）。\n- IPA 为未签名包，安装时需用 Sideloadly / AltStore 等以自己的 Apple ID 重签，并同时签好 `PlugIns/NinebotMirrorBroadcast.appex`。\n\n### Android 1.0.1（build 2）\n- 新增独立 Android App：MediaProjection 整屏镜像、BLE 凭证与附近蓝牙扫描（九号序列号置顶）。\n- 支持九号 5 寸 / 4.3 寸 / 7 寸与极核车型；避开顶部状态栏和右上角原车小组件。\n- HUD 状态栏放在原车小组件正下方，可选 1–3 个信息小组件（车速、功率、胎压、胎温、电量、续航、档位、里程、时长、电压、极速）。\n- 支持自动/横屏/竖屏、",
+          "minOSVersion": "16.0"
+        }
       ]
     },
     {
@@ -1872,117 +1979,6 @@
           "size": 4445097,
           "minOSVersion": "14.0",
           "buildNumber": "262"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
-      "name": "Orca",
-      "bundleIdentifier": "com.thm.orcaios",
-      "developerName": "huami1314",
-      "subtitle": "手机上的 AI 编码代理",
-      "localizedDescription": "Orca 的 iPhone 客户端，用手机连接 Orca 编码代理环境，随时查看任务进度、审阅改动、收发指令，让 AI 在电脑上干活、你在手机上盯进度。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
-      "tintColor": "#CE6D30",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "0.1.10",
-          "date": "2026-12-08T17:12:32Z",
-          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
-          "size": 15354937,
-          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.9...v0.1.10",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.9",
-          "date": "2026-12-08T11:45:03Z",
-          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.9/Orca-iOS-v0.1.9-unsigned.ipa",
-          "size": 15351637,
-          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.8...v0.1.9",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.8",
-          "date": "2026-12-04T06:15:20Z",
-          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.8/Orca-iOS-v0.1.8-unsigned.ipa",
-          "size": 15340743,
-          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.7...v0.1.8",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/main.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/work.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/notification.webp"
-      ]
-    },
-    {
-      "name": "Orchard",
-      "bundleIdentifier": "com.makr.orchard",
-      "developerName": "MakrSas",
-      "subtitle": "在 iPhone 上跑 macOS",
-      "localizedDescription": "通过 Apple 自家的 AVPBooter、iBoot 与 XNU 链路，在 QEMU 的 apple-vm 机器上启动真正的 arm64 macOS Ventura 客户机，GPU 由 reims-vgpu 经 Metal 绘制。需要 JIT 与特定签名工具。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/icon.webp",
-      "tintColor": "#CC28AB",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.2",
-          "date": "2026-09-25T16:12:05Z",
-          "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.2/Orchard.ipa",
-          "size": 18477287,
-          "localizedDescription": "Orchard for iPhone 0.2: a faster emulator and a faster Metal path, plus a fix for guests that end up in Recovery.\n\nSetup and settings: [README](https://github.com/MakrSas/orchard-ios#readme).\n\n## Faster\n\nOn an iPhone 15 (A16), light scenes now reach 30–40 frames a second. Dragging a window runs at 10–15 frames a second (in 0.1 it dropped to around 7 once the Dock and menu bar were up).\n\n- **CPU (QEMU TCG)**\n  - The jump cache is bigger and better hashed, and keeps each process's blocks across context switches. Block-lookup misses fell from ~15% to ~3%.\n  - Changing ASID flushes only the user h",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1",
-          "date": "2026-09-23T14:08:39Z",
-          "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.1/Orchard.ipa",
-          "size": 18624790,
-          "localizedDescription": "Orchard for iPhone: an arm64 macOS Ventura guest on QEMU's `apple-vm` machine, inside an iOS app, with reims-vgpu drawing through the phone's Metal.\n\nSetup, requirements and settings: [README](https://github.com/MakrSas/orchard-ios#readme).\n\n## What works\n\n- Boots macOS Ventura to the desktop from a VM folder made from a UTM VM (`scripts/utm-to-orchard.py`), in the app's Documents or on a USB drive.\n- GPU through Metal: the guest's paravirtual GPU is rendered by reims-vgpu on the phone.\n- Around 15 frames a second at best on an iPhone 15 (A16) — it is slow.\n- Hardware keyboard, an on-screen ke",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/images/main.webp"
-      ]
-    },
-    {
-      "name": "Paperback",
-      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
-      "developerName": "Paperback-iOS",
-      "subtitle": "漫画阅读器",
-      "localizedDescription": "支持以扩展添加内容源、下载离线阅读和同步阅读进度。\n\n上游项目：https://github.com/Paperback-iOS/app",
-      "iconURL": "https://github.com/Paperback-iOS.png",
-      "tintColor": "#BDB828",
-      "category": "books",
-      "versions": [
-        {
-          "version": "0.8.11",
-          "date": "2025-05-20T13:56:35Z",
-          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
-          "size": 13597210,
-          "minOSVersion": "13.0",
-          "buildVersion": "2",
-          "buildNumber": "2"
-        },
-        {
-          "version": "0.8.6",
-          "date": "2023-11-06T05:51:18Z",
-          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.6-r2/Paperback-0.8.6r2.ipa",
-          "size": 10915503,
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "0.7",
-          "date": "2023-11-06T05:50:19Z",
-          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.7-r51/Paperback-0.7r51.ipa",
-          "size": 11913739,
-          "minOSVersion": "13.0"
         }
       ],
       "appPermissions": {

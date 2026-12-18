@@ -1,19 +1,130 @@
 {
   "name": "热门应用源④",
   "subtitle": "第 4 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 235 个，按更新频率分成 5 个源，这里是第 4 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 250 个，按更新频率分成 5 个源，这里是第 4 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.4",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
+    "com.thm.orcaios",
+    "com.makr.orchard",
+    "dev.faizandurrani.moe.paperback.app",
     "com.g8row.photosbackup",
-    "com.github.pacalini.picaComic",
-    "opensource.pikapika",
-    "com.example.piliplus",
-    "cn.bptpw.PiliPod"
+    "com.github.pacalini.picaComic"
   ],
   "apps": [
+    {
+      "name": "Orca",
+      "bundleIdentifier": "com.thm.orcaios",
+      "developerName": "huami1314",
+      "subtitle": "手机上的 AI 编码代理",
+      "localizedDescription": "Orca 的 iPhone 客户端，用手机连接 Orca 编码代理环境，随时查看任务进度、审阅改动、收发指令，让 AI 在电脑上干活、你在手机上盯进度。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
+      "tintColor": "#CE6D30",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "0.1.10",
+          "date": "2026-12-08T17:12:32Z",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
+          "size": 15354937,
+          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.9...v0.1.10",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.9",
+          "date": "2026-12-08T11:45:03Z",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.9/Orca-iOS-v0.1.9-unsigned.ipa",
+          "size": 15351637,
+          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.8...v0.1.9",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.8",
+          "date": "2026-12-04T06:15:20Z",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.8/Orca-iOS-v0.1.8-unsigned.ipa",
+          "size": 15340743,
+          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.7...v0.1.8",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/main.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/work.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/notification.webp"
+      ]
+    },
+    {
+      "name": "Orchard",
+      "bundleIdentifier": "com.makr.orchard",
+      "developerName": "MakrSas",
+      "subtitle": "在 iPhone 上跑 macOS",
+      "localizedDescription": "通过 Apple 自家的 AVPBooter、iBoot 与 XNU 链路，在 QEMU 的 apple-vm 机器上启动真正的 arm64 macOS Ventura 客户机，GPU 由 reims-vgpu 经 Metal 绘制。需要 JIT 与特定签名工具。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/icon.webp",
+      "tintColor": "#CC28AB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2",
+          "date": "2026-09-25T16:12:05Z",
+          "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.2/Orchard.ipa",
+          "size": 18477287,
+          "localizedDescription": "Orchard for iPhone 0.2: a faster emulator and a faster Metal path, plus a fix for guests that end up in Recovery.\n\nSetup and settings: [README](https://github.com/MakrSas/orchard-ios#readme).\n\n## Faster\n\nOn an iPhone 15 (A16), light scenes now reach 30–40 frames a second. Dragging a window runs at 10–15 frames a second (in 0.1 it dropped to around 7 once the Dock and menu bar were up).\n\n- **CPU (QEMU TCG)**\n  - The jump cache is bigger and better hashed, and keeps each process's blocks across context switches. Block-lookup misses fell from ~15% to ~3%.\n  - Changing ASID flushes only the user h",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.1",
+          "date": "2026-09-23T14:08:39Z",
+          "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.1/Orchard.ipa",
+          "size": 18624790,
+          "localizedDescription": "Orchard for iPhone: an arm64 macOS Ventura guest on QEMU's `apple-vm` machine, inside an iOS app, with reims-vgpu drawing through the phone's Metal.\n\nSetup, requirements and settings: [README](https://github.com/MakrSas/orchard-ios#readme).\n\n## What works\n\n- Boots macOS Ventura to the desktop from a VM folder made from a UTM VM (`scripts/utm-to-orchard.py`), in the app's Documents or on a USB drive.\n- GPU through Metal: the guest's paravirtual GPU is rendered by reims-vgpu on the phone.\n- Around 15 frames a second at best on an iPhone 15 (A16) — it is slow.\n- Hardware keyboard, an on-screen ke",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/images/main.webp"
+      ]
+    },
+    {
+      "name": "Paperback",
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "developerName": "Paperback-iOS",
+      "subtitle": "漫画阅读器",
+      "localizedDescription": "支持以扩展添加内容源、下载离线阅读和同步阅读进度。\n\n上游项目：https://github.com/Paperback-iOS/app",
+      "iconURL": "https://github.com/Paperback-iOS.png",
+      "tintColor": "#BDB828",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.8.11",
+          "date": "2025-05-20T13:56:35Z",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+          "size": 13597210,
+          "minOSVersion": "13.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "0.8.6",
+          "date": "2023-11-06T05:51:18Z",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.6-r2/Paperback-0.8.6r2.ipa",
+          "size": 10915503,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.7",
+          "date": "2023-11-06T05:50:19Z",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.7-r51/Paperback-0.7r51.ipa",
+          "size": 11913739,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
     {
       "name": "Photos Backup",
       "bundleIdentifier": "com.g8row.photosbackup",
@@ -468,6 +579,42 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/game-page.webp"
+      ]
+    },
+    {
+      "name": "Plozz",
+      "bundleIdentifier": "com.thatcube.Plozz.selfbuild",
+      "developerName": "brandomoore",
+      "subtitle": "免费开源媒体播放器",
+      "localizedDescription": "免费开源媒体播放器，支持 iPhone/iPad/Mac/Apple TV，此为 iOS 自编译包。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/16313090?v=4?size=256",
+      "tintColor": "#70B927",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "079.1",
+          "date": "2026-12-17T12:48:06Z",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/079.1/Plozz-ios-unsigned.ipa",
+          "size": 91247558,
+          "localizedDescription": "Plozz 2026.12.17 (79.1) — 2026-12-17\nApple version 2026.12.16, build 79.1\n\nWhat to Test:\n## tvOS\n\nPlozz 2026.12.17 (79.1)\n\nNew\n• Play skippable trailers and server intros before movies or episodes. Turn this on in Settings → Trailers & music. Not available in child profiles.\n• Choose and reorder trailer libraries, and skip trailers for movies you’ve seen or trailers you’ve already watched.\n• For supported trailers, add the movie to your Watchlist or request it through Seerr without leaving the player.\n• Select a tag on a title’s details page to find other titles with that tag in your library.\n",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "078.1",
+          "date": "2026-12-13T18:17:38Z",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/078.1/Plozz-ios-unsigned.ipa",
+          "size": 89911993,
+          "localizedDescription": "<!-- plozz-app-store:start -->\nApp Store version **2026.12.13**, build **78.1**.\n\n**Apple TV**\n\nPlozz 2026.12.13 (78.1)\n\nNew\n• Ambient Mode extends the picture’s colors into the space around fullscreen video.\n• Adjust Circadian Mode’s schedule, warmth, and dimness without leaving the player.\n\nUpdated\n• Each profile keeps its own Circadian settings on each device.\n• See All keeps titles in the same order as the Home row.\n• Remove playable items from watch history, including items from file shares.\n• Playback speed is now in More, and the controls hide sooner after you resume.\n• Updated how Home",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "077.0",
+          "date": "2026-12-11T22:41:36Z",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/077.0/Plozz-ios-unsigned.ipa",
+          "size": 80268024,
+          "localizedDescription": "<!-- plozz-app-store:start -->\nApp Store version **2026.12.11**, build **77.0**.\n\n**iPhone and iPad**\n\nPlozz 2026.12.11 (77.0)\n\nNew\n• Choose media servers and Live TV playlists separately for each profile. Connect Plex to one or all Plex Home users, or sign in with Emby Connect without entering a server address.\n• Search your libraries by cast, crew, or movie studio. Open a movie, show, season, or episode directly with a plozz:// link.\n• Even when Plozz isn’t open, use Siri or Shortcuts to play a title or trailer, or add or remove a title from your Plozz watchlist.\n• Rewind up to 30 minutes on",
+          "minOSVersion": "18.0"
+        }
       ]
     },
     {
@@ -1034,6 +1181,44 @@
       ]
     },
     {
+      "name": "Roost",
+      "bundleIdentifier": "yes.computer.roost",
+      "developerName": "yescomputer",
+      "subtitle": "X 第三方客户端",
+      "localizedDescription": "原生 iOS/iPadOS Twitter/X 第三方客户端，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/61700481?v=4?size=256",
+      "tintColor": "#892DB7",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-12-17T14:14:51Z",
+          "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.2.2/Roost-v1.2.2-unsigned.ipa",
+          "size": 23889835,
+          "localizedDescription": "**Full Changelog**: https://github.com/yescomputer/Roost/compare/v1.2.1...v1.2.2",
+          "minOSVersion": "26.0",
+          "buildVersion": "6",
+          "buildNumber": "6"
+        },
+        {
+          "version": "1.2.1",
+          "date": "2026-12-17T01:53:16Z",
+          "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.2.1/Roost-v1.2.1-unsigned.ipa",
+          "size": 22975728,
+          "localizedDescription": "**Full Changelog**: https://github.com/yescomputer/Roost/compare/v1.2.0...v1.2.1",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-16T08:51:05Z",
+          "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.2.0/Roost-v1.2.0-unsigned.ipa",
+          "size": 22885403,
+          "localizedDescription": "**Full Changelog**: https://github.com/yescomputer/Roost/compare/v1.1.1...v1.2.0",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "RyukGram",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "faroukbmiled",
@@ -1146,6 +1331,44 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "subtitle": "免越狱系统定制",
+      "localizedDescription": "免越狱定制工具箱（iOS 26–27.3）：图标主题、壁纸、状态栏等。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Mikasa-san/Samae/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#722BB9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.4",
+          "date": "2026-12-17T15:00:01Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.4/Samae-v2.4.ipa",
+          "size": 6963445,
+          "localizedDescription": "## 🪩 Samae 2.4\r\n\r\nEverything since 2.0 — reliable app names on iOS 27, full app theming, new Control Center controls, and a status-bar fix.\r\n\r\n### 📱 App names & icons\r\n- App names now come from the LaunchServices store (CSStore) instead of `LSApplicationWorkspace`, so **App Badges** and the **Cleaner** show correct names on iOS 27.\r\n- App Badges and App Caches now show each app's real icon (letter avatar for sideloaded apps).\r\n\r\n### 🎨 App themes (new)\r\n- Theme picker with accent presets matched to the app icon.\r\n- **Light / Dark / Automatic** override for Samae only.\r\n- **Custom card color** +",
+          "minOSVersion": "26.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "2.0",
+          "date": "2026-12-16T18:27:19Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.0/Samae-v2.0.1.ipa",
+          "size": 6736817,
+          "localizedDescription": "# Samae 2.0\r\n\r\n## ✨ New: Video wallpapers\r\n- Import a short video (up to 12s) and turn it into a PosterBoard wallpaper, with an optional back-and-forth loop. (Ported from Pocket Poster.)\r\n\r\n## 🖼️ PosterBoard wallpapers — fixes & management\r\n- **Fixed:** imported wallpapers silently not appearing — descriptor folders now use valid UUID names so PosterBoard registers them.\r\n- Applying the same pack two or three times **no longer creates duplicates** (descriptors keyed by content).\r\n- New **Installed wallpapers** list: swipe to delete a single wallpaper, or **Remove all** at once.\r\n- **Fixed:** \"",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.8",
+          "date": "2026-12-16T03:49:17Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.8/Samae-v1.8.ipa",
+          "size": 6414370,
+          "localizedDescription": "# Samae 1.8\r\n\r\n## ✨ New: CarPlay Wallpaper\r\n- Replace your CarPlay wallpaper with your own images (Dark/Light slots), ported from CarCanvas.\r\n- Per-slot photo picker with Apply / Restore, a Quick Start guide, and a channel-order setting.\r\n\r\n## 🎨 Icon Theming\r\n- Themed apps now open **directly with no redirect** — fixes themed icons bouncing through a link/Safari (adopted CowabungaLite's URL-omission method).\r\n- New **Hide labels on themed apps** toggle to remove the name under themed icons.\r\n- App names now come from **LaunchServices**, so names are correct (e.g. iTunes Store, Contacts, Google",
+          "minOSVersion": "26.0"
+        }
+      ]
     },
     {
       "name": "SceneBox",
@@ -1691,220 +1914,6 @@
           "buildVersion": "1",
           "buildNumber": "1"
         }
-      ]
-    },
-    {
-      "name": "Swipt",
-      "bundleIdentifier": "io.nekohasekai.swipt",
-      "developerName": "nekohasekai",
-      "subtitle": "用 JS 自动化操作设备",
-      "localizedDescription": "用 JavaScript 编写的 swiplet 脚本，自动化操作 iPhone 或 iPad。上游只提供 nightly 预发布构建，版本每日更新。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
-      "tintColor": "#2ED5B7",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-12-13T01:25:46Z",
-          "localizedDescription": "* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support ja",
-          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65666672,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/swiplets.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/developer.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/pair.webp"
-      ]
-    },
-    {
-      "name": "TailRemote",
-      "bundleIdentifier": "com.roysion.tailremote",
-      "developerName": "roysion",
-      "subtitle": "TailRemote iOS 客户端",
-      "localizedDescription": "TailRemote 的 iOS 客户端：扫码/设备码配对、局域网自动发现与在线状态。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/roysion/tailremote-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#62CF2F",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2026-12-16T16:51:05Z",
-          "downloadURL": "https://github.com/roysion/tailremote-ios/releases/download/v1.1.0/TailRemote-unsigned.ipa",
-          "size": 789514,
-          "localizedDescription": "## TailRemote iOS v1.1.0\n\n未签名的 iOS IPA。请使用你自己的 Apple ID 或证书签名后安装（Sideloadly、AltStore、zsign 等）。\n\n### 本次更新\n\n- **原生 SwiftUI 界面全面重做**：深色极光背景、玻璃卡片、品牌启动页；首页、配对、设置、查看器统一设计语言\n- **应用内检查更新**：启动后自动检查 GitHub Releases，发现新版本时弹出浮窗，展示版本号与更新日志\n- **浮窗下载 IPA**：下载进度、取消、重试；下载完成后用 SHA-256 校验文件\n- **自动系统分享**：校验通过后自动弹出系统分享菜单，选择签名 App（AltStore / ESign / Scarlet 等）或存储到文件即可安装\n- **设置页**：手动检查更新、自动检查开关、系统权限入口、使用说明 / 签名指南 / 上游项目链接\n- **设备在线状态**：首页自动探测每台主机的在线状态，支持手动刷新与下拉刷新\n- **设备管理升级**：重命名、更新设备码、复制地址、删除\n- **更安全的钥匙串写入**：先就地更新，失败不会丢失已有主机记录\n- **配对体验升级**：扫码 / 设备码 / 手动三种模式分栏引导，设备码自动发现兼容 macOS、Windows、Linux\n- **启动页与品牌资产**：透明矢量 Brand",
-          "minOSVersion": "16.0",
-          "buildVersion": "2",
-          "buildNumber": "2"
-        },
-        {
-          "version": "1.0.0",
-          "date": "2026-12-16T13:21:32Z",
-          "downloadURL": "https://github.com/roysion/tailremote-ios/releases/download/v1.0.0/TailRemote-unsigned.ipa",
-          "size": 478690,
-          "localizedDescription": "## TailRemote iOS\n\n未签名的 iOS IPA。请使用你自己的 Apple ID 或证书签名后安装（Sideloadly、AltStore、zsign 等）。\n\n### 功能\n\n- 扫描 TailRemote 主机显示的分享二维码完成配对\n- 粘贴分享链接，或手动填写 IP、端口、访问令牌\n- 输入设备码（主机访问令牌）后，自动扫描当前 Wi-Fi 的 /24 网段找到主机（同时兼容 macOS/Windows 的 `tr_direct` 与 Omarchy/Linux 的 `tr_auth` Cookie）\n- 支持直接粘贴 Tailscale HTTPS 分享链接（`https://<machine>.ts.net:7443/`）\n- 多主机保存到钥匙串，支持重命名、删除\n- 使用主机自带的 Web 查看器（WebRTC 点对点直连），支持触控、键盘与音频\n\n### 安装\n\n1. 下载 `TailRemote-unsigned.ipa`。\n2. 用 Sideloadly / AltStore 以免费 Apple ID 签名安装（通常 7 天有效），或用自己的 Ad Hoc / 企业证书签名。\n3. 首次打开时允许“本地网络”；扫码时允许相机。\n\n### 使用前\n\n- 主机需开启 TailRemote 的“局域网 / Direct”模式。\n- iPhone / i",
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "TDrive",
-      "bundleIdentifier": "com.jeetraj.tdrive",
-      "developerName": "ndgthuan",
-      "subtitle": "把 Telegram 变成网盘",
-      "localizedDescription": "TDrive 把 Telegram 的私有存储变成一个可以浏览、搜索、预览、分享与挂载的云盘，不限速也不占本地空间。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/icon.webp",
-      "tintColor": "#52C731",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.1.9",
-          "date": "2026-11-02T07:08:10Z",
-          "downloadURL": "https://github.com/ndgthuan/tdrive/releases/download/v3.1.9/TDrive-v3.1.9-ios-unsigned.ipa",
-          "size": 36249723,
-          "localizedDescription": "# TDrive v3.1.9\n\nThis release changes how Android folder import handles a file that already\nexists on the drive under the same name. Instead of skipping or renaming it\nsilently, TDrive asks what to do. It also creates the folder you picked even\nwhen that folder is empty. Bản phát hành này thay đổi cách nhập thư mục trên\nAndroid khi một tệp đã có trên drive với cùng tên. Thay vì bỏ qua hoặc đổi tên\nâm thầm, TDrive sẽ hỏi bạn muốn làm gì. Thư mục bạn chọn cũng được tạo ngay cả\nkhi thư mục đó trống.\n\n## Highlights\n\n- Same name, different size: before anything is sent, TDrive asks whether to\n  Rep",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.8",
-          "date": "2026-11-01T07:48:12Z",
-          "downloadURL": "https://github.com/ndgthuan/tdrive/releases/download/v3.1.8/TDrive-v3.1.8-ios-unsigned.ipa",
-          "size": 36238785,
-          "localizedDescription": "# TDrive v3.1.8\n\nThis release makes Android folder import safe to repeat. Importing a folder\nagain no longer uploads files that are already on the drive, existing folders\nare reused instead of creating `Folder (1)` copies, and failed files are listed\nin full so you can retry them. v3.1.8 also includes everything planned for 3.1.7 (3.1.7 was never published). Bản phát hành này giúp việc nhập thư mục trên\nAndroid an toàn khi làm lại nhiều lần. Nhập lại một thư mục sẽ không tải lên\nnhững tệp đã có trên drive, các thư mục đã có sẽ được dùng lại thay vì tạo\n`Folder (1)`, và các tệp lỗi được liệt kê",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.6",
-          "date": "2026-10-31T14:48:52Z",
-          "downloadURL": "https://github.com/ndgthuan/tdrive/releases/download/v3.1.6/TDrive-v3.1.6-ios-unsigned.ipa",
-          "size": 36214191,
-          "localizedDescription": "# TDrive v3.1.6\n\nThis release fixes the first-run \"Choose your TDrive\" lookup failing with\n\"dialog paging did not advance\" for accounts that have an empty chat at the\nend of a page of chats. This was a regression in v3.1.5. Bản phát hành này sửa\nlỗi bước \"Chọn TDrive của bạn\" khi chạy lần đầu bị báo \"dialog paging did not\nadvance\" với các tài khoản có một chat trống ở cuối trang danh sách chat. Đây\nlà lỗi hồi quy trong v3.1.5.\n\n## Highlights\n\n- First run: \"Choose your TDrive\" no longer fails with \"dialog paging did not\n  advance\" when the last chat on a page has no messages. This was a regress",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_01_home_drive_switcher.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_02_home_shared_drives.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_03_account_folder.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_04_account_drives.webp"
-      ]
-    },
-    {
-      "name": "Tether",
-      "bundleIdentifier": "com.vsvirskyi.phoneshare",
-      "developerName": "viktor-svirsky",
-      "subtitle": "手机流量共享",
-      "localizedDescription": "把 iPhone 的移动数据经 WireGuard 分享给电脑、平板等设备，走手机流量而非热点流量。需 iOS 26，未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "#2EB22E",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.15.2",
-          "date": "2026-12-16T01:27:37Z",
-          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.2/Tether.ipa",
-          "size": 5433361,
-          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Fixed: On IPv6-only carriers, saved configs likely break when the iPhone's IPv6 address changes (#65)\n- Fixed: When the code for the next device can't be saved, the main screen shows a grey heading (#408)\n- Fixed: A device's and the proxy's speed graph is blank until t",
-          "minOSVersion": "26.0",
-          "buildVersion": "812",
-          "buildNumber": "812"
-        },
-        {
-          "version": "1.15.1",
-          "date": "2026-12-07T14:45:01Z",
-          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.1/Tether.ipa",
-          "size": 5293478,
-          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Fixed: A device's speed isn't on a card like the main screen's (#402)\n- Fixed: Scrolled content runs under the clock and shows through the top bars (#404)\n- Fixed: At large text sizes a device's usage on the main screen is cut off (#405)\n- Fixed: At large text sizes th",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.15.0",
-          "date": "2026-12-06T19:51:28Z",
-          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.0/Tether.ipa",
-          "size": 5291884,
-          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- A support place for people who don't use GitHub (#97)\n- A SOCKS5 proxy, to carry UDP for devices without WireGuard (#263)\n- Fixed: Pause label goes stale across midnight (#367)\n- Fixed: Add a device right after a new config's download can get that config again (#370)\n-",
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "TiebaArc",
-      "bundleIdentifier": "com.tieba.arc",
-      "developerName": "Tesget512",
-      "subtitle": "贴吧第三方客户端",
-      "localizedDescription": "百度贴吧 iOS/iPadOS 原生第三方客户端（非官方，SwiftUI+UIKit）。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/Tesget512/TiebaArc/main/assets/branding/source/tiebaarc-reference.png",
-      "tintColor": "#37D1B8",
-      "category": "social",
-      "versions": [
-        {
-          "version": "1.1.9",
-          "date": "2026-12-10T03:52:02Z",
-          "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.9/TiebaArc-1.1.9-adhoc.ipa",
-          "size": 9621903,
-          "localizedDescription": "# TiebaArc 1.1.9 Release Note\n\n本次合并发布 1.1.6、1.1.7、1.1.8 与 1.1.9 的更新内容，重点改善楼层排版、表情显示、更新日志可读性与列表浏览体验。\n\n## 新功能\n\n### 首页与阅读\n\n- 新增“吧名层级显示”开关，可在设置向导、设置页与首页菜单中控制；开启后使用吧图标、吧名和统计作为主视觉，不再显示作者与时间等次级信息。\n\n### 更新日志\n\n- 完整 Release Note 支持 Markdown 标题、列表、引用、分隔线、代码块与行内链接，长内容阅读更清晰。\n\n## 修复\n\n### 楼层与图片\n\n- 修复贴吧图片表情与正文基线不一致、显示上浮的问题；原生 Emoji 保持系统标准排版。\n- 修复楼层作者用户名、等级和点赞信息与头像中轴不对齐的问题。\n- 压缩带楼中楼回复的楼层间距，减少正文、回复预览与楼层底栏之间的多余留白。\n- 修复紧凑缩略图和多图网格在窄宽度下被横向裁切，以及帖子滚动后图片异常缩小。\n\n### 吧内浏览与导航\n\n- 修复“按发帖时间”排序可能被旧帖插入的问题，列表时间现在与当前排序方式一致。\n- 恢复吧页系统原生下拉刷新，并在右下角提供可随滚动自动隐藏的 Liquid Glass 刷新按钮；点击后会先回到顶部再刷新。\n- 重按“发现”可从子页面返回首页；即使首页仍在惯性滚动，也会立即回顶或刷新。\n\n#",
-          "minOSVersion": "17.0",
-          "buildVersion": "19",
-          "buildNumber": "19"
-        },
-        {
-          "version": "1.1.8",
-          "date": "2026-12-10T02:14:01Z",
-          "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.8/TiebaArc-1.1.8-adhoc.ipa",
-          "size": 9620643,
-          "localizedDescription": "# TiebaArc 1.1.8 Release Note\n\n本次合并发布 1.1.6、1.1.7 与 1.1.8 的更新内容，重点改善楼层排版、更新日志可读性与列表浏览体验。\n\n## 新功能\n\n### 首页与阅读\n\n- 新增“吧名层级显示”开关，可在设置向导、设置页与首页菜单中控制；开启后使用吧图标、吧名和统计作为主视觉，不再显示作者与时间等次级信息。\n\n### 更新日志\n\n- 完整 Release Note 支持 Markdown 标题、列表、引用、分隔线、代码块与行内链接，长内容阅读更清晰。\n\n## 修复\n\n### 楼层与图片\n\n- 修复楼层作者用户名、等级和点赞信息与头像中轴不对齐的问题。\n- 压缩带楼中楼回复的楼层间距，减少正文、回复预览与楼层底栏之间的多余留白。\n- 修复紧凑缩略图和多图网格在窄宽度下被横向裁切，以及帖子滚动后图片异常缩小。\n\n### 吧内浏览与导航\n\n- 修复“按发帖时间”排序可能被旧帖插入的问题，列表时间现在与当前排序方式一致。\n- 恢复吧页系统原生下拉刷新，并在右下角提供可随滚动自动隐藏的 Liquid Glass 刷新按钮；点击后会先回到顶部再刷新。\n- 重按“发现”可从子页面返回首页；即使首页仍在惯性滚动，也会立即回顶或刷新。\n\n### iPad\n\n- 改善 iPadOS 17/18 和窄分屏下的导航与卡片宽度适配。\n\n## 构建与分发\n\n- ",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.7",
-          "date": "2026-12-10T01:39:17Z",
-          "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.7/TiebaArc-1.1.7-adhoc.ipa",
-          "size": 9608552,
-          "localizedDescription": "# TiebaArc 1.1.7 Release Note\n\n本次合并发布 1.1.6 与 1.1.7 的更新内容，重点改善吧内阅读密度、列表交互与大屏布局。\n\n## 新功能\n\n### 首页与阅读\n\n- 新增“吧名层级显示”开关，可在设置向导、设置页与首页菜单中控制；开启后使用吧图标、吧名和统计作为主视觉，不再显示作者与时间等次级信息。\n\n## 修复\n\n### 楼层与图片\n\n- 进一步压缩楼层间距，尤其是带楼中楼回复的楼层，减少正文、回复预览与楼层底栏之间的多余留白。\n- 修复紧凑缩略图和多图网格在窄宽度下被横向裁切，以及帖子滚动后图片异常缩小。\n- 修复带楼中楼回复时，正文、回复预览与楼层信息间距不一致的问题。\n\n### 吧内浏览与导航\n\n- 修复“按发帖时间”排序可能被旧帖插入的问题，列表时间现在与当前排序方式一致。\n- 恢复吧页系统原生下拉刷新，并在右下角提供可随滚动自动隐藏的 Liquid Glass 刷新按钮；点击后会先回到顶部再刷新。\n- 重按“发现”可从子页面返回首页；即使首页仍在惯性滚动，也会立即回顶或刷新。\n\n### iPad\n\n- 改善 iPadOS 17/18 和窄分屏下的导航与卡片宽度适配。",
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "TiebaPure",
-      "bundleIdentifier": "dev.infinityf4p.tiebapure",
-      "developerName": "infinityf4p",
-      "subtitle": "原生贴吧客户端",
-      "localizedDescription": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持未登录浏览、登录后互动、屏蔽关键词与 iPad 双栏布局。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp",
-      "tintColor": "#2D3BB7",
-      "category": "social",
-      "versions": [
-        {
-          "version": "1.4.15",
-          "date": "2026-10-10T06:07:37Z",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
-          "size": 9347637,
-          "localizedDescription": "## What's included\n\n- Stabilizes Home tab reselection and refresh behavior after scrolling.\n- Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed.\n- A Home tap during an in-flight refresh returns to the top without creating a duplicate request.\n- Bumps the app and Open In extension to version `1.4.15` (build `59`).\n\n## Download\n\n`TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing.\n\n- Minimum iOS: `16.4`\n- Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7`\n- SHA-256: `28fbe31e673b1f27690434563245",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.14",
-          "date": "2026-08-24T01:40:29Z",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.14/TiebaPure-v1.4.14-unsigned.ipa",
-          "size": 3787516,
-          "localizedDescription": "## 修改内容\n\n- 新增帖子本地保存：支持完整楼层和楼中楼离线阅读、媒体下载、搜索、回复更新、存储管理及备份导入导出。\n- 新增内置与自定义阅读字体，并完善首页重复点击刷新。\n- 自动检测账号登录失效，提示后清理当前登录态，同时避免旧请求或网络中断误触发退出。\n- 修复 iOS 16 嵌套搜索布局递归卡死、文字选择与导航手势冲突，并将媒体、字体、语音和存储文件 I/O 移出主线程。\n- 加固本地帖子并发写入、媒体事务崩溃恢复、备份校验与字体目录一致性。\n\n## 验证\n\n- GitHub Actions ci-ok 全部通过，包含单元测试、iOS 16 兼容检查、iPhone/iPad UI 测试和 Release 构建。\n- App 与扩展均为 1.4.14 (58)、arm64、最低 iOS 16.4；IPA 压缩结构正常且未签名。\n- 发帖和回帖夹具 UI 测试通过；本次未改动认证写入路径，因此未重复进行真实账号写入测试。",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.4.13",
-          "date": "2026-08-20T15:32:45Z",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.13/TiebaPure-v1.4.13-unsigned.ipa",
-          "size": 3509096,
-          "localizedDescription": "## 修改内容\n\n- 修复多图帖子首图放大后停留在低清过渡图的问题，并增加受内存与帧数限制的 GIF 动画显示。\n- 修复回复倒序分页只作用于当前已加载页面的问题，并完善楼中楼进入动画、下拉/右滑退出和阅读位置恢复。\n- 修复 iOS 18 长按选择帖子文字时可能出现的布局卡死。\n- 修复登录账号发帖、回帖时 TBS 刷新失败的问题；恢复签名登录校验，并保留发送结果不明确时不自动重试的保护。\n\n## 验证\n\n- GitHub Actions `ci-ok` 全部通过。\n- 本地发布请求与身份夹具测试 48 项通过。\n- 真实账号发帖和回帖均验证成功。",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/thread.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/search.webp"
       ]
     }
   ],

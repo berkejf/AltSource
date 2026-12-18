@@ -1,19 +1,263 @@
 {
   "name": "热门应用源⑤",
   "subtitle": "第 5 批 · 按更新时间排序 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，共 235 个，按更新频率分成 5 个源，这里是第 5 个（35 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，共 250 个，按更新频率分成 5 个源，这里是第 5 个（50 个）。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.5",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
   "tintColor": "#8A8984",
   "featuredApps": [
-    "com.openssai.app",
-    "com.suwayomi.tachideskSorayomi",
-    "com.tumoflip.unleashedcompanion",
-    "com.twindesk.ios",
-    "tv.twitch"
+    "io.nekohasekai.swipt",
+    "com.swissknife",
+    "com.roysion.tailremote",
+    "com.jeetraj.tdrive",
+    "com.vsvirskyi.phoneshare"
   ],
   "apps": [
+    {
+      "name": "Swipt",
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "developerName": "nekohasekai",
+      "subtitle": "用 JS 自动化操作设备",
+      "localizedDescription": "用 JavaScript 编写的 swiplet 脚本，自动化操作 iPhone 或 iPad。上游只提供 nightly 预发布构建，版本每日更新。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
+      "tintColor": "#2ED5B7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-13T01:25:46Z",
+          "localizedDescription": "* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support ja",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "size": 65666672,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/swiplets.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/developer.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/pair.webp"
+      ]
+    },
+    {
+      "name": "Swiss Knife",
+      "bundleIdentifier": "com.swissknife",
+      "developerName": "werpon2k16",
+      "subtitle": "系统定制工具箱",
+      "localizedDescription": "多漏洞系统定制工具箱（iOS 15.0–27.3），实验性工具，谨慎使用。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/werpon2k16/swiss-knife/main/Swiss%20Knife/Resources/Assets.xcassets/AppIcon.appiconset/knifikblack.png",
+      "tintColor": "#2C7CBE",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-17T16:59:11Z",
+          "downloadURL": "https://github.com/werpon2k16/swiss-knife/releases/download/v1.1/SwissKnife.ipa",
+          "size": 47556616,
+          "localizedDescription": "## Swiss Knife v1.1\n\n### What's new\n- New **Screen Resolution settings** feature for the hotd0g engine (PR #1 by @ghstlilyy):\n  - Display presets catalogue (Displays.json)\n  - Manual width/height input and offset steppers\n  - Localized across all 84 locales\n- Project version bumped to 1.1 (build 2)\n- Build fix: third-party LICENSE files excluded from app bundle resources\n\n### Supported iOS\niOS 15.0 – 27.3\n\nInstall the IPA via your preferred sideloading tool.",
+          "minOSVersion": "15.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-17T14:10:22Z",
+          "downloadURL": "https://github.com/werpon2k16/swiss-knife/releases/download/v1.0/SwissKnife.ipa",
+          "size": 47500765,
+          "localizedDescription": "## Swiss Knife v1.0\n\nFirst public release.\n\n- Supports iOS 15.0 – 27.3\n- Multi-exploit engine: AirLift, BookRestore, SparseRestore, DarkSword, Escape, MacDirtyCow, WorseQuery, hotd0g, KFD, PosterRestore\n- Passcode editor, wallpaper manager, font & icon customizer\n- Full localization across 84 languages and locales\n\nInstall the IPA via your preferred sideloading tool.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "TailRemote",
+      "bundleIdentifier": "com.roysion.tailremote",
+      "developerName": "roysion",
+      "subtitle": "TailRemote iOS 客户端",
+      "localizedDescription": "TailRemote 的 iOS 客户端：扫码/设备码配对、局域网自动发现与在线状态。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/roysion/tailremote-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#62CF2F",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-16T16:51:05Z",
+          "downloadURL": "https://github.com/roysion/tailremote-ios/releases/download/v1.1.0/TailRemote-unsigned.ipa",
+          "size": 789514,
+          "localizedDescription": "## TailRemote iOS v1.1.0\n\n未签名的 iOS IPA。请使用你自己的 Apple ID 或证书签名后安装（Sideloadly、AltStore、zsign 等）。\n\n### 本次更新\n\n- **原生 SwiftUI 界面全面重做**：深色极光背景、玻璃卡片、品牌启动页；首页、配对、设置、查看器统一设计语言\n- **应用内检查更新**：启动后自动检查 GitHub Releases，发现新版本时弹出浮窗，展示版本号与更新日志\n- **浮窗下载 IPA**：下载进度、取消、重试；下载完成后用 SHA-256 校验文件\n- **自动系统分享**：校验通过后自动弹出系统分享菜单，选择签名 App（AltStore / ESign / Scarlet 等）或存储到文件即可安装\n- **设置页**：手动检查更新、自动检查开关、系统权限入口、使用说明 / 签名指南 / 上游项目链接\n- **设备在线状态**：首页自动探测每台主机的在线状态，支持手动刷新与下拉刷新\n- **设备管理升级**：重命名、更新设备码、复制地址、删除\n- **更安全的钥匙串写入**：先就地更新，失败不会丢失已有主机记录\n- **配对体验升级**：扫码 / 设备码 / 手动三种模式分栏引导，设备码自动发现兼容 macOS、Windows、Linux\n- **启动页与品牌资产**：透明矢量 Brand",
+          "minOSVersion": "16.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-16T13:21:32Z",
+          "downloadURL": "https://github.com/roysion/tailremote-ios/releases/download/v1.0.0/TailRemote-unsigned.ipa",
+          "size": 478690,
+          "localizedDescription": "## TailRemote iOS\n\n未签名的 iOS IPA。请使用你自己的 Apple ID 或证书签名后安装（Sideloadly、AltStore、zsign 等）。\n\n### 功能\n\n- 扫描 TailRemote 主机显示的分享二维码完成配对\n- 粘贴分享链接，或手动填写 IP、端口、访问令牌\n- 输入设备码（主机访问令牌）后，自动扫描当前 Wi-Fi 的 /24 网段找到主机（同时兼容 macOS/Windows 的 `tr_direct` 与 Omarchy/Linux 的 `tr_auth` Cookie）\n- 支持直接粘贴 Tailscale HTTPS 分享链接（`https://<machine>.ts.net:7443/`）\n- 多主机保存到钥匙串，支持重命名、删除\n- 使用主机自带的 Web 查看器（WebRTC 点对点直连），支持触控、键盘与音频\n\n### 安装\n\n1. 下载 `TailRemote-unsigned.ipa`。\n2. 用 Sideloadly / AltStore 以免费 Apple ID 签名安装（通常 7 天有效），或用自己的 Ad Hoc / 企业证书签名。\n3. 首次打开时允许“本地网络”；扫码时允许相机。\n\n### 使用前\n\n- 主机需开启 TailRemote 的“局域网 / Direct”模式。\n- iPhone / i",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "TDrive",
+      "bundleIdentifier": "com.jeetraj.tdrive",
+      "developerName": "ndgthuan",
+      "subtitle": "把 Telegram 变成网盘",
+      "localizedDescription": "TDrive 把 Telegram 的私有存储变成一个可以浏览、搜索、预览、分享与挂载的云盘，不限速也不占本地空间。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/icon.webp",
+      "tintColor": "#52C731",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.1.9",
+          "date": "2026-11-02T07:08:10Z",
+          "downloadURL": "https://github.com/ndgthuan/tdrive/releases/download/v3.1.9/TDrive-v3.1.9-ios-unsigned.ipa",
+          "size": 36249723,
+          "localizedDescription": "# TDrive v3.1.9\n\nThis release changes how Android folder import handles a file that already\nexists on the drive under the same name. Instead of skipping or renaming it\nsilently, TDrive asks what to do. It also creates the folder you picked even\nwhen that folder is empty. Bản phát hành này thay đổi cách nhập thư mục trên\nAndroid khi một tệp đã có trên drive với cùng tên. Thay vì bỏ qua hoặc đổi tên\nâm thầm, TDrive sẽ hỏi bạn muốn làm gì. Thư mục bạn chọn cũng được tạo ngay cả\nkhi thư mục đó trống.\n\n## Highlights\n\n- Same name, different size: before anything is sent, TDrive asks whether to\n  Rep",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.8",
+          "date": "2026-11-01T07:48:12Z",
+          "downloadURL": "https://github.com/ndgthuan/tdrive/releases/download/v3.1.8/TDrive-v3.1.8-ios-unsigned.ipa",
+          "size": 36238785,
+          "localizedDescription": "# TDrive v3.1.8\n\nThis release makes Android folder import safe to repeat. Importing a folder\nagain no longer uploads files that are already on the drive, existing folders\nare reused instead of creating `Folder (1)` copies, and failed files are listed\nin full so you can retry them. v3.1.8 also includes everything planned for 3.1.7 (3.1.7 was never published). Bản phát hành này giúp việc nhập thư mục trên\nAndroid an toàn khi làm lại nhiều lần. Nhập lại một thư mục sẽ không tải lên\nnhững tệp đã có trên drive, các thư mục đã có sẽ được dùng lại thay vì tạo\n`Folder (1)`, và các tệp lỗi được liệt kê",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.6",
+          "date": "2026-10-31T14:48:52Z",
+          "downloadURL": "https://github.com/ndgthuan/tdrive/releases/download/v3.1.6/TDrive-v3.1.6-ios-unsigned.ipa",
+          "size": 36214191,
+          "localizedDescription": "# TDrive v3.1.6\n\nThis release fixes the first-run \"Choose your TDrive\" lookup failing with\n\"dialog paging did not advance\" for accounts that have an empty chat at the\nend of a page of chats. This was a regression in v3.1.5. Bản phát hành này sửa\nlỗi bước \"Chọn TDrive của bạn\" khi chạy lần đầu bị báo \"dialog paging did not\nadvance\" với các tài khoản có một chat trống ở cuối trang danh sách chat. Đây\nlà lỗi hồi quy trong v3.1.5.\n\n## Highlights\n\n- First run: \"Choose your TDrive\" no longer fails with \"dialog paging did not\n  advance\" when the last chat on a page has no messages. This was a regress",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_01_home_drive_switcher.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_02_home_shared_drives.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_03_account_folder.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_04_account_drives.webp"
+      ]
+    },
+    {
+      "name": "Tether",
+      "bundleIdentifier": "com.vsvirskyi.phoneshare",
+      "developerName": "viktor-svirsky",
+      "subtitle": "手机流量共享",
+      "localizedDescription": "把 iPhone 的移动数据经 WireGuard 分享给电脑、平板等设备，走手机流量而非热点流量。需 iOS 26，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#2EB22E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.15.2",
+          "date": "2026-12-16T01:27:37Z",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.2/Tether.ipa",
+          "size": 5433361,
+          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Fixed: On IPv6-only carriers, saved configs likely break when the iPhone's IPv6 address changes (#65)\n- Fixed: When the code for the next device can't be saved, the main screen shows a grey heading (#408)\n- Fixed: A device's and the proxy's speed graph is blank until t",
+          "minOSVersion": "26.0",
+          "buildVersion": "812",
+          "buildNumber": "812"
+        },
+        {
+          "version": "1.15.1",
+          "date": "2026-12-07T14:45:01Z",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.1/Tether.ipa",
+          "size": 5293478,
+          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Fixed: A device's speed isn't on a card like the main screen's (#402)\n- Fixed: Scrolled content runs under the clock and shows through the top bars (#404)\n- Fixed: At large text sizes a device's usage on the main screen is cut off (#405)\n- Fixed: At large text sizes th",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.15.0",
+          "date": "2026-12-06T19:51:28Z",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.0/Tether.ipa",
+          "size": 5291884,
+          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- A support place for people who don't use GitHub (#97)\n- A SOCKS5 proxy, to carry UDP for devices without WireGuard (#263)\n- Fixed: Pause label goes stale across midnight (#367)\n- Fixed: Add a device right after a new config's download can get that config again (#370)\n-",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "TiebaArc",
+      "bundleIdentifier": "com.tieba.arc",
+      "developerName": "Tesget512",
+      "subtitle": "贴吧第三方客户端",
+      "localizedDescription": "百度贴吧 iOS/iPadOS 原生第三方客户端（非官方，SwiftUI+UIKit）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Tesget512/TiebaArc/main/assets/branding/source/tiebaarc-reference.png",
+      "tintColor": "#37D1B8",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.9",
+          "date": "2026-12-10T03:52:02Z",
+          "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.9/TiebaArc-1.1.9-adhoc.ipa",
+          "size": 9621903,
+          "localizedDescription": "# TiebaArc 1.1.9 Release Note\n\n本次合并发布 1.1.6、1.1.7、1.1.8 与 1.1.9 的更新内容，重点改善楼层排版、表情显示、更新日志可读性与列表浏览体验。\n\n## 新功能\n\n### 首页与阅读\n\n- 新增“吧名层级显示”开关，可在设置向导、设置页与首页菜单中控制；开启后使用吧图标、吧名和统计作为主视觉，不再显示作者与时间等次级信息。\n\n### 更新日志\n\n- 完整 Release Note 支持 Markdown 标题、列表、引用、分隔线、代码块与行内链接，长内容阅读更清晰。\n\n## 修复\n\n### 楼层与图片\n\n- 修复贴吧图片表情与正文基线不一致、显示上浮的问题；原生 Emoji 保持系统标准排版。\n- 修复楼层作者用户名、等级和点赞信息与头像中轴不对齐的问题。\n- 压缩带楼中楼回复的楼层间距，减少正文、回复预览与楼层底栏之间的多余留白。\n- 修复紧凑缩略图和多图网格在窄宽度下被横向裁切，以及帖子滚动后图片异常缩小。\n\n### 吧内浏览与导航\n\n- 修复“按发帖时间”排序可能被旧帖插入的问题，列表时间现在与当前排序方式一致。\n- 恢复吧页系统原生下拉刷新，并在右下角提供可随滚动自动隐藏的 Liquid Glass 刷新按钮；点击后会先回到顶部再刷新。\n- 重按“发现”可从子页面返回首页；即使首页仍在惯性滚动，也会立即回顶或刷新。\n\n#",
+          "minOSVersion": "17.0",
+          "buildVersion": "19",
+          "buildNumber": "19"
+        },
+        {
+          "version": "1.1.8",
+          "date": "2026-12-10T02:14:01Z",
+          "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.8/TiebaArc-1.1.8-adhoc.ipa",
+          "size": 9620643,
+          "localizedDescription": "# TiebaArc 1.1.8 Release Note\n\n本次合并发布 1.1.6、1.1.7 与 1.1.8 的更新内容，重点改善楼层排版、更新日志可读性与列表浏览体验。\n\n## 新功能\n\n### 首页与阅读\n\n- 新增“吧名层级显示”开关，可在设置向导、设置页与首页菜单中控制；开启后使用吧图标、吧名和统计作为主视觉，不再显示作者与时间等次级信息。\n\n### 更新日志\n\n- 完整 Release Note 支持 Markdown 标题、列表、引用、分隔线、代码块与行内链接，长内容阅读更清晰。\n\n## 修复\n\n### 楼层与图片\n\n- 修复楼层作者用户名、等级和点赞信息与头像中轴不对齐的问题。\n- 压缩带楼中楼回复的楼层间距，减少正文、回复预览与楼层底栏之间的多余留白。\n- 修复紧凑缩略图和多图网格在窄宽度下被横向裁切，以及帖子滚动后图片异常缩小。\n\n### 吧内浏览与导航\n\n- 修复“按发帖时间”排序可能被旧帖插入的问题，列表时间现在与当前排序方式一致。\n- 恢复吧页系统原生下拉刷新，并在右下角提供可随滚动自动隐藏的 Liquid Glass 刷新按钮；点击后会先回到顶部再刷新。\n- 重按“发现”可从子页面返回首页；即使首页仍在惯性滚动，也会立即回顶或刷新。\n\n### iPad\n\n- 改善 iPadOS 17/18 和窄分屏下的导航与卡片宽度适配。\n\n## 构建与分发\n\n- ",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1.7",
+          "date": "2026-12-10T01:39:17Z",
+          "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.7/TiebaArc-1.1.7-adhoc.ipa",
+          "size": 9608552,
+          "localizedDescription": "# TiebaArc 1.1.7 Release Note\n\n本次合并发布 1.1.6 与 1.1.7 的更新内容，重点改善吧内阅读密度、列表交互与大屏布局。\n\n## 新功能\n\n### 首页与阅读\n\n- 新增“吧名层级显示”开关，可在设置向导、设置页与首页菜单中控制；开启后使用吧图标、吧名和统计作为主视觉，不再显示作者与时间等次级信息。\n\n## 修复\n\n### 楼层与图片\n\n- 进一步压缩楼层间距，尤其是带楼中楼回复的楼层，减少正文、回复预览与楼层底栏之间的多余留白。\n- 修复紧凑缩略图和多图网格在窄宽度下被横向裁切，以及帖子滚动后图片异常缩小。\n- 修复带楼中楼回复时，正文、回复预览与楼层信息间距不一致的问题。\n\n### 吧内浏览与导航\n\n- 修复“按发帖时间”排序可能被旧帖插入的问题，列表时间现在与当前排序方式一致。\n- 恢复吧页系统原生下拉刷新，并在右下角提供可随滚动自动隐藏的 Liquid Glass 刷新按钮；点击后会先回到顶部再刷新。\n- 重按“发现”可从子页面返回首页；即使首页仍在惯性滚动，也会立即回顶或刷新。\n\n### iPad\n\n- 改善 iPadOS 17/18 和窄分屏下的导航与卡片宽度适配。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "TiebaPure",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "subtitle": "原生贴吧客户端",
+      "localizedDescription": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持未登录浏览、登录后互动、屏蔽关键词与 iPad 双栏布局。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp",
+      "tintColor": "#2D3BB7",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.4.15",
+          "date": "2026-10-10T06:07:37Z",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "size": 9347637,
+          "localizedDescription": "## What's included\n\n- Stabilizes Home tab reselection and refresh behavior after scrolling.\n- Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed.\n- A Home tap during an in-flight refresh returns to the top without creating a duplicate request.\n- Bumps the app and Open In extension to version `1.4.15` (build `59`).\n\n## Download\n\n`TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing.\n\n- Minimum iOS: `16.4`\n- Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7`\n- SHA-256: `28fbe31e673b1f27690434563245",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "1.4.14",
+          "date": "2026-08-24T01:40:29Z",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.14/TiebaPure-v1.4.14-unsigned.ipa",
+          "size": 3787516,
+          "localizedDescription": "## 修改内容\n\n- 新增帖子本地保存：支持完整楼层和楼中楼离线阅读、媒体下载、搜索、回复更新、存储管理及备份导入导出。\n- 新增内置与自定义阅读字体，并完善首页重复点击刷新。\n- 自动检测账号登录失效，提示后清理当前登录态，同时避免旧请求或网络中断误触发退出。\n- 修复 iOS 16 嵌套搜索布局递归卡死、文字选择与导航手势冲突，并将媒体、字体、语音和存储文件 I/O 移出主线程。\n- 加固本地帖子并发写入、媒体事务崩溃恢复、备份校验与字体目录一致性。\n\n## 验证\n\n- GitHub Actions ci-ok 全部通过，包含单元测试、iOS 16 兼容检查、iPhone/iPad UI 测试和 Release 构建。\n- App 与扩展均为 1.4.14 (58)、arm64、最低 iOS 16.4；IPA 压缩结构正常且未签名。\n- 发帖和回帖夹具 UI 测试通过；本次未改动认证写入路径，因此未重复进行真实账号写入测试。",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "1.4.13",
+          "date": "2026-08-20T15:32:45Z",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.13/TiebaPure-v1.4.13-unsigned.ipa",
+          "size": 3509096,
+          "localizedDescription": "## 修改内容\n\n- 修复多图帖子首图放大后停留在低清过渡图的问题，并增加受内存与帧数限制的 GIF 动画显示。\n- 修复回复倒序分页只作用于当前已加载页面的问题，并完善楼中楼进入动画、下拉/右滑退出和阅读位置恢复。\n- 修复 iOS 18 长按选择帖子文字时可能出现的布局卡死。\n- 修复登录账号发帖、回帖时 TBS 刷新失败的问题；恢复签名登录校验，并保留发送结果不明确时不自动重试的保护。\n\n## 验证\n\n- GitHub Actions `ci-ok` 全部通过。\n- 本地发布请求与身份夹具测试 48 项通过。\n- 真实账号发帖和回帖均验证成功。",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/thread.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/search.webp"
+      ]
+    },
     {
       "name": "TreeNB 树应用",
       "bundleIdentifier": "com.openssai.app",
@@ -332,6 +576,28 @@
           "size": 5423119,
           "localizedDescription": "## Running Games:\nMinecraft: Xbox One Edition - 60 FPS\nRocket League - 60 FPS\nSonic Mania - 60 FPS\n\nThese are all confirmed to be running games, everything else is unconfirmed\n\n## Installation\nSideload Utsuro.ipa and open the app. Import your Xbox One Dump, enable JIT and get to playing!\n\n## Issues\nIf any bugs / issues occur, report it to the GitHub or in my Discord Server.\n\nLinks:\nDiscord Server: https://itslevii.dev/discord\nEmail: hello@itslevii.dev",
           "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "VelaIPA",
+      "bundleIdentifier": "com.qiusan.velaipa",
+      "developerName": "qiusan108",
+      "subtitle": "IPA 下载识别工具",
+      "localizedDescription": "识别 OTA 清单、itms-services 链接、直链 IPA 与 TestFlight 入口的下载工具；不是签名或破解工具。未签名 IPA，需签名后安装。",
+      "iconURL": "https://avatars.githubusercontent.com/u/192176075?v=4?size=256",
+      "tintColor": "#CE30C1",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.19",
+          "date": "2026-09-20T12:08:12Z",
+          "downloadURL": "https://github.com/qiusan108/VelaIPA/releases/download/v0.1.19/VelaIPA-v0.1.19-unsigned.ipa",
+          "size": 356142,
+          "localizedDescription": "VelaIPA 首个公开版本：一款基于 SwiftUI 的 iOS IPA 下载器与分发链路识别工具。\r\n\r\n## 主要功能\r\n- 识别 OTA manifest、`itms-services`、IPA 直链和公开 TestFlight 邀请\r\n- 在内置浏览器中观察动态生成的下载入口\r\n- 本地校验 IPA / ZIP 结构、版本、包标识与 SHA-256\r\n- 优化识别页、安装包列表、浏览器状态栏和诊断面板\r\n- 诊断日志默认脱敏，不记录 Cookie、授权头、查询值或设备标识\r\n\r\n## 下载\r\n- `VelaIPA-v0.1.19-unsigned.ipa`\r\n- SHA-256: `ef77b7b505ce0640a355d7674135469f475994f4a8ec9d3124d510a6ee63f022`\r\n\r\n> 这是无签名 IPA，不能直接安装。请仅使用自己合法可用的签名方式。\r\n\r\n最低系统：iOS 17。",
+          "minOSVersion": "17.0",
+          "buildVersion": "20",
+          "buildNumber": "20"
         }
       ]
     },
@@ -767,6 +1033,28 @@
       ]
     },
     {
+      "name": "Yatse Remote",
+      "bundleIdentifier": "com.bpawnzz.yatseremote",
+      "developerName": "bpawnzZ",
+      "subtitle": "Kodi 遥控器",
+      "localizedDescription": "非官方 Kodi 遥控客户端（SwiftUI），浏览媒体库并控制播放。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/bpawnzZ/yatse-ios/main/YatseRemote/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#852FB1",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-17T00:00:00Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/bpawnzZ/yatse-ios/releases/download/build-98/YatseRemote-unsigned.ipa",
+          "size": 3525639,
+          "minOSVersion": "15.0",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "Yattee",
       "bundleIdentifier": "stream.yattee.app",
       "developerName": "Yattee contributors",
@@ -982,6 +1270,44 @@
       ]
     },
     {
+      "name": "乌龙",
+      "bundleIdentifier": "oolong.client",
+      "developerName": "lengroo",
+      "subtitle": "贴吧第三方客户端",
+      "localizedDescription": "第三方百度贴吧客户端，SwiftUI 移植版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/lengroo/oolong-ios/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#27CD64",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-09T03:46:21Z",
+          "downloadURL": "https://github.com/lengroo/oolong-ios/releases/download/v1.0.4/Oolong-1.0.4.ipa",
+          "size": 2017753,
+          "localizedDescription": "## 1.0.4 (build 39)\r\n\r\n- 看图改了两轮：长图用原图更清晰，翻页不再重复显示同一张图；拖动关闭改成松手直接关，关闭就是打开的倒放，之前偶尔闪退的关法换掉了\r\n- 搜索结果带图了：点图进看图，点行进帖子；搜索页帖子、吧、用户三个分类首次加载都画骨架屏\r\n- 骨架屏补全了：各页首次加载和下拉刷新都先画占位块，内容出来不跳；翻页还是底部圈\r\n- 滑动改成切分页：动态的关注/推荐/热门、消息的回复/提到/赞都能左右滑着切，滑到头贯通到相邻主 tab；设置里可以改回滑着切主 tab\r\n- 切 tab、切分页默认不再自动刷新：各分页第一次打开取一次，之后切来切去直接显示缓存的；下拉刷新、点已选中的 tab 图标才会重取\r\n- 回帖后会刷新并跳到刚发出的那层；个人主页的回复内容和日期对了\r\n- 帖子可以手动保存下来离线看，没网打开已存的帖子自动走离线版\r\n- 对齐了一批上游细节：热门加吧榜、时间改最后回复、吧头像、“上次看到这里”、视频卡片和封面；有视频的帖子行显示视频封面\r\n- “我”页滑到底，“关于”不再被底栏挡住；帖子内右滑返回，不再切 tab",
+          "minOSVersion": "16.0",
+          "buildVersion": "39",
+          "buildNumber": "39"
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-12-07T03:03:38Z",
+          "downloadURL": "https://github.com/lengroo/oolong-ios/releases/download/v1.0.3/Oolong-1.0.3.ipa",
+          "size": 1833893,
+          "localizedDescription": "## 1.0.3 (build 27)\r\n\r\n- 投票和回帖修好了：之前打开帖子详情页后，帖子所属的吧会丢，投票报 300000、回帖报 230271，现在不会了\r\n- 屏蔽吧更可靠：本地先屏蔽再调服务端，服务端拒了帖子也不会留原地；按吧名也能拦住推广帖；屏蔽的吧可以取消，本地屏蔽的单独列出来\r\n- 吧里的精华/热门/最新列表修好了：精华/热门之前一直是空的，现在出帖子了；最新一直往下翻，不会提前显示“没有更多了”\r\n- 字体大小滑块能拖了\r\n- 标签滑动又修了两轮：手势中途被打断时页面不再卡在半路；滑动的位移不再经过共享状态，四个 tab 不再每动一下就重画，滑动更跟手\r\n- 帖子列表里能看到小黄豆表情了；详情页表情正常，80 张表情内置，不用联网加载\r\n- 投票计数按实际票数显示\r\n- 报错会显示具体错误码，不再只说“未知错误”\r\n- 新应用图标",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-06T10:29:17Z",
+          "downloadURL": "https://github.com/lengroo/oolong-ios/releases/download/v1.0.2/Oolong-1.0.2.ipa",
+          "size": 1630968,
+          "localizedDescription": "Oolong iOS 1.0.2 (build 19) — HuanCheng65/Oolong 的 iOS 移植版，GPL-3.0 开源。\r\n\r\n包含：个人主页（资料 / 帖子 / 回复 / 关注吧 / 编辑资料）、外观页重构（主题选择与字体大小子页）、底栏滑动指示器、首页右上角药丸、帖子长按菜单、长按关注的吧修复、左右滑跟手修复；build 19 修复了 build 18 里点按与上下滑动失效的回归。\r\n\r\n安装：TrollStore 直接装未签名 IPA，或用 ./scripts/sign_ipa.sh 自签后安装。源码见本仓库，遵循 GPL-3.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "再漫画X",
       "bundleIdentifier": "io.github.funkeyyou.zaix",
       "developerName": "funkeyyou",
@@ -1012,6 +1338,28 @@
       ]
     },
     {
+      "name": "净窗",
+      "bundleIdentifier": "com.jingchuang.ios",
+      "developerName": "susbcd2007",
+      "subtitle": "防泄漏 SOCKS5 代理",
+      "localizedDescription": "防泄漏 SOCKS5 代理客户端，此为 iOS 完整版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/susbcd2007/jingchuang/main/ios/JingChuangApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#D2329A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-17T11:35:13Z",
+          "downloadURL": "https://github.com/susbcd2007/jingchuang/releases/download/v2.8.0/JingChuang-iOS-v1.0.0-Full-Unsigned.ipa",
+          "size": 1445974,
+          "localizedDescription": "净窗 v2.8.0 四端正式版（Windows v2.8.0 / macOS / Android / iOS v1.0.0）。\n\n- Windows：Setup 安装程序或 Portable 单文件\n- macOS：Universal `.dmg`（未经过 Apple 公证）。macOS 15 起无法通过右键打开来绕过此提示；请参阅 [macOS 安装指南](https://github.com/susbcd2007/jingchuang/blob/main/macos/README.md#在-mac-上安装与首次打开)。\n- Android：release .apk\n- iOS：未签名 .ipa（Full / Lite，需自签侧载）\n\n校验请使用 SHA256SUMS.txt。详见 README 与 CHANGELOG。",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "哈威工具箱",
       "bundleIdentifier": "dev.hitwh.toolbox.ios",
       "developerName": "yiqun07",
@@ -1030,6 +1378,28 @@
           "minOSVersion": "17.0",
           "buildVersion": "27",
           "buildNumber": "27"
+        }
+      ]
+    },
+    {
+      "name": "墨阅",
+      "bundleIdentifier": "com.moyue.inkreader",
+      "developerName": "Waymon11",
+      "subtitle": "自建服务器阅读器",
+      "localizedDescription": "连接自建服务器的阅读客户端，支持热更新与离线缓存，不内置书源。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/Waymon11/InkReader-ios/main/InkReader/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#B629AB",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.1",
+          "date": "2026-12-15T07:47:51Z",
+          "downloadURL": "https://github.com/Waymon11/InkReader-ios/releases/download/v0.1/InkReader.ipa",
+          "size": 496325,
+          "localizedDescription": "未签名 IPA，需要通过 SideStore / AltStore 等自签工具安装，步骤见仓库内的安装指南。",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
         }
       ]
     },
@@ -1110,6 +1480,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/bookshelf.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/search.webp"
+      ]
+    },
+    {
+      "name": "抖音极简版",
+      "bundleIdentifier": "io.github.yc2334756386.douglass",
+      "developerName": "yc2334756386-tech",
+      "subtitle": "抖音极简第三方版",
+      "localizedDescription": "基于 DouDuo 独立维护的抖音极简客户端，液态玻璃界面。第三方改版，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/yc2334756386-tech/DouGlass/main/docs/brand/icon.png",
+      "tintColor": "#B82C62",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.22.6",
+          "date": "2026-12-17T17:36:30Z",
+          "downloadURL": "https://github.com/yc2334756386-tech/DouGlass/releases/download/v0.22.6/DouGlass-0.22.6-unsigned.ipa",
+          "size": 8443603,
+          "localizedDescription": "## 播放与画质\n\n- **修复变速卡顿。** 作品播放由 iOS 原生播放器切换到 **SGPlayer**，解决长按加速、调整倍速和松手恢复时的音画顿挫。\n- **上滑无级变速。** 长按后上滑，倍速随手指移动线性变化，松手恢复原速。\n- **改善画质与音质。** 实际试用中，可感受到换用 SGPlayer 后画面细节和声音表现的改善。\n- 更多设置已移除画中画。\n\n## 推荐与交互\n\n- 优化首页推荐排序，推荐结果更接近官方客户端的体验。\n- 优化页面过渡和作品切换动画，提升整体流畅度与稳定性。\n- 公告与版本状态自动同步。「更多设置」的关于区可查看当前版本的更新日志。\n\n- **修复推荐页持续加载和补货逻辑。** 提前请求下一批作品，遇到空批次或网络波动时自动重试，减少刷到底后的等待。\n\n## 安装\n\n下载未签名 IPA 后，可用同页的 `SHA256.txt` 核对文件，再签名安装。\n\n[GitHub Actions 构建记录](https://github.com/yc2334756386-tech/DouGlass/actions/runs/50112822324)",
+          "minOSVersion": "18.0",
+          "buildVersion": "232",
+          "buildNumber": "232"
+        },
+        {
+          "version": "0.22.5",
+          "date": "2026-12-17T16:37:41Z",
+          "downloadURL": "https://github.com/yc2334756386-tech/DouGlass/releases/download/v0.22.5/DouGlass-0.22.5-unsigned.ipa",
+          "size": 8444861,
+          "localizedDescription": "## 播放与画质\n\n- **修复变速卡顿。** 作品播放由 iOS 原生播放器切换到 **SGPlayer**，解决长按加速、调整倍速和松手恢复时的音画顿挫。\n- **上滑无级变速。** 长按后上滑，倍速随手指移动线性变化，松手恢复原速。\n- **改善画质与音质。** 实际试用中，可感受到换用 SGPlayer 后画面细节和声音表现的改善。\n- 更多设置已移除画中画。\n\n## 推荐与交互\n\n- 优化首页推荐排序，推荐结果更接近官方客户端的体验。\n- 优化页面过渡和作品切换动画，提升整体流畅度与稳定性。\n- 公告与版本状态自动同步。「更多设置」的关于区可查看当前版本的更新日志。\n\n## 安装\n\n下载未签名 IPA 后，可用同页的 `SHA256.txt` 核对文件，再签名安装。\n\n[GitHub Actions 构建记录](https://github.com/yc2334756386-tech/DouGlass/actions/runs/50099260875)",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.21.5",
+          "date": "2026-12-17T16:11:03Z",
+          "downloadURL": "https://github.com/yc2334756386-tech/DouGlass/releases/download/v0.21.5/DouGlass-0.21.5-unsigned.ipa",
+          "size": 8443744,
+          "localizedDescription": "## 播放与画质\n\n- **修复变速卡顿。** 作品播放由 iOS 原生播放器切换到 **SGPlayer**，解决长按加速、调整倍速和松手恢复时的音画顿挫。\n- **上滑无级变速。** 长按后上滑，倍速随手指移动线性变化，松手恢复原速。\n- **改善画质与音质。** 实际试用中，可感受到换用 SGPlayer 后画面细节和声音表现的改善。\n- 更多设置已移除画中画。\n\n## 推荐与交互\n\n- 优化首页推荐排序，推荐结果更接近官方客户端的体验。\n- 优化页面过渡和作品切换动画，提升整体流畅度与稳定性。\n- 公告与版本状态自动同步。「更多设置」的关于区可查看当前版本的更新日志。\n\n## 安装\n\n下载未签名 IPA 后，可用同页的 `SHA256.txt` 核对文件，再签名安装。此次发布将版本号调整为 **0.21.5**，已安装 0.21.68 或其他版本号更高的旧构建时，请从本页手动获取安装包。\n\n[GitHub Actions 构建记录](https://github.com/yc2334756386-tech/DouGlass/actions/runs/50093498221)",
+          "minOSVersion": "18.0"
+        }
       ]
     },
     {
@@ -1195,6 +1603,82 @@
           "NSPhotoLibraryUsageDescription": "允许知乎--访问你的照片，以便在评论和正文中上传图片。"
         }
       }
+    },
+    {
+      "name": "知简",
+      "bundleIdentifier": "com.ggjff.zhijian",
+      "developerName": "ggjff",
+      "subtitle": "知乎第三方客户端",
+      "localizedDescription": "SwiftUI 原生知乎第三方客户端，需 iOS 18.4+。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/zhijian/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024-dark.png",
+      "tintColor": "#2AC034",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.7",
+          "date": "2026-12-18T02:21:11Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.1.7/Zhijian.ipa",
+          "size": 1456759,
+          "localizedDescription": "未签名 IPA，SideStore / AltStore 自签安装。最低 iOS 18.4。",
+          "minOSVersion": "18.4",
+          "buildVersion": "146",
+          "buildNumber": "146"
+        },
+        {
+          "version": "1.1.4",
+          "date": "2026-12-18T01:51:49Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.1.4/Zhijian.ipa",
+          "size": 1456885,
+          "localizedDescription": "未签名 IPA，SideStore / AltStore 自签安装。最低 iOS 18.4。",
+          "minOSVersion": "18.4"
+        },
+        {
+          "version": "1.1.2",
+          "date": "2026-12-18T01:25:57Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.1.2/Zhijian.ipa",
+          "size": 1455478,
+          "localizedDescription": "未签名 IPA，SideStore / AltStore 自签安装。最低 iOS 18.4。",
+          "minOSVersion": "18.4"
+        }
+      ]
+    },
+    {
+      "name": "红旗LINK",
+      "bundleIdentifier": "com.hqlink.ios",
+      "developerName": "WhyWhySeeYa",
+      "subtitle": "红旗车主客户端",
+      "localizedDescription": "非官方红旗车主 iOS 客户端（WKWebView 移植）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/WhyWhySeeYa/HQLINK-iOS/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#25CA51",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.0.0.31",
+          "date": "2026-12-18T02:19:03Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.31/HongqiLINK-0.0.0.31-unsigned.ipa",
+          "size": 8796075,
+          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.30...v0.0.0.31",
+          "minOSVersion": "15.0",
+          "buildVersion": "31",
+          "buildNumber": "31"
+        },
+        {
+          "version": "0.0.0.30",
+          "date": "2026-12-18T01:19:47Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.30/HongqiLINK-0.0.0.30-unsigned.ipa",
+          "size": 8794294,
+          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.29...v0.0.0.30",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.0.0.29",
+          "date": "2026-12-18T00:57:24Z",
+          "downloadURL": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.29/HongqiLINK-0.0.0.29-unsigned.ipa",
+          "size": 8792862,
+          "localizedDescription": "**Full Changelog**: https://github.com/WhyWhySeeYa/HQLINK-iOS/compare/v0.0.0.28...v0.0.0.29",
+          "minOSVersion": "15.0"
+        }
+      ]
     },
     {
       "name": "红果独立版",
