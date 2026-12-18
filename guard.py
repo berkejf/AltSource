@@ -7,8 +7,8 @@ guard.py — 提交前校验，防止坏数据把好数据覆盖掉
 把前一个任务刚提交的新数据打回去。这个脚本在提交前拿「仓库里现有的清单」
 和「刚生成的清单」对比，发现异常就中止。
 
-现在源按每 50 个切成多个分片（apps.json / apps-2.json / apps-3.json …），
-所以把所有分片的应用合计起来比。
+源只有一个完整清单 apps-all.json（2026-12-18 起不再分片），
+直接拿它对比。
 
 检查项:
     1. 应用总数骤减（少于现有的 95%）
@@ -29,13 +29,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 
 
 def local_shards():
-    out = []
-    for p in glob.glob(os.path.join(ROOT, "apps*.json")):
-        n = os.path.basename(p)
-        if n == "apps-all.json":   # 完整版是其他分片的合集，算进去会让总数翻倍
-            continue
-        out.append(n)
-    return sorted(out)
+    return ["apps-all.json"] if os.path.exists(os.path.join(ROOT, "apps-all.json")) else []
 
 
 def git_shards():
@@ -44,8 +38,7 @@ def git_shards():
             ["git", "ls-tree", "--name-only", "HEAD"],
             cwd=ROOT, capture_output=True, text=True, timeout=60,
         ).stdout
-        return [n for n in out.split()
-                if n.startswith("apps") and n.endswith(".json") and n != "apps-all.json"]
+        return [n for n in out.split() if n == "apps-all.json"]
     except Exception:
         return []
 
