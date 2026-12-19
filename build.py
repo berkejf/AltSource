@@ -251,10 +251,16 @@ def main():
         sub = meta.get("subtitle") or (a.get("subtitle") or "")[:80] or name
         desc = meta.get("description") or (a.get("localizedDescription") or "")[:MAX_DESC] or name
 
+        # 去掉引流字样（Ann 2026-12-19 令：公众号/微信号等一律修正）
+        dev = a.get("developerName") or ""
+        for w in ("微信公众号", "公众号", "微信号", "QQ群", "电报群", "TG群"):
+            dev = dev.replace(w, "")
+            name = name.replace(w, "")
+        dev = dev.strip(" ：:·-") or dev
         entry = {
             "name": name,
             "bundleIdentifier": bid,
-            "developerName": a.get("developerName") or "",
+            "developerName": dev,
             "subtitle": sub,
             "localizedDescription": desc,
             "iconURL": a.get("iconURL") or "",
