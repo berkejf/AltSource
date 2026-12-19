@@ -295,6 +295,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.143",
+          "date": "2026-12-19T17:34:12Z",
+          "downloadURL": "https://github.com/iSkyJIE/AlohaMusic/releases/download/v1.0.143/Aloha-1.0.143.ipa",
+          "size": 16408482,
+          "localizedDescription": "Aloha 1.0.143 正式版。\r\n\r\n- 更新 README 文档。\r\n- 其他改进与修复。",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.142",
           "date": "2026-12-18T08:13:35Z",
           "downloadURL": "https://github.com/iSkyJIE/AlohaMusic/releases/download/v1.0.142/Aloha-1.0.142.ipa",
@@ -317,6 +325,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.7.0",
+          "date": "2026-12-19T18:54:08Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
+          "size": 13782775,
+          "localizedDescription": "## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there ",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.6.0",
           "date": "2026-12-19T05:55:12Z",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
@@ -330,14 +346,6 @@
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
           "size": 13204286,
           "localizedDescription": "## AltLoad 2.5.0\n\nInstall several apps in one go, search every source at once, and faster installs.\n\n### New\n- **Install queue.** In Sources, tap Select, pick several apps and install them in one go. You sign in once, and the next app downloads while the one before it installs.\n- **Search all sources.** One search box for the apps in every source you added.\n- **Faster installs.** AltLoad sends the app to your iPhone as one file instead of thousands of small ones. If iOS doesn't take it, AltLoad sends it the old way.\n- **Fix My Connection after a failed install.** When an install can't connect,",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-12-14T17:18:48Z",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
-          "size": 12985681,
-          "localizedDescription": "## AltLoad 2.4.0\n\nA button that finds what's wrong with your connection, backups, downloads that carry on, and a new Settings.\n\n### New\n- **Fix My Connection.** In Settings. It checks the internet, VPN, pairing, Developer Mode, Apple ID and anisette server, says what's wrong and helps you fix it.\n- **Backup & Restore.** Save your settings, sources, Apple ID emails and JIT scripts to a file, and bring them back later. Passwords, certificates and pairing files are never in it.\n- **Downloads that carry on.** When a download breaks off, or AltLoad is closed, it goes on from where it stopped, if th",
           "minOSVersion": "17.4"
         }
       ]
@@ -480,7 +488,7 @@
       "developerName": "Sle2p",
       "subtitle": "多平台动漫弹幕播放器",
       "localizedDescription": "多平台动漫应用，支持多番剧源切换、实时超分辨率、弹幕过滤、追番管理与离线缓存。安装包来自上游发布，需自行签名。",
-      "iconURL": "https://raw.githubusercontent.com/Sle2p/AniCh/1.5.32/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
       "tintColor": "#8633C1",
       "category": "entertainment",
       "versions": [
@@ -490,9 +498,7 @@
           "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
           "size": 41738581,
           "localizedDescription": "- 新增热度、评分排序\r\n- 新增季度筛选\r\n- 新增最近更新加载更多功能\r\n- 修复共享元素过渡动画异常的问题\r\n- 修复弹弹PLAY弹幕获取失败的问题\r\n- 重构反馈功能\r\n- 适配应用协议\r\n~~~\r\nanich://bangumi/32186\r\nanich://b/32186\r\nanich://play/32186/1\r\nanich://search/进击的巨人\r\nanich://site/bgm/454684\r\nanich://open?site=tmdb&id=224207\r\nani://b/32186\r\nanime://b/32186\r\nac://b/32186\r\nch://b/32186\r\n~~~",
-          "minOSVersion": "12.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
+          "minOSVersion": "12.0"
         },
         {
           "version": "1.5.31",
@@ -511,10 +517,11 @@
           "minOSVersion": "12.0"
         }
       ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/play.webp"
+      ]
     },
     {
       "name": "AnimeFlow",
@@ -2886,27 +2893,27 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.5.6",
+          "date": "2026-12-19T16:45:41Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.6/Getipa-unsigned.ipa",
+          "size": 3195803,
+          "localizedDescription": "Getipa v1.5.6 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.5.5",
+          "date": "2026-12-19T16:35:41Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.5/Getipa-unsigned.ipa",
+          "size": 3186567,
+          "localizedDescription": "Getipa v1.5.5 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.4",
           "date": "2026-12-19T15:30:54Z",
           "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.4/Getipa-unsigned.ipa",
           "size": 3122765,
           "localizedDescription": "Getipa v1.5.4 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.5.2",
-          "date": "2026-12-19T14:40:20Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.2/Getipa-unsigned.ipa",
-          "size": 2985578,
-          "localizedDescription": "Getipa v1.5.2 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.5.1",
-          "date": "2026-12-19T08:06:02Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.1/Getipa-unsigned.ipa",
-          "size": 2560947,
-          "localizedDescription": "桌宠商店直连上游扩池186只（动漫/游戏全纳入，含蕾姆/阿尼亚/哆啦A梦），远程清单共219只；直连形象经镜像拉取图集本地组装；原33只自有包不变。\r\n\r\nGetipa v1.5.1 未签名 IPA。\r\n\r\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\r\n\r\n开发者：公众号少年歌行pro",
           "minOSVersion": "16.0"
         }
       ],
@@ -4085,6 +4092,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.0",
+          "date": "2026-12-19T20:14:46Z",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.9.0/Kite.ipa",
+          "size": 25874300,
+          "localizedDescription": "## What's new in 0.9.0\n\n\nKite works abroad now, not just in the UK.\n\n- **Five new languages:** Spanish, French, German, Italian and Portuguese. Kite follows your\n  phone's language (or the language you pick for Kite in your phone's settings), for the\n  screens and for the voice. English stays the default.\n- **Cameras and police everywhere:** warnings work the same in every country, including\n  Germany, France and Switzerland. Spain's official fixed cameras (from the DGT) are added.\n- **Google treats you as a local:** searches, places and routes ask Google for the country\n  you're in, not the U",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.8.14",
           "date": "2026-12-15T03:27:15Z",
           "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.14/Kite.ipa",
@@ -4098,14 +4113,6 @@
           "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.13/Kite.ipa",
           "size": 25288351,
           "localizedDescription": "## What's new in 0.8.13\n\n\n- **No more black screen while the map starts:** with a big offline map (like the whole UK) on\n  the phone, the map engine takes a few seconds to open its store when Kite starts. Kite now\n  shows the map's own colour with a faint Kite logo during that time, and it fades into the map.\n- **No signal: routes say so instead of loading for ever.** Kite plans routes online, so with\n  no signal it now says that at once, and looks again by itself when the signal is back.\n- **The map starts from the saved style straight away,** instead of waiting for a fresh copy\n  from the in",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.8.12",
-          "date": "2026-12-14T09:29:58Z",
-          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.12/Kite.ipa",
-          "size": 25284431,
-          "localizedDescription": "## What's new in 0.8.12\n\n\n- **Smart search is answered on the phone only:** the \"Google's AI\" choice is gone. Google\n  stopped letting new free keys use its AI with Google Maps, so it only ever said \"Google's AI\n  couldn't answer that.\" The phone now always answers (Apple Intelligence on iPhones that have\n  it, simple word matching otherwise), and any Google key saved in Kite is wiped from the phone.\n- **Fixed: a finished offline map looked like it was still downloading.** On iPhone, every launch\n  showed \"Downloading offline map 98%\" at the top and buzzed. Kite now only says it's\n  downloadin",
           "minOSVersion": "16.0"
         }
       ]
@@ -4500,27 +4507,27 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.9.3",
-          "date": "2026-12-18T16:02:26Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.3/Livebox-2.9.3-unsigned.ipa",
-          "size": 3096426,
-          "localizedDescription": "## 主要变更\n\n- 下载管理 / 设置页面在浅色主题下：外层恢复白色，每个显示区（列表行卡片）改为灰色，与仓库/商店/应用的内外层次一致；深色主题保持原来的黑底+深灰卡片\n- 热门推荐「仅 ipa」：不再从 GitHub  Trending 通用榜里过滤（几乎全会被滤掉导致 0 个），改为搜索带 ipa 的仓库（created + ipa in:name,description,readme）并校验 Release 确有 .ipa 资产\n- 热门推荐支持续滑：滑到卡片最右侧自动加载下一批（GitHub 搜索按创建时间 + Star 排序分页，去重追加，最多 10 批）；选择「交流语言」时 GitHub Trending 页面本身无分页，只显示首屏\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.9.3 (build 90) |\n| 基线 | 2.9.2 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `7A6C1EC58E27B1EE33C933C0230491786F3CCA01ED3664523C4DCDB8732FA64E` |",
+          "version": "2.9.6",
+          "date": "2026-12-19T17:49:26Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.6/Livebox-2.9.6-unsigned.ipa",
+          "size": 3165113,
+          "localizedDescription": "## 主要变更\n\n- 仓库页算法按钮：「GitHub 热门」加长显示完整标题，设置与页面同步把「个性化推荐」改为「个性推荐」；「全部语言」已改名「编程语言」\n- 推荐卡片右上角新增「翻译」按钮（只翻译简介，可切换原文/译文）；作者名与仓库名前加「作者：」「仓库：」；卡片内容改为纵向分布，减少上方与底部按钮之间的空白\n- 已添加或已忽略的仓库现在从当前及后续所有轮次推荐中永久排除\n- 设置 › 仓库 区新增：推荐算法（在翻译启动状态上方）、已忽略仓库二级菜单（查看已忽略列表，逐条移出忽略或左滑删除）；移除原来的独立热门推荐区\n- 设置 › 仓库 下方新增「兴趣画像」区：查看画像 / 重置画像 两个按钮（功能暂未接入，先占位）\n- 仓库详情页右上角新增「忽略仓库」按钮（已忽略时显示「已忽略」），从详情页添加仓库也会标记为推荐已加入\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.9.6 (build 93) |\n| 基线 | 2.9.5 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `7F5E1B72C24B89089995C20374ECE199B5540F7F0",
           "minOSVersion": "17.6"
         },
         {
-          "version": "2.9.2",
-          "date": "2026-12-18T15:14:44Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.2/Livebox-2.9.2-unsigned.ipa",
-          "size": 3088832,
-          "localizedDescription": "## 主要变更\n\n- 仓库页「仅 ipa」开关现在也对热门推荐生效：开启后逐个检查推荐仓库的 Release 是否含 .ipa 资产并过滤，缓存按「是否仅 ipa」分别保存\n- 下载管理与设置页面在浅色主题下不再有标题区与列表区的白/灰色差线，与仓库/商店/应用页面统一为同一底色（深色主题保持原样）\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.9.2 (build 89) |\n| 基线 | 2.9.1 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `C75CEDFA33B4AEE4585DF544DD3E8978B55426FB43271BD742321795BE3DE967` |",
+          "version": "2.9.5",
+          "date": "2026-12-19T17:06:23Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.5/Livebox-2.9.5-unsigned.ipa",
+          "size": 3147455,
+          "localizedDescription": "## 主要变更\n\n- 热门推荐卡片改为上下布局并缩小（去掉左右箭头，仅保留滑动和下方 10 个圆点）；仓库页「GitHub 仓库」标题高度与其他页面一致\n- 去掉推荐卡片下方的搜索提示文字\n- 卡片现在显示：应用图标（优先 README 首图，回退作者头像）、名称、简介、作者、仓库名、Star / 复刻 / 未关闭 issue 数、标签、语言、更新时间；底部两个按钮改为同色（「添加仓库」「忽略仓库」）\n- 点击「添加仓库」或「忽略仓库」后，该仓库立刻从推荐中移除（不再显示「已加入/已忽略」）；已忽略的可设置恢复\n- 推荐状态保留在仓库页：切到其他 Tab 再回来不重置；刷新只能通过统计卡「继续」或「完成」\n- 统计卡三个数字改为全算法累计（已查看仓库 / 已加入仓库 / 已忽略仓库，仅统计通过热门推荐的数据），持久化并随数据导出/还原/重置\n- 每轮自动翻页补足 10 个推荐；「完成」保留本轮未操作仓库并补新到 10 个，「继续」换新 10 个\n- 仓库页顶部新增「热门推荐 / 个性推荐」两个胶囊按钮切换算法（与设置里的选项同步）；「全部语言」改名「编程语言」\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.9.5 (build 92) |\n| 基线 | 2.9.4 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundl",
           "minOSVersion": "17.6"
         },
         {
-          "version": "2.9.1",
-          "date": "2026-12-17T16:54:02Z",
-          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.1/Livebox-2.9.1-unsigned.ipa",
-          "size": 3084635,
-          "localizedDescription": "## 主要变更\n\n- 设置 › 管理来源 › 我的绑定：未安装的仓库待绑定项（之前只有「未安装」标记）也加上绿色开关，关闭后从应用页「已绑定」隐藏（不会回到「未绑定」），管理来源里仍可重新打开；隐藏状态随仓库数据导出/还原/一键重置一并处理\n- 仓库主页 README（中/英）更新：热门推荐、添加弹窗、四个绿色开关语义、搜索与清空图标、长按搜索跳转、数据还原逐行格式、缓存与 Tab 归位说明、版本历史补到 2.9.1\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.9.1 (build 88) |\n| 基线 | 2.9.0 |\n| 编译 SDK | iphoneos26.5（Xcode 26） |\n| Bundle ID | `NNSAD.Livebox` |\n| 最低系统 | iOS 17.6 · arm64 |\n| 签名 | 未签名 |\n| SHA256 | `CAECB0BEBCC00803A1D1D2A8B0663C2BA6DDE07E509FBF3BCC054D586C80812B` |",
+          "version": "2.9.4",
+          "date": "2026-12-19T16:29:42Z",
+          "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.4/Livebox-2.9.4-unsigned.ipa",
+          "size": 3148211,
+          "localizedDescription": "## 主要变更\n\n- 热门推荐改为单卡轮播：一次只显示一张仓库卡片，左右两侧圆形箭头 + 左右滑动切换，下方 10 个圆点分页；卡片左侧为图标、名称、简介、作者、仓库名、语言与更新时间，右侧为 Star / 复刻 / 未关闭 issue 数与标签，右下方「添加仓库」「忽略仓库」按钮（添加=加入我的仓库；忽略=不再推荐并可在设置恢复）；点卡片进入仓库详情\n- 第 10 个推荐后是「本轮推荐到此结束」统计卡：显示已查看仓库、已加入仓库、已忽略仓库；「完成」保留本轮未加入的仓库并补新到 10 个，「继续」直接换一批新的 10 个\n- 新增个性化推荐算法（设置 › 热门推荐 可切换 GitHub 热门 / 个性化推荐）：用我的仓库与已加入仓库的 topic/语言做正反馈、已忽略仓库的 topic/语言做负反馈；推荐源已抽成 Provider，后续可替换算法；设置里可恢复已忽略的推荐仓库\n- 忽略仓库状态持久化并随仓库数据导出/还原/重置；缓存大小显示计入热门推荐缓存\n- 补齐几处硬编码英文（手动源检测提示、最新版本/预发行版提示、更新源说明、应用详情「版本」）\n- README 中英文同步热门推荐新界面/两种算法/设置栏/数据还原状态说明，版本历史补 2.9.4\n\n## 版本\n\n| 项 | 值 |\n|---|---|\n| 版本 | 2.9.4 (build 91) |\n| 基线 | 2.9",
           "minOSVersion": "17.6"
         }
       ]
@@ -5299,6 +5306,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.4.6",
+          "date": "2026-12-19T17:53:46Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.6/mydouyin-ios-0.4.6-unsigned.ipa",
+          "size": 19490253,
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.6-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.6-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 0.4.5 紧急修复与红果 / 抖音播放体验大升级** 紧急修复 Android 0.4.5「检查更新 / 内核桥接状态 / 重置内核连接」漏带本机内核 token 导致报错异常的问题（#1103 #1123）。**红果短剧** 自动连播、选集切换与按键切集恢复原地无缝切换（仅手动上下拖动触发跟手滑页动画，不再闪封面，#1121）；「设置 → 界面显隐与防烧屏」新增播放页隐藏系统状态栏、按钮/时间/进度条透明度调节与进",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.4.5",
           "date": "2026-12-19T08:40:20Z",
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
@@ -5312,14 +5327,6 @@
           "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.4/mydouyin-ios-0.4.4-unsigned.ipa",
           "size": 19406503,
           "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.4-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.4-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **YouTube 全套进阶体验、直播 SABR 切流与 Twitch 去广告提速** Android 手机与 TV 端 YouTube 全面落地：媒体库个人播放列表支持横滑分页与队列播放、搜索按上传时间/排序/类型筛选、订阅页「隐藏 Shorts」（跨重启保留）与单频道筛选、手机与 TV 拖动进度条实时雪碧图预览、YouTube **空降助手（SponsorBlock）** 自动跳过赞助/片头/片尾与进度条标色（支持 5 秒内一键/OK",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.4.3",
-          "date": "2026-12-18T04:38:14Z",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.3/mydouyin-ios-0.4.3-unsigned.ipa",
-          "size": 19358342,
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.3-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.3-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **iOS 统一插件架构与原生小红书图文笔记页** iOS 端将封闭模式枚举升级为内核驱动的开放插件注册体系，完整支持小红书、微信读书、央视直播、网络电台及社区插件的瀑布流、图文笔记、阅读器、音频播放器与账号扫码/Cookie 登录（支持保存二维码到相册）。为图文笔记打造独立的原生小红书风页面 `PhotoNoteViewController`（顶部作者/关注/分享栏、全宽自适应图集轮播与缩放存图、话题清洗可点击与红书表情渲染、正文下直接",
           "minOSVersion": "17.0"
         }
       ],
@@ -5638,13 +5645,13 @@
       "versions": [
         {
           "version": "2.0.0",
-          "buildVersion": "320",
-          "date": "2026-12-09",
-          "localizedDescription": "🧪 预发布 nightly（2026-12-09）\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
+          "buildVersion": "330",
+          "date": "2026-12-19",
+          "localizedDescription": "🧪 预发布 nightly（2026-12-19）\n\nThis is a nightly release created automatically with GitHub Actions workflow.",
           "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
-          "size": 2017023,
+          "size": 2025347,
           "minOSVersion": "15.0",
-          "buildNumber": "320"
+          "buildNumber": "330"
         },
         {
           "version": "2.0.0",
@@ -6042,6 +6049,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.4.3",
+          "date": "2026-12-19T17:08:53Z",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.3/PixAP-iOS.ipa",
+          "size": 17129605,
+          "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n体验优化与问题修复。\n\n- 优化收藏状态同步，详情页与各列表之间即时更新。\n- 首页顶部新增状态栏渐进模糊，偏好设置新增「图片避让状态栏」开关。\n- 支持长按作品爱心直接私密收藏，并新增「长按作品直接下载」开关。\n- 速览、画师主页、漫画、历史、小说与排行榜支持左右滑动切换子页。\n- 保存图片默认写入作品信息（可在偏好设置自定义并拖动排序），并重新梳理了偏好设置分组。\n- 修复任务进度页文字对比度偏低的问题。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.4.1",
           "date": "2026-12-14T13:43:36Z",
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
@@ -6055,14 +6070,6 @@
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.0/PixAP-iOS.ipa",
           "size": 16526416,
           "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n**重要更新**：全面升级小说阅读、统一历史记录与底层流畅度。\n\n- **小说全新体验**：小说详情、连载目录与搜索界面焕新，自动记住每部连载读到哪一话，翻页和双语翻译更顺手。\n- **历史记录统一与上锁**：插画和小说历史合二为一，可按类型单独清空；新增「历史与统计锁」和「过滤历史记录」，隐私更安心。\n- **看图与搜索更顺手**：大图底栏直接点击翻译图片，详情页一键保存全部、长按单图单独保存；搜索栏常驻顶部，下翻出现一键回顶按钮。\n- **大幅提速与更稳**：长漫画滑动、动图播放、列表加载与缓存管理全面提速，长时间浏览更流畅稳定。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.3.9",
-          "date": "2026-12-12T14:38:40Z",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.9/PixAP-iOS.ipa",
-          "size": 15834359,
-          "localizedDescription": "## 简体中文\n\n> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### 更新内容\n\n- **作品详情滑动切换与边缘返回**：从任意列表打开作品后，可在中间区域顺滑左右切换相邻作品并在接近末尾时自动续载；「允许从右侧滑动返回」与滑动切换自然共存，左右边缘均支持即时响应与平滑缩放返回。\n- **大图查看器翻页优化**：提升未缩放及放大状态下的左右翻页灵敏度，保留放大浏览的顺滑惯性并优化触边翻页体验，切换页面后自动重置缩放。\n- **体验与稳定性提升**：加固版本升级时的偏好设置迁移与引导状态保留，优化多图详情页引导响应，并进一步精简设置与界面文案。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/D",
           "minOSVersion": "26.0"
         }
       ],
@@ -7520,6 +7527,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.1.0",
+          "date": "2026-12-19T18:19:28Z",
+          "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0-rc1/SwiftPili-v1.1.0-rc1.ipa",
+          "size": 69850953,
+          "localizedDescription": "本次更新为 UI 框架全面迁移到 UIKit 后的第一个 RC 版本，可能存在未修复的恶性 bug，如果遇到请在 Issue 区反馈。\n\n### 功能更新\n1. 实验性适配 iPhone Duo ([c08f6bd](https://github.com/haikiseven/SwiftPili/commit/c08f6bd))\n2. iPad 支持在推荐流界面自定义列数 ([c30235d](https://github.com/haikiseven/SwiftPili/commit/c30235d))\n3. 新增倒放支持 ([c08f6bd](https://github.com/haikiseven/SwiftPili/commit/c08f6bd) / [9e0b4a7](https://github.com/haikiseven/SwiftPili/commit/9e0b4a7))\n4. 重做首次设置向导，支持首页布局与播放器预览 ([c322847](https://github.com/haikiseven/SwiftPili/commit/c322847))\n5. 重做离线播放详情页，对齐在线视频详情页风格，支持展开本地文件规格、胶囊操作栏、卡片化播放队列与双列更多离线视频 ([a6a6012](https://github.com/haikiseven/Swift",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.0",
           "date": "2026-12-03T07:23:03Z",
           "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.0.0/SwiftPili-v1.0.0.ipa",
@@ -7715,6 +7730,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.16.1",
+          "date": "2026-12-19T18:05:27Z",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.16.1/Tether.ipa",
+          "size": 5536044,
+          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Fixed: Only share through a VPN keeps devices out with a VPN that carries no IPv6, while the iPhone has IPv6 (#473)\n\nSHA-256 of Tether.ipa: `70c67d9e02b8aacb8ca5ddc276604102adc3139e8f80bda0e1bc5012bf6ec79a`\n\nCheck it was built here, from this release's commit: `gh atte",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.16.0",
           "date": "2026-12-18T15:27:29Z",
           "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.16.0/Tether.ipa",
@@ -7731,14 +7754,6 @@
           "minOSVersion": "26.0",
           "buildVersion": "812",
           "buildNumber": "812"
-        },
-        {
-          "version": "1.15.1",
-          "date": "2026-12-07T14:45:01Z",
-          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.15.1/Tether.ipa",
-          "size": 5293478,
-          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Fixed: A device's speed isn't on a card like the main screen's (#402)\n- Fixed: Scrolled content runs under the clock and shows through the top bars (#404)\n- Fixed: At large text sizes a device's usage on the main screen is cut off (#405)\n- Fixed: At large text sizes th",
-          "minOSVersion": "26.0"
         }
       ]
     },
