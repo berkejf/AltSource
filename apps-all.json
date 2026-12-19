@@ -480,10 +480,20 @@
       "developerName": "Sle2p",
       "subtitle": "多平台动漫弹幕播放器",
       "localizedDescription": "多平台动漫应用，支持多番剧源切换、实时超分辨率、弹幕过滤、追番管理与离线缓存。安装包来自上游发布，需自行签名。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/Sle2p/AniCh/1.5.32/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#8633C1",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.5.32",
+          "date": "2026-12-19T13:42:45Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+          "size": 41738581,
+          "localizedDescription": "- 新增热度、评分排序\r\n- 新增季度筛选\r\n- 新增最近更新加载更多功能\r\n- 修复共享元素过渡动画异常的问题\r\n- 修复弹弹PLAY弹幕获取失败的问题\r\n- 重构反馈功能\r\n- 适配应用协议\r\n~~~\r\nanich://bangumi/32186\r\nanich://b/32186\r\nanich://play/32186/1\r\nanich://search/进击的巨人\r\nanich://site/bgm/454684\r\nanich://open?site=tmdb&id=224207\r\nani://b/32186\r\nanime://b/32186\r\nac://b/32186\r\nch://b/32186\r\n~~~",
+          "minOSVersion": "12.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
         {
           "version": "1.5.31",
           "date": "2026-12-16T05:56:05Z",
@@ -499,21 +509,12 @@
           "size": 25307024,
           "localizedDescription": "- 升级Flutter版本\r\n- 新增全局字体大小调节功能\r\n- 新增过渡动画\r\n- 新增共享元素过渡动画\r\n- 观看记录在长按删除的基础上添加单独的删除按钮",
           "minOSVersion": "12.0"
-        },
-        {
-          "version": "1.5.29",
-          "date": "2026-12-03T00:07:41Z",
-          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
-          "size": 41583725,
-          "localizedDescription": "- 新增消息中心\r\n- 新增显示未识别剧集的功能\r\n- 新增番剧纠错功能\r\n- 新增网络图片缓存功能\r\n- 新增缓存清理功能\r\n- 观看记录页面新增搜索功能\r\n- 观看记录页面新增云端/本地/画廊(本地)\r\n- 安卓平台新增帧率设置功能\r\n- 优化性能\r\n- 优化错误页UI\r\n- 修复退出播放页面时系统媒体控制器不消失的问题\r\n- 修复安卓平台应用内更新没有存储权限的问题\r\n- 尝试修复平板会变成TV模式的问题",
-          "minOSVersion": "12.0"
         }
       ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/play.webp"
-      ]
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "AnimeFlow",
@@ -1126,19 +1127,27 @@
       "developerName": "thebcd69",
       "subtitle": "Windows 游戏启动器",
       "localizedDescription": "面向手柄优化的快速启动器，在 iOS 与 iPadOS 上通过 Wine、FEX 与 Metal（DXMT）运行 Windows 游戏，内置 Steam 与 GOG 支持。",
-      "iconURL": "https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.1014/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://raw.githubusercontent.com/thebcd69/bcd-games/v0.1.1023/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#30CEAC",
       "category": "games",
       "versions": [
+        {
+          "version": "0.1.1023",
+          "date": "2026-12-19T12:40:38Z",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
+          "size": 266956739,
+          "localizedDescription": "# BCD 0.1.1023 (Beta)\n\n> **Updating from an earlier build:** Your installed games (local, Steam, Epic, GOG, itch.io, EA), `Documents`, saves, and per-game settings carry over automatically—no reinstall or prefix reset is required. If you previously added manual tweaks for a game that failed on an older build, try **Reset to Recommended** with **Auto-tune** enabled. **LocalDevVPN** remains the primary JIT method; WireGuard stays available if you do not have LocalDevVPN.\n\nThis update covers the changes since **0.1.1014**. It upgrades BCD's runtime to **Wine 12.0-rc2**, **FEX 2612.1**, and **Meta",
+          "minOSVersion": "18.0",
+          "buildVersion": "1023",
+          "buildNumber": "1023"
+        },
         {
           "version": "0.1.1014",
           "date": "2026-12-16T07:59:10Z",
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
           "size": 240701010,
           "localizedDescription": "# BCD 0.1.1014 (Beta)\n\nThis update covers the changes since **0.1.1012**. It adds an in-app aspect ratio mod installer, improves Steam Cloud save handling, and updates the game profiles and runtime paths used by Football Manager 27, Hades, NINJA GAIDEN Σ2, WARRIORS OROCHI 3 Ultimate, and other games.\n\n## Aspect ratio mods\n\n- Open **Mods › Aspect Ratio Mod** on a supported Steam game installed on the device. For entries that support automatic installation, BCD downloads the selected files on demand and verifies their SHA-256 checksums. The catalog contains 208 hosted entries and one external au",
-          "minOSVersion": "18.0",
-          "buildVersion": "1014",
-          "buildNumber": "1014"
+          "minOSVersion": "18.0"
         },
         {
           "version": "0.1.1012",
@@ -1146,14 +1155,6 @@
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
           "size": 240217760,
           "localizedDescription": "# BCD 0.1.1012 (Beta)\n\n## ⚠️ IMPORTANT: Read Before Downloading — LocalDevVPN Users Do NOT Need This Update\n\n**This release is ONLY for users who do not have access to LocalDevVPN** (following its removal from the App Store) and need the new opt-in **WireGuard loopback** alternative.\n\n- **There are NO game fixes, engine changes, or performance improvements in 0.1.1012 compared to 0.1.1009.**\n- **If you already have LocalDevVPN installed and working, you do NOT need to download or install this update — stay on 0.1.1009.**\n- **LocalDevVPN remains the #1 recommended method** and continues to work",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.1009",
-          "date": "2026-12-10T19:28:06Z",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1009/BCD.ipa",
-          "size": 239668237,
-          "localizedDescription": "# BCD 0.1.1009 (Beta)\n\nBCD 0.1.1009 restores full **Rockstar Games Launcher (`2.4.0.319`)** support and smooth JIT code-buffer performance across Rockstar titles (Red Dead Redemption 2, GTA V Enhanced/Legacy, Max Payne 3, GTA IV, and Red Dead Redemption), ships a **bundled, auto-refreshing Community Compatibility Catalog (rev 3)**, adds **Dynamic Thumbstick**, **Mouse-Look Cursor** modes, **Movable Desktop Icons**, lower-latency touch controls with haptics, and delivers broad D3D12, D3D9, Wine, runtime, Auto-Tune, and recommended-settings (`v101`) improvements based on beta reports and Discord",
           "minOSVersion": "18.0"
         }
       ],
@@ -1829,6 +1830,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "1.1.14",
+          "date": "2026-12-19T13:49:26Z",
+          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.14/Coop-1.1.14-unsigned.ipa",
+          "size": 22170773,
+          "localizedDescription": "### 新增\n\n- 「设置 → 外观 → 主题」可以切换常规和像素两套图标与插图。像素主题使用缝合像素字体和悬浮标签栏，支持调整字号、阅读间距，也能保留液态玻璃。\n- 桌面可以单独选常规或像素小鸡图标。打开「关于 Coop」，轻点标题能看到蛋壳里的小鸡眨眼。\n- 单栏打开帖子、用户主页或私信对话时，标签栏自动收起，返回列表后恢复。\n- 首页、通知、私信和搜索的右栏各有 8 组小鸡动画。换帖时，原帖淡出，新标题和正文依次出现。「猜你想搜」也有八段开场，点「换一换」可看下一组词。\n- 重画了 AC娘、洋葱头、小黄鸡和 Fluent 的 252 个表情，沿用原来的代码和中文名。\n- NQ 测评会隐藏空白项。只有一项时直接显示报告，有多项时轻点名称切换。\n\n### 修复\n\n- 减少首次打开图文帖、读帖后切换首页和消息时的停顿。长帖点「跳到底部」后不再偶尔退回原楼。修复了绘制文字和按钮时可能闪退的问题。\n- 开启回复树后，帖子默认按对话排列，可在「更多」里按楼层查看。跳楼后补页或切换布局时保留阅读位置，已手动滑走时不再被拉回。只看主楼时不预加载回复。\n- 从系统通知、私信或主页打开楼层链接时定位并高亮对应回复。修复了轻点系统通知可能闪退的问题。列表用不同图标区分发帖和回复时间。\n- 从帖子退回私信时，标签栏保持收起。翻阅旧消息时，键盘和按钮不再遮住正文。打开长对话或主动回到底部后，转屏或切回",
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.1.13",
           "date": "2026-12-14T13:12:43Z",
           "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.13/Coop-1.1.13-unsigned.ipa",
@@ -1842,14 +1851,6 @@
           "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.12/Coop-1.1.12-unsigned.ipa",
           "size": 17241527,
           "localizedDescription": "### 新增\n\n- 可下载的字体：在「设置 → 外观 → 字体与字号」轻点字体即可下载，下载期间改选别的字体会保留你的新选择。宋体、楷体和圆体由 iOS 下载和保管，Menlo 随系统提供。霞鹜文楷、Geist、JetBrains Mono 和 Geist Mono 下载后可以左滑删除，已导入的同名字体会显示在对应的那一行。\n- 帖子列表也能调间距：在「设置 → 外观 → 字体与字号」调整阅读间距。选「紧凑」能在一屏看到更多帖子，选「宽松」让每条帖子之间多留些空白。\n- 预览小尾巴：在「设置 → 发帖和回复」里填好小尾巴，点开关左侧的眼睛就能预览它接在正文后的样子。点铅笔继续编辑。\n\n### 修复\n\n- 打开私信时显示最新消息：修复了打开对话后消息区变空白，要滑动一下才能看到消息的问题。\n- 未读标题字重减轻：帖子列表里的未读标题由半粗体改为中等字重，已读标题仍用灰色常规体。\n- 浅色头像也看得见：头像加了一圈细边。纯白或很浅的头像在白色背景上不再消失。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更新。\n\n构建自 fde70b2179ffc75d8c786b8b74158bfc6ace0cf1。",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "1.1.11",
-          "date": "2026-12-13T17:07:56Z",
-          "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.1.11/Coop-1.1.11-unsigned.ipa",
-          "size": 17162338,
-          "localizedDescription": "### 新增\n\n- 回到顶部和刷新：轻点右下角按钮或顶栏的「首页」「消息」回到顶部，再点刷新当前列表。可在「设置 → 列表操作」分别关闭。搜索结果和「我的 → 收藏」只提供回顶按钮。\n- 私信发图和 Markdown：点左侧的图片按钮选图，上传时可随时停止。点右侧的双箭头展开编辑器，写 Markdown、插入表情或预览。图片上传到 NodeImage，拿到链接的人都能查看。每个账号首次选图时会提醒。往上翻后能一键回到最新消息。\n- 帖子按钮有了文字：「回帖」「顶部」「底部」和编辑工具默认显示文字。可在「设置 → 外观」关闭。帖子里的「引用」「回复」始终显示文字。\n- 显示模式：在「设置 → 外观」选择浅色或深色，也可以继续跟随系统。\n- 按名字找表情：表情下方有了中文名。输入「点赞」就能搜遍四组表情，也可以搜「小黄鸡 点赞」或表情代码。\n\n### 修复\n\n- 字体设置统一放在「外观」：到「设置 → 外观 → 字体与字号」调节字号和行距，也可以在这里导入字体。「实验性」页面不再重复显示字体入口。\n- 横滑时标题保持原来的换行：切换板块时，当前列表和两侧列表都按所在栏的宽度排版。修复了 Duo 展开后标题仍会忽长忽短的问题。\n\n附件为未签名 IPA，需要自行签名安装。`Coop-source.json` 可在 LCSign、SideStore 等支持 AltStore 源的工具里订阅更",
           "minOSVersion": "27.0"
         }
       ]
@@ -2877,7 +2878,7 @@
     {
       "name": "Getipa",
       "bundleIdentifier": "com.sngx.getipa",
-      "developerName": "公众号少年歌行pro",
+      "developerName": "少年歌行pro",
       "subtitle": "IPA 商店客户端",
       "localizedDescription": "中文 IPA 商店客户端：浏览 GitHub 发行里的 IPA，一键转入 LCSign 签名安装，并监控版本更新。未签名 IPA，需签名后安装。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
@@ -2885,27 +2886,27 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.5.4",
+          "date": "2026-12-19T15:30:54Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.4/Getipa-unsigned.ipa",
+          "size": 3122765,
+          "localizedDescription": "Getipa v1.5.4 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.5.2",
+          "date": "2026-12-19T14:40:20Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.2/Getipa-unsigned.ipa",
+          "size": 2985578,
+          "localizedDescription": "Getipa v1.5.2 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.1",
           "date": "2026-12-19T08:06:02Z",
           "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.1/Getipa-unsigned.ipa",
           "size": 2560947,
           "localizedDescription": "桌宠商店直连上游扩池186只（动漫/游戏全纳入，含蕾姆/阿尼亚/哆啦A梦），远程清单共219只；直连形象经镜像拉取图集本地组装；原33只自有包不变。\r\n\r\nGetipa v1.5.1 未签名 IPA。\r\n\r\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\r\n\r\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.5.0",
-          "date": "2026-12-19T07:47:56Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.0/Getipa-unsigned.ipa",
-          "size": 2554073,
-          "localizedDescription": "## 更新内容\r\n\r\n- 桌宠商店化（分类/搜索/筛选/排序/详情页）\r\n- 远程清单 v2 共33只形象\r\n- 镜像更新\r\n\r\nGetipa v1.5.0 未签名 IPA。\r\n\r\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\r\n\r\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.4.7",
-          "date": "2026-12-19T07:23:27Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.4.7/Getipa-unsigned.ipa",
-          "size": 2513867,
-          "localizedDescription": "Getipa v1.4.7 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
           "minOSVersion": "16.0"
         }
       ],
@@ -3274,37 +3275,27 @@
       "developerName": "pookjw",
       "subtitle": "解锁爱马仕与 Ultra 表盘",
       "localizedDescription": "在任意 Apple Watch 上解锁 Hermès 与 Ultra 表盘，并提供显示、传感器与 Siri 相关调整，附带自动备份。需要 watchOS 27.0 至 27.3 beta 1 以及付费开发者账号。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/icon.webp",
+      "iconURL": "https://github.com/pookjw.png?size=460",
       "tintColor": "#5627CD",
       "category": "utilities",
       "versions": [
         {
-          "version": "1.6.6",
-          "date": "2026-11-30T15:21:19Z",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.6/HermesEnabler.ipa",
-          "size": 964996,
-          "localizedDescription": "Added support for watchOS 27.0 beta 1~8\r\n**NOT 27.3 beta 2**\r\n**NOT 26.x**",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.6.5",
-          "date": "2026-11-30T14:08:15Z",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.5/HermesEnabler.ipa",
-          "size": 964468,
-          "localizedDescription": "Added support for watchOS 27.2 beta 3 (24S5101f)\r\n**NOT 27.3 beta 2**\r\n**NOT 27.3 beta 3**\r\n**NOT 26.x**",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.6.4",
-          "date": "2026-11-29T07:34:30Z",
-          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.4/HermesEnabler.ipa",
-          "size": 964401,
-          "localizedDescription": "Added support for watchOS 27.2 RC (24S116)\r\n**NOT 27.3 beta 2**\r\n**NOT 26.x**",
-          "minOSVersion": "17.0"
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-19",
+          "localizedDescription": "🧪 预发布 1.7（2026-12-19）\n\nNow has experimental support for watchOS 27.3, 27.4 beta 1 and 26.x.\r\n\r\n- Your iPhone must be vulnerable to hotd0g. iOS 27.3 and iOS 27.4 beta 1 are supported (older versions should also work), but Apple will patch this in a future update.\r\n- It is unstable. If you are currently using watchOS 27.0~27.3 beta 1, do not update.\r\n- watchOS 26.x has not been tested yet, but I expect it to work.",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.7/HermesEnabler.ipa",
+          "size": 1054007,
+          "minOSVersion": "17.0",
+          "buildNumber": "1"
         }
       ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/images/watch.webp"
+        "https://raw.githubusercontent.com/pookjw/HermesEnabler/main/image.png"
       ]
     },
     {
@@ -3923,6 +3914,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.30.1",
+          "date": "2026-12-19T13:23:40Z",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.1%2B157-gcb0ba2691577/Jellume-1.30.1-ios-unsigned.ipa",
+          "size": 21904389,
+          "buildVersion": "157",
+          "buildNumber": "157",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altr",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.29.3",
           "date": "2026-12-19T07:37:05Z",
           "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.3%2B154-g0fae4536f1af/Jellume-1.29.3-ios-unsigned.ipa",
@@ -3940,16 +3941,6 @@
           "buildVersion": "153",
           "buildNumber": "153",
           "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/ea",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.29.1",
-          "date": "2026-12-19T05:55:54Z",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.1%2B152-g975a08ed074d/Jellume-1.29.1-ios-unsigned.ipa",
-          "size": 23251654,
-          "buildVersion": "152",
-          "buildNumber": "152",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pu",
           "minOSVersion": "15.0"
         }
       ],
@@ -6619,6 +6610,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "5.2.4",
+          "date": "2026-12-19T14:20:53Z",
+          "downloadURL": "https://github.com/Darklessing/ReelFlow/releases/download/v5.2.4%2B261219/ReelFlow-v5.2.4%2B261219-ios-unsigned.ipa",
+          "size": 79765756,
+          "buildVersion": "261219",
+          "buildNumber": "261219",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "5.2.3",
           "date": "2026-12-18T07:09:57Z",
           "downloadURL": "https://github.com/Darklessing/ReelFlow/releases/download/v5.2.3%2B261218/ReelFlow-v5.2.3%2B261218-ios-unsigned.ipa",
@@ -6634,15 +6634,6 @@
           "size": 64368162,
           "buildVersion": "261213",
           "buildNumber": "261213",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "5.2.1",
-          "date": "2026-12-10T17:49:31Z",
-          "downloadURL": "https://github.com/Darklessing/ReelFlow/releases/download/v5.2.1%2B261211/ReelFlow-v5.2.1%2B261211-ios-unsigned.ipa",
-          "size": 64266421,
-          "buildVersion": "261211",
-          "buildNumber": "261211",
           "minOSVersion": "16.0"
         }
       ],
@@ -8710,6 +8701,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.16",
+          "date": "2026-12-19T14:56:30Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.16/ZEENO-1.0.16-unsigned.ipa",
+          "size": 26906096,
+          "localizedDescription": "# ZEENO 1.0.16（Build 21）\n\n## 修复与改进\n\n- **去掉自动切网弹窗**：移除 `waitForLocalNetwork` 启动时以及第 6 / 16 秒重试时自动调用 `triggerSilentHotspotJoinIfConfigured()` 的逻辑，避免系统「加入 Wi-Fi」弹窗抢走前台、重置无线接口并打断 `0x4301` 握手留下僵尸会话。手动点击「绑定/连接热点」按钮仍然保留。\n- **增加 IP 稳定等待**：发起 `startSession` 前的极核 IP 稳定性要求从连续 2 次（约 0.5 秒）提高到连续 6 次（约 1.5 秒），确认网络稳定后再启动 CarPlay 会话。\n- **连入车机 Wi-Fi 后自动投屏**：`wifiPathMonitor` 新增 `evaluateWiFiAutoStart()` 上升沿检测，检测到手机刚连入极核 `/24` 网段并稳定 2 秒后，自动调用 `handleAutoStartTrigger` 发起投屏；`attemptLaunchAutoStartIfOnBikeNetwork()` 不再强制依赖蓝牙绑定。手动停止后不会反复自启。\n- **5 处 `NWConnection` 绑定 Wi-Fi 接口**：`DiagnosticsCore.swift`、`KeyOTAEngine.",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.15",
           "date": "2026-12-17T14:57:07Z",
           "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.15/ZEENO-1.0.15-unsigned.ipa",
@@ -8723,14 +8722,6 @@
           "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.14/ZEENO-1.0.14-unsigned.ipa",
           "size": 15711790,
           "localizedDescription": "# ZEENO 1.0.14\n\n## 全屏仪表\n- 顶部时钟右侧新增环境气温显示（气温 ℃），与左侧 OBD 状态胶囊对称排布；无天气数据时显示 `--`。\n- 全屏数字仪表固定使用纯深色主题底色，不再叠加自定义壁纸，保证读数清晰。\n- 修复无效 SOH = 0 时仍显示 `SOH 0%` 的问题，现自动隐藏。\n\n## 协议与数据\n- 锂电池协议将 `SOH = 0` 视为无效值，不再显示 `SOH 0%`。\n- 电芯最高/最低温度原始值 `0` 也按无效处理，避免显示异常低温。\n\n## 版本\n- 版本号 1.0.14（Build 19）。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.13",
-          "date": "2026-12-17T11:12:40Z",
-          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.13/ZEENO-1.0.13-unsigned.ipa",
-          "size": 15711059,
-          "localizedDescription": "# ZEENO 1.0.13\n\n## 车辆数据\n- 电机与驾驶辅助新增：转把电压、能量回收状态、自动驻车、刹车断电、陡坡缓降设置。\n- 电池组新增：电芯最高/最低温度、计量器温度、循环次数、允许充电、电池禁用；新增 13 串电芯单体电压、最高/最低单体序号与单体压差。\n- 新增三相电压/电流（U/V/W 相）显示，以及坐垫感应、倒车/推车状态、保养剩余天数、后雷达模式/状态、BSD/RCW 状态。\n- 补全相关协议解析：`0x59` 电机扩展字段、`0x49` 计量器温度、`0x81` 单体电压/坐垫感应、`0x8B` 后雷达状态。\n\n## 全屏仪表\n- 电池卡片新增电芯最高/最低温度显示与电芯单体压差 ΔV（按阈值变色）。\n- 速度表下方新增状态角标条：自动驻车、刹车断电、能量回收、后雷达状态。\n\n## 版本\n- 版本号 1.0.13（Build 18）。",
           "minOSVersion": "16.0"
         }
       ]
