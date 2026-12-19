@@ -1737,6 +1737,246 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "Aloha",
+      "bundleIdentifier": "com.aloha.music",
+      "developerName": "iSkyJIE",
+      "subtitle": "插件化音乐播放器",
+      "localizedDescription": "iOS 音乐播放器：插件化音源解析，支持洛雪自定义源、网盘与服务器、桌面小组件。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/iSkyJIE.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.142",
+          "buildVersion": "1",
+          "date": "2026-12-18T00:00:00Z",
+          "downloadURL": "https://github.com/iSkyJIE/AlohaMusic/releases/download/v1.0.142/Aloha-1.0.142.ipa",
+          "size": 15217032,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "网络测速",
+      "bundleIdentifier": "com.yehaoge.speedtest",
+      "developerName": "yehaoge",
+      "subtitle": "网速延迟丢包检测",
+      "localizedDescription": "简洁的 iOS 网络测速工具：下载、上传、延迟、抖动与丢包检测，带指南针与 IP 归属地查询。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/yehaoge.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "buildVersion": "16",
+          "date": "2026-12-19T00:00:00Z",
+          "downloadURL": "https://github.com/yehaoge/speedtest-iOS/releases/download/1.4.2/SpeedTest_v1.4.2.ipa",
+          "size": 1934208,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "媒体魔盒",
+      "bundleIdentifier": "com.local.phototofolder.app",
+      "developerName": "zhu101111",
+      "subtitle": "本地离线媒体管家",
+      "localizedDescription": "iOS 原生离线媒体管家：相册导出、文件夹同步、链接嗅探下载、本地视频播放与转码。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zhu101111.png?size=256",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "3.21.0",
+          "buildVersion": "63",
+          "date": "2026-12-16T00:00:00Z",
+          "downloadURL": "https://github.com/zhu101111/PhotoToFolder/releases/download/v3.21.0/MediaBox-iOS-3.21.0-63-unsigned.ipa",
+          "size": 15458083,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Bookself",
+      "bundleIdentifier": "com.leo.bookself",
+      "developerName": "dkleo11",
+      "subtitle": "自建书库阅读器",
+      "localizedDescription": "自建阅读器客户端：本地书库、SMB 家庭服务器、EPUB/PDF 阅读，界面复刻 Apple 图书，零遥测。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dkleo11/Bookself/main/docs/icon.png",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "buildVersion": "9",
+          "date": "2026-12-19T00:00:00Z",
+          "downloadURL": "https://github.com/dkleo11/Bookself/releases/download/v1.2.1/Bookself-1.2.1.ipa",
+          "size": 44795214,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "天使动漫 TSDM",
+      "bundleIdentifier": "com.tsdm.tsdmClient",
+      "developerName": "Carinoasd",
+      "subtitle": "天使动漫论坛客户端",
+      "localizedDescription": "天使动漫论坛客户端（Discuz! X5 适配版），Flutter 跨平台。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Carinoasd.png?size=256",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.69.0",
+          "buildVersion": "190",
+          "date": "2026-12-18T00:00:00Z",
+          "downloadURL": "https://github.com/Carinoasd/tsdm_client/releases/download/v1.69.0/tsdm_client.ipa",
+          "size": 31051871,
+          "minOSVersion": "13.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Appwright",
+      "bundleIdentifier": "studio.blackpaw.appwright",
+      "developerName": "blackpaw-studio",
+      "subtitle": "手机上开发应用",
+      "localizedDescription": "在 iPhone 上构建 SwiftUI 应用，可选 AI 智能体辅助，经 SideStore 等侧载安装。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/blackpaw-studio.png?size=256",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "57",
+          "date": "2026-12-17T00:00:00Z",
+          "downloadURL": "https://github.com/blackpaw-studio/appwright/releases/download/v1.0%2B57/Appwright-v1.0-57.ipa",
+          "size": 63348335,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "尽欢",
+      "bundleIdentifier": "com.jinhuan.nativeapp",
+      "developerName": "Voun8",
+      "subtitle": "原生社区客户端",
+      "localizedDescription": "为 52dmeme.com 打造的纯原生 SwiftUI 客户端，零 WebView，液态玻璃与折射波纹动效。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Voun8.png?size=256",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "4",
+          "date": "2026-12-19T00:00:00Z",
+          "downloadURL": "https://github.com/Voun8/jinhuan-native/releases/download/v1.3.0/jinhuan-native-ios-unsigned.ipa",
+          "size": 6800936,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "MambaKey",
+      "bundleIdentifier": "com.im.carcontrol.ios",
+      "developerName": "mastarai2024-del",
+      "subtitle": "智己车主第三方车控",
+      "localizedDescription": "智己车主第三方车控客户端，适配 L6/L7/LS6/LS7/LS8/LS9，支持桌面小组件与蓝牙控车。非官方，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.9.9",
+          "buildVersion": "26121901",
+          "date": "2026-12-18T00:00:00Z",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.9/MambaKey_v1.9.9_iOS_b26121901_unsigned.ipa",
+          "size": 22073623,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "小特盒子",
+      "bundleIdentifier": "cn.yige5d.xt",
+      "developerName": "yige5d",
+      "subtitle": "小特盒子固件刷写",
+      "localizedDescription": "小特盒子 2.0 iOS 固件刷写客户端：SwiftUI + BLE + OTA，可自行编译签名。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/yige5d.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "26",
+          "date": "2026-12-15T00:00:00Z",
+          "downloadURL": "https://github.com/yige5d/XTBox-refresh/releases/download/v2.0.26.2/XiaoteBox-2.0-unsigned.ipa",
+          "size": 1299264,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Tamio",
+      "bundleIdentifier": "sb.moe.tamio",
+      "developerName": "wedfkewn",
+      "subtitle": "原生 SSH 客户端",
+      "localizedDescription": "原生 SSH 客户端与服务器运维面板：终端、实时监控、SFTP，支持 iOS/iPadOS。自构建发行版，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/wedfkewn/tamio-app/main/Application/TamioMobile/TamioMobile/Application/Assets.xcassets/TamioLogo.imageset/TamioLogo.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.10.2",
+          "buildVersion": "0.10.2",
+          "date": "2026-12-18T00:00:00Z",
+          "downloadURL": "https://github.com/wedfkewn/tamio-app/releases/download/v0.10.2/TamioMobile-v0.10.2.ipa",
+          "size": 37036325,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "ReelMix",
+      "bundleIdentifier": "com.tyty97299.reelmix",
+      "developerName": "Tyty97299",
+      "subtitle": "照片一键成片",
+      "localizedDescription": "把 iPhone 照片做成竖屏短视频：本机 Vision 选片、12 种模板、Apple Intelligence 辅助，无账号无广告。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Tyty97299.png?size=256",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-18T00:00:00Z",
+          "downloadURL": "https://github.com/Tyty97299/reelmix/releases/download/v1.1.0/ReelMix_v1.1.0.ipa",
+          "size": 1808086,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Shazarr",
+      "bundleIdentifier": "com.shazarr.app",
+      "developerName": "cstaelen",
+      "subtitle": "开源听歌识曲",
+      "localizedDescription": "开源听歌识曲应用（Shazam 替代），跨平台，iOS 为未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/cstaelen.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.3.10",
+          "buildVersion": "310",
+          "date": "2026-12-01T00:00:00Z",
+          "downloadURL": "https://github.com/cstaelen/shazarr/releases/download/v0.3.10/shazarr-unsigned.ipa",
+          "size": 1529091,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []

@@ -886,5 +886,53 @@
   "io.github.yc2334756386.douglass": {
     "subtitle": "抖音极简第三方版",
     "description": "基于 DouDuo 独立维护的抖音极简客户端，液态玻璃界面。第三方改版，未签名 IPA，需签名后安装。"
+  },
+  "com.aloha.music": {
+    "subtitle": "插件化音乐播放器",
+    "description": "iOS 音乐播放器：插件化音源解析，支持洛雪自定义源、网盘与服务器、桌面小组件。未签名 IPA，需签名后安装。"
+  },
+  "com.yehaoge.speedtest": {
+    "subtitle": "网速延迟丢包检测",
+    "description": "简洁的 iOS 网络测速工具：下载、上传、延迟、抖动与丢包检测，带指南针与 IP 归属地查询。未签名 IPA，需签名后安装。"
+  },
+  "com.local.phototofolder.app": {
+    "subtitle": "本地离线媒体管家",
+    "description": "iOS 原生离线媒体管家：相册导出、文件夹同步、链接嗅探下载、本地视频播放与转码。未签名 IPA，需签名后安装。"
+  },
+  "com.leo.bookself": {
+    "subtitle": "自建书库阅读器",
+    "description": "自建阅读器客户端：本地书库、SMB 家庭服务器、EPUB/PDF 阅读，界面复刻 Apple 图书，零遥测。未签名 IPA，需签名后安装。"
+  },
+  "com.tsdm.tsdmClient": {
+    "subtitle": "天使动漫论坛客户端",
+    "description": "天使动漫论坛客户端（Discuz! X5 适配版），Flutter 跨平台。未签名 IPA，需签名后安装。"
+  },
+  "studio.blackpaw.appwright": {
+    "subtitle": "手机上开发应用",
+    "description": "在 iPhone 上构建 SwiftUI 应用，可选 AI 智能体辅助，经 SideStore 等侧载安装。未签名 IPA，需签名后安装。"
+  },
+  "com.jinhuan.nativeapp": {
+    "subtitle": "原生社区客户端",
+    "description": "为 52dmeme.com 打造的纯原生 SwiftUI 客户端，零 WebView，液态玻璃与折射波纹动效。未签名 IPA，需签名后安装。"
+  },
+  "com.im.carcontrol.ios": {
+    "subtitle": "智己车主第三方车控",
+    "description": "智己车主第三方车控客户端，适配 L6/L7/LS6/LS7/LS8/LS9，支持桌面小组件与蓝牙控车。非官方，未签名 IPA，需签名后安装。"
+  },
+  "cn.yige5d.xt": {
+    "subtitle": "小特盒子固件刷写",
+    "description": "小特盒子 2.0 iOS 固件刷写客户端：SwiftUI + BLE + OTA，可自行编译签名。未签名 IPA，需签名后安装。"
+  },
+  "sb.moe.tamio": {
+    "subtitle": "原生 SSH 客户端",
+    "description": "原生 SSH 客户端与服务器运维面板：终端、实时监控、SFTP，支持 iOS/iPadOS。自构建发行版，未签名 IPA，需签名后安装。"
+  },
+  "com.tyty97299.reelmix": {
+    "subtitle": "照片一键成片",
+    "description": "把 iPhone 照片做成竖屏短视频：本机 Vision 选片、12 种模板、Apple Intelligence 辅助，无账号无广告。未签名 IPA，需签名后安装。"
+  },
+  "com.shazarr.app": {
+    "subtitle": "开源听歌识曲",
+    "description": "开源听歌识曲应用（Shazam 替代），跨平台，iOS 为未签名 IPA，需签名后安装。"
   }
 }
