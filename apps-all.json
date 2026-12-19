@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，235 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，247 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -282,6 +282,28 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/wallet.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/pairing.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/wallpapers.webp"
+      ]
+    },
+    {
+      "name": "Aloha",
+      "bundleIdentifier": "com.aloha.music",
+      "developerName": "iSkyJIE",
+      "subtitle": "插件化音乐播放器",
+      "localizedDescription": "iOS 音乐播放器：插件化音源解析，支持洛雪自定义源、网盘与服务器、桌面小组件。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/iSkyJIE.png?size=256",
+      "tintColor": "#D65428",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.142",
+          "date": "2026-12-18T08:13:35Z",
+          "downloadURL": "https://github.com/iSkyJIE/AlohaMusic/releases/download/v1.0.142/Aloha-1.0.142.ipa",
+          "size": 15217032,
+          "localizedDescription": "Aloha 1.0.142 正式版。资产：Aloha-1.0.142.ipa；Aloha-1.0.142.gnoixplugin.zip。",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
       ]
     },
     {
@@ -763,6 +785,28 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/images/library-games.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/images/settings.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/images/about.webp"
+      ]
+    },
+    {
+      "name": "Appwright",
+      "bundleIdentifier": "studio.blackpaw.appwright",
+      "developerName": "blackpaw-studio",
+      "subtitle": "手机上开发应用",
+      "localizedDescription": "在 iPhone 上构建 SwiftUI 应用，可选 AI 智能体辅助，经 SideStore 等侧载安装。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/blackpaw-studio.png?size=256",
+      "tintColor": "#32C2D2",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-17T00:25:32Z",
+          "downloadURL": "https://github.com/blackpaw-studio/appwright/releases/download/v1.0%2B57/Appwright-v1.0-57.ipa",
+          "size": 63348335,
+          "buildVersion": "57",
+          "buildNumber": "57",
+          "localizedDescription": "Fixes: the agent chat now opens reliably after creating an app from a prompt, and each agent chat keeps its unsent message and attachments when you close the sheet or switch chats.",
+          "minOSVersion": "17.0"
+        }
       ]
     },
     {
@@ -1297,6 +1341,44 @@
           "downloadURL": "https://github.com/rajendra7169/blazify-ios/releases/download/v0.4.0/Blazify.ipa",
           "size": 5851323,
           "localizedDescription": "<div align=\"center\">\n\n### [![Download the IPA](https://img.shields.io/badge/Download_Blazify_0.4.0-FFA726?style=for-the-badge&logoColor=1A0E00&logo=apple)](https://github.com/rajendra7169/blazify-ios/releases/download/v0.4.0/Blazify.ipa)\n\n**One file, one click.** Unsigned: you sign it yourself with a free Apple ID\nusing SideStore, AltStore or Sideloadly. iPhone, iOS 17 or newer.\n\n</div>\n\n---\n\n## New features\n- **Speed and pitch in the player's ⋯ menu:** the speed slider, quick picks from 0.75× to 2× and Keep pitch, without leaving the song for Settings\n- **Offline, the greeting card plays what",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Bookself",
+      "bundleIdentifier": "com.leo.bookself",
+      "developerName": "dkleo11",
+      "subtitle": "自建书库阅读器",
+      "localizedDescription": "自建阅读器客户端：本地书库、SMB 家庭服务器、EPUB/PDF 阅读，界面复刻 Apple 图书，零遥测。未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/dkleo11/Bookself/main/docs/icon.png",
+      "tintColor": "#2AD48A",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-19T02:06:34Z",
+          "downloadURL": "https://github.com/dkleo11/Bookself/releases/download/v1.2.1/Bookself-1.2.1.ipa",
+          "size": 44795214,
+          "localizedDescription": "1.2.1 是 1.2.0 之后的小版本：\n\n- **大书库冷启动不再闪空书架**：书很多时启动会先在后台解码，以前这段时间会先显示一下「这里还没有图书」，现在显示「正在载入书库…」，解码完直接出书。\n- **待补写扫描更稳**：扫描待补写记录时明确跳过阅读计划文件（它早就搬到自己的目录了，这是双保险），不会再把它当成一本没同步完的书。\n\n其余行为与 1.2.0 一致。",
+          "minOSVersion": "17.0",
+          "buildVersion": "9",
+          "buildNumber": "9"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-19T00:55:02Z",
+          "downloadURL": "https://github.com/dkleo11/Bookself/releases/download/v1.2.0/Bookself-1.2.0.ipa",
+          "size": 44794942,
+          "localizedDescription": "## 大文件和内存\n\n- **以前**：从服务器下载一本几百兆的书，整个文件先塞进内存再落盘；书大一点、手机再用别的 App，就可能被系统直接杀掉。\n  **现在**：下载和上传都改成边读边写、实时计算校验值，内存占用和文件大小脱钩，大书也不会因为整本缓冲而闪退。\n\n## 打开书的正文\n\n- **以前**：某些 EPUB 的 `<head>` 里 `<script>` 先闭合，清洗正则就提前收尾，书名和 `<meta description>` 的文字漏进正文开头。\n  **现在**：清洗按标签名成对匹配，`<head>`、`<style>`、`<script>` 不会因为嵌套顺序不同而错位，正文开头就是正文。\n- **以前**：老书常是 GB18030 编码，读不出来就按 Latin-1 硬解，整章变乱码；文件名没有扩展名时直接导不进来。\n  **现在**：编码按 UTF-8 → GB18030 → Latin-1 依次尝试；格式先看文件头的魔数，扩展名只做兜底，改过扩展名的文件也能正确打开。\n\n## 阅读计划\n\n- **以前**：服务器上的 `reading-plan.lock` 被误当成书，阅读计划看起来「仍待重试 1 本」，一直消不掉；锁目录里残留隐藏文件时，这个锁就永久卡住，之后每次都提示「写锁等待超时（15 秒）」。\n  **现在**：阅读计划自己的元数据搬到 `pla",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1.3",
+          "date": "2026-12-17T03:25:38Z",
+          "downloadURL": "https://github.com/dkleo11/Bookself/releases/download/v1.1.3/Bookself-1.1.3.ipa",
+          "size": 44753322,
+          "localizedDescription": "Bookself 1.1.3\n\n这次主要修同步：\n\n**以前**：点某本书的「同步阅读记录」后，本机读得更靠前的进度会被服务器上的旧记录改回去（例如 71% 变成 65%）。\n**现在**：手动同步会把本机更靠前的进度推上去，不再被旧记录盖回。\n\n**以前**：全量同步遇到服务器只改了书签/笔记、或别的设备记录的进度更旧时，本机进度会被拉回旧值。\n**现在**：保留本机更靠前的进度，同时合并书签与集合改动。\n\n**以前**：点同步后一直转圈很久没有反馈；超时或失败后界面状态还可能被后台晚到的结果覆盖。\n**现在**：全量同步有 300 秒上限、单本同步等待超过 30 秒会提示「同步超时」并复位状态；超时后后台收尾不会再写乱状态或进度。\n\n**以前**：取消「已读完」后，同一秒内的取消可能失效，100% 进度记录又把它翻回「已读完」。\n**现在**：同秒取消也生效，取消后保持未读完。\n\n建议留意：书很多时第一次全量同步仍要一两分钟，过程中有超时与提示，不会再无限转圈。\n\n已测范围：572 项自动化测试全部通过（17 项需真实设备的跳过）；真机端到端同步未测（本机 NAS 的 SMB 暂不可达）。\n\n版本信息：1.1.3 build 7，iOS 17.0+，未签名 IPA（用 AltStore / Sideloadly 安装或更新）。",
           "minOSVersion": "17.0"
         }
       ]
@@ -4659,6 +4741,44 @@
       ]
     },
     {
+      "name": "MambaKey",
+      "bundleIdentifier": "com.im.carcontrol.ios",
+      "developerName": "mastarai2024-del",
+      "subtitle": "智己车主第三方车控",
+      "localizedDescription": "智己车主第三方车控客户端，适配 L6/L7/LS6/LS7/LS8/LS9，支持桌面小组件与蓝牙控车。非官方，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
+      "tintColor": "#51C926",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.9.9",
+          "date": "2026-12-18T18:17:00Z",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.9/MambaKey_v1.9.9_iOS_b26121901_unsigned.ipa",
+          "size": 22073623,
+          "localizedDescription": "# MambaKey v1.9.9 · 桌面小组件新协议适配、隐私安全加固与稳定性优化\n\n## 如何升级到 v1.9.9\n\n三端均包含应用本身的功能与安全修复（安卓桌面小组件新控车协议适配、iOS 小组件尾门与早到回执修复、鸿蒙空调控车与外部页面防护等）。**所有三端 v1.9.8（构建号 26121508）及更早版本，须先安装 v1.9.9 完整版。** 升级前请先备份重要记录。\n\n- **Android**：在「我的 → 关于 MambaKey」点「立即更新」或下载本版 APK，核对校验值后直接覆盖安装，无需卸载或重新签名。\n- **iOS**：通过自签订阅源或下载本版未签名 IPA，沿用原应用标识与签名身份重新签名后安装。\n- **HarmonyOS NEXT**：下载本版未签名 HAP，沿用原应用标识与个人签名身份重新签名后安装。\n- 安装 v1.9.9 完整版后，再于「我的 → 关于 MambaKey」检查并获取配套热更新 **v1.9.9-h1**（构建号 `26121902`）。三端最低完整版构建号均为 `26121901`，无需手动下载热更新文件。\n\n## 桌面小组件与控车改进\n\n- **安卓 4×2 桌面小组件与流体云适配**：适配更多车型控车接口，覆盖升级后保留原有桌面卡片、选车、快捷键顺序与主题设置。\n- **iOS 桌面小组件尾门与状态摘要修复**：修复尾门",
+          "minOSVersion": "17.0",
+          "buildVersion": "26121901",
+          "buildNumber": "26121901"
+        },
+        {
+          "version": "1.9.8",
+          "date": "2026-12-15T16:22:37Z",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.8/MambaKey_v1.9.8_iOS_b26121508_unsigned.ipa",
+          "size": 22036614,
+          "localizedDescription": "# MambaKey v1.9.8 · 车窗操作调整、停车耗电与安卓后屏收藏\n\n## 车窗控制与自动刷新\n\n- **所有车型暂时停用整车透气和整车全开**。部分车型无法可靠区分这两种操作。保留一键全关和单窗开关。安卓桌面原有的「透气」快捷键会改为「关车窗」。\n- 车况过期时，点车窗、门锁或尾门会自动查询。连续点击只查一次。查到的状态与原操作一致时，可以直接关窗、闭锁或关尾门。切换车辆、操作方向变化或确认已过期时，不会沿用旧操作。\n\n## 安卓后屏可以保存图片和文字了\n\n- 打开「我的 → 车辆与控车 → 后方屏幕控制」。从手机选图后，可在「我的图片」再次使用。同一张图只存一份。文字和颜色会一起保存，连续编辑多条时可点「保存这条文字」。\n- 每辆车在本机分别保存最多 24 张图片和 24 条文字，图片合计最多 64 MiB。旧版未保存的内容需要重新添加一次。\n- 预设图库增至 **18 款**，新增「圣诞列车」「礼盒小猫」「追星雪橇」「极光圣诞树」。点封面可预览，也可给驻车、行驶和充电设置不同画面。\n\n## 停车耗电怎么算\n\n在「出行 → 今日能耗」查看行车、停车、合计和估算费用。停车期间未充电、里程未变且记录可靠时，按电量降幅和电池容量估算。比如 90 度电池从 80% 降到 78%，停车约用 1.8 度电。行车再用 5.9 度，合计约 7.7 度。\n\n停车记录可以跨应用重启。缺少",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.9.7",
+          "date": "2026-12-15T11:08:06Z",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.7/MambaKey_v1.9.7_iOS_b26121506_unsigned.ipa",
+          "size": 21991174,
+          "localizedDescription": "# MambaKey v1.9.7 · 安卓后屏自动换图与 14 款动画\n\n## 安卓后屏可以随车况换图了\n\n- 打开「我的 → 车辆与控车 → 后方屏幕控制」，在「预设图库」中点选封面，顶部就会播放动画。14 款预设全部会动，最后一排是蓝色月夜的「平安雪夜」和红色的「圣诞雪橇」。雪花飘过彩灯树，圣诞老人坐在两头驯鹿拉的雪橇上挥手。\n- 「山间日落」「海浪」「人生几何能够得到智己」「一路顺风」改成循环动画。以前选过这四款的车况会直接用同名动画，手机自选图、文字和其他预设保持原样。\n- 可分别给驻车、行驶和充电设置画面。自动切换默认关闭，登录、选车并连接自己的后屏后，可选择「仅前台」或「允许后台」。已有的前台设置会保留。要改用后台，先暂停，再重新开启并选择「允许后台」。\n- 后台需要通知和附近设备权限，会增加耗电和流量。应用被系统结束后请重新打开。智驾中和 Auto Hold 暂时只能保存画面。请停车后再操作，实际显示和切换效果取决于手机、车况和后屏。\n\n后屏控制仅支持安卓。iOS 和鸿蒙本次同步更新版本，保留原有功能。\n\n## 如何升级到 v1.9.7\n\n- **安卓 v1.9.6 及更早版本须先安装 v1.9.7 完整版**。后屏自动换图和图库需要新版安卓程序。请在「我的 → 关于 MambaKey」点「立即更新」或下载 APK，直接覆盖安装，无需卸载或重新签名。安装本版后已包含",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "ManicEMU",
       "bundleIdentifier": "com.aoshuang.manicemu",
       "developerName": "Manic EMU Development Team",
@@ -6506,6 +6626,36 @@
       }
     },
     {
+      "name": "ReelMix",
+      "bundleIdentifier": "com.tyty97299.reelmix",
+      "developerName": "Tyty97299",
+      "subtitle": "照片一键成片",
+      "localizedDescription": "把 iPhone 照片做成竖屏短视频：本机 Vision 选片、12 种模板、Apple Intelligence 辅助，无账号无广告。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Tyty97299.png?size=256",
+      "tintColor": "#255CBB",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-18T23:24:16Z",
+          "downloadURL": "https://github.com/Tyty97299/reelmix/releases/download/v1.1.0/ReelMix_v1.1.0.ipa",
+          "size": 1808086,
+          "localizedDescription": "Unsigned ReelMix 1.1.0 build, made by GitHub Actions on a macOS runner.\n\nReelMix turns the photos on your iPhone into TikTok-ready videos.\n- Vision scans your photos on this iPhone. No account, no ads, no network calls.\n- Free Apple Intelligence request understanding when available, with an on-device rule fallback that always works.\n- 12 TikTok-ready templates, including new Slow Living and City Beat: 1080x1920, 30 fps, H.264 MP4, 6 to 15 seconds, silent.\n- New Saved reels tab: every built reel is saved on the iPhone with its plan and MP4, so you can reopen, re-edit, share again or delete it l",
+          "minOSVersion": "18.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-18T21:20:15Z",
+          "downloadURL": "https://github.com/Tyty97299/reelmix/releases/download/v1.0.0/ReelMix_v1.0.0.ipa",
+          "size": 1725536,
+          "localizedDescription": "Unsigned ReelMix 1.0.0 build, made by GitHub Actions on a macOS runner.\n\nReelMix turns the photos on your iPhone into TikTok-ready videos.\n- Vision scans your photos on this iPhone. No account, no ads, no network calls.\n- Free Apple Intelligence request understanding when available, with an on-device rule fallback that always works.\n- 10 TikTok-ready templates: 1080x1920, 30 fps, H.264 MP4, 6 to 15 seconds, silent.\n- Reference video import, automatic photo picking with hard rules, one-tap swaps, framing controls and real progress.\n- Version 1.0.0, build 1. Requires iOS 18.0 or later.\n\nInstall ",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "RepoPocket",
       "bundleIdentifier": "com.wm0104.RepoPocket",
       "developerName": "wm0104",
@@ -6939,6 +7089,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/remote-desktop.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/terminal.webp"
+      ]
+    },
+    {
+      "name": "Shazarr",
+      "bundleIdentifier": "com.shazarr.app",
+      "developerName": "cstaelen",
+      "subtitle": "开源听歌识曲",
+      "localizedDescription": "开源听歌识曲应用（Shazam 替代），跨平台，iOS 为未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/cstaelen.png?size=256",
+      "tintColor": "#D25232",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.3.10",
+          "date": "2026-12-01T22:46:08Z",
+          "downloadURL": "https://github.com/cstaelen/shazarr/releases/download/v0.3.10/shazarr-unsigned.ipa",
+          "size": 1529091,
+          "localizedDescription": "## 📦 0.3.10\r\n\r\n### 🚀 Fixed\r\n\r\n- Fix second recording failure #403\r\n\r\n\r\n**Full Changelog**: https://github.com/cstaelen/shazarr/compare/v0.3.9...v0.3.10",
+          "minOSVersion": "16.0",
+          "buildVersion": "310",
+          "buildNumber": "310"
+        },
+        {
+          "version": "0.3.9",
+          "date": "2026-11-25T15:30:46Z",
+          "downloadURL": "https://github.com/cstaelen/shazarr/releases/download/v0.3.9/shazarr-unsigned.ipa",
+          "size": 1571523,
+          "localizedDescription": "## 📦 0.3.9\r\n\r\n### 🚀 Added\r\n\r\n- Already requested tag on history items #394\r\n- Already requested filter on history panel #394\r\n- Parameter toggle to show/hide already requested item in history panel #394\r\n\r\n\r\n**Full Changelog**: https://github.com/cstaelen/shazarr/compare/v0.3.8...v0.3.9",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.3.8",
+          "date": "2026-11-20T22:39:32Z",
+          "downloadURL": "https://github.com/cstaelen/shazarr/releases/download/v0.3.8/shazarr-unsigned.ipa",
+          "size": 1570529,
+          "localizedDescription": "## 📦 0.3.8\r\n\r\n### 🚀 Added\r\n\r\n- API unsigned iOS package available to download #384\r\n\r\n### 🐛 Fixed\r\n\r\n- Fix Tidarr errors handler #386\r\n- Fix iOS build #385\r\n\r\n\r\n**Full Changelog**: https://github.com/cstaelen/shazarr/compare/v0.3.7...v0.3.8",
+          "minOSVersion": "16.0"
+        }
       ]
     },
     {
@@ -7416,6 +7604,36 @@
           "size": 478690,
           "localizedDescription": "## TailRemote iOS\n\n未签名的 iOS IPA。请使用你自己的 Apple ID 或证书签名后安装（Sideloadly、AltStore、zsign 等）。\n\n### 功能\n\n- 扫描 TailRemote 主机显示的分享二维码完成配对\n- 粘贴分享链接，或手动填写 IP、端口、访问令牌\n- 输入设备码（主机访问令牌）后，自动扫描当前 Wi-Fi 的 /24 网段找到主机（同时兼容 macOS/Windows 的 `tr_direct` 与 Omarchy/Linux 的 `tr_auth` Cookie）\n- 支持直接粘贴 Tailscale HTTPS 分享链接（`https://<machine>.ts.net:7443/`）\n- 多主机保存到钥匙串，支持重命名、删除\n- 使用主机自带的 Web 查看器（WebRTC 点对点直连），支持触控、键盘与音频\n\n### 安装\n\n1. 下载 `TailRemote-unsigned.ipa`。\n2. 用 Sideloadly / AltStore 以免费 Apple ID 签名安装（通常 7 天有效），或用自己的 Ad Hoc / 企业证书签名。\n3. 首次打开时允许“本地网络”；扫码时允许相机。\n\n### 使用前\n\n- 主机需开启 TailRemote 的“局域网 / Direct”模式。\n- iPhone / i",
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Tamio",
+      "bundleIdentifier": "sb.moe.tamio",
+      "developerName": "wedfkewn",
+      "subtitle": "原生 SSH 客户端",
+      "localizedDescription": "原生 SSH 客户端与服务器运维面板：终端、实时监控、SFTP，支持 iOS/iPadOS。自构建发行版，未签名 IPA，需签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/wedfkewn/tamio-app/main/Application/TamioMobile/TamioMobile/Application/Assets.xcassets/TamioLogo.imageset/TamioLogo.png",
+      "tintColor": "#2EBBB2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.10.2",
+          "date": "2026-12-18T07:12:52Z",
+          "downloadURL": "https://github.com/wedfkewn/tamio-app/releases/download/v0.10.2/TamioMobile-v0.10.2.ipa",
+          "size": 37036325,
+          "localizedDescription": "### Changed\n- **The app now belongs to `wedfkewn/tamio-app`.** Every repository, release, issue, contributor and update-feed link — the About and Settings pages on macOS and iOS, the macOS Sparkle feed, the shared GitHub release updater, the agent skill prompt, README and the website — now points to `wedfkewn/tamio-app`, and the in-app credits read `wedfkewn`.\n- **Upstream credits are explicit.** The About pages (Acknowledgements) and README thank the upstream fork `zxfccmm4/tamio` as well as the original `missuo/tamio`, and the upstream copyright notices in LICENSE / EULA are kept.\n\n---\n### D",
+          "minOSVersion": "17.0",
+          "buildVersion": "0.10.2",
+          "buildNumber": "0.10.2"
+        },
+        {
+          "version": "0.10.1",
+          "date": "2026-12-18T06:40:57Z",
+          "downloadURL": "https://github.com/wedfkewn/tamio-app/releases/download/v0.10.1/TamioMobile-v0.10.1.ipa",
+          "size": 37035115,
+          "localizedDescription": "### Fixed\n- **Fixed a crash when the last reference to a terminal session was released on an SSH worker thread.** The session now hands its main-actor presentation back to the main actor before releasing it, so Ghostty's surface teardown never runs off the main thread.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.10.1.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.10.1-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)",
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -8692,6 +8910,82 @@
       ]
     },
     {
+      "name": "天使动漫 TSDM",
+      "bundleIdentifier": "com.tsdm.tsdmClient",
+      "developerName": "Carinoasd",
+      "subtitle": "天使动漫论坛客户端",
+      "localizedDescription": "天使动漫论坛客户端（Discuz! X5 适配版），Flutter 跨平台。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Carinoasd.png?size=256",
+      "tintColor": "#315CC7",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.69.0",
+          "date": "2026-12-18T21:01:46Z",
+          "downloadURL": "https://github.com/Carinoasd/tsdm_client/releases/download/v1.69.0/tsdm_client.ipa",
+          "size": 31051871,
+          "localizedDescription": "### Added\n\n- 番剧索引海报墙：开启番剧索引的版块，右上角菜单新增「海报墙」，按作品浏览资源帖，可筛选、搜索、排序。\n- 作品页显示各语言名称、集数、评分、简介、季度与相关音乐，并列出该作品的全部帖子。\n- 有编辑权限时可在 App 内修正索引：指定条目、批量处理、排除、编辑作品资料，改动可撤销。",
+          "minOSVersion": "13.0",
+          "buildVersion": "190",
+          "buildNumber": "190"
+        },
+        {
+          "version": "1.68.0",
+          "date": "2026-12-17T10:43:41Z",
+          "downloadURL": "https://github.com/Carinoasd/tsdm_client/releases/download/v1.68.0/tsdm_client.ipa",
+          "size": 30835701,
+          "localizedDescription": "### Added\n\n- 回复可以附上设备里的图片。\n- 长楼层读到一半离开，再打开时从楼内停下的地方接着读。\n- 点楼层的「#N」复制该楼链接；查看图片可用方向键与翻页键换图。\n- 私信对话页可以刷新，私信列表显示对方头像；删除的本机草稿可以撤销。\n- 表单发帖记住各版块上次用的模板与分类。\n\n### Changed\n\n- 登录、加载、下载失败时说明原因，并可直接重试。\n- 繁体中文界面改用台湾惯用语。\n- 键盘操作与读屏支持全面改进；朗读帖子一律使用中文语音。\n- 问题反馈附带的日志不再记录其他会员与本机文件路径。\n- 上传图片前默认移除照片里的 GPS 位置。\n- 无法连接 GitHub 时，导出 PDF 所需的字体改从镜像下载。\n\n### Fixed\n\n- 置顶的悬赏帖也显示悬赏积分与「已解决」。\n- 发帖结果不明时先核对，避免重复发帖；送出途中离开，草稿也按论坛的回应处理。\n- 修复通知、草稿、离线副本、下载与备份的多处问题。",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.67.0",
+          "date": "2026-12-11T01:26:27Z",
+          "downloadURL": "https://github.com/Carinoasd/tsdm_client/releases/download/v1.67.0/tsdm_client.ipa",
+          "size": 30638704,
+          "localizedDescription": "### Added\n\n- 登录页可以直接在 App 内注册账号。\n- 要求使用表单发帖的版块，改用 App 内的表单发帖。\n- 帖子列表显示悬赏的积分，已解决的悬赏标出「已解决」。\n- 外观设置新增「深色主题使用纯黑背景」。\n\n### Changed\n\n- 帖子里的「记录」链接改为打开 App 内的购买记录。\n- 新图标的线条加粗。\n- 与论坛的连接加入 App 校验；论坛要求更新版本时，App 会显示更新页面。",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "媒体魔盒",
+      "bundleIdentifier": "com.local.phototofolder.app",
+      "developerName": "zhu101111",
+      "subtitle": "本地离线媒体管家",
+      "localizedDescription": "iOS 原生离线媒体管家：相册导出、文件夹同步、链接嗅探下载、本地视频播放与转码。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zhu101111.png?size=256",
+      "tintColor": "#50D033",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "3.21.0",
+          "date": "2026-12-16T11:46:42Z",
+          "downloadURL": "https://github.com/zhu101111/PhotoToFolder/releases/download/v3.21.0/MediaBox-iOS-3.21.0-63-unsigned.ipa",
+          "size": 15458083,
+          "localizedDescription": "网页及链接提取支持选择实况照片或普通视频，修正动态资源下载重试逻辑。模拟器 134 项测试通过。\n\niOS 16 及以上。IPA 未签名，侧载时请保留实时活动扩展。两个 iOS 版本使用相同应用标识，建议优先安装 3.21.0。\n\nSHA-256  `cb6445f42739b83a6d0c3752420366bc9d186aba0780a61c9df6cbc9dc4d5ab1`",
+          "minOSVersion": "16.0",
+          "buildVersion": "63",
+          "buildNumber": "63"
+        },
+        {
+          "version": "3.20.0",
+          "date": "2026-12-16T11:46:24Z",
+          "downloadURL": "https://github.com/zhu101111/PhotoToFolder/releases/download/v3.20.0/MediaBox-iOS-3.20.0-62-unsigned.ipa",
+          "size": 15445524,
+          "localizedDescription": "独立搜索版。搜索在应用内完成。模拟器 132 项测试通过。\n\niOS 16 及以上。IPA 未签名，侧载时请保留实时活动扩展。两个 iOS 版本使用相同应用标识，建议优先安装 3.21.0。\n\nSHA-256  `18c3b278150cfaad2cc76d98e8c4f5a2ea2fed3a33731347cc3941bfe8d2860f`",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.6.0",
+          "date": "2026-12-08T11:09:34Z",
+          "downloadURL": "https://github.com/zhu101111/PhotoToFolder/releases/download/v3.6.0/PhotoToFolder-unsigned.ipa",
+          "size": 14432779,
+          "localizedDescription": "## 媒体魔盒（PhotoToFolder）v3.6.0 (Build 34)\n\n> ⚠️ **使用限制声明（仅供个人学习与技术研究）**\n> 本项目及本安装包遵循仓库 [LICENSE](https://github.com/zhu101111/PhotoToFolder/blob/main/LICENSE)（个人学习与非商业研究专用协议）：\n> **仅限个人学习、代码研究与个人自有设备非商业测试**；**严禁用于任何商业用途、收费代签/倒卖、上架 App Store 或公开二次打包分发**；使用者须严格遵守所在地法律法规及第三方平台服务条款，软件按“现状”提供，一切使用风险与责任由使用者自行承担。\n\n适用于 **iOS 16.0+**（iPhone / iPad）的原生 SwiftUI 离线全能媒体工具，支持通过 **Sideloadly / AltStore / SideStore / TrollStore** 侧载安装。\n\n### 核心功能\n- **相册导出**：Apple 相册无损分片流式导出至「文件」App / 外接 U 盘，支持「最近保存」原生排序、按相簿 / 年月分目录、WAL 断点续传与零重复增量跳过。\n- **文件夹同步**：从文件夹 / U 盘增量导入苹果相册或同步至另一文件夹（支持同名实况照片自动配对还原、游离/改名文件 SHA-256 指纹原地秒级归位）。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "小果影视",
       "bundleIdentifier": "com.yingshib.xg",
       "developerName": "Xanerix",
@@ -8771,6 +9065,66 @@
       ]
     },
     {
+      "name": "小特盒子",
+      "bundleIdentifier": "cn.yige5d.xt",
+      "developerName": "yige5d",
+      "subtitle": "小特盒子固件刷写",
+      "localizedDescription": "小特盒子 2.0 iOS 固件刷写客户端：SwiftUI + BLE + OTA，可自行编译签名。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/yige5d.png?size=256",
+      "tintColor": "#D9303B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-15T09:08:57Z",
+          "downloadURL": "https://github.com/yige5d/XTBox-refresh/releases/download/v2.0.26.2/XiaoteBox-2.0-unsigned.ipa",
+          "size": 1299264,
+          "localizedDescription": "Xiaote Box **2.0 (26)** 的 `v2.0.26.2` 重新出包。附件是**未签名 IPA**。\n\n**这个包与 `v2.0.26.1` 的二进制不同，包含三处行为修复**，不只是重打包。\n\n| 改动 | 影响 |\n| --- | --- |\n| OTA 未定义应答状态改判为失败 | 原来未定义的应答状态被当成成功；现在按失败处理并给出提示。刷写结果不再可能虚报成功 |\n| 接收帧校验和纳入判定框架 | 新增 `XTFrame.ChecksumEnforcement` 策略，当前为 `.observe`：校验和不符**只告警放行**并累计计数，不丢帧。切到 `.enforce` 只改一个常量 |\n| 诊断页新增两行观察项 | 「写缓冲区未排空 N 次」「上次结果帧 CRC」三态显示。两者**只记录不判定**，不影响刷写成败 |\n\n`v2.0.26.1` 之前的包在这三处都是旧行为。若你在意刷写结果不被误报为成功，请升级到这个包。\n\n| 项 | 值 |\n| --- | --- |\n| 文件 | `XiaoteBox-2.0-unsigned.ipa` |\n| 大小 | **1,299,264 B** |\n| SHA-256 | `93bb32694c36df65cbbec89b701afe1f57a7c3bc112e157a5394a15431829600` |\n",
+          "minOSVersion": "15.0",
+          "buildVersion": "26",
+          "buildNumber": "26"
+        }
+      ]
+    },
+    {
+      "name": "尽欢",
+      "bundleIdentifier": "com.jinhuan.nativeapp",
+      "developerName": "Voun8",
+      "subtitle": "原生社区客户端",
+      "localizedDescription": "为 52dmeme.com 打造的纯原生 SwiftUI 客户端，零 WebView，液态玻璃与折射波纹动效。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Voun8.png?size=256",
+      "tintColor": "#B59630",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-19T01:49:30Z",
+          "downloadURL": "https://github.com/Voun8/jinhuan-native/releases/download/v1.3.0/jinhuan-native-ios-unsigned.ipa",
+          "size": 6800936,
+          "localizedDescription": "**Full Changelog**: https://github.com/Voun8/jinhuan-native/compare/v1.2.0...v1.3.0",
+          "minOSVersion": "17.0",
+          "buildVersion": "4",
+          "buildNumber": "4"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-18T18:32:41Z",
+          "downloadURL": "https://github.com/Voun8/jinhuan-native/releases/download/v1.2.0/jinhuan-native-ios-unsigned.ipa",
+          "size": 4305931,
+          "localizedDescription": "**Full Changelog**: https://github.com/Voun8/jinhuan-native/compare/v1.1.0...v1.2.0",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-18T17:38:51Z",
+          "downloadURL": "https://github.com/Voun8/jinhuan-native/releases/download/v1.1.0/jinhuan-native-ios-unsigned.ipa",
+          "size": 3961213,
+          "localizedDescription": "**Full Changelog**: https://github.com/Voun8/jinhuan-native/compare/v1.0.0...v1.1.0",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "抖音极简版",
       "bundleIdentifier": "io.github.yc2334756386.douglass",
       "developerName": "yc2334756386-tech",
@@ -8780,6 +9134,14 @@
       "tintColor": "#B82C62",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "0.23.9",
+          "date": "2026-12-19T02:39:52Z",
+          "downloadURL": "https://github.com/yc2334756386-tech/Dou-Lite/releases/download/v0.23.9/DouGlass-0.23.9-unsigned.ipa",
+          "size": 9222178,
+          "localizedDescription": "## 0.23.9 更新日志\n\n- 优化作品缓存逻辑，提前准备后续作品，减少连续浏览时的等待。\n- 新增发表评论、回复、评论点赞和发送弹幕等互动功能。\n- 评论和回复正文支持自定义字体、字号和颜色。\n- 提高搜索结果页首屏的用户匹配准确度。\n- 「更多设置」新增右侧侧滑返回。\n- **私信**修复退出后再次打开同一会话偶尔失败的问题。\n\n## 0.22.6 更新日志\n\n### 播放与画质\n\n- **修复变速卡顿。** 作品播放由 iOS 原生播放器切换到 **SGPlayer**，解决长按加速、调整倍速和松手恢复时的音画顿挫。\n- **上滑无级变速。** 长按后上滑，倍速随手指移动线性变化，松手恢复原速。\n- **改善画质与音质。** 实际试用中，可感受到换用 SGPlayer 后画面细节和声音表现的改善。\n- 更多设置已移除画中画。\n\n### 推荐与交互\n\n- 优化首页推荐排序，推荐结果更接近官方客户端的体验。\n- 优化页面过渡和作品切换动画，提升整体流畅度与稳定性。\n- 公告与版本状态自动同步。「更多设置」的关于区可查看当前版本的更新日志。\n\n- **修复推荐页持续加载和补货逻辑。** 提前请求下一批作品，遇到空批次或网络波动时自动重试，减少刷到底后的等待。",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.23.8",
           "date": "2026-12-19T02:08:38Z",
@@ -8797,14 +9159,6 @@
           "minOSVersion": "18.0",
           "buildVersion": "232",
           "buildNumber": "232"
-        },
-        {
-          "version": "0.22.5",
-          "date": "2026-12-17T16:37:41Z",
-          "downloadURL": "https://github.com/yc2334756386-tech/Dou-Lite/releases/download/v0.22.5/DouGlass-0.22.5-unsigned.ipa",
-          "size": 8444861,
-          "localizedDescription": "## 播放与画质\n\n- **修复变速卡顿。** 作品播放由 iOS 原生播放器切换到 **SGPlayer**，解决长按加速、调整倍速和松手恢复时的音画顿挫。\n- **上滑无级变速。** 长按后上滑，倍速随手指移动线性变化，松手恢复原速。\n- **改善画质与音质。** 实际试用中，可感受到换用 SGPlayer 后画面细节和声音表现的改善。\n- 更多设置已移除画中画。\n\n## 推荐与交互\n\n- 优化首页推荐排序，推荐结果更接近官方客户端的体验。\n- 优化页面过渡和作品切换动画，提升整体流畅度与稳定性。\n- 公告与版本状态自动同步。「更多设置」的关于区可查看当前版本的更新日志。\n\n## 安装\n\n下载未签名 IPA 后，可用同页的 `SHA256.txt` 核对文件，再签名安装。\n\n[GitHub Actions 构建记录](https://github.com/yc2334756386-tech/DouGlass/actions/runs/50099260875)",
-          "minOSVersion": "18.0"
         }
       ]
     },
@@ -8939,6 +9293,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/theater.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/my.webp"
+      ]
+    },
+    {
+      "name": "网络测速",
+      "bundleIdentifier": "com.yehaoge.speedtest",
+      "developerName": "yehaoge",
+      "subtitle": "网速延迟丢包检测",
+      "localizedDescription": "简洁的 iOS 网络测速工具：下载、上传、延迟、抖动与丢包检测，带指南针与 IP 归属地查询。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/yehaoge.png?size=256",
+      "tintColor": "#228FBD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-19T00:05:54Z",
+          "downloadURL": "https://github.com/yehaoge/speedtest-iOS/releases/download/1.4.2/SpeedTest_v1.4.2.ipa",
+          "size": 1934208,
+          "localizedDescription": "SpeedTest v1.4.2\r\n修复 / Fixed\r\n•  修复 iOS 15 系统二级菜单打开和切换时闪烁、重影的问题\r\n\r\nSpeedTest v1.4.2\r\nFixed\r\n•  Fixed the node menu flickering and ghosting when opening and switching levels on iOS 15",
+          "minOSVersion": "15.0",
+          "buildVersion": "16",
+          "buildNumber": "16"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2026-12-18T23:33:34Z",
+          "downloadURL": "https://github.com/yehaoge/speedtest-iOS/releases/download/1.4.1/SpeedTest_v1.4.1.ipa",
+          "size": 1933968,
+          "localizedDescription": "SpeedTest v1.4.1\r\n新增 / Added\r\n•  新增指南针页面：方向角度、海拔、气压、定位精度、GPS 经纬度、位置，位置在线优先、离线可用\r\n•  新增首页 / 指南针 / 设置三个页面，设置里可切换语言（跟随系统 / 中文 / 英文）\r\n•  仪表盘最高刻度提升到 10000 Mbps（MB/s 最高 1250）\r\n•  全新钴蓝液态玻璃风格界面，新软件图标\r\n•  五个指标卡片和指南针卡片加入轻点松开回弹交互\r\n修复 / Fixed\r\n•  修复点击检查更新没有弹窗的问题\r\n•  修复自动检查更新开关无法关闭的问题\r\n•  修复指南针盘转动、重影的问题，改为盘不动、指针转动，并优化流畅度\r\n•  修复指南针位置离线无法显示、有网络时不用在线位置的问题\r\n•  修复历史记录卡片颜色不一致的问题\r\n•  修复查询页「查询」按钮和标题字体太淡看不清的问题，改为黑色加粗\r\n•  修复指标卡片按压交互，改为轻点松开回弹\r\n\r\nSpeedTest v1.4.1\r\nAdded\r\n•  New Compass tab: heading, altitude, pressure, location accuracy, GPS coordinates and place (online first, offline available)\r\n•  New Home / Compas",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-18T05:55:27Z",
+          "downloadURL": "https://github.com/yehaoge/speedtest-iOS/releases/download/1.3.0/SpeedTest_v1.3.0.ipa",
+          "size": 2254756,
+          "localizedDescription": "SpeedTest v1.3.0 更新内容\r\n新增\r\n•  下载、上传结束停一下显示最后结果\r\n修复\r\n•  点地球图标无法切换语言，变成打开二级菜单\r\n•  语言菜单恢复跟随系统、中文、English\r\nSpeedTest v1.3.0 Release Notes\r\nAdded\r\n•  Download/upload pause briefly to show final result\r\nFixed\r\n•  Globe icon opened node menu instead of language\r\n•  Language menu restored: System, Chinese, English",
+          "minOSVersion": "15.0"
+        }
       ]
     },
     {
