@@ -325,14 +325,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3.7",
-          "date": "2026-12-19T13:54:08Z",
-          "downloadURL": "https://github.com/iLuxb/AltBridge/releases/download/ios-v1.3.7/AltBridge.ipa",
-          "size": 1403415,
-          "localizedDescription": "## 修复\n- 首页标签胶囊不再被拉成超宽\n- 添加/删除源或仓库后，首页自动刷新并重建标签\n\n附件 `AltBridge.ipa`，需自签安装（SideStore / AltStore / Gnoix）。",
-          "minOSVersion": "16.0",
-          "buildVersion": "1",
-          "buildNumber": "1"
+          "version": "1.3.15",
+          "date": "2026-12-20T05:18:06Z",
+          "downloadURL": "https://github.com/iLuxb/AltBridge/releases/download/ios-v1.3.15/AltBridge.ipa",
+          "size": 1447228,
+          "localizedDescription": "源管理页理清为两区：「我的源」自建源大卡（服务端/本地，造源）+「订阅的源」紧凑列表行（逛源）。外部源只在订阅区出现一次，自建源详情只管仓库，详情 + 直接添加仓库。\n\n资产 AltBridge.ipa，未签名，需自签安装。",
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -3386,50 +3384,27 @@
     {
       "name": "HentaiPark",
       "bundleIdentifier": "com.hentaipark.hentaiPark",
-      "developerName": "twobirdsfly",
+      "developerName": "drdon1234",
       "subtitle": "图集与视频聚合客户端",
       "localizedDescription": "跨平台内容聚合客户端，把图集、视频、音声、小说等资源集中到一处，支持聚合搜索、排行榜、订阅追更与离线下载。内容面向成年人，请自行确认所在地法律法规与年龄限制。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/twobirdsfly/Hentai-Park@main/assets/branding/app_icon.png",
+      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/v0.17.5/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "#38AFD0",
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.17.4",
-          "buildVersion": "95",
-          "date": "2026-12-18",
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- 反向搜图支持在隔离浏览器中完成上传和验证，并可继续加载更多候选结果。\n- Web、Windows、Linux 和 Apple 客户端完善站点浏览、动态筛选与反向搜图流程。\n\n### 改进\n\n- 支持按应用版本范围安装和运行站点插件，超出范围的插件会暂停运行并保留用户数据。\n- 应用更新检查可查看另一个候选版本，并在正式版低于当前版本时提示版本回退。\n- 改进站点验证、资源访问、翻译响应和 Web 文本处理，减少验证卡住及内容读取失败。\n- 动态筛选支持多选、选项搜索，并保留旧版本保存的筛选值。\n\n### 修复\n\n- 修复反向搜图上传后结果地址校验不严格、重复加载和分页续载异常。\n- 修复 E-Hentai 切换站点设置后列表项目可能打开错误画廊的问题。\n- 修复 PixiBB 标签请求重复和标签较多时加载缓慢的问题。\n- 修复百度验证码结果未被明确提示，以及 Google Lens 结果模式失效的问题。\n\n### 插件更新\n\n- 谷歌智能镜头 0.0.13 修复当前结果页参数。\n- 百度 0.0.9 增加验证码提示。\n- E-Hentai 0.0.26 保留原站画廊地址。\n- PixiBB 0.0.10 改进标签解析和并发加载。\n\n### 注意事项\n\n- 站点验证、反向搜图和部分翻译功能仍取决于第三方站点的可用性。\n- 超出当前应用版本范围的已安",
-          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.4/HentaiPark-0.17.4-95-ios-arm64-unsigned.ipa",
-          "size": 19921064,
+          "version": "0.17.5",
+          "buildVersion": "96",
+          "date": "2026-12-20",
+          "localizedDescription": "🧪 预发布 0.17.5（2026-12-20）\n\n中文\n新功能\n\n- Android 可在谷歌翻译和自定义翻译 API 之间切换，并设置接口地址、模型和密钥。\n- Android 详情页可选择自动排列预览图，或固定每行显示 2 至 6 张。\n- Android 点播播放器支持快进或快退 5 秒、还原画面缩放与旋转，以及查看视频编码和缓冲信息。\n改进\n\n- 添加站点时可查看分类、类型和简介。Android 可在当前页面勾选多个站点，再逐个确认安装。\n- Apple 客户端恢复图文书架和站点网格，聚合搜索优先展示有作品预览的结果。\n- Android 切换剧集时保留播放倍速，播放失败后仍可切换线路。\n- 改进分段视频的播放和离线定位。无法合并为单个视频时，下载会保留可播放的本地清单和分片。\n- 改进部分站点的图片加载，翻译为简体中文时会转换译文中残留的繁体字。\n修复\n\n- 修复 Android 部分站点登录时验证码无法加载的问题，系统 WebView 不支持站点隔离时会提示更新。\n- 修复空编号规则干扰作品识别的问题，搜索时会按所选站点识别作品编号。\n- 修复使用代理时本地 DNS 结果可能导致连接失败或域名分流规则失效的问题。\nEnglish\nNew\n\n- On Android, switch between Google Translate and a custom transl",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.5/HentaiPark-0.17.5-96-ios-arm64-unsigned.ipa",
+          "size": 20459956,
           "minOSVersion": "15.0",
-          "buildNumber": "95"
-        },
-        {
-          "version": "0.17.3",
-          "buildVersion": "94",
-          "date": "2026-12-17",
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- Windows 支持按分类浏览排行榜、逐层打开语音目录，并可在设置中开启站内搜索联想。\n- Android 和 Windows 新增备用 DNS 选项。系统无法解析站点或媒体域名时，可通过 HTTPS 向 Google 查询域名。\n\n### 改进\n\n- Android 的下载通知和离线书库会显示下载进度与已传输大小，下载中断后可重试，失败时会提示原因。\n- Android 酒馆对话增加头像和消息气泡，向上翻看历史时可以暂停跟随新回复。\n- Android 和 Windows 改进站点验证，验证通过后可继续读取原来的页面，保留搜索条件和翻页位置。\n- Windows 漫画阅读器支持滚轮翻页和复制单页或多页图片。支持网页播放的站点在原生线路不可用时可打开网页播放器。\n- Web 阅读器优先使用已下载的章节，优化了长页滚动位置恢复、窄屏视频播放和触摸操作。\n\n### 修复\n\n- 修复 Android 部分短视频首帧不显示、网页视频无法续播，以及使用系统代理时本地播放可能失败的问题。\n- 修复 Windows 调整窗口大小后部分区域无法点击，以及漫画续传时可能混用不同版本图片的问题。\n- 修复 Web 离线漫画部分拼图无法加载、未读数量不准确和事件连接中断后未恢复的问题。\n\n### 插件更新\n\n- 禁漫天堂 0.0.18 支持多选分类，区分标签搜索和关键",
-          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.3/HentaiPark-0.17.3-94-ios-arm64-unsigned.ipa",
-          "size": 19834861,
-          "minOSVersion": "15.0",
-          "buildNumber": "94"
-        },
-        {
-          "version": "0.17.2",
-          "buildVersion": "93",
-          "date": "2026-12-16",
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- Android 聚合搜索支持按内容范围、媒体类型和分类缩小搜索范围，也可以在浏览站点时直接打开站点设置。\n- Linux 首次使用时可以设置封面模糊、窗口失焦时隐藏内容和应用锁，并选择首页展示的分类。\n\n### 改进\n\n- Android、iOS、iPadOS、macOS、Windows 和 Web 优化首次使用引导，支持全选或清空兴趣分类，并显示已选数量。\n- Android 改进首页书架的刷新、分页和横向滑动，优化详情页标签排版，并为缺少封面的音频作品提供默认封面。\n- Android 和 Windows 在站点需要登录、限制访问或内容已删除时显示更明确的提示。\n- 翻译服务遇到临时网络故障时会尝试备用地址，Android 翻译长文本时也会分成更短的段落。\n\n### 修复\n\n- 修复 Web 首次设置时，窗口高度不足或译文较长导致无法点击完成按钮的问题。\n- 修复 Android 快速切换首页栏目时部分选择未保存，以及整页作品被筛选隐藏后书架不再加载的问题。\n\n## English\n\n### New\n\n- Android now lets you narrow cross-site searches by content scope, media type and category, and open site settings while ",
-          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.2/HentaiPark-0.17.2-93-ios-arm64-unsigned.ipa",
-          "size": 19575055,
-          "minOSVersion": "15.0",
-          "buildNumber": "93"
+          "buildNumber": "96"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
-          "NSPhotoLibraryAddUsageDescription": "Save the selected page to your photo library."
-        }
+        "privacy": {}
       }
     },
     {
@@ -6679,13 +6654,13 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11694",
-          "date": "2026-12-19",
-          "localizedDescription": "🧪 预发布 alpha（2026-12-19）\n\nAlpha Build 093f85e\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | 093f85e |\n| Built | 2026-12-19 12:15 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\nc0cd39124 build: pin Dolphin 49d6cfdc1f with the Metal and Auto resolution fixes\n\nMerged PRs\n- #4062: build: adopt Dolphin 49d6cfdc1f with the Metal and Auto resolution fixes\n\n---\nThese builds are unsigned and intended for sideloa",
+          "buildVersion": "11695",
+          "date": "2026-12-20",
+          "localizedDescription": "🧪 预发布 alpha（2026-12-20）\n\nAlpha Build de6657c\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | de6657c |\n| Built | 2026-12-20 02:38 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\nde6657cb2 build: adopt Dolphin e3e67a4469 for Wii WAD import validation (#4063)\n\nMerged PRs\n- #4063: build: adopt Dolphin e3e67a4469 for Wii WAD import validation\n\n---\nThese builds are unsigned and intended for sideloading via Alt",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798220388,
+          "size": 798310017,
           "minOSVersion": "17.0",
-          "buildNumber": "11694"
+          "buildNumber": "11695"
         }
       ],
       "appPermissions": {
@@ -9012,6 +8987,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.17",
+          "date": "2026-12-20T03:34:23Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.17/ZEENO-1.0.17-unsigned.ipa",
+          "size": 26988506,
+          "localizedDescription": "# ZEENO 1.0.17（Build 24）\n\n## 稳定性与安全改进\n\n- **去掉 93 处 `[unowned self]`**：`ReceiverViewController.swift`（79 处）与 `BMSUIManager.swift`（14 处）全部改为 `[weak self]` 安全捕获，按返回类型分别处理空返回、`nil`、`UIViewController()` 与 `return`，避免页面销毁后回调触发闪退。\n- **网络与钥匙串安全解包**：`ZeehoClient.makeURL` 与 `H5Client.send` 移除 `URLComponents(...)!` 强制解包，改为 `guard let` 安全抛错；`AccessoryIdentityStore.swift` 增加 `CFGetTypeID(value) == SecKeyGetTypeID()` 类型校验。\n- **补齐扫码异常日志**：`WiFiQRScannerViewController.swift` 的 2 处空 `catch {}` 改为写入 `DiagnosticsLog`（`wifi` 分类，记录具体错误描述）。\n- **复用 `DateFormatter`**：`CommunityTask.swift` 与 `Models.swift` 中的函数内重复创建改为",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.16",
           "date": "2026-12-19T14:56:30Z",
           "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.16/ZEENO-1.0.16-unsigned.ipa",
@@ -9025,14 +9008,6 @@
           "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.15/ZEENO-1.0.15-unsigned.ipa",
           "size": 26808473,
           "localizedDescription": "# ZEENO 1.0.15（Build 20）\n\n## 全屏数字仪表 · 32 套主题\n\n- 全屏数字仪表新增 32 套可切换主题：**极核经典 + 31 套 NinebotDash 风格主题**，覆盖运动霓虹、赛道遥测、极简高亮、Moto Sport、超维引擎、流萤 · 萨姆、自由高达 · X10A、钛曜巨盘、极光弦澜、曲速穿梭、全屏地图、战机导航、超跑座舱、脉冲档域等官方与社区作品。\n- 新增 `DashboardThemeCatalog` 主题目录与横向主题选择器，主题切换后即时生效，无需重启投屏；选择会持久保存。\n- 新增大量主题立绘与贴图资源：蓝色大肥鱼、哈吉喵、傲娇大小姐、流萤 · 萨姆、自由高达 · X10A、六星通缉 SIX STARS 等主题的多形态角色素材。\n- 曲速穿梭与极光弦澜在行驶 / 动画状态下按 10Hz 刷新仪表缓存，动画更顺滑。\n\n## 胎压监测接入仪表\n\n- 全屏仪表新增胎压显示：经典仪表顶部信息条增加前 / 后胎压读数，各主题仪表增加胎压条与胎压告警角标。\n- 胎压异常高亮：胎压低于 1.8 bar、高于 3.2 bar，或传感器上报告警时，对应前 / 后轮读数、告警角标与仪表边框变为警示色，并显示「前轮胎压偏低 / 偏高」「后轮胎压偏低 / 偏高」「前后胎压异常」「胎压告警」等提示。\n- AppModel 将官方胎压接口与车辆详情回退数据同",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.14",
-          "date": "2026-12-17T12:05:05Z",
-          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.14/ZEENO-1.0.14-unsigned.ipa",
-          "size": 15711790,
-          "localizedDescription": "# ZEENO 1.0.14\n\n## 全屏仪表\n- 顶部时钟右侧新增环境气温显示（气温 ℃），与左侧 OBD 状态胶囊对称排布；无天气数据时显示 `--`。\n- 全屏数字仪表固定使用纯深色主题底色，不再叠加自定义壁纸，保证读数清晰。\n- 修复无效 SOH = 0 时仍显示 `SOH 0%` 的问题，现自动隐藏。\n\n## 协议与数据\n- 锂电池协议将 `SOH = 0` 视为无效值，不再显示 `SOH 0%`。\n- 电芯最高/最低温度原始值 `0` 也按无效处理，避免显示异常低温。\n\n## 版本\n- 版本号 1.0.14（Build 19）。",
           "minOSVersion": "16.0"
         }
       ]
@@ -9802,29 +9777,13 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.5.0",
-          "date": "2026-12-19T05:29:13Z",
-          "downloadURL": "https://github.com/yehaoge/speedtest-iOS/releases/download/1.5.0/SpeedTest_v1.5.0.ipa",
-          "size": 1967522,
-          "localizedDescription": "SpeedTest v1.5.0\r\n新增 / Added\r\n•  指南针换成苹果风格刻度盘：钴蓝背景、密白色刻度、度数在圈外、东南西北大字、顶部航向白线、0 度红色小三角\r\n•  新增指南针水平仪：盘中间绿色气泡，放平变绿显示「已水平」，带倾斜角度\r\n•  新增日出日落：盘上橙色标记日出日落方向，卡片显示日出、日落时间和昼长，按位置离线计算\r\n•  指南针方向细到十六个方位，如「东北偏东」「东南偏南」\r\n•  英文语言下指南针盘内显示 N、E、S、W\r\n•  新增指南针锁定目标方向：点一下盘锁定，偏离时显示红色扇形、盘边锁定角度和偏离提示，再点一下解除锁定\r\n•  新增点按复制经纬度和位置\r\n•  新增更新页面：发现新版本时显示更新说明，点「更新」直接跳转下载\r\n修复 / Fixed\r\n•  修复 iOS 15 系统二级菜单打开和切换时闪烁、重影的问题\r\n•  修复 iOS 15 系统选择节点按钮边框方形、两边有竖线的问题\r\n•  修复 iOS 15 系统 IP 和手机号码查询页背景变白的问题\r\n•  修复 iOS 26 以上点更新无法跳转链接的问题\r\n•  修复历史记录上传速度和「很稳定」绿色太淡看不清的问题，改为深绿色\r\n•  修复指南针锁定红色扇形画反、整盘变红的问题\r\n•  修复指南针东南西北和外面度数转歪的问题\r\n•  修复指南针角度大数字变化时重影的问题\r\n\r\nSpee",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.4.5",
-          "date": "2026-12-19T03:26:00Z",
-          "downloadURL": "https://github.com/yehaoge/speedtest-iOS/releases/download/1.4.5/SpeedTest_v1.4.5.ipa",
-          "size": 1956315,
-          "localizedDescription": "SpeedTest v1.4.5\r\n新增 / Added\r\n•  指南针改为蓝色单针，指针一直朝上不动，指南针盘跟着转动看方向\r\n•  指南针盘换成纯白极简风格，盘内加入中文八个方向：北、东北、东、东南、南、西南、西、西北\r\n•  新增指南针锁定目标方向：点一下盘锁定，偏离时显示红色扇形、盘边锁定角度和偏离提示，再点一下解除锁定\r\n•  新增点按复制经纬度和位置\r\n修复 / Fixed\r\n•  修复 iOS 15 系统二级菜单打开和切换时闪烁、重影的问题\r\n•  修复 iOS 15 系统选择节点按钮边框方形、两边有竖线的问题\r\n•  修复 iOS 15 系统 IP 和手机号码查询页背景变白的问题\r\n•  修复 iOS 26 以上点更新无法跳转链接的问题\r\n•  修复历史记录上传速度和「很稳定」绿色太淡看不清的问题，改为深绿色\r\n•  修复指南针锁定红色扇形画反、整盘变红的问题\r\n\r\nSpeedTest v1.4.5\r\nAdded\r\n•  Compass now uses a single blue needle fixed pointing up, with the dial rotating to show direction\r\n•  New pure-white minimal compass dial with eight Chinese direction labels i",
-          "minOSVersion": "15.0"
-        },
-        {
           "version": "1.4.2",
-          "date": "2026-12-19T00:05:54Z",
+          "buildVersion": "16",
+          "date": "2026-12-19T00:00:00Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
           "downloadURL": "https://github.com/yehaoge/speedtest-iOS/releases/download/1.4.2/SpeedTest_v1.4.2.ipa",
           "size": 1934208,
-          "localizedDescription": "SpeedTest v1.4.2\r\n修复 / Fixed\r\n•  修复 iOS 15 系统二级菜单打开和切换时闪烁、重影的问题\r\n\r\nSpeedTest v1.4.2\r\nFixed\r\n•  Fixed the node menu flickering and ghosting when opening and switching levels on iOS 15",
           "minOSVersion": "15.0",
-          "buildVersion": "16",
           "buildNumber": "16"
         }
       ]
@@ -9936,28 +9895,14 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.0.1",
-          "date": "2026-12-20T02:26:55Z",
-          "downloadURL": "https://github.com/levi19831005/qldock-ios/releases/download/v1.0.1/QLDock.ipa",
-          "size": 1179608,
-          "localizedDescription": "本次修复：\n\n- 切换主题不再跳回仪表盘，停留在系统设置；自定义颜色主题后可正常切回白色/黑色/跟随系统\n- 底部标签图标与「我的」里的仪表盘图标跟随主题色着色\n- 「我的」宫格：配置文件 → 字体大小；设置卡保留 系统设置 / 关于软件\n- 依赖管理：按旧客户端复刻（NodeJS/Python3/Linux 分段、搜索、编辑模式批量重装/删除、右上 + 新增依赖、滑动操作）\n- 任务日志：按目录树展开（目录 → 日志文件），详情改用 api/logs/detail?path=目录&file=文件，修复 EISDIR\n- 我的：头像可点击从相册上传，昵称可修改",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.0",
-          "date": "2026-12-20T02:03:00Z",
-          "downloadURL": "https://github.com/levi19831005/qldock-ios/releases/download/v1.0.0/QLDock.ipa",
-          "size": 1179608,
-          "localizedDescription": "本次更新：\n\n- 应用图标换成「青龙淡绿玻璃」，版本号 1.0\n- 定时任务 / 环境变量 / 配置文件 三个标签页按旧客户端截图 1:1 复刻（#F1F1F1 顶栏、居中搜索框、分段筛选 全部/运行中/未使用/已禁用、编辑模式批量操作、行内状态标签）\n- 修复任务运行时不显示「运行中」：status=0 判定为运行中，运行期间每 3 秒自动刷新\n- 我的：新增 字体大小、系统设置、关于软件\n- 系统设置：白色主题 / 黑色主题 / 跟随系统 / 自定义颜色主题 + 退出登录 + 退出登录并清空本地数据\n- 字体大小：0.6~1.4 滑块，全应用生效\n- 关于软件：版本 1.0，原应用信息移入此页",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.0.1",
-          "date": "2026-12-19T13:48:39Z",
-          "downloadURL": "https://github.com/levi19831005/qldock-ios/releases/download/v3.0.1/QLDock.ipa",
-          "size": 1179608,
-          "localizedDescription": "脚本管理页改进：\n\n- 去掉行尾重复的箭头（只保留系统指示器）\n- 右上角 + 改为菜单：新建空白脚本 / 从本地文件导入 / 从网络地址导入 / 新建文件夹\n- 本地文件导入走面板 api/scripts（文本走 content，二进制走 multipart 上传）\n- 网络导入：输入远程地址下载后保存到当前目录\n- 新建文件夹：面板 api/scripts 的 directory 字段",
-          "minOSVersion": "15.0"
+          "version": "1.0",
+          "date": "2026-12-20T02:55:13Z",
+          "downloadURL": "https://github.com/levi19831005/qldock-ios/releases/download/1.0/QLDock.ipa",
+          "size": 1186058,
+          "localizedDescription": "一、登录 / 多服务器\r\n面板地址 + 账号 + 密码登录，支持 http/https 与自签证书\r\n两步验证：账号开启 2FA 时自动提示输入 6 位动态码（PUT api/user/two-factor/login）\r\n记住密码（存系统钥匙串），可选不记住\r\n已保存的服务器列表：一键切换、删除；「我的 → 多账号设置」里也能切换、添加服务器\r\n令牌过期自动回到登录页；启动时自动校验令牌\r\n二、底部五个标签\r\n仪表盘 / 定时任务 / 环境变量 / 配置文件 / 我的（图标与旧客户端一致，颜色跟随主题）\r\n\r\n三、仪表盘\r\n今日概况：任务总数、已启用、已禁用、今日运行、今日成功、今日失败、成功率、平均耗时\r\n近 7 日趋势（成功 / 失败条形图）\r\n运行中任务列表\r\n耗时排行、次数排行、标签统计\r\n系统资源（CPU、内存、负载、运行时长等）\r\n右上刷新按钮 + 下拉刷新\r\n旧面板无 api/dashboard/* 时自动回退为任务统计\r\n四、定时任务\r\n分段筛选：全部 / 运行中 / 未使用 / 已禁用\r\n搜索（名称、命令、定时规则）\r\n任务行：名称、运行中/已禁用标签、上次运行时间、cron 规则、命令；置顶行灰底\r\n状态标签「运行中」实时显示：运行期间每 3 秒自动轮询，回到前台也会刷新\r\n右滑：删除 / 启用禁用 / 置顶取消置顶 / 编辑\r\n左滑：运行或停止 / 查看日志",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
         }
       ]
     }
