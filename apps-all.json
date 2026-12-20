@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，250 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，265 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -309,6 +309,28 @@
           "size": 15217032,
           "localizedDescription": "Aloha 1.0.142 正式版。资产：Aloha-1.0.142.ipa；Aloha-1.0.142.gnoixplugin.zip。",
           "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
+      "name": "AltBridge",
+      "bundleIdentifier": "app.altbridge.client",
+      "developerName": "iLuxb",
+      "subtitle": "发行转应用源工具",
+      "localizedDescription": "把 GitHub Release 自动转成 AltStore/SideStore 应用源的 iOS 管理客户端，需配合自建 Docker 服务端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/iLuxb.png?size=256",
+      "tintColor": "#4732BD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.7",
+          "date": "2026-12-19T13:54:08Z",
+          "downloadURL": "https://github.com/iLuxb/AltBridge/releases/download/ios-v1.3.7/AltBridge.ipa",
+          "size": 1403415,
+          "localizedDescription": "## 修复\n- 首页标签胶囊不再被拉成超宽\n- 添加/删除源或仓库后，首页自动刷新并重建标签\n\n附件 `AltBridge.ipa`，需自签安装（SideStore / AltStore / Gnoix）。",
+          "minOSVersion": "16.0",
           "buildVersion": "1",
           "buildNumber": "1"
         }
@@ -1035,6 +1057,44 @@
       ]
     },
     {
+      "name": "AutoSign Store",
+      "bundleIdentifier": "local.autosign.store",
+      "developerName": "tignioj",
+      "subtitle": "配合 Mac 自动续签",
+      "localizedDescription": "原生 iOS 客户端，配合局域网内 Mac 上的 AutoSign 安装、更新与续签应用，可管理应用源。需自备 Mac，未签名 IPA。",
+      "iconURL": "https://github.com/tignioj.png?size=256",
+      "tintColor": "#3292D2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-20T01:33:06Z",
+          "downloadURL": "https://github.com/tignioj/auto-sign-store/releases/download/v1.6.0/AutoSignStore.ipa",
+          "size": 575960,
+          "localizedDescription": "**Full Changelog**: https://github.com/tignioj/auto-sign-store/compare/v1.5.1...v1.6.0",
+          "minOSVersion": "17.0",
+          "buildVersion": "14",
+          "buildNumber": "14"
+        },
+        {
+          "version": "1.5.1",
+          "date": "2026-12-01T15:53:24Z",
+          "downloadURL": "https://github.com/tignioj/auto-sign-store/releases/download/v1.5.1/AutoSignStore.ipa",
+          "size": 563600,
+          "localizedDescription": "配合 Mac AutoSign 1.14.0，在 iPhone 或 iPad 的“活动”和“我的应用”中可以查看应用源 IPA 的下载进度。\n\n- 下载时显示已接收的数据量。总大小已知时，同时显示百分比和进度条。\n- 单个应用的任务会显示下载、校验、签名等当前阶段，避免整段下载都停在 0/1。与 Mac 断开连接时，“活动”会说明当前显示的是上次同步的状态。\n- 仍可连接旧版 Mac，并查看它提供的任务状态。\n\n支持 iOS / iPadOS 17 及更高版本。下载 AutoSignStore.ipa 后可使用 Mac AutoSign 签名安装。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-11-27T15:18:09Z",
+          "downloadURL": "https://github.com/tignioj/auto-sign-store/releases/download/v1.5.0/AutoSignStore.ipa",
+          "size": 579607,
+          "localizedDescription": "在 iPhone 或 iPad 的「我的应用」中选择目标设备，点「从“文件”选择 IPA」即可上传本地安装包。Mac 会检查 IPA，使用已配置的签名身份安装。安装进度和结果显示在「活动」中。\n\n- 需要 Mac AutoSign 1.13.0 或更高版本，单个 IPA 最大 4 GiB。\n- 已在 iPhone 18 Pro Max（iOS 27.2.1）上通过系统「文件」选包、上传、签名和覆盖安装验证，安装后读回为 1.5.0（构建 12）。\n- 发布的 AutoSignStore.ipa 与本次真机从「文件」选择的原始 IPA 具有相同的 SHA-256。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "AvPlay",
       "bundleIdentifier": "com.javdb.avplay2",
       "developerName": "anonymousjav",
@@ -1391,6 +1451,44 @@
           "size": 5851323,
           "localizedDescription": "<div align=\"center\">\n\n### [![Download the IPA](https://img.shields.io/badge/Download_Blazify_0.4.0-FFA726?style=for-the-badge&logoColor=1A0E00&logo=apple)](https://github.com/rajendra7169/blazify-ios/releases/download/v0.4.0/Blazify.ipa)\n\n**One file, one click.** Unsigned: you sign it yourself with a free Apple ID\nusing SideStore, AltStore or Sideloadly. iPhone, iOS 17 or newer.\n\n</div>\n\n---\n\n## New features\n- **Speed and pitch in the player's ⋯ menu:** the speed slider, quick picks from 0.75× to 2× and Keep pitch, without leaving the song for Settings\n- **Offline, the greeting card plays what",
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Bluebox",
+      "bundleIdentifier": "app.bluebox.Bluebox",
+      "developerName": "BCYAYAY14",
+      "subtitle": "开源影音播放器",
+      "localizedDescription": "免费开源影音应用（beta）：支持 Stremio 插件、种子、debrid、Jellyfin、Emby、Plex 与本地文件。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/BCYAYAY14.png?size=256",
+      "tintColor": "#2C8FBE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-20T00:25:06Z",
+          "downloadURL": "https://github.com/BCYAYAY14/bluebox/releases/download/ipa-1.4.0/Bluebox-1.4.0.ipa",
+          "size": 44364527,
+          "localizedDescription": "### Home and discovery\n- Drag rows in Edit Home to reorder them on iPhone, iPad and Mac.\n- Dismiss Finish Setup once and the reminder stays out of Home and the profile menu.\n- Pin lists from Trakt and MDBList, tune your recommendations, pick something at random and check upcoming releases on the calendar.\n- Choose poster ratings, import a Letterboxd history and browse the add-on directory or import add-ons from Stremio.\n\n### Live TV, add-ons and watch parties\n- Browse channels and sports from compatible live add-ons, switch feeds and jump back to the live edge.\n- Add a Nuvio repository and cho",
+          "minOSVersion": "18.0",
+          "buildVersion": "33",
+          "buildNumber": "33"
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-12-11T07:54:45Z",
+          "downloadURL": "https://github.com/BCYAYAY14/bluebox/releases/download/ipa-1.3.2/Bluebox-1.3.2.ipa",
+          "size": 41741932,
+          "localizedDescription": "### Wrapped\n- Your year in Bluebox as a story from 1 December: your hours, top shows and film, the actor you saw most, your genre, months, time of day and longest binge, with a slide that names your kind of watcher.\n- Guess your hours and your top show before you find out, with confetti on the big moments and haptics and sounds on iPhone.\n- The year is drawn as a bloom that travels between slides, and the last slide is a card to share as a picture, in Poster, Ticket or Bloom style.\n- Everything is worked out on the device, and How This Is Worked Out says how; Wrapped can be switched off per pr",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-12-10T14:40:17Z",
+          "downloadURL": "https://github.com/BCYAYAY14/bluebox/releases/download/ipa-1.3.1/Bluebox-1.3.1.ipa",
+          "size": 40450660,
+          "localizedDescription": "### Apple TV (beta)\n- A first Apple TV app, to sideload with Sideloadly or atvloadly: it's a beta and hasn't been tried on a real Apple TV yet, only on Apple's tvOS simulator.\n- Tabs run along the top, title pages open on a full-screen picture with Resume ready, and Settings shows a large icon for the section you're on.\n- Media servers and add-ons come over from the iPhone with Send Sources from iPhone, since the TV has no files to open.\n- If tvOS clears the TV's storage, Bluebox gets your library back from your account or Trakt, without emptying your Trakt watchlist.\n- The Top Shelf shows Con",
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -2426,6 +2524,26 @@
       ]
     },
     {
+      "name": "EasyTier",
+      "bundleIdentifier": "cn.easytier",
+      "developerName": "GrassGuo2018",
+      "subtitle": "组网客户端低系统版",
+      "localizedDescription": "EasyTier iOS 客户端 iOS 15.5 适配构建版（第三方自动构建），虚拟组网。作者标注为 TrollStore 未签名包，普通签名安装可能受限。",
+      "iconURL": "https://github.com/GrassGuo2018.png?size=256",
+      "tintColor": "#328ABD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "15.5",
+          "date": "2026-12-19T16:25:50Z",
+          "downloadURL": "https://github.com/GrassGuo2018/easytier-ios-15.5/releases/download/build-latest/EasyTier-iOS15.5-unsigned.ipa",
+          "size": 27620243,
+          "localizedDescription": "ad-hoc signed, arm64, minimum iOS 15.5, for TrollStore",
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "EeveeSpotify",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "EeveeSpotify 社区",
@@ -2790,6 +2908,44 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "FlyEQ",
+      "bundleIdentifier": "io.github.janhurn9400.FlyEQ",
+      "developerName": "janhurn9400",
+      "subtitle": "耳机均衡器控制",
+      "localizedDescription": "Airoha AB157x 芯片耳机伴侣：电量、降噪模式与真均衡器调节。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/janhurn9400.png?size=256",
+      "tintColor": "#D52E2E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.17",
+          "date": "2026-12-20T01:10:05Z",
+          "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.17/FlyEQ-0.9.17.ipa",
+          "size": 7816996,
+          "localizedDescription": "## FlyEQ 0.9.17\n\n**BES2600 earbuds: read test (experimental)**\n\nSome AirPods-style clones use a Bestechnic BES2600 chip (for example the \"Pro 3 V6 TB\" line with the HBluetooth app) instead of an Airoha chip. FlyEQ can't control them yet, but it now recognises them and offers a read-only test in the unknown-earbuds report, on iPhone and Mac. The test asks the earbuds for battery, noise mode and EQ over Bluetooth and shows the raw answers; it writes nothing and changes nothing. If you have such earbuds, running it and sending the report helps work out whether they can be supported.\n\nNothing chan",
+          "minOSVersion": "18.0",
+          "buildVersion": "48",
+          "buildNumber": "48"
+        },
+        {
+          "version": "0.9.16",
+          "date": "2026-12-19T01:11:59Z",
+          "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.16/FlyEQ-0.9.16.ipa",
+          "size": 7772232,
+          "localizedDescription": "- **Device profiles (iPhone, Mac, Android):** every pair of earbuds gets its own profile with its own EQs, Personal Tuning, factory tunings, model choice and battery history. Known earbuds open their profile by themselves when they connect; new ones are recognised (\"Pro 2 V5.3 TB recognised · Add\"). Switch, rename or delete profiles from the menu on the earbuds' name, and edit another pair's EQs while it is not connected – nothing is sent to the connected earbuds then.\n- **Two identical pairs stay apart** (say one for the gym, one for home): earbuds are told apart by their device id (on Androi",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.9.15",
+          "date": "2026-12-17T08:24:14Z",
+          "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.15/FlyEQ-0.9.15.ipa",
+          "size": 7593462,
+          "localizedDescription": "- **Show setup again:** Settings › Info now opens the first-launch setup with its wave intro on iPhone and Android, without resetting anything (the Mac has it in the menu).",
+          "minOSVersion": "18.0"
+        }
+      ]
     },
     {
       "name": "FullGram",
@@ -5439,6 +5595,28 @@
       ]
     },
     {
+      "name": "noise",
+      "bundleIdentifier": "com.nails808.noise",
+      "developerName": "nails808",
+      "subtitle": "音乐采样素材管理",
+      "localizedDescription": "开源离线采样素材管理器：记录素材来源与授权、用量追踪、重复检测与批量处理，数据只在本机。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/nails808.png?size=256",
+      "tintColor": "#CF8C2F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20T01:06:38Z",
+          "downloadURL": "https://github.com/nails808/noise-ios/releases/download/v1.0.0/noise-ios-unsigned.ipa",
+          "size": 10726481,
+          "localizedDescription": "Free, open-source (GPL-3.0) iOS sample manager. The IPA is UNSIGNED and noise is not on the App Store: sideload it by signing with your own Apple ID using SideStore (recommended), AltStore Classic or Sideloadly — see the README for steps, the free Apple ID 7-day/3-app limits, Developer Mode and trust-certificate steps. Also free on Gumroad: https://djdd.gumroad.com/l/noise-ios · Android edition: https://github.com/nails808/noise-android · Desktop Windows/Mac/Linux edition is a separate paid product: https://djdd.gumroad.com/l/noise-windows",
+          "minOSVersion": "13.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "NusaNX",
       "bundleIdentifier": "com.nusanx.studio",
       "developerName": "optimalabsistem",
@@ -5631,6 +5809,42 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/images/session.webp"
+      ]
+    },
+    {
+      "name": "OpenCode",
+      "bundleIdentifier": "ai.opencode.mobilecode",
+      "developerName": "sumitansu",
+      "subtitle": "OpenCode iOS 客户端",
+      "localizedDescription": "OpenCode 原生 SwiftUI iOS 客户端（第三方自动构建发行版）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/sumitansu.png?size=256",
+      "tintColor": "#CB3D7F",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "0.575.6",
+          "date": "2026-12-19T22:24:28Z",
+          "downloadURL": "https://github.com/sumitansu/opencode-mobile/releases/download/v0.575.6-fcac2de/OpenCode-0.575.6-fcac2de.ipa",
+          "size": 31719970,
+          "localizedDescription": "Unsigned IPA built from `fcac2de04c7734088a7e81dd026a1ac187fc18f8` (version 0.575.6) on 2026-12-19.\n\nDownload `OpenCode.ipa` and sideload it with AltStore, SideStore, or TrollStore. It is not signed for TestFlight or the App Store.",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.575.5",
+          "date": "2026-12-19T21:50:44Z",
+          "downloadURL": "https://github.com/sumitansu/opencode-mobile/releases/download/v0.575.5-821b59b/OpenCode-0.575.5-821b59b.ipa",
+          "size": 31719833,
+          "localizedDescription": "Unsigned IPA built from `821b59b6e751777a17686b1b5c34443954242c6b` (version 0.575.5) on 2026-12-19.\n\nDownload `OpenCode.ipa` and sideload it with AltStore, SideStore, or TrollStore. It is not signed for TestFlight or the App Store.",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.575.2",
+          "date": "2026-12-19T20:39:15Z",
+          "downloadURL": "https://github.com/sumitansu/opencode-mobile/releases/download/v0.575.2-a509dd6/OpenCode-0.575.2-a509dd6.ipa",
+          "size": 31717564,
+          "localizedDescription": "Unsigned IPA built from `a509dd65b80ade519946591f05819069a4ca2c6a` (version 0.575.2) on 2026-12-19.\n\nDownload `OpenCode.ipa` and sideload it with AltStore, SideStore, or TrollStore. It is not signed for TestFlight or the App Store.",
+          "minOSVersion": "17.0"
+        }
       ]
     },
     {
@@ -6561,6 +6775,28 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc3.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc4.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc5.webp"
+      ]
+    },
+    {
+      "name": "Radar",
+      "bundleIdentifier": "com.releaseradar.ios",
+      "developerName": "zrtnb6",
+      "subtitle": "GitHub 发行更新雷达",
+      "localizedDescription": "盯 GitHub 仓库发行更新并推送通知，可直接下载 IPA 资产方便侧载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zrtnb6.png?size=256",
+      "tintColor": "#BD226B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-21T05:14:42Z",
+          "downloadURL": "https://github.com/zrtnb6/Radar-ios/releases/download/v1.0.0/Radar-ios-1.0.0-unsigned.ipa",
+          "size": 668320,
+          "localizedDescription": "原生 iOS 版 Radar，随手盯 GitHub 仓库的 Release，IPA 直接下。\n\n**桌面版**\n\n- [Radar（macOS）](https://github.com/zrtnb6/Radar) — 菜单栏监控，DMG 分发\n\n**这一版做了什么**\n\n- 附件识别从 DMG 换成 IPA：按扩展名判定、大小写不敏感、不信任 Content-Type；IPA 置顶并绿色高亮，默认只显示 IPA\n- 后台刷新走 `BGAppRefreshTask`，前台 5 分钟轻量检查，回前台补查\n- 下载走 background URLSession，落盘 `Documents/Downloads`，在「文件」App 里可直接分享给 AltStore / Sideloadly\n- 本地通知 + 图标角标 + 点按深链（`radar://repo/owner/name`）\n- iPhone 单列，iPad 与横屏自动切分栏\n\n**安装**\n\n未签名 IPA，自行侧载重签（AltStore / Sideloadly / TrollStore）。证书到期需重装。\n\n- 架构：`arm64`\n- 最低系统：iOS 17.0\n- 体积：653 KB（668,320 字节）\n- Bundle ID：`com.releaseradar.ios`\n\n**已知限制**\n\n后台下载会话依赖系统守护",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
       ]
     },
     {
@@ -7610,6 +7846,28 @@
       ]
     },
     {
+      "name": "SZcloud",
+      "bundleIdentifier": "com.szafx.bdfast",
+      "developerName": "szafx",
+      "subtitle": "百度网盘快下客户端",
+      "localizedDescription": "百度网盘快下 iOS 版（第三方构建）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/szafx.png?size=256",
+      "tintColor": "#2EA7B2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.17",
+          "buildVersion": "22",
+          "date": "2026-12-18T00:00:00Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/szafx/szcloud-ios/releases/download/latest-ipa/szcloud-ios.ipa",
+          "size": 57383070,
+          "minOSVersion": "16.0",
+          "buildNumber": "22"
+        }
+      ]
+    },
+    {
       "name": "TailRemote",
       "bundleIdentifier": "com.roysion.tailremote",
       "developerName": "roysion",
@@ -8554,6 +8812,44 @@
       ]
     },
     {
+      "name": "WyGram",
+      "bundleIdentifier": "xyz.nextalone.nagram",
+      "developerName": "Wyatt323",
+      "subtitle": "Telegram 增强客户端",
+      "localizedDescription": "基于 Nagram/Telegram 源码的第三方增强版：幽灵模式、消息与照片保留、复读、转发分享等，面向中文用户。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Wyatt323.png?size=256",
+      "tintColor": "#309BC9",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.19",
+          "date": "2026-12-20T02:30:52Z",
+          "downloadURL": "https://github.com/Wyatt323/WyGram/releases/download/v1.1.19-b41/WyGram.1.1.19.ipa",
+          "size": 89216592,
+          "localizedDescription": "WyGram 1.1.19（构建 41）新增「清除格式」和频道 Star 表情回应设置。\n\n- 在聊天输入框中选中文字，打开「格式」选择「清除格式」。保留文字和自定义表情。在旧输入框里只清除引用中间的一段文字样式，也不会额外换行。可在「设置 → WyGram → 消息 → 选中文字菜单」中把它放到一级菜单，也可在「文字样式工具栏」中调整位置。\n- Telegram Premium 用户可在「设置 → WyGram → 消息」中开启「隐藏频道发送 Star 表情回应」或「发送 Star 表情回应前确认」。两个开关默认关闭。\n- 保留上一版群通话「仅在本机调音」、固定徽标、图标和其他 WyGram 功能，沿用 Nagram 原版应用标识及六个扩展。\n\n设置和文字处理通过隔离测试验证，未进行真实付费回应。普通消息推送逻辑未改，之前反馈的通知延迟仍待真机核实。\n\nIPA 供自行签名安装，覆盖安装请沿用原签名信息。源码归档的依赖按 `.gitmodules` 和源码清单所列提交获取。\n\n\n完整源码提交 `0a4cd9658a4ed8463ad536619e252e0b5b2630ff`。\n\n[查看源码](https://github.com/Wyatt323/WyGram/tree/0a4cd9658a4ed8463ad536619e252e0b5b2630ff)",
+          "minOSVersion": "15.0",
+          "buildVersion": "41",
+          "buildNumber": "41"
+        },
+        {
+          "version": "1.1.18",
+          "date": "2026-12-20T01:08:41Z",
+          "downloadURL": "https://github.com/Wyatt323/WyGram/releases/download/v1.1.18-b40/WyGram.1.1.18.ipa",
+          "size": 89193956,
+          "localizedDescription": "WyGram 1.1.18（构建 40）新增群通话「仅在本机调音」，默认开启。\n\n- 在普通群通话的「更多」菜单中查看或切换该模式。开启时，在成员菜单里调整音量或静音只改变你听到的声音。\n- 选择「恢复跟随」，即可取消对这名成员的本机调整，重新跟随通话音量。切换模式或重新加入通话也会清除临时调整。\n- 修复成员菜单首次打开时滑块不显示音量百分比的问题。\n- 关闭本机模式后，菜单会提示调整是否上报 Telegram，或是否可能影响其他成员。直播、RTMP、会议和未开始的预约通话不显示此开关。\n\n保留 WyGram 既有功能和固定品牌，沿用 Nagram 原版应用标识及六个扩展。音量逻辑和菜单使用模拟数据验证，真实群通话听感待实测。本次没有修改普通消息推送，之前反馈的通知延迟仍待真机核实。\n\nIPA 供自行签名安装，覆盖安装请沿用原签名信息。源码归档的依赖按 `.gitmodules` 和源码清单所列提交获取。\n\n\n完整源码提交 `5ceacf6c0c3b200ca089ce032e60a0255aa4d8e2`。\n\n[查看源码](https://github.com/Wyatt323/WyGram/tree/5ceacf6c0c3b200ca089ce032e60a0255aa4d8e2)",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.17",
+          "date": "2026-12-16T01:29:02Z",
+          "downloadURL": "https://github.com/Wyatt323/WyGram/releases/download/v1.1.17-b39/WyGram.1.1.17.ipa",
+          "size": 89188560,
+          "localizedDescription": "WyGram 1.1.17（构建 39）同步 Nagram 的全屏媒体状态栏修复。\n\n- 打开图片或视频时，由当前界面控制系统状态栏的显示和隐藏。\n- 调整全屏预览、弹窗和其他覆盖界面之间的显示顺序，减少切换控件时状态栏残留或未恢复的问题。\n\n保留 WyGram 固定徽标和既有功能，沿用 Nagram 原版应用标识及六个扩展。此次更新没有改动消息推送，之前反馈的通知延迟仍待真机核实。\n\nIPA 供自行签名安装，覆盖安装请沿用原签名信息。源码归档的依赖按 `.gitmodules` 和源码清单所列提交获取。\n\n\n完整源码提交 `a80db5aeadc47f79e99868d143a032b83b62faad`。\n\n[查看源码](https://github.com/Wyatt323/WyGram/tree/a80db5aeadc47f79e99868d143a032b83b62faad)",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "XMGO",
       "bundleIdentifier": "com.xmgo.player",
       "developerName": "juzinailao",
@@ -8694,14 +8990,14 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "9.49.2",
-          "buildVersion": "9.49.2",
-          "date": "2026-12-07T10:35:00Z",
-          "localizedDescription": "YouTube Music 9.49.2 + YTMusicUltimate 2.4.1，第三方编译版。",
-          "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.49.2_2.4.1.ipa",
-          "size": 108787405,
+          "version": "9.50.2",
+          "buildVersion": "9.50.2",
+          "date": "2026-12-20T00:00:00Z",
+          "localizedDescription": "YouTube Music 9.50.2 + YTMusicUltimate 2.4.1，第三方编译版。",
+          "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.50.2_2.4.1.ipa",
+          "size": 109153784,
           "minOSVersion": "17.0",
-          "buildNumber": "9.49.2"
+          "buildNumber": "9.50.2"
         }
       ]
     },
@@ -8900,6 +9196,66 @@
       ]
     },
     {
+      "name": "互传 HooTransfer",
+      "bundleIdentifier": "ci.xyz.eee.transfer",
+      "developerName": "viggcx",
+      "subtitle": "自建仓库文件互传",
+      "localizedDescription": "自建仓库互传工具：在 iOS、Android 与 Windows 之间互传 IPA/APK/EXE 等文件。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/viggcx.png?size=256",
+      "tintColor": "#31BEAB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T00:00:00Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/viggcx/zijian-cangku/releases/download/build-1/HooTransfer.ipa",
+          "size": 819620,
+          "minOSVersion": "15.0",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
+      "name": "仪表投屏 DashCast",
+      "bundleIdentifier": "local.tds.carkit",
+      "developerName": "shaoqilan",
+      "subtitle": "豪爵仪表投屏",
+      "localizedDescription": "面向豪爵兼容仪表的 iPhone CarPlay 投屏实验项目，支持亿连协议与按键学习。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/shaoqilan.png?size=256",
+      "tintColor": "#A323BC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-14T03:07:55Z",
+          "downloadURL": "https://github.com/shaoqilan/DashCast.Haojue/releases/download/v1.0.5-build138/DashCast-Haojue.ipa",
+          "size": 3789781,
+          "localizedDescription": "## 更新内容\n- 副屏主题新增日期、星期、GPS 精度、纵向与横向 G 值、转向角速度和理论倾角。\n- 新增手机运动数据源，支持读取姿态、重力、去重力加速度和角速度。\n- 支持压弯零点校准及左右峰值记录。停车扶正后，长按正在投屏且声明 motion 的主题，选择「校准压弯零点」。\n\n## 安装说明\n此 IPA 未签名，不含 CarPlay 配对证书和私钥，需自行配置并签名。倾角与 G 值仅供参考。\n\n[主题接口说明](https://github.com/shaoqilan/DashCast.Haojue/blob/v1.0.5-build138/docs/THEME_ENGINE.md)",
+          "minOSVersion": "16.4",
+          "buildVersion": "138",
+          "buildNumber": "138"
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-12-10T07:44:45Z",
+          "downloadURL": "https://github.com/shaoqilan/DashCast.Haojue/releases/download/v1.0.4-build134/DashCast-Haojue.ipa",
+          "size": 3717847,
+          "localizedDescription": "## 更新内容\n\n- 主题脚本统一使用 `render(context)`、`onStart(context)` 和 `onAction(context)`。\n- 蓝牙按键和音频按键支持绑定主题自定义操作。主题通过自己的状态管理页码、计数和显示内容。\n- 主题可以申请发送 CarPlay 指令、启动 CarPlay 和停止 CarPlay 的权限。新增 CarPlay 已连接时启动主题自动打开地图的示例。\n- 新增 `frame.timeSinceAction`，用于从最近一次自定义操作开始计时。旧主题使用 `pageStep`、`state.setPage`、旧事件页码或 `frame.pageTime` 时，请按主题文档迁移。\n\n## 下载\n\n附件为 GitHub Actions 生成的未签名 IPA。安装前需要完成 iOS 签名，CarPlay 配对认证需自行配置。可用附带的 SHA-256 文件校验下载。\n\n[主题接口说明](https://github.com/shaoqilan/DashCast.Haojue/blob/45d6e7e53179cefe44ba36879be733a923a46d9c/docs/THEME_ENGINE.md) · [构建记录](https://github.com/shaoqilan/DashCast.Haojue/actions/ru",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-04T07:24:19Z",
+          "downloadURL": "https://github.com/shaoqilan/DashCast.Haojue/releases/download/v1.0.1-build94/DashCast-Haojue.ipa",
+          "size": 3227520,
+          "localizedDescription": "## 1.0.1 · 构建 94\n\n- 修复快捷指令误用已失效的仪表连接。\n- 优化按键监听受音频中断后的静音保活恢复。\n\n此 IPA 为未签名原包，不包含认证证书、私钥或签名配置。\n\n[GitHub Actions](https://github.com/shaoqilan/DashCast.Haojue/actions/runs/47285577162) · 提交 `f54bcc0`\n\nSHA-256 `ff576d2a1e585c8d46aae8fa2d1bd1f1b6ba5051b4e74c47461ad2f90be0af58`",
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "再漫画X",
       "bundleIdentifier": "io.github.funkeyyou.zaix",
       "developerName": "funkeyyou",
@@ -8948,6 +9304,36 @@
           "minOSVersion": "17.0",
           "buildVersion": "1",
           "buildNumber": "1"
+        }
+      ]
+    },
+    {
+      "name": "听屿 TingYu",
+      "bundleIdentifier": "com.minis.tingshu",
+      "developerName": "lllllpb",
+      "subtitle": "自托管有声书播放",
+      "localizedDescription": "自托管有声书库原生播放器：支持夸克网盘、WebDAV 与本地文件夹。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/lllllpb.png?size=256",
+      "tintColor": "#3BC02A",
+      "category": "books",
+      "versions": [
+        {
+          "version": "4.0.1",
+          "date": "2026-12-19T15:41:00Z",
+          "downloadURL": "https://github.com/lllllpb/tingyu-ios/releases/download/v4.0.1/TingYu-4.0.1-unsigned.ipa",
+          "size": 17785148,
+          "localizedDescription": "# 听屿 4.0.1 · 大体积音频播放与切集稳定性修复\n\n基于 `cc33794` 构建的全新未签名真机安装包，修复夸克网盘大体积音频（>50 MiB）起播报错与切集失败原地重播问题。\n\n## 安装包\n\n- **文件**：`TingYu-4.0.1-unsigned.ipa`（未签名，需自签；iOS 16.0+，thin arm64）\n- **版本**：`4.0.1 (Build 2)`\n- **大小**：`17,785,148` bytes（约 17.0 MiB）\n- **SHA256**：`770574e4ebaf7b13b516d05b76e5d8b5dc569499286f3d65697d007a8862da6c`\n- **Bundle ID**：`com.minis.tingshu` — 与 4.0.0 及旧版「听书」保持一致，用同一签名证书可直接覆盖安装，书架、来源、进度、书签与自定义封面完整保留\n- **自签工具**：AltStore / SideStore / 爱思助手 / 轻松签 / Sideloadly 等\n\n## 本版更新（4.0.1）\n\n- **夸克 >50 MiB 大文件起播修复**：`/file/download` 直链解析与直链请求头切换为 PC 客户端 UA（`quark-cloud-drive/2.5.20`），绕过移动 UA 在约 50 MiB",
+          "minOSVersion": "16.0",
+          "buildVersion": "2",
+          "buildNumber": "2"
+        },
+        {
+          "version": "4.0.0",
+          "date": "2026-12-19T08:17:12Z",
+          "downloadURL": "https://github.com/lllllpb/tingyu-ios/releases/download/v4.0.0/TingYu-4.0.0-unsigned.ipa",
+          "size": 17785150,
+          "localizedDescription": "# 听屿 4.0.0 · 把万卷书，收进一座私人小岛\n\n「听书」更名为 **听屿**，启用全新图标（耳机环抱书页小岛），并带上最新体验与性能修复。\n\n## 安装包\n\n- **文件**：`TingYu-4.0.0-unsigned.ipa`（未签名，需自签；iOS 16.0+，arm64）\n- **大小**：17,785,150 bytes\n- **SHA256**：`e5ce5fc841fdfc5afcb2bb3a15643b9ad6f372a8667b69bfbae1df1af03fdf8b`\n- **Bundle ID**：`com.minis.tingshu`（4.0.0 / Build 1）— 与旧版「听书」一致，使用同一签名证书可直接覆盖安装并保留数据\n- 自签工具：AltStore / SideStore / 爱思助手 / 轻松签 等\n\n## 本版更新\n\n- **全新名称与图标**：显示名「听屿」，新 App 图标（耳机环抱展开的书页小岛 + 声波水纹）；锁屏 / 迷你条 / 诊断等品牌兜底文案统一\n- **大文件播放修复**：夸克 `/file/download` 改用 PC 客户端身份取直链，绕过移动 UA 在约 50 MiB 以上音频返回 `23018 download file size limit` 的门槛（第一集可播、第二集报错）；切集解析失败时会摘除旧播放",
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -9444,6 +9830,28 @@
       ]
     },
     {
+      "name": "设备信息",
+      "bundleIdentifier": "com.shebeixinxi.deviceinfo",
+      "developerName": "19298833690-ai",
+      "subtitle": "设备信息查看工具",
+      "localizedDescription": "查看 IDFA、IDFV、硬件、屏幕、电池与网络等设备信息。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/19298833690-ai.png?size=256",
+      "tintColor": "#C534B9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-18T13:47:42Z",
+          "downloadURL": "https://github.com/19298833690-ai/shebeixinxi/releases/download/v1.0.0-build.14/DeviceInfo-1.0.0-unsigned.ipa",
+          "size": 73200,
+          "localizedDescription": "## 设备信息（shebeixinxi）未签名 IPA\n\n- 适用：arm64 iPhone / iPad，iOS 15.0 及以上\n- 未签名包：下载后使用 **全能签 / 轻松签** 等工具自签安装\n- 首次打开后，在「广告与追踪标识」卡片点击「请求 IDFA 授权」才可读取真实 IDFA\n- 由 GitHub Actions（ubuntu-22.04）自动构建（run #14）",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "豆瓣",
       "bundleIdentifier": "com.douban.frodo.dddd",
       "developerName": "TouchFriend",
@@ -9514,6 +9922,42 @@
           "size": 8147580,
           "localizedDescription": "## 铲研所 · JCC Lab v1.5.0\n\n- **在线网页版（Cloudflare Pages PWA 全离线直开）**：**[https://jcc.74759809.xyz](https://jcc.74759809.xyz)**（iPhone Safari 点击「分享 → 添加到主屏幕」即可免签永不掉签使用）。\n- **热门上分阵容深度重构**：\n  - 接入金铲铲大数据官方 `【阵容码】` 一键复制、**官方 4×7 六边形推荐站位棋盘（「成型站位 / 前期过渡」切换）**、**官方中文前期过渡弈子与运营思路**及 **推荐海克斯强化符文**。\n  - 移动端采用默认紧凑折叠手风琴卡片，一屏快速浏览并支持快捷复制阵容码；移除冗余的重复装备面板。\n- **官方更新与热修公告（每 4 小时自动同步）**：直连《金铲铲之战》官网同步热修 / 版本平衡调整公告，顶部铃铛支持未读红点提醒，上分阵容顶部附带最新公告入口，正文内置关键词搜索与 S19 弈子/羁绊点击查详情。\n- **S19 海克斯符文强度榜 & D 牌概率计算器**：图鉴符文库支持 `S / A / B / C / D` 强度评级筛选与排序；「概率与机制」内置精确 S19 D 牌概率计算器，可按卡池张数与同行竞争测算 2★ / 3★ 命中率与期望金币。\n- **21 张 S19 层数奖励表精校 & 史密奇 9 羁",
           "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "青龙助手",
+      "bundleIdentifier": "com.qinglongwu.dock.ios.native",
+      "developerName": "levi19831005",
+      "subtitle": "青龙面板 iOS 客户端",
+      "localizedDescription": "青龙助手 iOS 原生复刻（SwiftUI）：管理青龙面板任务与脚本。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/levi19831005.png?size=256",
+      "tintColor": "#5E30D3",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-20T02:26:55Z",
+          "downloadURL": "https://github.com/levi19831005/qldock-ios/releases/download/v1.0.1/QLDock.ipa",
+          "size": 1179608,
+          "localizedDescription": "本次修复：\n\n- 切换主题不再跳回仪表盘，停留在系统设置；自定义颜色主题后可正常切回白色/黑色/跟随系统\n- 底部标签图标与「我的」里的仪表盘图标跟随主题色着色\n- 「我的」宫格：配置文件 → 字体大小；设置卡保留 系统设置 / 关于软件\n- 依赖管理：按旧客户端复刻（NodeJS/Python3/Linux 分段、搜索、编辑模式批量重装/删除、右上 + 新增依赖、滑动操作）\n- 任务日志：按目录树展开（目录 → 日志文件），详情改用 api/logs/detail?path=目录&file=文件，修复 EISDIR\n- 我的：头像可点击从相册上传，昵称可修改",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20T02:03:00Z",
+          "downloadURL": "https://github.com/levi19831005/qldock-ios/releases/download/v1.0.0/QLDock.ipa",
+          "size": 1179608,
+          "localizedDescription": "本次更新：\n\n- 应用图标换成「青龙淡绿玻璃」，版本号 1.0\n- 定时任务 / 环境变量 / 配置文件 三个标签页按旧客户端截图 1:1 复刻（#F1F1F1 顶栏、居中搜索框、分段筛选 全部/运行中/未使用/已禁用、编辑模式批量操作、行内状态标签）\n- 修复任务运行时不显示「运行中」：status=0 判定为运行中，运行期间每 3 秒自动刷新\n- 我的：新增 字体大小、系统设置、关于软件\n- 系统设置：白色主题 / 黑色主题 / 跟随系统 / 自定义颜色主题 + 退出登录 + 退出登录并清空本地数据\n- 字体大小：0.6~1.4 滑块，全应用生效\n- 关于软件：版本 1.0，原应用信息移入此页",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.0.1",
+          "date": "2026-12-19T13:48:39Z",
+          "downloadURL": "https://github.com/levi19831005/qldock-ios/releases/download/v3.0.1/QLDock.ipa",
+          "size": 1179608,
+          "localizedDescription": "脚本管理页改进：\n\n- 去掉行尾重复的箭头（只保留系统指示器）\n- 右上角 + 改为菜单：新建空白脚本 / 从本地文件导入 / 从网络地址导入 / 新建文件夹\n- 本地文件导入走面板 api/scripts（文本走 content，二进制走 multipart 上传）\n- 网络导入：输入远程地址下载后保存到当前目录\n- 新建文件夹：面板 api/scripts 的 directory 字段",
+          "minOSVersion": "15.0"
         }
       ]
     }
