@@ -934,5 +934,65 @@
   "com.shazarr.app": {
     "subtitle": "开源听歌识曲",
     "description": "开源听歌识曲应用（Shazam 替代），跨平台，iOS 为未签名 IPA，需签名后安装。"
+  },
+  "xyz.nextalone.nagram": {
+    "subtitle": "Telegram 增强客户端",
+    "description": "基于 Nagram/Telegram 源码的第三方增强版：幽灵模式、消息与照片保留、复读、转发分享等，面向中文用户。未签名 IPA，需签名后安装。"
+  },
+  "com.qinglongwu.dock.ios.native": {
+    "subtitle": "青龙面板 iOS 客户端",
+    "description": "青龙助手 iOS 原生复刻（SwiftUI）：管理青龙面板任务与脚本。未签名 IPA，需签名后安装。"
+  },
+  "local.autosign.store": {
+    "subtitle": "配合 Mac 自动续签",
+    "description": "原生 iOS 客户端，配合局域网内 Mac 上的 AutoSign 安装、更新与续签应用，可管理应用源。需自备 Mac，未签名 IPA。"
+  },
+  "com.nails808.noise": {
+    "subtitle": "音乐采样素材管理",
+    "description": "开源离线采样素材管理器：记录素材来源与授权、用量追踪、重复检测与批量处理，数据只在本机。未签名 IPA，需签名后安装。"
+  },
+  "com.releaseradar.ios": {
+    "subtitle": "GitHub 发行更新雷达",
+    "description": "盯 GitHub 仓库发行更新并推送通知，可直接下载 IPA 资产方便侧载。未签名 IPA，需签名后安装。"
+  },
+  "app.altbridge.client": {
+    "subtitle": "发行转应用源工具",
+    "description": "把 GitHub Release 自动转成 AltStore/SideStore 应用源的 iOS 管理客户端，需配合自建 Docker 服务端。未签名 IPA，需签名后安装。"
+  },
+  "cn.easytier": {
+    "subtitle": "组网客户端低系统版",
+    "description": "EasyTier iOS 客户端 iOS 15.5 适配构建版（第三方自动构建），虚拟组网。作者标注为 TrollStore 未签名包，普通签名安装可能受限。"
+  },
+  "app.bluebox.Bluebox": {
+    "subtitle": "开源影音播放器",
+    "description": "免费开源影音应用（beta）：支持 Stremio 插件、种子、debrid、Jellyfin、Emby、Plex 与本地文件。未签名 IPA，需签名后安装。"
+  },
+  "io.github.janhurn9400.FlyEQ": {
+    "subtitle": "耳机均衡器控制",
+    "description": "Airoha AB157x 芯片耳机伴侣：电量、降噪模式与真均衡器调节。未签名 IPA，需签名后安装。"
+  },
+  "ci.xyz.eee.transfer": {
+    "subtitle": "自建仓库文件互传",
+    "description": "自建仓库互传工具：在 iOS、Android 与 Windows 之间互传 IPA/APK/EXE 等文件。未签名 IPA，需签名后安装。"
+  },
+  "com.minis.tingshu": {
+    "subtitle": "自托管有声书播放",
+    "description": "自托管有声书库原生播放器：支持夸克网盘、WebDAV 与本地文件夹。未签名 IPA，需签名后安装。"
+  },
+  "local.tds.carkit": {
+    "subtitle": "豪爵仪表投屏",
+    "description": "面向豪爵兼容仪表的 iPhone CarPlay 投屏实验项目，支持亿连协议与按键学习。未签名 IPA，需签名后安装。"
+  },
+  "com.szafx.bdfast": {
+    "subtitle": "百度网盘快下客户端",
+    "description": "百度网盘快下 iOS 版（第三方构建）。未签名 IPA，需签名后安装。"
+  },
+  "ai.opencode.mobilecode": {
+    "subtitle": "OpenCode iOS 客户端",
+    "description": "OpenCode 原生 SwiftUI iOS 客户端（第三方自动构建发行版）。未签名 IPA，需签名后安装。"
+  },
+  "com.shebeixinxi.deviceinfo": {
+    "subtitle": "设备信息查看工具",
+    "description": "查看 IDFA、IDFV、硬件、屏幕、电池与网络等设备信息。未签名 IPA，需签名后安装。"
   }
 }

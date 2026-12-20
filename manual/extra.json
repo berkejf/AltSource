@@ -308,13 +308,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "9.49.2",
-          "buildVersion": "9.49.2",
-          "date": "2026-12-07T10:35:00Z",
-          "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.49.2_2.4.1.ipa",
-          "size": 108787405,
+          "version": "9.50.2",
+          "buildVersion": "9.50.2",
+          "date": "2026-12-20T00:00:00Z",
+          "downloadURL": "https://github.com/xN1ckuz/xN1ckuz-Sidestore-Repo/raw/refs/heads/main/IPAs/YTMusicUltimate/YTMusicUltimate_9.50.2_2.4.1.ipa",
+          "size": 109153784,
           "minOSVersion": "17.0",
-          "localizedDescription": "YouTube Music 9.49.2 + YTMusicUltimate 2.4.1，第三方编译版。"
+          "localizedDescription": "YouTube Music 9.50.2 + YTMusicUltimate 2.4.1，第三方编译版。"
         }
       ]
     },
@@ -1974,6 +1974,306 @@
           "downloadURL": "https://github.com/cstaelen/shazarr/releases/download/v0.3.10/shazarr-unsigned.ipa",
           "size": 1529091,
           "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "WyGram",
+      "bundleIdentifier": "xyz.nextalone.nagram",
+      "developerName": "Wyatt323",
+      "subtitle": "Telegram 增强客户端",
+      "localizedDescription": "基于 Nagram/Telegram 源码的第三方增强版：幽灵模式、消息与照片保留、复读、转发分享等，面向中文用户。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Wyatt323.png?size=256",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.19",
+          "buildVersion": "41",
+          "date": "2026-12-20T00:00:00Z",
+          "downloadURL": "https://github.com/Wyatt323/WyGram/releases/download/v1.1.19-b41/WyGram.1.1.19.ipa",
+          "size": 89216592,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "青龙助手",
+      "bundleIdentifier": "com.qinglongwu.dock.ios.native",
+      "developerName": "levi19831005",
+      "subtitle": "青龙面板 iOS 客户端",
+      "localizedDescription": "青龙助手 iOS 原生复刻（SwiftUI）：管理青龙面板任务与脚本。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/levi19831005.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T00:00:00Z",
+          "downloadURL": "https://github.com/levi19831005/qldock-ios/releases/download/v1.0.1/QLDock.ipa",
+          "size": 1179608,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "AutoSign Store",
+      "bundleIdentifier": "local.autosign.store",
+      "developerName": "tignioj",
+      "subtitle": "配合 Mac 自动续签",
+      "localizedDescription": "原生 iOS 客户端，配合局域网内 Mac 上的 AutoSign 安装、更新与续签应用，可管理应用源。需自备 Mac，未签名 IPA。",
+      "iconURL": "https://github.com/tignioj.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "buildVersion": "14",
+          "date": "2026-12-20T00:00:00Z",
+          "downloadURL": "https://github.com/tignioj/auto-sign-store/releases/download/v1.6.0/AutoSignStore.ipa",
+          "size": 575960,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "noise",
+      "bundleIdentifier": "com.nails808.noise",
+      "developerName": "nails808",
+      "subtitle": "音乐采样素材管理",
+      "localizedDescription": "开源离线采样素材管理器：记录素材来源与授权、用量追踪、重复检测与批量处理，数据只在本机。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/nails808.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T00:00:00Z",
+          "downloadURL": "https://github.com/nails808/noise-ios/releases/download/v1.0.0/noise-ios-unsigned.ipa",
+          "size": 10726481,
+          "minOSVersion": "13.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Radar",
+      "bundleIdentifier": "com.releaseradar.ios",
+      "developerName": "zrtnb6",
+      "subtitle": "GitHub 发行更新雷达",
+      "localizedDescription": "盯 GitHub 仓库发行更新并推送通知，可直接下载 IPA 资产方便侧载。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/zrtnb6.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-11-21T00:00:00Z",
+          "downloadURL": "https://github.com/zrtnb6/Radar-ios/releases/download/v1.0.0/Radar-ios-1.0.0-unsigned.ipa",
+          "size": 668320,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "AltBridge",
+      "bundleIdentifier": "app.altbridge.client",
+      "developerName": "iLuxb",
+      "subtitle": "发行转应用源工具",
+      "localizedDescription": "把 GitHub Release 自动转成 AltStore/SideStore 应用源的 iOS 管理客户端，需配合自建 Docker 服务端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/iLuxb.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.7",
+          "buildVersion": "1",
+          "date": "2026-12-19T00:00:00Z",
+          "downloadURL": "https://github.com/iLuxb/AltBridge/releases/download/ios-v1.3.7/AltBridge.ipa",
+          "size": 1403415,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "EasyTier",
+      "bundleIdentifier": "cn.easytier",
+      "developerName": "GrassGuo2018",
+      "subtitle": "组网客户端低系统版",
+      "localizedDescription": "EasyTier iOS 客户端 iOS 15.5 适配构建版（第三方自动构建），虚拟组网。作者标注为 TrollStore 未签名包，普通签名安装可能受限。",
+      "iconURL": "https://github.com/GrassGuo2018.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "15",
+          "date": "2026-12-19T00:00:00Z",
+          "downloadURL": "https://github.com/GrassGuo2018/easytier-ios-15.5/releases/download/build-latest/EasyTier-iOS15.5-unsigned.ipa",
+          "size": 27620243,
+          "minOSVersion": "15.5",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Bluebox",
+      "bundleIdentifier": "app.bluebox.Bluebox",
+      "developerName": "BCYAYAY14",
+      "subtitle": "开源影音播放器",
+      "localizedDescription": "免费开源影音应用（beta）：支持 Stremio 插件、种子、debrid、Jellyfin、Emby、Plex 与本地文件。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/BCYAYAY14.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "33",
+          "date": "2026-12-20T00:00:00Z",
+          "downloadURL": "https://github.com/BCYAYAY14/bluebox/releases/download/ipa-1.4.0/Bluebox-1.4.0.ipa",
+          "size": 44364527,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "FlyEQ",
+      "bundleIdentifier": "io.github.janhurn9400.FlyEQ",
+      "developerName": "janhurn9400",
+      "subtitle": "耳机均衡器控制",
+      "localizedDescription": "Airoha AB157x 芯片耳机伴侣：电量、降噪模式与真均衡器调节。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/janhurn9400.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.17",
+          "buildVersion": "48",
+          "date": "2026-12-20T00:00:00Z",
+          "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.17/FlyEQ-0.9.17.ipa",
+          "size": 7816996,
+          "minOSVersion": "18.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "互传 HooTransfer",
+      "bundleIdentifier": "ci.xyz.eee.transfer",
+      "developerName": "viggcx",
+      "subtitle": "自建仓库文件互传",
+      "localizedDescription": "自建仓库互传工具：在 iOS、Android 与 Windows 之间互传 IPA/APK/EXE 等文件。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/viggcx.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T00:00:00Z",
+          "downloadURL": "https://github.com/viggcx/zijian-cangku/releases/download/build-1/HooTransfer.ipa",
+          "size": 819620,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "听屿 TingYu",
+      "bundleIdentifier": "com.minis.tingshu",
+      "developerName": "lllllpb",
+      "subtitle": "自托管有声书播放",
+      "localizedDescription": "自托管有声书库原生播放器：支持夸克网盘、WebDAV 与本地文件夹。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/lllllpb.png?size=256",
+      "category": "books",
+      "versions": [
+        {
+          "version": "4.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-19T00:00:00Z",
+          "downloadURL": "https://github.com/lllllpb/tingyu-ios/releases/download/v4.0.1/TingYu-4.0.1-unsigned.ipa",
+          "size": 17785148,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "仪表投屏 DashCast",
+      "bundleIdentifier": "local.tds.carkit",
+      "developerName": "shaoqilan",
+      "subtitle": "豪爵仪表投屏",
+      "localizedDescription": "面向豪爵兼容仪表的 iPhone CarPlay 投屏实验项目，支持亿连协议与按键学习。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/shaoqilan.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "138",
+          "date": "2026-12-14T00:00:00Z",
+          "downloadURL": "https://github.com/shaoqilan/DashCast.Haojue/releases/download/v1.0.5-build138/DashCast-Haojue.ipa",
+          "size": 3789781,
+          "minOSVersion": "16.4",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "SZcloud",
+      "bundleIdentifier": "com.szafx.bdfast",
+      "developerName": "szafx",
+      "subtitle": "百度网盘快下客户端",
+      "localizedDescription": "百度网盘快下 iOS 版（第三方构建）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/szafx.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.17",
+          "buildVersion": "22",
+          "date": "2026-12-18T00:00:00Z",
+          "downloadURL": "https://github.com/szafx/szcloud-ios/releases/download/latest-ipa/szcloud-ios.ipa",
+          "size": 57383070,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "OpenCode",
+      "bundleIdentifier": "ai.opencode.mobilecode",
+      "developerName": "sumitansu",
+      "subtitle": "OpenCode iOS 客户端",
+      "localizedDescription": "OpenCode 原生 SwiftUI iOS 客户端（第三方自动构建发行版）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/sumitansu.png?size=256",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "9.0.0",
+          "buildVersion": "37",
+          "date": "2026-12-19T00:00:00Z",
+          "downloadURL": "https://github.com/sumitansu/opencode-mobile/releases/download/v0.575.6-fcac2de/OpenCode.ipa",
+          "size": 31719970,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "设备信息",
+      "bundleIdentifier": "com.shebeixinxi.deviceinfo",
+      "developerName": "19298833690-ai",
+      "subtitle": "设备信息查看工具",
+      "localizedDescription": "查看 IDFA、IDFV、硬件、屏幕、电池与网络等设备信息。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/19298833690-ai.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-18T00:00:00Z",
+          "downloadURL": "https://github.com/19298833690-ai/shebeixinxi/releases/download/v1.0.0-build.14/DeviceInfo-1.0.0-unsigned.ipa",
+          "size": 73200,
+          "minOSVersion": "15.0",
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
