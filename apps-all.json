@@ -299,7 +299,7 @@
           "date": "2026-12-19T17:34:12Z",
           "downloadURL": "https://github.com/iSkyJIE/AlohaMusic/releases/download/v1.0.143/Aloha-1.0.143.ipa",
           "size": 16408482,
-          "localizedDescription": "Aloha 1.0.143 正式版。\r\n\r\n- 更新 README 文档。\r\n- 其他改进与修复。",
+          "localizedDescription": "对比 1.0.142，本版新增、改进与修复如下。\r\n\r\n## 新增\r\n\r\n- **来源与账号大扩充**：新增网盘与本地文件，顶部分类为「全部 / 网盘 / 账户 / 音乐」；网盘可登录、浏览文件夹并直接播放音频，本地文件可添加文件夹扫描播放；可隐藏未登录的网盘。\r\n- **服务器播放**：新增 SMB（含 SMB1）、Emby / Jellyfin、Plex、fnOS、WebDAV / AList 服务器添加与浏览播放；Plex 支持链接码登录，不用手动填令牌。\r\n- **桌面小组件**：新增两种小组件（正在播放形、封面沉浸形），各有小 / 中 / 大尺寸，显示歌名、歌手、封面并可直接播放 / 暂停 / 切歌；支持 ID 签名直装。\r\n- **Duo 内屏宽屏底栏**：展开内屏时底栏切换为宽屏形态，歌词与播放队列面板可原地切换，队列可拖拽排序、滑动删除，并带 AirPlay 设备按钮；分屏竖屏时自动切回竖屏底栏。\r\n- **歌手页**：沉浸风格歌手页重做，带封面取色背景、关注、热门歌曲与专辑货架；歌手详情补齐 EP 与单曲、相似歌手等分区。\r\n\r\n## 改进\r\n\r\n- **账户页宽屏布局**：横屏 / 宽屏时账户卡片改为两列，窄屏保持单列。\r\n- **搜索推荐词**：沉浸全局搜索无输入时推荐词换行铺满；探索页推荐词保持单行横滑，两处互不影响。\r\n- **简约播放器**：横屏改为左边",
           "minOSVersion": "17.0"
         },
         {
@@ -764,6 +764,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.2.5",
+          "date": "2026-12-19T23:44:18Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
+          "size": 70327636,
+          "localizedDescription": "```js\r\n\r\n1.解决：解决几处已知问题\r\n\r\n```",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "3.2.4",
           "date": "2026-12-19T03:56:37Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
@@ -777,14 +785,6 @@
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
           "size": 75418082,
           "localizedDescription": "```js\r\n\r\n1.调整：改动几处UI元素的细节\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f7e009df-4677-4798-8328-ef7fbfae2181\" />\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7a55f5ad-b356-4164-8cb2-26be72517fcc\" />",
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "3.2.2",
-          "date": "2026-12-18T00:47:00Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
-          "size": 75436904,
-          "localizedDescription": "```js\r\n\r\n1.新增：新增一些交互动画\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/23a449da-3b7e-44e6-8611-aad485cc757d\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b8224b9c-e8ae-45c5-9c3a-128f7355f0b6\" />",
           "minOSVersion": "16.4"
         }
       ],
@@ -3146,6 +3146,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.5.0",
+          "date": "2026-12-19T21:56:03Z",
+          "downloadURL": "https://github.com/dynnx/pier-ios/releases/download/v1.5.0/Harbor-iOS.ipa",
+          "size": 40315725,
+          "localizedDescription": "**New in 1.5.0**\n\n- **Who's watching?** Pier can ask when it opens, on every device. Turn it on or off in Settings, and use the same choice on all your devices with one button. Profiles with a PIN always ask for it.\n- **Your own Home.** Build it from tiles, or keep the rows.\n- **Move your manga in.** Bring your library from Mihon and seven other manga apps. Followed titles and reading places go to your other Pier apps.\n- **Home and Discover look tidier.** The spacing is even, and genres show real movie pictures.\n- **Comics** have their own place, with free ones to start with.\n- **Community add",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.4.1",
           "date": "2026-12-19T05:52:15Z",
           "downloadURL": "https://github.com/dynnx/pier-ios/releases/download/v1.4.1/Harbor-iOS.ipa",
@@ -3159,14 +3167,6 @@
           "downloadURL": "https://github.com/dynnx/pier-ios/releases/download/v1.4.0/Harbor-iOS.ipa",
           "size": 34423237,
           "localizedDescription": "**This version has the name Pier and a new icon.** Your settings, sign-ins, library and history stay where they are.\n\n- Download **Pier-iOS.ipa** and install it the way you did before, or update in AltStore or SideStore. It goes over the old app, so don't delete that one first.\n- Your manga is one shelf with a switch: reading, plan to read, finished, favourites and saved.\n\n`Harbor-iOS.ipa` is the same file under its old name, for apps from before the new name.\n\nPier is based on [Harbor](https://github.com/HarborCommunity/Harbor) by HarborCommunity (MIT license). It is not the official Harbor.\n",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.3.2",
-          "date": "2026-12-18T23:09:41Z",
-          "downloadURL": "https://github.com/dynnx/pier-ios/releases/download/v1.3.2/Harbor-iOS.ipa",
-          "size": 34401525,
-          "localizedDescription": "**Fixed**\n- A broken add-on's error message (like \"[❌] Flix-Streams, 404\") no longer shows up as a movie or a source. Harbor skips it and asks the next add-on.\n- Movies that were found but had no sources: when an add-on doesn't know a title by one of its ids, Harbor now tries the other one.\n- \"Add a TMDB key\" in Discover opened a page with no place for the TMDB key. Now it's the first box.\n\n**Also new**\n- Discover is a simple catalog again, without the big banner. Books, Live TV, Sports, Kids, Awards and Lists are buttons at the top, and your daily picks moved to \"For you\".\n- Settings icons ha",
           "minOSVersion": "26.0"
         }
       ]
@@ -6218,11 +6218,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "079.2",
-          "date": "2026-12-19T11:31:45Z",
-          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/079.2/Plozz-ios-unsigned.ipa",
-          "size": 93893320,
-          "localizedDescription": "Plozz 2026.12.19 (79.2) — 2026-12-19\nApple version 2026.12.16, build 79.2\n\nWhat to Test:\n## tvOS\n\nPlozz 2026.12.19 (79.2)\n\nNew\n• Try experimental HDMI audio passthrough for compatible receivers, including options for TrueHD and DTS-HD. Off by default. Loud static or silence is possible. Test at low volume.\n• Connect MDBList to track playback, compare watch history, rate titles and optionally sync your Watchlist. Not available in child profiles.\n• Add MDBList lists to Home, shuffle rows daily, pin favorites in place and rotate sources within a row.\n• Choose rating sources separately for movies,",
+          "version": "079.3",
+          "date": "2026-12-20T00:02:36Z",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/079.3/Plozz-ios-unsigned.ipa",
+          "size": 94002206,
+          "localizedDescription": "Plozz 2026.12.19 (79.3) — 2026-12-19\nApple version 2026.12.16, build 79.3\n\nWhat to Test:\n## tvOS\n\nPlozz 2026.12.19 (79.3)\n\nNew\n• Paste a public MDBList link to add a Home row without signing in to MDBList. Not available in child profiles.\n\nUpdated\n• Home checks for MDBList updates every 12 hours. Sign-in stays active when you leave Settings.\n• Improved startup and resume for high-bitrate MKV streams.\n• Settings now groups Watching, Personalization and Connections. Language is under Personalization.\n\n## iOS/iPadOS\n\nPlozz 2026.12.19 (79.3)\n\nNew\n• Paste a public MDBList link to add a Home row wit",
           "minOSVersion": "18.0"
         },
         {
@@ -9267,6 +9267,14 @@
       "category": "photo-video",
       "versions": [
         {
+          "version": "6.7.0",
+          "date": "2026-12-20T00:34:37Z",
+          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v6.7.0/LucidaRebuild-ios-6.7.0-unsigned.ipa",
+          "size": 4175398,
+          "localizedDescription": "# 6.7.0 更新说明（iOS，build 69）\n\n这次集中改进高倍变焦和图库浏览。下方「资产 / Assets」可下载未签名 IPA、完整工程 ZIP 和本说明。安装前请导出个人方案 JSON、备份重要素材，给主程序和内嵌小组件分别正确签名后安装。更换签名或标识可能影响覆盖安装和原有数据。\n\n## 拍摄\n\n- **9× 到 10×**　以前高倍取景小窗出现时，硬件倍率会突然回退，再通过裁切补足。现在提前平滑交接，放大过程中硬件倍率不再因开启小窗而倒退。小窗仍按设置的倍率出现，刚出现时黄框接近全幅，继续放大后框外可见范围增加。\n- **0.5× 直达高倍**　点按跨度达到 8 倍时，按视场的相对变化分配速度。常用档位保留原来的阻尼，转盘拖动和点按共用连续的取景裁切。取景小窗在独立队列缩图，处理不过来时只跳过小窗更新。\n- **镜头切换**　支持的单后摄配置沿用 AVFoundation 虚拟多摄，优先读取设备报告的切换倍率，保留手动设置。必须切换物理镜头时，保留最后一帧，先配置目标倍率再启动预览。录像中不主动拆换物理镜头。不同机型、光线和对焦距离仍可能造成曝光、清晰度或视差变化。\n\n## 图库\n\n- **年、月、全部**　点「年」看年度封面，轻点封面进入月历拼图，点日期定位到图库中当天的照片。轻点月份标题筛选当月，长按年封面或日期筛选全年或当天，点顶部标题可清除筛选。没有日期的",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "6.6.0",
           "date": "2026-12-18T18:20:57Z",
           "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v6.6.0/LucidaRebuild-ios-6.6.0-unsigned.ipa",
@@ -9280,14 +9288,6 @@
           "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v6.5.0/LucidaRebuild-ios-6.5.0-unsigned.ipa",
           "size": 3990486,
           "localizedDescription": "# 6.5.0 更新说明（iOS，build 67）\n\n在本页下方的 Assets 下载未签名 IPA 或完整工程 ZIP。安装时请为主程序和小组件签名。升级前可以导出个人方案 JSON 备份。\n\n## 本次更新\n\n- **高级调色**　吸管取色、局部色相替换、阴影中调高光分级、RGB 波形、撤销重做、版本对照与 .cube 导出。基础调色和已有预设保留。\n- **实况编辑**　拖动时间轴或逐帧选择封面，按清晰度和睁眼估计推荐画面。新增长曝光、音量和淡入淡出、安静段降噪、高帧素材慢放及成片规格检查。\n- **多帧与场景**　精细模式按内存使用亚像素配准叠帧。相机工具可分析明暗、运动、人脸和低反差，给出拍摄建议。\n- **专业模式**　增加中央放大、峰值颜色、LUT 和曝光监看、录音电平条、兼容镜头的 Apple Log 和 24/48 MP 请求。包围曝光和焦点序列可额外合成，新增星夜、星轨和间隔视频。\n- **相册**　支持年月日、地图、机型、RAW、个人方案筛选，本机相簿、系统收藏、相似画面与相同静态图查找、同步缩放对比和批量导出。\n- **个人方案**　样张对照和参数差异、只导入调色或界面、复制、介绍和历史版本、分享海报及手动云盘文件夹同步。\n- **全景**　预览只刷新受影响区域，紫色标记重叠差异。加入多视角背景判断、双屏查看和本机全景之间的导览链接。\n- **拍摄检查**",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "6.0.3",
-          "date": "2026-12-18T02:25:37Z",
-          "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v6.0.3/LucidaRebuild-ios-6.0.3-unsigned.ipa",
-          "size": 3680416,
-          "localizedDescription": "# 6.0.3 更新说明（iOS，build 66）\n\n## 实况翻页短预览\n\n- 在全屏相册里，打开或翻到一张实况照片后，默认静音播放拍照帧前后各 0.5 秒。比如一张 3 秒实况的拍照帧在 1.5 秒处，预览区间就是第 1 秒到第 2 秒。\n- 轻点橙黄色「实况」标记，或按住照片，仍可完整播放。下载时点过标记，加载完成后会直接完整播放。快速连续翻页时只预览停下来的那张。\n- 前往「设置 → 拍摄工作室 → 快门与操作 → 实况翻页预览」可选择居中 1 秒、居中 1.5 秒、系统短预览、完整播放或关闭。选择会随个人方案保存。原有拍摄时长、帧率、音频和调色设置不变。\n\n## 预览规则\n\n- 优先读取实况视频中的静帧时间标记。标记缺失或无效时取视频中点。遇到靠近开头或结尾的拍照帧会把预览区间移入有效范围，居中预览最多播放短片时长的 75%。\n- 只为当前页临时读取已加载实况的本地视频资源，不修改原片，不另存到相册。找不到配对资源、临时数据超过 64 MiB 或准备超时时，使用苹果的静音短预览。关闭系统视频自动播放或启用「减弱动态效果」时仍支持手动播放。\n- [苹果实况照片说明](https://support.apple.com/zh-cn/104966)给出的前后各 1.5 秒是拍摄时长。[系统短预览接口](https://developer.apple.com/documenta",
           "minOSVersion": "15.0"
         }
       ]
