@@ -994,5 +994,89 @@
   "com.shebeixinxi.deviceinfo": {
     "subtitle": "设备信息查看工具",
     "description": "查看 IDFA、IDFV、硬件、屏幕、电池与网络等设备信息。未签名 IPA，需签名后安装。"
+  },
+  "m.c.g.a.i-iwara": {
+    "subtitle": "Iwara 第三方客户端",
+    "description": "非官方 Iwara 跨平台客户端（第三方开源项目，Flutter 打造），支持浏览与播放。未签名 IPA，需签名后安装。"
+  },
+  "com.songloft.songloftFlutter": {
+    "subtitle": "插件化免费音乐播放器",
+    "description": "插件化、无广告的免费音乐播放器 Flutter 版（第三方开源项目）。未签名 IPA，需签名后安装。"
+  },
+  "cn.youzifeile.chirp": {
+    "subtitle": "自托管语音聊天",
+    "description": "开源自托管语音聊天客户端，TeamSpeak 替代方案，支持端到端加密；当前为 alpha 版、需 iOS 27。未签名 IPA，需签名后安装。"
+  },
+  "cc.novelia.ios.port": {
+    "subtitle": "轻小说第三方客户端",
+    "description": "轻小说机翻机器人的第三方 SwiftUI iOS 客户端（非官方）。未签名 IPA，需签名后安装。"
+  },
+  "app.starscout.ios": {
+    "subtitle": "发现 GitHub 开源应用",
+    "description": "发现并浏览 GitHub 开源应用的 iOS 客户端。未签名 IPA，需签名后安装。"
+  },
+  "com.tomatonovel.downloader": {
+    "subtitle": "番茄小说下载导出",
+    "description": "把 Tomato-Novel-Downloader 封装成手机 App，内置本地 Web UI 下载番茄小说并导出 TXT/EPUB（第三方封装版）。未签名 IPA，需签名后安装。"
+  },
+  "com.minis.raccoonbuddy": {
+    "subtitle": "本地 AI 网关",
+    "description": "本地 AI 网关 iOS 应用，Swift + WKWebView + 内嵌 Go 网关。未签名 IPA，需签名后安装。"
+  },
+  "app.netcatty.ios": {
+    "subtitle": "SSH 终端与 SFTP",
+    "description": "Netcatty 原生 iOS 客户端，SwiftUI 打造，带 SSH 终端、SFTP 与灵动岛；当前为 alpha 版。未签名 IPA，需签名后安装。"
+  },
+  "com.wuru.screentranslator": {
+    "subtitle": "实时屏幕翻译",
+    "description": "iPhone 实时屏幕翻译，ReplayKit 广播扩展 + 画中画镜像 + Vision OCR + 翻译，基于开源项目精简改造，需 iOS 26。未签名 IPA，需签名后安装。"
+  },
+  "com.ssrrt.cfoptip": {
+    "subtitle": "CF 优选 IP 工具",
+    "description": "Cloudflare 优选 IP iOS 原生版，官方段、快速随机与 SNI 验证域名。未签名 IPA，需签名后安装。"
+  },
+  "com.selfuse.koma": {
+    "subtitle": "漫画动漫一体客户端",
+    "description": "纯净无广告的漫画与动漫一体原生客户端。未签名 IPA，需签名后安装。"
+  },
+  "com.shiyun.app": {
+    "subtitle": "网盘分享链接解析",
+    "description": "跨平台网盘分享链接解析与高速下载客户端，基于 YunGet 二次开发。未签名 IPA，需签名后安装。"
+  },
+  "com.iamgasgass.iloaderx": {
+    "subtitle": "本机装侧载工具",
+    "description": "本机侧载工具，可在 iOS 27 上全程在手机里安装 SideStore 与 LiveContainer，siboot X 同作者。未签名 IPA，需签名后安装。"
+  },
+  "com.ghsaimo.antigravity": {
+    "subtitle": "AI 移动伴侣",
+    "description": "Google Antigravity AI Agent 的开源原生移动伴侣，带灵动岛、推送与配额小组件；当前为 beta 版。未签名 IPA，需签名后安装。"
+  },
+  "com.leonardobaptiste.laracustom": {
+    "subtitle": "DarkSword 系统定制",
+    "description": "基于 DarkSword 的实验性 iOS 个性化定制工具。未签名 IPA，需签名后安装。"
+  },
+  "com.example.huasideload": {
+    "subtitle": "华为手表装表盘",
+    "description": "用 iPhone 给华为手表安装自定义表盘、自己的应用和音乐，无需安卓手机。未签名 IPA，需签名后安装。"
+  },
+  "com.joffroy.evictlib": {
+    "subtitle": "清理照片空间",
+    "description": "在本机找出占空间最大的照片与视频，压缩 HEVC/HEIC 释放 iCloud 照片空间，免费开源、无订阅。未签名 IPA，需签名后安装。"
+  },
+  "com.ahmedrazak.zlibrary": {
+    "subtitle": "Z-Library 客户端",
+    "description": "KOReader Z-Library 插件的原生 SwiftUI iOS 移植版，支持搜索、镜像、账号同步与离线下载（第三方项目）。未签名 IPA，需签名后安装。"
+  },
+  "app.lyricfloat.remote": {
+    "subtitle": "同步歌词悬浮窗",
+    "description": "为 iPhone 显示 Spotify 同步歌词，支持画中画与锁屏实时活动。未签名 IPA，需签名后安装。"
+  },
+  "com.5gokturk.gdecrypted": {
+    "subtitle": "IPA 下载管理",
+    "description": "跨区搜索 App Store、比较版本并下载管理 IPA，可导出、签名与安装应用，需 iOS 16.4 以上。未签名 IPA，需签名后安装。"
+  },
+  "id.leebsite.pilah": {
+    "subtitle": "滑动清理相册",
+    "description": "开源 iOS 相册清理应用，左右滑动整理照片，免费侧载、全程离线。未签名 IPA，需签名后安装。"
   }
 }

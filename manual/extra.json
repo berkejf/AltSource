@@ -2277,6 +2277,426 @@
           "localizedDescription": "例行更新，详见 GitHub 发行说明。"
         }
       ]
+    },
+    {
+      "name": "Love Iwara",
+      "bundleIdentifier": "m.c.g.a.i-iwara",
+      "developerName": "FoxSensei001",
+      "subtitle": "Iwara 第三方客户端",
+      "localizedDescription": "非官方 Iwara 跨平台客户端（第三方开源项目，Flutter 打造），支持浏览与播放。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/FoxSensei001.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.9.0",
+          "buildVersion": "6",
+          "date": "2026-12-10T13:12:40Z",
+          "downloadURL": "https://github.com/FoxSensei001/LoveIwara/releases/download/0.9.0/i_iwara-0.9.0-ios.ipa",
+          "size": 47998828,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Songloft",
+      "bundleIdentifier": "com.songloft.songloftFlutter",
+      "developerName": "songloft-org",
+      "subtitle": "插件化免费音乐播放器",
+      "localizedDescription": "插件化、无广告的免费音乐播放器 Flutter 版（第三方开源项目）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/songloft-org.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.13.16",
+          "buildVersion": "1",
+          "date": "2026-12-20T11:40:41Z",
+          "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.16/songloft-ios-nosign.ipa",
+          "size": 31683475,
+          "minOSVersion": "13.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Chirp",
+      "bundleIdentifier": "cn.youzifeile.chirp",
+      "developerName": "YouZiFeiLe",
+      "subtitle": "自托管语音聊天",
+      "localizedDescription": "开源自托管语音聊天客户端，TeamSpeak 替代方案，支持端到端加密；当前为 alpha 版、需 iOS 27。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/YouZiFeiLe.png?size=256",
+      "category": "social",
+      "versions": [
+        {
+          "version": "2026.12.6",
+          "buildVersion": "1",
+          "date": "2026-12-06T05:15:12Z",
+          "downloadURL": "https://github.com/YouZiFeiLe/Chirp/releases/download/2026.12.6.B1-alpha/Chirp-iOS-2026.12.6.B1-alpha.ipa",
+          "size": 16756331,
+          "minOSVersion": "27.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Novelia",
+      "bundleIdentifier": "cc.novelia.ios.port",
+      "developerName": "Guanine000",
+      "subtitle": "轻小说第三方客户端",
+      "localizedDescription": "轻小说机翻机器人的第三方 SwiftUI iOS 客户端（非官方）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Guanine000.png?size=256",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.7.2",
+          "buildVersion": "259",
+          "date": "2026-12-13T14:11:45Z",
+          "downloadURL": "https://github.com/Guanine000/novelia-swift/releases/download/v1.7.2-rc.1/novelia-1.7.2-build259-unsigned.ipa",
+          "size": 16657819,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "StarScout",
+      "bundleIdentifier": "app.starscout.ios",
+      "developerName": "sudq666",
+      "subtitle": "发现 GitHub 开源应用",
+      "localizedDescription": "发现并浏览 GitHub 开源应用的 iOS 客户端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/sudq666.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "1",
+          "date": "2026-12-21T02:30:37Z",
+          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.1/StarScout.ipa",
+          "size": 2648805,
+          "minOSVersion": "15.6",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "番茄小说下载器",
+      "bundleIdentifier": "com.tomatonovel.downloader",
+      "developerName": "boyjeffrey95698-lgtm",
+      "subtitle": "番茄小说下载导出",
+      "localizedDescription": "把 Tomato-Novel-Downloader 封装成手机 App，内置本地 Web UI 下载番茄小说并导出 TXT/EPUB（第三方封装版）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/boyjeffrey95698-lgtm.png?size=256",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.5.2",
+          "buildVersion": "1",
+          "date": "2026-12-20T16:55:52Z",
+          "downloadURL": "https://github.com/boyjeffrey95698-lgtm/Tomato-Novel-Mobile/releases/download/build-latest/TomatoNovelDownloader-iOS-v2.5.2-unsigned.ipa",
+          "size": 6365301,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "RaccoonBuddy",
+      "bundleIdentifier": "com.minis.raccoonbuddy",
+      "developerName": "xpeb",
+      "subtitle": "本地 AI 网关",
+      "localizedDescription": "本地 AI 网关 iOS 应用，Swift + WKWebView + 内嵌 Go 网关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xpeb.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "20",
+          "date": "2026-12-21T02:31:35Z",
+          "downloadURL": "https://github.com/xpeb/RaccoonBuddy/releases/download/v1.2/RaccoonBuddy-1.2-unsigned.ipa",
+          "size": 7350278,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Netcatty",
+      "bundleIdentifier": "app.netcatty.ios",
+      "developerName": "wxte",
+      "subtitle": "SSH 终端与 SFTP",
+      "localizedDescription": "Netcatty 原生 iOS 客户端，SwiftUI 打造，带 SSH 终端、SFTP 与灵动岛；当前为 alpha 版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/wxte.png?size=256",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "buildVersion": "13",
+          "date": "2026-12-20T18:36:51Z",
+          "downloadURL": "https://github.com/wxte/Netcatty-iOS/releases/download/v0.4.1-alpha.13/Netcatty-iOS-unsigned.ipa",
+          "size": 8551632,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "屏幕翻译",
+      "bundleIdentifier": "com.wuru.screentranslator",
+      "developerName": "wuru960429-art",
+      "subtitle": "实时屏幕翻译",
+      "localizedDescription": "iPhone 实时屏幕翻译，ReplayKit 广播扩展 + 画中画镜像 + Vision OCR + 翻译，基于开源项目精简改造，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/wuru960429-art.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.3",
+          "buildVersion": "4",
+          "date": "2026-12-20T10:14:16Z",
+          "downloadURL": "https://github.com/wuru960429-art/screen-translator-ios/releases/download/v0.1.3/ScreenTranslator-0.1.3-unsigned.ipa",
+          "size": 31287896,
+          "minOSVersion": "26.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "CF优选",
+      "bundleIdentifier": "com.ssrrt.cfoptip",
+      "developerName": "sghdgbbxhshjhsd-pixel",
+      "subtitle": "CF 优选 IP 工具",
+      "localizedDescription": "Cloudflare 优选 IP iOS 原生版，官方段、快速随机与 SNI 验证域名。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/sghdgbbxhshjhsd-pixel.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "9",
+          "date": "2026-12-20T13:48:29Z",
+          "downloadURL": "https://github.com/sghdgbbxhshjhsd-pixel/cf-opt-ip-ios/releases/download/v1.3.0/CFOptIP.ipa",
+          "size": 281005,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Koma",
+      "bundleIdentifier": "com.selfuse.koma",
+      "developerName": "Mr-Poole3",
+      "subtitle": "漫画动漫一体客户端",
+      "localizedDescription": "纯净无广告的漫画与动漫一体原生客户端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Mr-Poole3.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T06:14:47Z",
+          "downloadURL": "https://github.com/Mr-Poole3/Koma/releases/download/v1.0.0/Koma-iOS-unsigned.ipa",
+          "size": 2799172,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "拾云 Shiyun",
+      "bundleIdentifier": "com.shiyun.app",
+      "developerName": "KissMeml",
+      "subtitle": "网盘分享链接解析",
+      "localizedDescription": "跨平台网盘分享链接解析与高速下载客户端，基于 YunGet 二次开发。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/KissMeml.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T20:49:11Z",
+          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v0.1.0/Shiyun-0.1.0-unsigned.ipa",
+          "size": 3242534,
+          "minOSVersion": "15.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "iLoader X",
+      "bundleIdentifier": "com.iamgasgass.iloaderx",
+      "developerName": "iamgasgass",
+      "subtitle": "本机装侧载工具",
+      "localizedDescription": "本机侧载工具，可在 iOS 27 上全程在手机里安装 SideStore 与 LiveContainer，siboot X 同作者。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/iamgasgass.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.4",
+          "buildVersion": "67",
+          "date": "2026-12-18T18:25:05Z",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.4/iLoaderX.ipa",
+          "size": 20670490,
+          "minOSVersion": "17.4",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Multigravity",
+      "bundleIdentifier": "com.ghsaimo.antigravity",
+      "developerName": "GHSaiMo",
+      "subtitle": "AI 移动伴侣",
+      "localizedDescription": "Google Antigravity AI Agent 的开源原生移动伴侣，带灵动岛、推送与配额小组件；当前为 beta 版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/GHSaiMo.png?size=256",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.3.8",
+          "buildVersion": "115",
+          "date": "2026-12-06T11:37:02Z",
+          "downloadURL": "https://github.com/GHSaiMo/antigravity-mobile/releases/download/beta/Multigravity-v1.3.8-beta.2-unsigned.ipa",
+          "size": 21974187,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Eagle",
+      "bundleIdentifier": "com.leonardobaptiste.laracustom",
+      "developerName": "leonardob8777-bit",
+      "subtitle": "DarkSword 系统定制",
+      "localizedDescription": "基于 DarkSword 的实验性 iOS 个性化定制工具。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/leonardob8777-bit.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "buildVersion": "102",
+          "date": "2026-11-02T04:15:54Z",
+          "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v1.0.7/Eagle-1.0.7-102.ipa",
+          "size": 14336488,
+          "minOSVersion": "16.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "HuaSideload",
+      "bundleIdentifier": "com.example.huasideload",
+      "developerName": "burak4arslan",
+      "subtitle": "华为手表装表盘",
+      "localizedDescription": "用 iPhone 给华为手表安装自定义表盘、自己的应用和音乐，无需安卓手机。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/burak4arslan.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.5.4",
+          "buildVersion": "15",
+          "date": "2026-12-21T00:42:34Z",
+          "downloadURL": "https://github.com/burak4arslan/huawei-watch-sideload-ios/releases/download/v1.5.4/HuaSideload-1.5.4.ipa",
+          "size": 3028854,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "EvictLib",
+      "bundleIdentifier": "com.joffroy.evictlib",
+      "developerName": "vassilidev",
+      "subtitle": "清理照片空间",
+      "localizedDescription": "在本机找出占空间最大的照片与视频，压缩 HEVC/HEIC 释放 iCloud 照片空间，免费开源、无订阅。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/vassilidev.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-25T17:44:32Z",
+          "downloadURL": "https://github.com/vassilidev/EvictLib/releases/download/v1.0/EvictLib.ipa",
+          "size": 1558636,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Z-Library",
+      "bundleIdentifier": "com.ahmedrazak.zlibrary",
+      "developerName": "ashbruh",
+      "subtitle": "Z-Library 客户端",
+      "localizedDescription": "KOReader Z-Library 插件的原生 SwiftUI iOS 移植版，支持搜索、镜像、账号同步与离线下载（第三方项目）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ashbruh.png?size=256",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T14:41:09Z",
+          "downloadURL": "https://github.com/ashbruh/zlibrary-ios/releases/download/v1.0.0/ZLibrary-1.0.0.ipa",
+          "size": 1403337,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Lyric Float",
+      "bundleIdentifier": "app.lyricfloat.remote",
+      "developerName": "TristanSibug",
+      "subtitle": "同步歌词悬浮窗",
+      "localizedDescription": "为 iPhone 显示 Spotify 同步歌词，支持画中画与锁屏实时活动。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/TristanSibug.png?size=256",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "buildVersion": "24",
+          "date": "2026-12-20T20:49:43Z",
+          "downloadURL": "https://github.com/TristanSibug/LyricFloat/releases/download/v1.0.3/LyricFloat.ipa",
+          "size": 2380587,
+          "minOSVersion": "17.0",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "GDecrypted",
+      "bundleIdentifier": "com.5gokturk.gdecrypted",
+      "developerName": "404turkh",
+      "subtitle": "IPA 下载管理",
+      "localizedDescription": "跨区搜索 App Store、比较版本并下载管理 IPA，可导出、签名与安装应用，需 iOS 16.4 以上。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/404turkh.png?size=256",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "23059",
+          "date": "2026-12-18T03:47:04Z",
+          "downloadURL": "https://github.com/404turkh/GDecrypted/releases/download/1.0/GDecrypted-1.0.ipa",
+          "size": 36678142,
+          "minOSVersion": "16.4",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
+    },
+    {
+      "name": "Pilah",
+      "bundleIdentifier": "id.leebsite.pilah",
+      "developerName": "LeebSite",
+      "subtitle": "滑动清理相册",
+      "localizedDescription": "开源 iOS 相册清理应用，左右滑动整理照片，免费侧载、全程离线。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/LeebSite.png?size=256",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T22:13:29Z",
+          "downloadURL": "https://github.com/LeebSite/PilahApp/releases/download/v0.5.0/Pilah-unsigned.ipa",
+          "size": 15336906,
+          "minOSVersion": "16.4",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
+        }
+      ]
     }
   ],
   "news": []
