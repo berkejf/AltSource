@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，288 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，287 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -3227,46 +3227,6 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/images/home.webp"
-      ]
-    },
-    {
-      "name": "Getipa",
-      "bundleIdentifier": "com.sngx.getipa",
-      "developerName": "少年歌行pro",
-      "subtitle": "IPA 商店客户端",
-      "localizedDescription": "中文 IPA 商店客户端：浏览 GitHub 发行里的 IPA，一键转入 LCSign 签名安装，并监控版本更新。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
-      "tintColor": "#315DCD",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.5.7",
-          "date": "2026-12-20T16:22:45Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
-          "size": 3251108,
-          "localizedDescription": "Getipa v1.5.7 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.5.6",
-          "date": "2026-12-19T16:45:41Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.6/Getipa-unsigned.ipa",
-          "size": 3195803,
-          "localizedDescription": "Getipa v1.5.6 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.5.5",
-          "date": "2026-12-19T16:35:41Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.5/Getipa-unsigned.ipa",
-          "size": 3186567,
-          "localizedDescription": "Getipa v1.5.5 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store1.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store2.webp"
       ]
     },
     {
@@ -7248,13 +7208,13 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11732",
+          "buildVersion": "11738",
           "date": "2026-12-21",
-          "localizedDescription": "🧪 预发布 alpha（2026-12-21）\n\nAlpha Build 34231fb\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | 34231fb |\n| Built | 2026-12-21 04:03 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\n34231fb37 fix: include Catalyst-only cores in generated license manifests (#4084)\n5c82747a8 fix: restore iCube nightlies in the combined sideload source (#4091)\n\nMerged PRs\n- #4084: fix: include Catalyst-only cores in generated li",
+          "localizedDescription": "🧪 预发布 alpha（2026-12-21）\n\nAlpha Build e77ddef\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | e77ddef |\n| Built | 2026-12-21 06:21 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\ne77ddefc1 fix: protect artwork repair Realm access during suspension (#4089)\n840ad7db7 ci: prefer the Studio GUI runner for push archives (#4093)\nd6718981f fix: give thin libretro boot threads a 2 MiB stack (#4088)\n11a3d0ad8 feat(",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 826874361,
+          "size": 826464714,
           "minOSVersion": "17.0",
-          "buildNumber": "11732"
+          "buildNumber": "11738"
         }
       ],
       "appPermissions": {
@@ -7357,6 +7317,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.8",
+          "date": "2026-12-21T06:06:38Z",
+          "downloadURL": "https://github.com/xpeb/RaccoonBuddy/releases/download/v1.8/RaccoonBuddy-1.8-unsigned.ipa",
+          "size": 6832824,
+          "localizedDescription": "未签名 IPA（Xcode 26.6，iOS SDK 26.5，构建 #26，提交 ede5eb5）。\n\n## 安装\n未签名 IPA 需要自行重签名：\n- Sideloadly / AltStore / SideStore：用 Apple ID 免费签名（7 天有效，可续签）\n- 有开发者证书：codesign / ReSign / Fastlane 重签\n- TrollStore（支持的系统版本）或越狱设备可直接安装\n\n## 更新内容\n**变更（v1.7 → v1.8）**\n\n- Restore class closing brace in DashboardViewController（ede5eb5）\n- Remove duplicate configureGatewayCard（217643d）\n- Fix duplicated Dashboard methods after API card removal（c2c7ac4）\n- v1.8: remove overview API card, checkin status, hide realm/credits total, long-press-only actions, new API access page（0370dd9）",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.7",
           "date": "2026-12-21T05:27:16Z",
           "downloadURL": "https://github.com/xpeb/RaccoonBuddy/releases/download/v1.7/RaccoonBuddy-1.7-unsigned.ipa",
@@ -7370,14 +7338,6 @@
           "downloadURL": "https://github.com/xpeb/RaccoonBuddy/releases/download/v1.6/RaccoonBuddy-1.6-unsigned.ipa",
           "size": 6812484,
           "localizedDescription": "未签名 IPA（Xcode 26.6，iOS SDK 26.5，构建 #19，提交 e6b76d2）。\n\n## 安装\n未签名 IPA 需要自行重签名：\n- Sideloadly / AltStore / SideStore：用 Apple ID 免费签名（7 天有效，可续签）\n- 有开发者证书：codesign / ReSign / Fastlane 重签\n- TrollStore（支持的系统版本）或越狱设备可直接安装\n\n## 更新内容\n**变更（v1.5 → v1.6）**\n\n- v1.6: remove embedded web panels from gateways, minimalist UI, minimalist logo（e6b76d2）",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.5",
-          "date": "2026-12-21T04:22:00Z",
-          "downloadURL": "https://github.com/xpeb/RaccoonBuddy/releases/download/v1.5/RaccoonBuddy-1.5-unsigned.ipa",
-          "size": 7397104,
-          "localizedDescription": "未签名 IPA（Xcode 26.6，iOS SDK 26.5，构建 #17，提交 50ff774）。\n\n## 安装\n未签名 IPA 需要自行重签名：\n- Sideloadly / AltStore / SideStore：用 Apple ID 免费签名（7 天有效，可续签）\n- 有开发者证书：codesign / ReSign / Fastlane 重签\n- TrollStore（支持的系统版本）或越狱设备可直接安装\n\n## 更新内容\n**变更（v1.4 → v1.5）**\n\n- v1.5: model hide/show toggle, pull-to-refresh + jitter fixes, fix logs crash, Raccoon English naming, color unification（50ff774）",
           "minOSVersion": "17.0"
         }
       ]
@@ -8295,6 +8255,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.1.2",
+          "date": "2026-12-21T06:00:16Z",
+          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.1.2/StarScout-iOS-1.1.2.ipa",
+          "size": 2654552,
+          "localizedDescription": "StarScout 1.1.2（build 6）· 更新检测加固\n\n## 修复\n- **绕过缓存检测**：Release 检测请求显式 `no-store`，避免 WebView / 边缘留存旧响应导致误判「已是最新」。\n- **强制刷新会话缓存**：手动「检查更新」先清空会话内响应内存缓存与镜像选择缓存，再重新取最新。\n- **多镜像串行兜底**：直连失败后依次尝试全部预设镜像，首个可用即返回；全失败才提示网络异常。\n- **诊断版本号可见**：设置页「已是最新」同时显示本地版本与远端版本号，便于核对检测到的远端是否最新。\n\n## 验证\n- `node tests/run-tests.mjs` → 68/68；`node tests/static-checks.mjs` → 19/19。\n- `data.js` = 1.1.2 / build 6；`Info.plist` = 1.1.2 / build 6；`TARGETED_DEVICE_FAMILY` = 1,2。\n\n## 安装\n免签名包，用你自己惯用的侧载方式覆盖安装即可；覆盖安装后本地收藏、偏好与已存译文保留。\n\nSHA256：`b1a27fc00e46457eacc410296fc1b87626f77257c05d74dc9f515ec74d7d0259`（2,654,552 字节）\nCodemagic build：`",
+          "minOSVersion": "15.6"
+        },
+        {
           "version": "1.1.1",
           "date": "2026-12-21T05:46:14Z",
           "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.1.1/StarScout-iOS.ipa",
@@ -8308,14 +8276,6 @@
           "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.1.0/StarScout-iOS.ipa",
           "size": 2653858,
           "localizedDescription": "StarScout 1.1.0（build 4）· 应用内更新提醒\n\n## 功能\n- **应用内更新提醒**：启动后台静默检测最新正式 Release，自动跳过草稿 / 预发布；24 小时结果缓存，失败静默降级不打扰；设置页可手动「检查更新」并强制刷新。\n- **严格版本比对**：SemVer 三段 + build 号校验，仅更高版本才提示，同版 / 旧版不误报。\n- **通用、不绑定侧载工具**：App 内只做提醒，不自动连接 VPN、不自动调起外部程序、不自动安装；更新弹窗前置提示「先在 App 外准备好网络与侧载环境」。\n- **下载链路**：优先镜像直链，其次 GitHub 原生直链，兜底 Release 详情页；按运行平台匹配安装包（iOS `.ipa` / Android `.apk`·`.aab` / Android TV 包），后续安卓与安卓 TV 各取各包。\n\n## 验证\n- `node tests/run-tests.mjs` → 68/68；`node tests/static-checks.mjs` → 19/19。\n- `data.js` = 1.1.0 / build 4；`Info.plist` = 1.1.0 / build 4；`TARGETED_DEVICE_FAMILY` = 1,2。\n\n## 安装\n免签名包，用你自己惯用的侧载方式覆盖安装即可",
-          "minOSVersion": "15.6"
-        },
-        {
-          "version": "1.0.3",
-          "date": "2026-12-21T04:42:33Z",
-          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.3/StarScout.ipa",
-          "size": 2650882,
-          "localizedDescription": "StarScout 1.0.3（build 3）· 手机横屏左栏分栏\n\n## 功能\n- **手机横屏照搬 iPad 横屏**：横屏（landscape）即进入左菜单 + 右侧浏览区分栏，底部菜单与顶栏收起，浏览面积最大化；竖屏沿用手机底部菜单排版。\n- **窄高紧凑左栏**：手机横屏隐藏左栏三行标题，按钮与底部搜索框压缩，网格两列；宽屏 ≥1024 仍为 204px 左栏、三列网格。\n- **分栏判定统一**：JS 与 CSS 共用同一媒体条件 `(min-width: 1024px), (orientation: landscape)`。\n\n## 验证\n- `node tests/run-tests.mjs` → 62/62；`node tests/static-checks.mjs` → 19/19。\n- `data.js` = 1.0.3 / build 3；`Info.plist` = 1.0.3 / build 3；`TARGETED_DEVICE_FAMILY` = 1,2。\n\n## 安装\n免签名包，用 TrollStore 直接覆盖安装（`ss-*` 数据不丢）。\n\nSHA256：`97962062eca2457d187b5fbaa51109c74a371d316606217b508361b80d43236a`（2,650,882 字节）\nCodemagic buil",
           "minOSVersion": "15.6"
         }
       ]
@@ -10270,6 +10230,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.0.1",
+          "date": "2026-12-21T06:17:50Z",
+          "downloadURL": "https://github.com/Voun8/jinhuan-native/releases/download/v2.0.1/jinhuan-native-ios-unsigned.ipa",
+          "size": 8523244,
+          "localizedDescription": "**Full Changelog**: https://github.com/Voun8/jinhuan-native/compare/v2.0.0...v2.0.1",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.0.0",
           "date": "2026-12-19T05:02:42Z",
           "downloadURL": "https://github.com/Voun8/jinhuan-native/releases/download/v2.0.0/jinhuan-native-ios-unsigned.ipa",
@@ -10286,14 +10254,6 @@
           "minOSVersion": "17.0",
           "buildVersion": "4",
           "buildNumber": "4"
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-12-18T18:32:41Z",
-          "downloadURL": "https://github.com/Voun8/jinhuan-native/releases/download/v1.2.0/jinhuan-native-ios-unsigned.ipa",
-          "size": 4305931,
-          "localizedDescription": "**Full Changelog**: https://github.com/Voun8/jinhuan-native/compare/v1.1.0...v1.2.0",
-          "minOSVersion": "17.0"
         }
       ]
     },
