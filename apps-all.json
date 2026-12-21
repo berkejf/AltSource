@@ -342,6 +342,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.144",
+          "date": "2026-12-20T23:15:19Z",
+          "downloadURL": "https://github.com/iSkyJIE/AlohaMusic/releases/download/v1.0.144/Aloha-1.0.144.ipa",
+          "size": 16826281,
+          "localizedDescription": "# Aloha 1.0.144 更新说明（对比 1.0.143）\r\n\r\n## 新增\r\n\r\n- **我的资料库与播客**：音乐页新增「我的资料库」分组，喜欢、我的歌单、播客、MV、已缓存、服务器与本地音乐收进一组；新增播客整页，支持搜索、订阅、续播与待播清单。\r\n- **MV**：新增 MV 页与最新 MV 货架，点一首歌直接打开它的 MV；找不到 MV 时弹窗说明，不再无反应。\r\n- **洛雪音源联动**：安装默认音源时自动把收录的洛雪音源装进洛雪自定义源列表（默认启用其中一部分，其余可手动开启）；洛雪页新增「检测延迟」按钮，标题后显示延迟毫秒或检测失败。\r\n- **已下载页**：沉浸风格新增已下载页，左下下载按钮进入已缓存的歌曲页面。\r\n\r\n## 改进\r\n\r\n- **音质与音源优选联动**：调音质同步 Wi-Fi / 蜂窝两条滑杆，调任一滑杆同步另一条与全局音质；通用播放卡片换为音源优选入口，AutoMix 移到声音之上。\r\n- **YouTube 直连优先**：公开播放列表直连 YouTube 即点即播，连不通才按歌名匹配兜底；「我的歌单」里添加的公开列表同样直连播放。\r\n- **桌面小组件**：小 / 中 / 大尺寸封面放大、文字下移，上下左右间距一致；封面形小组件优先显示人脸，不再把脸裁掉。\r\n- **搜索与最近播放**：沉浸全局搜索点推荐词直接搜索，推荐词下方的来源排可横",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.143",
           "date": "2026-12-19T17:34:12Z",
           "downloadURL": "https://github.com/iSkyJIE/AlohaMusic/releases/download/v1.0.143/Aloha-1.0.143.ipa",
@@ -372,11 +380,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.9.6",
-          "date": "2026-12-20T16:45:41Z",
-          "downloadURL": "https://github.com/iLuxb/AltBridge/releases/download/ios-v2.9.6/AltBridge.ipa",
-          "size": 1780956,
-          "localizedDescription": "- 官方源自动重建从每 6 小时改每小时，其他客户端订阅最多旧 1 小时\n- 订阅源应用能识别 GitHub 仓库时，刷新直查最新 Release 实时叠加，源文件还没更新也先看到新版（15 分钟缓存、失败回退源数据）\n- 未配置 GitHub Token 时在「我的」提示建议配置并带获取指引；匿名叠加请求有上限保护额度",
+          "version": "2.10.1",
+          "date": "2026-12-21T00:51:39Z",
+          "downloadURL": "https://github.com/iLuxb/AltBridge/releases/download/ios-v2.10.1/AltBridge.ipa",
+          "size": 1798878,
+          "localizedDescription": "## 更新内容\n\n- 最新版下载到本地后，列表/卡片/详情按钮显示「已下载」，不再变回「获取」\n- 点「已下载」可分享本地 IPA、重新下载或复制下载链接\n- 应用出新版后自动恢复「更新/获取」\n- 在已下载页删除文件后，按钮状态同步恢复\n\nIPA 需用你自己的签名方式（SideStore/AltStore/自签）签名后安装。",
           "minOSVersion": "16.0"
         }
       ]
@@ -915,12 +923,12 @@
       "versions": [
         {
           "version": "1.0",
-          "date": "2026-12-17T00:25:32Z",
-          "downloadURL": "https://github.com/blackpaw-studio/appwright/releases/download/v1.0%2B57/Appwright-v1.0-57.ipa",
-          "size": 63348335,
-          "buildVersion": "57",
-          "buildNumber": "57",
-          "localizedDescription": "Fixes: the agent chat now opens reliably after creating an app from a prompt, and each agent chat keeps its unsent message and attachments when you close the sheet or switch chats.",
+          "date": "2026-12-21T02:00:14Z",
+          "downloadURL": "https://github.com/blackpaw-studio/appwright/releases/download/v1.0%2B59/Appwright-v1.0-59.ipa",
+          "size": 63934941,
+          "buildVersion": "59",
+          "buildNumber": "59",
+          "localizedDescription": "Every public iOS framework in the SDK index can now be imported, including AppIntents, StoreKit and Intents. Fixes CommonCrypto and CryptoKit imports.",
           "minOSVersion": "17.0"
         }
       ]
@@ -2965,6 +2973,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.19",
+          "date": "2026-12-20T23:24:02Z",
+          "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.19/FlyEQ-0.9.19.ipa",
+          "size": 7853691,
+          "localizedDescription": "# FlyEQ 0.9.19\n\nA fix to the read-only test for earbuds that aren't Airoha. Nothing is ever written to the earbuds — every command passes an allowlist.\n\n- **macOS:** the serial-port read test for unsupported earbuds now identifies the chip itself. A Huilian chip and a Bluetrum one (Pro 3 SE / XiaoBai) can't be told apart from the serial port alone, so FlyEQ used to show two separate tests — and running the wrong one just returned \"no answer\". There is now a single test that probes both and reports the chip from whichever answers. Still read-only.\n\nCredits: Bluetrum (Pro 3 SE / XiaoBai) read co",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.9.18",
           "date": "2026-12-20T10:23:48Z",
           "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.18/FlyEQ-0.9.18.ipa",
@@ -2981,14 +2997,6 @@
           "minOSVersion": "18.0",
           "buildVersion": "48",
           "buildNumber": "48"
-        },
-        {
-          "version": "0.9.16",
-          "date": "2026-12-19T01:11:59Z",
-          "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.16/FlyEQ-0.9.16.ipa",
-          "size": 7772232,
-          "localizedDescription": "- **Device profiles (iPhone, Mac, Android):** every pair of earbuds gets its own profile with its own EQs, Personal Tuning, factory tunings, model choice and battery history. Known earbuds open their profile by themselves when they connect; new ones are recognised (\"Pro 2 V5.3 TB recognised · Add\"). Switch, rename or delete profiles from the menu on the earbuds' name, and edit another pair's EQs while it is not connected – nothing is sent to the connected earbuds then.\n- **Two identical pairs stay apart** (say one for the gym, one for home): earbuds are told apart by their device id (on Androi",
-          "minOSVersion": "18.0"
         }
       ]
     },
@@ -6381,7 +6389,7 @@
           "date": "2026-12-20T17:30:08Z",
           "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.4/PixAP-iOS.ipa",
           "size": 17240268,
-          "localizedDescription": "## 简体中文\n\n- 优化水平滑动切换分栏时的手势隔离，避免误触底层卡片与按钮\n- 改进大屏与折叠屏展开态的自适应排版与页面切换体验\n- 优化特辑文章阅读排版，自动过滤页脚推广区块\n- 升级多端检查更新逻辑，按设备类型精准匹配对应安装包与更新记录\n\n### macOS（有限支持）\n- 正式发布 Mac 版（`PixAP-macOS.dmg`），目前处于实验性测试阶段，仅提供有限支持\n- 适配桌面端窗口缩放、菜单栏、键鼠看图/小说翻页与访达目录保存，后续将持续完善体验\n\n## English\n\n- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match",
+          "localizedDescription": "## 简体中文\n\n- 正式发布 Mac 测试版（实验性功能，可前往 GitHub Release 下载 DMG 安装包）\n- 优化水平滑动切换分栏时的手势隔离，避免误触底层卡片与按钮\n- 改进大屏与折叠屏展开态的自适应排版与页面切换体验\n- 优化特辑文章阅读排版，自动过滤页脚推广区块\n- 升级多端检查更新逻辑，按设备类型精准匹配对应安装包与更新记录\n\n### macOS（有限支持）\n- `PixAP-macOS.dmg` 目前处于实验性测试阶段，仅提供有限支持\n- 适配桌面端窗口缩放、菜单栏、键鼠看图/小说翻页与访达目录保存，后续将持续完善体验\n\n## English\n\n- Official Mac beta release (experimental — download the DMG from GitHub Releases)\n- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision",
           "minOSVersion": "26.0"
         },
         {
@@ -6793,13 +6801,13 @@
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11699",
-          "date": "2026-12-20",
-          "localizedDescription": "🧪 预发布 alpha（2026-12-20）\n\nAlpha Build 441f6fd\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | 441f6fd |\n| Built | 2026-12-20 06:17 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\n441f6fd55 [Agent] build(deps): update shared packages (#4067)\n\nMerged PRs\n- #4067: [Agent] build(deps): update shared packages\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the Provena",
+          "buildVersion": "11730",
+          "date": "2026-12-21",
+          "localizedDescription": "🧪 预发布 alpha（2026-12-21）\n\nAlpha Build f39487c\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | f39487c |\n| Built | 2026-12-21 01:28 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\nCommits since last alpha\n\nf39487c98 chore: auto-update license manifest (#4083)\ndd055e722 feat: Catalyst ARMSX2, Cemu, RPCS3 and native Mupen64Plus JIT (#4069)\n\nMerged PRs\n- #4069: feat: Catalyst ARMSX2, Cemu, RPCS3 and native Mupen64Plus JIT\n- #4083: chor",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 798248172,
+          "size": 826919122,
           "minOSVersion": "17.0",
-          "buildNumber": "11699"
+          "buildNumber": "11730"
         }
       ],
       "appPermissions": {
@@ -7240,6 +7248,14 @@
       "category": "social",
       "versions": [
         {
+          "version": "1.4.0",
+          "date": "2026-12-21T00:46:52Z",
+          "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.4.0/Roost-v1.4.0-unsigned.ipa",
+          "size": 24444314,
+          "localizedDescription": "**Full Changelog**: https://github.com/yescomputer/Roost/compare/v1.3.1...v1.4.0",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.3.1",
           "date": "2026-12-19T12:22:41Z",
           "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.3.1/Roost-v1.3.1-unsigned.ipa",
@@ -7254,16 +7270,6 @@
           "size": 24165341,
           "localizedDescription": "**Full Changelog**: https://github.com/yescomputer/Roost/compare/v1.2.2...v1.3.0",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.2.2",
-          "date": "2026-12-17T14:14:51Z",
-          "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.2.2/Roost-v1.2.2-unsigned.ipa",
-          "size": 23889835,
-          "localizedDescription": "**Full Changelog**: https://github.com/yescomputer/Roost/compare/v1.2.1...v1.2.2",
-          "minOSVersion": "26.0",
-          "buildVersion": "6",
-          "buildNumber": "6"
         }
       ]
     },
@@ -7594,6 +7600,14 @@
       "tintColor": "#2AC0A9",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-20T23:14:15Z",
+          "downloadURL": "https://github.com/llamajose/signer/releases/download/v0.3.0/Signer-0.3.0-unsigned.ipa",
+          "size": 9590711,
+          "localizedDescription": "Unsigned, so sign it with your own Apple ID when you install it.\n\n> [!WARNING]\n> Vibecoded and tested by one person on their own devices. Read the [disclaimers](https://github.com/llamajose/signer#disclaimers) first. Use a secondary Apple ID.\n\n## What's new\n\n- **SideStore and LiveContainer in one tap.** Import tab › Get SideStore or LiveContainer downloads the latest official release, signs it with your certificate inside, and gives it your pairing file, so it works on first launch.\n- **Send your pairing file to other apps.** Settings › Pairing File › Send to Apps copies it into SideStore, Liv",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.2.0",
           "date": "2026-12-12T07:38:34Z",
@@ -9098,6 +9112,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.20",
+          "date": "2026-12-21T00:43:32Z",
+          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.20/ZEENO-1.0.20-unsigned.ipa",
+          "size": 27034057,
+          "localizedDescription": "# ZEENO 1.0.20（Build 27）\n\n## 锁屏后台 Wi-Fi 等待自动重试\n\n- **等待极核 Wi-Fi 自动重试 2 次**：`CarPlayBackgroundEngine` 在锁屏 / 后台启动时，单次等待 60 秒未拿到 `192.168.0.x` 同网段地址不再立即失败，而是保留后台任务与静音保活，自动进入下一次尝试；最多 3 次 × 60 秒（累计最长 3 分钟）。\n- **每次重试重建探测链路**：前两次超时后会重置 SSID 检测、10930 端口探测冷却和稳定计数，重建 `NWPathMonitor(.wifi)` 并强制重新读取当前 SSID；锁屏期间系统稍晚自动加入极核热点，仍可在第 2 / 3 次尝试中直接建立 CarPlay 会话。\n- **最终超时才通知**：前两次超时仅写后台日志（关键字：`自动重试第 2/3 次`、`自动重试第 3/3 次`）；第 3 次仍超时才进入 `.failed`、释放静音保活与后台任务，并通知“等待极核 Wi-Fi 超时（已重试 2 次，共等待 180 秒）”。\n- **路径监控清理**：`stopNetworkTimer()` 同步取消 `NWPathMonitor`，等待结束与会话收尾不再残留旧路径回调。\n- **限制不变**：锁屏下仍无法主动弹窗让系统加入热点，引擎只等待系统已记住的极核热点自动加入；",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.19",
           "date": "2026-12-20T14:03:10Z",
           "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.19/ZEENO-1.0.19-unsigned.ipa",
@@ -9111,14 +9133,6 @@
           "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.18/ZEENO-1.0.18-unsigned.ipa",
           "size": 26986721,
           "localizedDescription": "# ZEENO 1.0.18（Build 25）\n\n## 网络、稳定性与体验优化\n\n- **网络超时与安全解包**：`AppWeather.swift` 移除 2 处 `components.url!` 强制解包并增加 10 秒超时；`AmapChargerService.swift` 同样改为 10 秒超时，切到无外网车机 Wi-Fi 时不再长时间干等。\n- **移除 12 处弃用的 `UserDefaults.synchronize()`**：清理 `WidgetSnapshot.swift`、`ZeehoClient.swift`、`CommunityTask.swift`、`WidgetLiveSync.swift` 中的强刷磁盘调用。\n- **主队列回调补全 `[weak self]`**：为 `AdvancedTools.swift`、`DiagnosticsCore.swift`、`KeyOTAEngine.swift`、`AppMarket.swift`、`WorkBuddyVoice.swift` 中的主队列回调补齐弱引用捕获，避免回调持有已销毁对象。\n- **全局屏幕常亮引用计数（防互踩）**：`DiagnosticsCore.swift` 新增 `IdleTimerManager`（基于 `activeOwners` 集合），替代 `ReceiverViewC",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.17",
-          "date": "2026-12-20T03:34:23Z",
-          "downloadURL": "https://github.com/85162262/ZEENO/releases/download/v1.0.17/ZEENO-1.0.17-unsigned.ipa",
-          "size": 26988506,
-          "localizedDescription": "# ZEENO 1.0.17（Build 24）\n\n## 稳定性与安全改进\n\n- **去掉 93 处 `[unowned self]`**：`ReceiverViewController.swift`（79 处）与 `BMSUIManager.swift`（14 处）全部改为 `[weak self]` 安全捕获，按返回类型分别处理空返回、`nil`、`UIViewController()` 与 `return`，避免页面销毁后回调触发闪退。\n- **网络与钥匙串安全解包**：`ZeehoClient.makeURL` 与 `H5Client.send` 移除 `URLComponents(...)!` 强制解包，改为 `guard let` 安全抛错；`AccessoryIdentityStore.swift` 增加 `CFGetTypeID(value) == SecKeyGetTypeID()` 类型校验。\n- **补齐扫码异常日志**：`WiFiQRScannerViewController.swift` 的 2 处空 `catch {}` 改为写入 `DiagnosticsLog`（`wifi` 分类，记录具体错误描述）。\n- **复用 `DateFormatter`**：`CommunityTask.swift` 与 `Models.swift` 中的函数内重复创建改为",
           "minOSVersion": "16.0"
         }
       ]
