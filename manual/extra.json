@@ -599,26 +599,6 @@
       ]
     },
     {
-      "name": "Getipa",
-      "bundleIdentifier": "com.sngx.getipa",
-      "developerName": "sngxpro3",
-      "subtitle": "IPA 商店客户端",
-      "localizedDescription": "中文 IPA 商店客户端：浏览 GitHub 发行里的 IPA，一键转入 LCSign 签名安装，并监控版本更新。未签名 IPA，需签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/sngxpro3/Getipa/main/Getipa/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.6",
-          "buildVersion": "7",
-          "date": "2026-12-13T23:54:15Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.0.6/Getipa-unsigned.ipa",
-          "size": 881665,
-          "minOSVersion": "16.0",
-          "localizedDescription": "例行更新，详见 GitHub 发行说明。"
-        }
-      ]
-    },
-    {
       "name": "SwiftPili",
       "bundleIdentifier": "com.swiftpili.app",
       "developerName": "haikiseven",

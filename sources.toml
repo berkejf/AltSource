@@ -70,7 +70,8 @@ exclude = [
 
   "dev.faizandurrani.moe.paperback.app",  # Ann 2026-12-18 令删：Paperback
 
-  "oss.krtirtho.spotube.stable",  # Ann 2026-12-18 令删：Spotube 5 (Legacy)
+  "oss.krtirtho.spotube.stable",  # Ann 2026-12-18 令删：Spotube 5 (Legacy),
+  "com.sngx.getipa",  # Ann 2026-12-21 令下架：更新日志写公众号引流
 ]
 
 # 源信息
