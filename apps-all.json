@@ -1,7 +1,7 @@
 {
   "name": "热门软件合集",
   "subtitle": "热门应用都在这里 · 自动同步上游",
-  "description": "精挑细选的 iOS 侧载应用合集，267 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
+  "description": "精挑细选的 iOS 侧载应用合集，288 个应用全在这一条源里。\n\n版本数据直接从各项目的官方 GitHub 仓库拉取，副标题开头的日期是最近一次发版时间（北京时间）。",
   "identifier": "com.vaeann.source.all",
   "iconURL": "https://github.com/vaeann.png?size=256",
   "website": "https://github.com/vaeann",
@@ -1684,6 +1684,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.2",
+          "date": "2026-12-21T02:36:20Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
+          "size": 7233955,
+          "localizedDescription": "## iOS 1.2.2（30）\n\n本次为 iOS 稳定版更新，重点改善 Wi-Fi 切换后首次启动、连接恢复和仪表兼容性。\n\n- 优化本机 CarPlay 的 Wi-Fi 等待、地址切换恢复和控制连接重试。取消后不会自动重新启动投屏。\n- 自动识别兼容仪表并推荐车型预设，确认后切换，每次打开 App 最多提示一次。\n- 支持从相册读取车型预设二维码、根据仪表协商尺寸调整源画布，优化锁屏、主屏及副屏纯地图恢复。\n- 优化凯越 450RR 曼岛Ⅱ、凯越 800X 旅行版和五羊本田 NWT150 Pro，增加 NWZ150 实验档及可选仪表触控回传。\n- CarLink 新增原厂车机实验连接。通过蓝牙获取网络参数，自动新建或更新 Wi-Fi 预设。实车出画、触控及回连仍待验证。\n\n### 安装与验证\n\n- iOS/iPadOS 16.0+，下载 IPA 后自行签名，覆盖安装时沿用原 Bundle ID 和兼容签名。\n- 已在 iPhone 验证浏览器投屏、声音、触控、锁屏恢复、自动推荐及 Wi-Fi 恢复。切换 Wi-Fi 后首次启动仍有失败轮次，可按日志提示重试。CarLink 已验证扫描、取得网络参数和安卓模拟接收的触控回传，部分连接仍存在黑屏，暂作为实验功能。\n- 1.2.1（29）保留为预发布记录。本次正式版本使用新的版本号和构建号。\n\n## English\n\n- Improv",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.2.0",
           "date": "2026-12-15T07:00:37Z",
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.0/CarWithin-1.2.0-unsigned.ipa",
@@ -1697,14 +1705,6 @@
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.3/CarWithin-1.1.3-unsigned.ipa",
           "size": 6616498,
           "localizedDescription": "# CarWithin iOS 1.1.3\n\n- 新增 7 个仪表实验档，覆盖春风 450MT、450NK、675NK、800NK Advanced，五羊本田 NWF150 智能扶手版、高金 STORR500 铁甲蛹和无极 DS625X（2026 款）。\n- 改善九号首帧等待和解码中断后的画面恢复，优化极核仪表发现和内存管理，减少浏览器投屏时的视频复制。\n- 调整钱江赛 600RS、升仕 368G、春风 500SR 和豪爵 UFR150 VVL 的保活或拉帧应答。修正贝纳利 552X（2025 款）画幅。\n- iOS 16 本机 CarPlay 启动超时会提示卡在哪一步。视频通道连通后若只收到配置，会继续请求关键帧。\n\n### 仪表连接与画幅\n\n- 春风四款新档适用于提供 Wi-Fi 热点的 MotoPlay 仪表。停车后打开仪表互联页，让 iPhone 加入仪表 Wi-Fi，退出原厂 App 投屏，再启动 CarPlay。800NK Advanced 默认预留顶部显示区。触控和车把按键仍待验证。\n- NWF150 智能扶手版使用 600×726 竖屏，高金 STORR500 使用 480×624 竖屏。2026 款 DS625X 增加仪表对时应答。新档均需按年款、仪表和固件实车复测。\n- 2025 款贝纳利 552X 的 CarPlay 画布、采集应答和编码尺寸统一为 800×3",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.1.2",
-          "date": "2026-12-10T14:13:43Z",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.2/CarWithin-1.1.2-unsigned.ipa",
-          "size": 6571136,
-          "localizedDescription": "# CarWithin iOS 1.1.2\n\n## 仪表投屏\n\n- 新增 **五羊本田 NWT150 Pro（2025 款）7 寸仪表实验档**，支持仪表控制确认、时间应答和重连后请求关键帧。 [#288](https://github.com/xmz28/CarWithin/pull/288)\n- 修复 **五羊本田 NWG150** 因缺少通道确认而循环重连的问题。 [#299](https://github.com/xmz28/CarWithin/pull/299)\n- 改善 **无极 250RR** 的拉帧积压和重复送帧，减少由此引起的花屏。 [#302](https://github.com/xmz28/CarWithin/pull/302)\n- 调整 **春风 800MT-X** 的竖屏源画布和图标布局，针对旧版 iOS 上的裁切与底栏重叠。 [#294](https://github.com/xmz28/CarWithin/pull/294)\n\n## 诊断与 BMS\n\n- 在「设置 → 日志 → 调试模式」可查看、分享和清理诊断日志。开启后最多保留 4 天的记录，每天上限 4 MB。关闭后仍可导出简短的诊断日志。 [#296](https://github.com/xmz28/CarWithin/pull/296)\n- **艳阳 BMS** 辅助读取超时后恢复主数据轮",
           "minOSVersion": "16.0"
         }
       ],
@@ -1730,6 +1730,63 @@
           "size": 3606183,
           "localizedDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n\n- 支持外设直连和虚拟定位。\n- 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n- 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。",
           "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "CF优选",
+      "bundleIdentifier": "com.ssrrt.cfoptip",
+      "developerName": "sghdgbbxhshjhsd-pixel",
+      "subtitle": "CF 优选 IP 工具",
+      "localizedDescription": "Cloudflare 优选 IP iOS 原生版，官方段、快速随机与 SNI 验证域名。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/sghdgbbxhshjhsd-pixel.png?size=256",
+      "tintColor": "#B54130",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-20T13:48:29Z",
+          "downloadURL": "https://github.com/sghdgbbxhshjhsd-pixel/cf-opt-ip-ios/releases/download/v1.3.0/CFOptIP.ipa",
+          "size": 281005,
+          "minOSVersion": "16.0",
+          "buildVersion": "9",
+          "buildNumber": "9"
+        },
+        {
+          "version": "1.2.1",
+          "date": "2026-12-13T04:26:35Z",
+          "downloadURL": "https://github.com/sghdgbbxhshjhsd-pixel/cf-opt-ip-ios/releases/download/v1.2.1/CFOptIP.ipa",
+          "size": 209908,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-13T04:11:07Z",
+          "downloadURL": "https://github.com/sghdgbbxhshjhsd-pixel/cf-opt-ip-ios/releases/download/v1.2.0/CFOptIP.ipa",
+          "size": 195884,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Chirp",
+      "bundleIdentifier": "cn.youzifeile.chirp",
+      "developerName": "YouZiFeiLe",
+      "subtitle": "自托管语音聊天",
+      "localizedDescription": "开源自托管语音聊天客户端，TeamSpeak 替代方案，支持端到端加密；当前为 alpha 版、需 iOS 27。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/YouZiFeiLe.png?size=256",
+      "tintColor": "#6D2EB2",
+      "category": "social",
+      "versions": [
+        {
+          "version": "2026.12.6",
+          "buildVersion": "1",
+          "date": "2026-12-06T05:15:12Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/YouZiFeiLe/Chirp/releases/download/2026.12.6.B1-alpha/Chirp-iOS-2026.12.6.B1-alpha.ipa",
+          "size": 16756331,
+          "minOSVersion": "27.0",
+          "buildNumber": "1"
         }
       ]
     },
@@ -2577,6 +2634,44 @@
       ]
     },
     {
+      "name": "Eagle",
+      "bundleIdentifier": "com.leonardobaptiste.laracustom",
+      "developerName": "leonardob8777-bit",
+      "subtitle": "DarkSword 系统定制",
+      "localizedDescription": "基于 DarkSword 的实验性 iOS 个性化定制工具。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/leonardob8777-bit.png?size=256",
+      "tintColor": "#2ACFBE",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-11-02T04:15:54Z",
+          "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v1.0.7/Eagle-1.0.7-102.ipa",
+          "size": 14336488,
+          "localizedDescription": "# Eagle 1.0.7 (102)\n\n- Added Russian and Vietnamese to Settings and the welcome language selector, including system prompts and translated update notes.\n- Completed Vietnamese coverage for recent controls and diagnostic messages; verified 83 templates preserve their inserted values.\n- Wallpaper and passcode catalog names follow the selected language, with English fallback.\n- Added likes, HOT ordering and online presence, with an introductory guide.\n- Refreshed galleries, previews, Settings, notifications and Passcode actions.\n- Saved PosterBoard UUID support lets the wallpaper workflow reuse p",
+          "minOSVersion": "16.0",
+          "buildVersion": "102",
+          "buildNumber": "102"
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-10-16T13:18:46Z",
+          "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v1.0.6/Eagle-1.0.6-95.ipa",
+          "size": 14245290,
+          "localizedDescription": "# Eagle 1.0.6 (95)\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/leonardob8777-bit/Eagle/v1.0.6/lara/other/media.xcassets/AppIcon.appiconset/Eagle-Light.png\" width=\"128\" height=\"128\" alt=\"New Eagle icon\"></p>\n\nA clearer interface, a new opening and a third language.\n\n[Download Eagle 1.0.6 (95)](https://github.com/leonardob8777-bit/Eagle/releases/download/v1.0.6/Eagle-1.0.6-95.ipa) · [Source code](https://github.com/leonardob8777-bit/Eagle/tree/v1.0.6)\n\n## What's new\n\n- **Simplified Chinese:** choose 简体中文 alongside English and Spanish. Interface text changes without reopening E",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-09-26T05:59:47Z",
+          "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v1.0.5/Eagle-1.0.5-92.ipa",
+          "size": 18327350,
+          "localizedDescription": "# Eagle 1.0.5 (92)\n\nStable update to the public 1.0.4 release. The IPA is unsigned; sign it with your usual personal-device installation method.\n\n## What changed\n\n- Island and Dock Galleries have more consistent Live, Static and Saves controls, smoother focused previews, and quarter-point artwork positioning. Aura Studio also exposes Island and Dock position controls.\n- The Access/Customize bar uses the native translucent tab surface. Eagle result notifications appear after an action without pushing the screen down, and repeated results replace the previous notice promptly.\n- Prepare retains i",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "EasyTier",
       "bundleIdentifier": "cn.easytier",
       "developerName": "GrassGuo2018",
@@ -2868,6 +2963,28 @@
       ]
     },
     {
+      "name": "EvictLib",
+      "bundleIdentifier": "com.joffroy.evictlib",
+      "developerName": "vassilidev",
+      "subtitle": "清理照片空间",
+      "localizedDescription": "在本机找出占空间最大的照片与视频，压缩 HEVC/HEIC 释放 iCloud 照片空间，免费开源、无订阅。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/vassilidev.png?size=256",
+      "tintColor": "#8232CC",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-25T17:44:32Z",
+          "downloadURL": "https://github.com/vassilidev/EvictLib/releases/download/v1.0/EvictLib.ipa",
+          "size": 1558636,
+          "localizedDescription": "Unsigned IPA. Install it with Sideloadly or AltStore, see the [README](https://github.com/vassilidev/EvictLib#install-on-any-iphone).",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huamidev",
@@ -3025,6 +3142,27 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "GDecrypted",
+      "bundleIdentifier": "com.5gokturk.gdecrypted",
+      "developerName": "404turkh",
+      "subtitle": "IPA 下载管理",
+      "localizedDescription": "跨区搜索 App Store、比较版本并下载管理 IPA，可导出、签名与安装应用，需 iOS 16.4 以上。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/404turkh.png?size=256",
+      "tintColor": "#C04124",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-18T03:47:04Z",
+          "downloadURL": "https://github.com/404turkh/GDecrypted/releases/download/1.0/GDecrypted-1.0.ipa",
+          "size": 36678142,
+          "minOSVersion": "16.4",
+          "buildVersion": "23059",
+          "buildNumber": "23059"
+        }
+      ]
     },
     {
       "name": "GestaltEdit",
@@ -3625,6 +3763,44 @@
       ]
     },
     {
+      "name": "HuaSideload",
+      "bundleIdentifier": "com.example.huasideload",
+      "developerName": "burak4arslan",
+      "subtitle": "华为手表装表盘",
+      "localizedDescription": "用 iPhone 给华为手表安装自定义表盘、自己的应用和音乐，无需安卓手机。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/burak4arslan.png?size=256",
+      "tintColor": "#C23B32",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.5.4",
+          "date": "2026-12-21T00:42:34Z",
+          "downloadURL": "https://github.com/burak4arslan/huawei-watch-sideload-ios/releases/download/v1.5.4/HuaSideload-1.5.4.ipa",
+          "size": 3028854,
+          "localizedDescription": "Prebuilt, unsigned **HuaSideload.ipa**. Requires iOS 17. Install it with Sideloadly or AltStore using your own Apple ID (see the [README](https://github.com/burak4arslan/huawei-watch-sideload-ios#3-install-the-iphone-app-and-pair-the-watch)).\n\nHuaSideload 1.5.4\n\n- **New watch face: DataSport** by @yreisoglu, for 466×466 round screens. Tested on a GT 6 Pro with HarmonyOS 6.1 (#15, #16).\n- **Reconnects by itself** after Bluetooth was turned off and on, after a failed connection, and when the connection drops in the middle of a command.\n- **More reliable uploads:** large files no longer lose piec",
+          "minOSVersion": "17.0",
+          "buildVersion": "15",
+          "buildNumber": "15"
+        },
+        {
+          "version": "1.5.3",
+          "date": "2026-12-07T06:47:27Z",
+          "downloadURL": "https://github.com/burak4arslan/huawei-watch-sideload-ios/releases/download/v1.5.3/HuaSideload-1.5.3.ipa",
+          "size": 2727896,
+          "localizedDescription": "Prebuilt, unsigned **HuaSideload.ipa**. Requires iOS 17. Install it with Sideloadly or AltStore using your own Apple ID (see the [README](https://github.com/burak4arslan/huawei-watch-sideload-ios#3-install-the-iphone-app-and-pair-the-watch)).\n\nHuaSideload 1.5.3\n\n- **Nine languages:** Spanish and Catalan (thanks to @samuelf-dev, #14), plus German, French, Portuguese, Russian and Simplified Chinese. Globe menu, top right; the first launch follows the phone's language.\n- The watch info on the Watch tab follows a language change.\n- The log stays in English in every language, so logs pasted into is",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.5.2",
+          "date": "2026-12-03T08:54:23Z",
+          "downloadURL": "https://github.com/burak4arslan/huawei-watch-sideload-ios/releases/download/v1.5.2/HuaSideload-1.5.2.ipa",
+          "size": 2515430,
+          "localizedDescription": "Prebuilt, unsigned **HuaSideload.ipa**. Requires iOS 17. Install it with Sideloadly or AltStore using your own Apple ID (see the [README](https://github.com/burak4arslan/huawei-watch-sideload-ios#3-install-the-iphone-app-and-pair-the-watch)).\n\nHuaSideload 1.5.2\n\n- **Install way picked by watch** (from [Escosis/WristMirror](https://github.com/Escosis/WristMirror)'s notes): GT/FIT watches on firmware 6.0.0.32 and later start in **Write over one**, others in **Add as new**; the suggested card says \"Suits this watch\". The upload method now defaults to **Automatic** (whole package on WATCH series, ",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Husk",
       "bundleIdentifier": "com.husk.app",
       "developerName": "Leviidev",
@@ -3786,6 +3962,44 @@
           "size": 13048963,
           "localizedDescription": "## What's Changed\n\n- feat(desktop,files): add video wallpaper, iPhone folder mount, and smoother drag input\n\n## Install\n\n1. Download **iDesk-0.7.5.ipa** below. It is unsigned.\n2. Open it in your signing app, sign it and install it.\n3. Connect your iPhone to a monitor with a USB-C to HDMI/DisplayPort cable, or tap **Laptop** to open it in a browser over Wi-Fi.\n\nTo run iOS apps inside iDesk, see [IPA Apps](https://github.com/Kryvanta/iDesk#ipa-apps).\n\n## Cài đặt\n\n1. Tải **iDesk-0.7.5.ipa** bên dưới (chưa ký).\n2. Mở bằng app ký IPA của bạn, ký rồi cài.\n3. Cắm iPhone vào màn hình bằng cáp USB-C sa",
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "iLoader X",
+      "bundleIdentifier": "com.iamgasgass.iloaderx",
+      "developerName": "iamgasgass",
+      "subtitle": "本机装侧载工具",
+      "localizedDescription": "本机侧载工具，可在 iOS 27 上全程在手机里安装 SideStore 与 LiveContainer，siboot X 同作者。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/iamgasgass.png?size=256",
+      "tintColor": "#BD5C32",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.4",
+          "date": "2026-12-18T18:25:05Z",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.4/iLoaderX.ipa",
+          "size": 20670490,
+          "localizedDescription": "**Other iPhones on the same Wi-Fi, Profiles and more** (from siboot X)\n\n- **Tools › Devices**: pair another iPhone on the same Wi-Fi once (Pair another iPhone, or Pair at an address), select it, and Install, My apps, Sideloaded apps, Profiles, the Tools and JIT work on it over Wi-Fi. Look on this Wi-Fi finds a paired iPhone again by its RemotePairing service when its address changes. Laid out as siboot X: This iPhone and Other devices.\n- **Import pairing file** in Tools › Pairing and in Pair, with siboot 2.4.0's rules: for another iPhone it keeps its remote pairing; a file the iPhone refuses i",
+          "minOSVersion": "17.4",
+          "buildVersion": "67",
+          "buildNumber": "67"
+        },
+        {
+          "version": "1.7.1",
+          "date": "2026-12-15T12:33:21Z",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.1/iLoaderX.ipa",
+          "size": 20111806,
+          "localizedDescription": "**Customize before signing, tweaks and entitlements** (SideInstaller 2.6.0)\n\n- **Customize** a custom IPA before it is signed: its name, icon and identifier, tweaks from a .deb, .dylib or .framework (ElleKit is added for those that hook with Substrate), entitlements, and the frameworks and extensions to leave out. Install › Advanced › **Customize** does the same for SideStore, LiveContainer + SideStore, Madeira and AltStore, and Side by Side has it for a custom IPA; installs and refreshes are signed with your changes until you tap Reset.\n- **ani2.iloader.app**, iLoader's second anisette server",
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-12-10T19:05:06Z",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.ipa",
+          "size": 19519335,
+          "localizedDescription": "**Loopback in WireGuard, now that LocalDevVPN is gone** (SideInstaller 2.5.0)\n\n- LocalDevVPN was taken down from the App Store. iLoader X now works through [WireGuard](https://apps.apple.com/app/id1441195209) with Loopback.conf: iLoader X answers WireGuard itself, as its server at 127.0.0.1:51820, and hands every packet for 10.7.0.1 back to the iPhone, as SideStore's em_proxy does.\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, share Loopback.conf to it, then turn Loopback on. Settings › Loopback has the same steps, shows which app carries it, and keeps LocalDevVPN's contro",
+          "minOSVersion": "17.4"
         }
       ]
     },
@@ -4459,6 +4673,26 @@
       ]
     },
     {
+      "name": "Koma",
+      "bundleIdentifier": "com.selfuse.koma",
+      "developerName": "Mr-Poole3",
+      "subtitle": "漫画动漫一体客户端",
+      "localizedDescription": "纯净无广告的漫画与动漫一体原生客户端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Mr-Poole3.png?size=256",
+      "tintColor": "#238FC1",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20T06:14:47Z",
+          "downloadURL": "https://github.com/Mr-Poole3/Koma/releases/download/v1.0.0/Koma-iOS-unsigned.ipa",
+          "size": 2799172,
+          "localizedDescription": "## Koma\n\n纯净无广告 · 漫画与动漫一体化原生客户端，为热爱动漫和动画的用户打造，支持 **macOS / iOS / Android** 全平台。\n\n### 下载与安装说明\n- **macOS (Apple Silicon)**：下载 `Koma-macOS-arm64.dmg`，打开后双击「双击安装 Koma」即可安装。首次打开若提示无法验证开发者，请在「系统设置 → 隐私与安全性」中点击「仍要打开」。\n- **iOS (iPhone / iPad)**：下载 `Koma-iOS-unsigned.ipa`，通过 AltStore / SideStore / Sideloadly / TrollStore 或个人自签证书签名安装。\n- **Android (8.0+)**：下载 `Koma-Android.apk`（已签名正式包，约 4.3 MB），下载后直接点击安装即可使用。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Ksign",
       "bundleIdentifier": "nya.asami.ksign",
       "developerName": "Nagata Asami",
@@ -4889,6 +5123,44 @@
       ]
     },
     {
+      "name": "Love Iwara",
+      "bundleIdentifier": "m.c.g.a.i-iwara",
+      "developerName": "FoxSensei001",
+      "subtitle": "Iwara 第三方客户端",
+      "localizedDescription": "非官方 Iwara 跨平台客户端（第三方开源项目，Flutter 打造），支持浏览与播放。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/FoxSensei001.png?size=256",
+      "tintColor": "#2CA3B3",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.9.0",
+          "date": "2026-12-10T13:12:40Z",
+          "downloadURL": "https://github.com/FoxSensei001/LoveIwara/releases/download/0.9.0/i_iwara-0.9.0-ios.ipa",
+          "size": 47998828,
+          "localizedDescription": "# 🚀 LoveIwara 0.9.0 Release Notes\r\n\r\n216 commits since 0.6.1. This release brings **frame interpolation** (turn downloaded 30 fps videos into 60 fps; on a phone, best handed to a computer on the same Wi-Fi), **ambient light** in Theater Mode, **search that finds what you mean**, **a tag picker you can browse by group**, **rewritten casting with Chromecast**, **one-sentence AI search** — and a lot of work on **speed and battery life**.\r\n\r\n<p>\r\n<a href=\"https://foxsensei001.github.io/LoveIwara/\"><img src=\"https://img.shields.io/badge/Download-website-0877d2?style=for-the-badge&logo=github&logoCo",
+          "minOSVersion": "15.0",
+          "buildVersion": "6",
+          "buildNumber": "6"
+        },
+        {
+          "version": "0.6.1",
+          "date": "2026-09-16T02:45:43Z",
+          "downloadURL": "https://github.com/FoxSensei001/LoveIwara/releases/download/0.6.1/i_iwara-0.6.1-ios.ipa",
+          "size": 27713409,
+          "localizedDescription": "# 🚀 LoveIwara 0.6.1 Release Notes\r\n\r\nThis release lands a major **local media library**, **VR panorama & 3D video support on every platform**, a **spatial immersive viewing system** built for VR headsets, plus a full rework of the **long-press media preview**, the **gallery viewer filmstrip**, and the **UI material system** — and the interface now speaks **12 languages**.\r\n\r\n---\r\n\r\n### 🌟 Highlights\r\n\r\n#### 1. The new \"Local Files\" media library (a dedicated tab on the main screen)\r\n* **A dedicated \"Local Files\" entry in the main navigation**: browse and play videos and images stored on this de",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.5.1",
+          "date": "2026-08-30T02:51:22Z",
+          "downloadURL": "https://github.com/FoxSensei001/LoveIwara/releases/download/0.5.1/i_iwara-0.5.1-ios.ipa",
+          "size": 25443857,
+          "localizedDescription": "# 🚀 Release Notes for Version 0.5.1\r\n\r\n> 231 commits since 0.5.0: a full visual redesign, a rebuilt playback queue, App Lock, and a long list of download and player fixes.\r\n> 自 0.5.0 起共 231 个提交：全站视觉改版、重做的播放队列、应用锁，以及一长串下载与播放器修复。\r\n---\r\n\r\n## English\r\n\r\n### 🔥 Highlights\r\n\r\n* **Liquid Glass Redesign**: The whole app moved to a liquid-glass look — overlay glass headers, a floating tab bar, and glass dialogs, menus, switches, sliders, inputs, dropdowns, pagination bars and batch-selection controls — with press-and-stretch and long-press drag-to-follow feedback. Theme settings gained a **Glass materia",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Loxis",
       "bundleIdentifier": "com.loxis.app",
       "developerName": "geclon",
@@ -4950,6 +5222,44 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/images/settings.webp"
+      ]
+    },
+    {
+      "name": "Lyric Float",
+      "bundleIdentifier": "app.lyricfloat.remote",
+      "developerName": "TristanSibug",
+      "subtitle": "同步歌词悬浮窗",
+      "localizedDescription": "为 iPhone 显示 Spotify 同步歌词，支持画中画与锁屏实时活动。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/TristanSibug.png?size=256",
+      "tintColor": "#2ABD22",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-20T20:49:43Z",
+          "downloadURL": "https://github.com/TristanSibug/LyricFloat/releases/download/v1.0.3/LyricFloat.ipa",
+          "size": 2380587,
+          "localizedDescription": "On iOS 26, the three-dot button now responds to your touch with Liquid Glass. The Options menu uses the same glass finish and opens with a short animation. If you’ve turned on Reduce Motion, the menu fades in and out instead.\r\n\r\nThe full-width buttons from 1.0.2 are still here. Tap a row once to open its settings, or tap outside the menu to close it. On iOS 17 and 18, the menu keeps its frosted background.\r\n\r\n### Install or update\r\n\r\nSideload **LyricFloat.ipa** with AltStore. If you’re updating, use the same account as before and choose **Keep App Extensions** for Lock Screen lyrics.",
+          "minOSVersion": "17.0",
+          "buildVersion": "24",
+          "buildNumber": "24"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-20T20:24:50Z",
+          "downloadURL": "https://github.com/TristanSibug/LyricFloat/releases/download/v1.0.2/LyricFloat.ipa",
+          "size": 2373577,
+          "localizedDescription": "This build addresses missed taps in the three-dot Options menu. Each row now opens its settings screen directly. The playback clock updates the progress bar separately, so it no longer refreshes the menu eight times a second.\r\n\r\n### What to try\r\n\r\nPlay a song with timed lyrics. Open **Options** and tap **Theme** once. Close the sheet and repeat with **App Icon**, **Font**, and **Timing adjustment**. Try again while the lyrics change. Each screen should open on the first tap.\r\n\r\n### Install\r\n\r\nSideload **LyricFloat.ipa** with the same AltStore account you used for 1.0.1. Choose **Keep App Exten",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-20T20:10:50Z",
+          "downloadURL": "https://github.com/TristanSibug/LyricFloat/releases/download/v1.0.1/LyricFloat.ipa",
+          "size": 2352075,
+          "localizedDescription": "If Spotify lists a song under a different album, Lyric Float now checks other releases for timed lyrics. The title and artist have to match, and the track length has to be within two seconds.\r\n\r\n### Lyrics and timing\r\n\r\n- Fixed missing chorus lines in songs that use several timestamps for the same lyric.\r\n- A blank line can no longer hide a lyric at the same timestamp.\r\n- Fixed the opening line on tracks where a timing offset moves several lines to the start of the song.\r\n- Tap **Options → Timing adjustment → Reset to zero** to undo a timing change in one tap.\r\n\r\n### Spotify and the Lock Scree",
+          "minOSVersion": "17.0"
+        }
       ]
     },
     {
@@ -5532,6 +5842,44 @@
       ]
     },
     {
+      "name": "Multigravity",
+      "bundleIdentifier": "com.ghsaimo.antigravity",
+      "developerName": "GHSaiMo",
+      "subtitle": "AI 移动伴侣",
+      "localizedDescription": "Google Antigravity AI Agent 的开源原生移动伴侣，带灵动岛、推送与配额小组件；当前为 beta 版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/GHSaiMo.png?size=256",
+      "tintColor": "#27D7A8",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.3.8",
+          "date": "2026-12-06T11:37:02Z",
+          "downloadURL": "https://github.com/GHSaiMo/antigravity-mobile/releases/download/beta/Multigravity-v1.3.8-beta.2-unsigned.ipa",
+          "size": 21974187,
+          "localizedDescription": "<!-- STABLE_SUPERSEDED_START -->\n> ✅ **最新正式版 `v1.3.8` 已发布！ / Stable `v1.3.8` is now live!**\n>\n> 当前正式版 `v1.3.8` 已包含此前测试版的全部更新，日常使用请优先前往 **[最新正式版 Releases](https://github.com/GHSaiMo/antigravity-mobile/releases/latest)**（iOS 请直接通过 **[App Store](https://apps.apple.com/app/id6835508934)** 或 **[TestFlight](https://testflight.apple.com/join/YM7f4aSK)** 安装）。新一轮测试版开启后，本页面将自动更新。\n>\n> Stable `v1.3.8` already includes all prior beta changes. Please download the **[Latest Stable Release](https://github.com/GHSaiMo/antigravity-mobile/releases/latest)** (or **[App Store](https://apps.apple.com/app/id68355089",
+          "minOSVersion": "17.0",
+          "buildVersion": "115",
+          "buildNumber": "115"
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-12-04T14:09:02Z",
+          "downloadURL": "https://github.com/GHSaiMo/antigravity-mobile/releases/download/v1.3.2/Multigravity-v1.3.2-unsigned.ipa",
+          "size": 14568115,
+          "localizedDescription": "# 🚀 Multigravity v1.3.2\n\n> 🎉 **Multigravity（反重力智能体移动伴侣）全端 `v1.3.2` 正式发布！**  \n> - **iOS**：**[App Store](https://apps.apple.com/app/id6835508934)** `1.3.2 (77)` 现已正式上架（覆盖海外 174 个国家/地区，内置零配置**离线演示模式**）；也可通过 **[TestFlight 公开测试](https://testflight.apple.com/join/YM7f4aSK)** 体验最新测试版，或下载下方 `Multigravity-v1.3.2-unsigned.ipa` 自签侧载。  \n> - **Android**：直接下载下方 `Multigravity-v1.3.2.apk`（`versionCode 64`），或在应用内一键覆盖升级；也欢迎加入 **[Google Play 封闭测试](https://multigravity.app/play-beta?lang=zh)** 体验同步更新的 Play 闭测版 `1.3.2 (64)`。\n>\n> 🎉 **Multigravity（反重力智慧代理行動伴侶）全端 `v1.3.2` 正式發布！**  \n> - **iOS**：**[App Store](https://a",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-12-02T14:26:46Z",
+          "downloadURL": "https://github.com/GHSaiMo/antigravity-mobile/releases/download/v1.3.1/Multigravity-v1.3.1-unsigned.ipa",
+          "size": 13409373,
+          "localizedDescription": "# 🚀 Multigravity v1.3.1\n\n> 🎉 **Multigravity（反重力智能体移动伴侣）iOS 版现已上架 Apple App Store！**  \n> 无需本地编译或自签，前往 👉 **[App Store 下载 Multigravity](https://apps.apple.com/app/id6835508934)**（覆盖海外 174 个国家/地区，内置零配置**离线演示模式**）；也可加入 👉 **[TestFlight 公开测试](https://testflight.apple.com/join/YM7f4aSK)** 体验最新 `1.3.1 (71)`，或下载下方 `Multigravity-v1.3.1-unsigned.ipa` 自行签名侧载。\n>\n> 🎉 **Multigravity（反重力智慧代理行動伴侶）iOS 版現已上架 Apple App Store！**  \n> 無須本機編譯或自簽，前往 👉 **[App Store 下載 Multigravity](https://apps.apple.com/app/id6835508934)**（涵蓋台灣、香港、美國等 174 個國家／地區，完整支援原生**繁體中文**與零設定**離線展示模式**），或加入 👉 **[TestFlight 公開測試](https://testflight",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "MusicDL",
       "bundleIdentifier": "com.guohuiyuan.musicdl",
       "developerName": "guohuiyuan",
@@ -5679,6 +6027,44 @@
       ]
     },
     {
+      "name": "Netcatty",
+      "bundleIdentifier": "app.netcatty.ios",
+      "developerName": "wxte",
+      "subtitle": "SSH 终端与 SFTP",
+      "localizedDescription": "Netcatty 原生 iOS 客户端，SwiftUI 打造，带 SSH 终端、SFTP 与灵动岛；当前为 alpha 版。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/wxte.png?size=256",
+      "tintColor": "#5BBE31",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-20T18:36:51Z",
+          "downloadURL": "https://github.com/wxte/Netcatty-iOS/releases/download/v0.4.1-alpha.13/Netcatty-iOS-unsigned.ipa",
+          "size": 8551632,
+          "localizedDescription": "iOS 17+ 原生 Swift 预览版。在在线 SSH 会话选择 Catty 自动 · 自主排查，提问一次或点开始排查服务器。模型可以依据每步真实输出继续查询，原生工具调用与仅支持文本的接口共用多轮执行、去重及停止逻辑。默认上限 12 步，每步 30 秒，可在设置内调整。只开放经过校验的主机诊断命令和内置工具，重启容器需确认。保留自选任务、桌面保险库兼容和布局修复。升级前请导出加密备份，保留签名团队和 Bundle ID，同时签名主应用及 NetcattyWidgets 扩展。",
+          "minOSVersion": "17.0",
+          "buildVersion": "13",
+          "buildNumber": "13"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2026-12-20T18:06:11Z",
+          "downloadURL": "https://github.com/wxte/Netcatty-iOS/releases/download/v0.4.0-alpha.11/Netcatty-iOS-unsigned.ipa",
+          "size": 8466186,
+          "localizedDescription": "iOS 17+ 原生 Swift 预览版。修复 Catty 自动模式遇到纯文本接口时不执行巡检，新增多主机自动任务、分步灵动岛提醒和笔记。适配桌面版分组、共享身份、脚本包、云端 Gist 查找及快速连接。修复分屏焦点、片段回车顺序和 SFTP 切换。自动化限内置检查，变更需确认。升级前建议先导出加密备份。请保留签名团队和 Bundle ID，同时签名主应用及 NetcattyWidgets 扩展。",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.3.0",
+          "date": "2026-12-20T15:24:54Z",
+          "downloadURL": "https://github.com/wxte/Netcatty-iOS/releases/download/v0.3.0-alpha.10/Netcatty-iOS-unsigned.ipa",
+          "size": 7643556,
+          "localizedDescription": "iOS 17+ 原生 Swift 预览版。新增 Catty 多轮工具调用、操作确认与待确认提醒，WebDAV、私密 Gist、S3 加密双向同步，桌面 v2 历史保护、共享代理、多级跳板、ECDSA PEM 登录与监控详情。同步默认关闭。自动执行限内置工具，变更需确认。升级前建议导出加密备份。请给主应用和 NetcattyWidgets 扩展同时签名，保留签名团队与 Bundle ID。详见 README 的迁移对照及真机验证范围。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "NinebotMirror",
       "bundleIdentifier": "com.zyfzsi.ninebotmirror",
       "developerName": "caihm98",
@@ -5735,6 +6121,28 @@
           "size": 10726481,
           "minOSVersion": "13.0",
           "buildNumber": "1"
+        }
+      ]
+    },
+    {
+      "name": "Novelia",
+      "bundleIdentifier": "cc.novelia.ios.port",
+      "developerName": "Guanine000",
+      "subtitle": "轻小说第三方客户端",
+      "localizedDescription": "轻小说机翻机器人的第三方 SwiftUI iOS 客户端（非官方）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/Guanine000.png?size=256",
+      "tintColor": "#D127CC",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.7.2",
+          "buildVersion": "259",
+          "date": "2026-12-13T14:11:45Z",
+          "localizedDescription": "例行更新，详见 GitHub 发行说明。",
+          "downloadURL": "https://github.com/Guanine000/novelia-swift/releases/download/v1.7.2-rc.1/novelia-1.7.2-build259-unsigned.ipa",
+          "size": 16657819,
+          "minOSVersion": "15.0",
+          "buildNumber": "259"
         }
       ]
     },
@@ -6157,6 +6565,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/comic_list.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/download_list_screen.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/reader.webp"
+      ]
+    },
+    {
+      "name": "Pilah",
+      "bundleIdentifier": "id.leebsite.pilah",
+      "developerName": "LeebSite",
+      "subtitle": "滑动清理相册",
+      "localizedDescription": "开源 iOS 相册清理应用，左右滑动整理照片，免费侧载、全程离线。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/LeebSite.png?size=256",
+      "tintColor": "#82CC28",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "date": "2026-12-20T22:13:29Z",
+          "downloadURL": "https://github.com/LeebSite/PilahApp/releases/download/v0.5.0/Pilah-unsigned.ipa",
+          "size": 15336906,
+          "localizedDescription": "## Yang baru\r\n\r\n- Tampilan baru hasil desain Google Stitch.\r\n- Permukaan netral dengan emerald sebagai warna primer.\r\n- Mode terang warm off-white dan mode gelap deep charcoal.\r\n- Logo aplikasi baru berupa huruf P dengan foto di dalamnya.\r\n\r\n## Cara pasang\r\n\r\n1. Unduh `Pilah-unsigned.ipa` dari asset rilis ini.\r\n2. Pasang lewat AltStore atau SideStore.\r\n3. Refresh tiap 7 hari agar aplikasi tetap bisa dibuka.",
+          "minOSVersion": "16.4",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2026-12-20T21:22:31Z",
+          "downloadURL": "https://github.com/LeebSite/PilahApp/releases/download/v0.4.0/Pilah-unsigned.ipa",
+          "size": 15328040,
+          "localizedDescription": "## Yang baru\r\n\r\n- **Deteksi duplikat dan foto mirip** — Pilah kini menemukan duplikat persis dan foto-foto yang mirip, lalu memberi saran foto mana yang sebaiknya disimpan satu saja, supaya sisanya bisa dibersihkan dengan aman.\r\n- **Kategori sampah cerdas** — Galeri dikelompokkan ke kategori yang biasanya paling banyak memakan ruang: rekaman layar, media WhatsApp, unduhan dan hasil simpan, gambar kecil, dan video panjang.\r\n- **Statistik hasil bersih-bersih** — Lihat ringkasan hasil bersih-bersih kamu, termasuk berapa banyak yang sudah dibersihkan.\r\n\r\n## Cara pasang\r\n\r\n1. Unduh `Pilah-unsigned.",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.3.1",
+          "date": "2026-12-20T11:52:40Z",
+          "downloadURL": "https://github.com/LeebSite/PilahApp/releases/download/v0.3.1/Pilah-unsigned.ipa",
+          "size": 15312090,
+          "localizedDescription": "## Tentang Pilah\r\n\r\nPilah adalah aplikasi iOS open source dan gratis untuk membersihkan galeri foto dengan cara swipe. Setiap foto atau video bisa kamu simpan, buang, atau lewati, lalu tinjau kembali pilihanmu di keranjang peninjauan sebelum benar-benar dihapus. Ada juga dashboard storage untuk melihat pemakaian ruang penyimpanan. Pilah berjalan full offline, jadi foto dan videomu tidak pernah meninggalkan perangkat.\r\n\r\n## Cara pasang\r\n\r\n1. Unduh file `Pilah-unsigned.ipa` dari bagian Assets di bawah.\r\n2. Pasang lewat AltStore atau SideStore dengan Apple ID biasa (gratis, tanpa akun developer b",
+          "minOSVersion": "16.4"
+        }
       ]
     },
     {
@@ -6897,6 +7343,44 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc3.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc4.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc5.webp"
+      ]
+    },
+    {
+      "name": "RaccoonBuddy",
+      "bundleIdentifier": "com.minis.raccoonbuddy",
+      "developerName": "xpeb",
+      "subtitle": "本地 AI 网关",
+      "localizedDescription": "本地 AI 网关 iOS 应用，Swift + WKWebView + 内嵌 Go 网关。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/xpeb.png?size=256",
+      "tintColor": "#CC6332",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-21T02:31:35Z",
+          "downloadURL": "https://github.com/xpeb/RaccoonBuddy/releases/download/v1.2/RaccoonBuddy-1.2-unsigned.ipa",
+          "size": 7350278,
+          "localizedDescription": "未签名 IPA（Xcode 26.6，iOS SDK 26.5，构建 #11，提交 19cc54a）。\n\n## 安装\n未签名 IPA 需要自行重签名：\n- Sideloadly / AltStore / SideStore：用 Apple ID 免费签名（7 天有效，可续签）\n- 有开发者证书：codesign / ReSign / Fastlane 重签\n- TrollStore（支持的系统版本）或越狱设备可直接安装\n\n## 更新内容\n**变更（v1.1 → v1.2）**\n\n- CI smoke: build arm64 simulator slice only（19cc54a）\n- CI: fix smoke job YAML (single-line python)（bb12e6b）\n- CI: add iOS Simulator launch smoke test; fix Info.plist warnings (fullscreen, device family)（5c857bb）\n- v1.2: XcodeGen+xcodebuild pipeline, fix AppIcon, crash/launch diagnostics, non-fatal iOS gateway, usage + models pages（482ba3a）",
+          "minOSVersion": "17.0",
+          "buildVersion": "20",
+          "buildNumber": "20"
+        },
+        {
+          "version": "1.1",
+          "date": "2026-12-21T01:51:53Z",
+          "downloadURL": "https://github.com/xpeb/RaccoonBuddy/releases/download/v1.1/RaccoonBuddy-1.1-unsigned.ipa",
+          "size": 6752103,
+          "localizedDescription": "未签名 IPA（Xcode 26.6，iOS SDK 26.5，构建 #6，提交 5c33c49）。\n\n## 安装\n未签名 IPA 需要自行重签名：\n- Sideloadly / AltStore / SideStore：用 Apple ID 免费签名（7 天有效，可续签）\n- 有开发者证书：codesign / ReSign / Fastlane 重签\n- TrollStore（支持的系统版本）或越狱设备可直接安装\n\n## 更新内容\n**变更（v1.0 → v1.1）**\n\n- Fix Swift compile errors: auth_state key, async open, LogCell label name（5c33c49）\n- Native Swift UIKit UI (replace WebView panels), raccoon app logo/icon, v1.1 build 19（f507955）",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-21T01:27:55Z",
+          "downloadURL": "https://github.com/xpeb/RaccoonBuddy/releases/download/v1.0/RaccoonBuddy-1.0-unsigned.ipa",
+          "size": 6530742,
+          "localizedDescription": "未签名 IPA（Xcode 26.6，iOS SDK 26.5，构建 #3，提交 3eecf91）。\n\n## 安装\n未签名 IPA 需要自行重签名：\n- Sideloadly / AltStore / SideStore：用 Apple ID 免费签名（7 天有效，可续签）\n- 有开发者证书：codesign / ReSign / Fastlane 重签\n- TrollStore（支持的系统版本）或越狱设备可直接安装\n\n## 更新内容\n首个版本。",
+          "minOSVersion": "17.0"
+        }
       ]
     },
     {
@@ -7692,6 +8176,44 @@
       ]
     },
     {
+      "name": "Songloft",
+      "bundleIdentifier": "com.songloft.songloftFlutter",
+      "developerName": "songloft-org",
+      "subtitle": "插件化免费音乐播放器",
+      "localizedDescription": "插件化、无广告的免费音乐播放器 Flutter 版（第三方开源项目）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/songloft-org.png?size=256",
+      "tintColor": "#AD25CE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.13.16",
+          "date": "2026-12-20T11:40:41Z",
+          "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.16/songloft-ios-nosign.ipa",
+          "size": 31683475,
+          "localizedDescription": "安装与选包 / Installation: [中文](https://github.com/songloft-org/songloft-player/blob/main/README.md#下载安装) · [English](https://github.com/songloft-org/songloft-player/blob/main/README.en.md#download)\n\n## 更新记录 / Changelog\n\n### :sparkles: New Features\n- [`663fa7b`](https://github.com/songloft-org/songloft-player-flutter/commit/663fa7b2d4b0ed49a9b21cd0231896e6e3e0dd99) - **player**: 从播放页和曲库直达歌手与专辑 *(commit by @hanxi)*\n- [`6cb3a12`](https://github.com/songloft-org/songloft-player-flutter/commit/6cb3a12442f0faf6833c435ff27b9924895a0f1d) - **player**: 支持固定链接绕过媒体缓存 *(commit by @hanxi)*\n- [`248f960`](https:",
+          "minOSVersion": "13.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        },
+        {
+          "version": "2.13.15",
+          "date": "2026-12-04T18:53:43Z",
+          "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.15/songloft-ios-nosign.ipa",
+          "size": 31666019,
+          "localizedDescription": "安装与选包 / Installation: [中文](https://github.com/songloft-org/songloft-player/blob/main/README.md#下载安装) · [English](https://github.com/songloft-org/songloft-player/blob/main/README.en.md#download)\n\n## 更新记录 / Changelog\n\n### :sparkles: New Features\n- [`065a3ec`](https://github.com/songloft-org/songloft-player-flutter/commit/065a3ecd751dee752c59c819e07216d67df2e42a) - **settings**: 接入插件出站限制开关 *(commit by @hanxi)*\n- [`328ce50`](https://github.com/songloft-org/songloft-player-flutter/commit/328ce50cb3b01f310b826a1700a63707adfefd9f) - **player**: 同步播放队列、复读和歌单视图 *(commit by @hanxi)*\n\n### :bug: Bug Fixes",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "2.13.14",
+          "date": "2026-11-30T22:47:50Z",
+          "downloadURL": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.14/songloft-ios-nosign.ipa",
+          "size": 31640337,
+          "localizedDescription": "安装与选包 / Installation: [中文](https://github.com/songloft-org/songloft-player/blob/main/README.md#下载安装) · [English](https://github.com/songloft-org/songloft-player/blob/main/README.en.md#download)\n\n## 更新记录 / Changelog\n\n### :sparkles: New Features\n- [`3353f94`](https://github.com/songloft-org/songloft-player-flutter/commit/3353f94a637bbf650a00e80edfe626effcced6e6) - **jsplugin**: 在 GitHub 发现中显示插件图标 *(commit by @hanxi)*\n- [`ed53194`](https://github.com/songloft-org/songloft-player-flutter/commit/ed53194fb31a3061743c79edaa9ca9423ec19921) - **library**: 支持重置和清空手动歌曲元数据 *(commit by @hanxi)*\n- [`6f0a3a2",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Spanani Store",
       "bundleIdentifier": "de.spanani.store",
       "developerName": "spananide",
@@ -7754,6 +8276,28 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "StarScout",
+      "bundleIdentifier": "app.starscout.ios",
+      "developerName": "sudq666",
+      "subtitle": "发现 GitHub 开源应用",
+      "localizedDescription": "发现并浏览 GitHub 开源应用的 iOS 客户端。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/sudq666.png?size=256",
+      "tintColor": "#2BD896",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-21T02:30:37Z",
+          "downloadURL": "https://github.com/sudq666/StarScout/releases/download/v1.0.1/StarScout.ipa",
+          "size": 2648805,
+          "localizedDescription": "StarScout 1.0.1（build 1）· iOS 浏览版首发\n\n## 功能\n- **发现与浏览 GitHub 开源应用**：分类筛选、关键词搜索、仓库简介与版本/安装包一览，内置直连与镜像两条兜底线路。\n- **设备端离线翻译**：README 与简介走苹果 Translation 框架在本机翻译，不联网、不消耗在线额度；首次按提示下载英中语言包，之后完全离线。\n- **收藏与最近查看**：收藏可导出/导入，最近查看自动置顶去重。\n- **禁用页面缩放**：内嵌页面不响应双击放大与双指捏合，避免误触把排版撑开。\n- **清理浏览缓存**：设置 → 数据里一键清除可重新加载的 README、版本、标签与资产识别缓存；不影响收藏、偏好、最近查看、搜索记录与已存译文。\n\n## 验证\n- `node tests/run-tests.mjs` → 62/62；`node tests/static-checks.mjs` → 19/19。\n- `data.js` = 1.0.1 / build 1；`Info.plist` = 1.0.1 / build 1。\n\n## 安装\n免签名包，用 TrollStore 直接覆盖安装（`ss-*` 数据不丢）。\n\nSHA256：`13c9cf86b0c86399e8c9a94f2d751231417806e0b030caa548af6b0eb0",
+          "minOSVersion": "15.6",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
     },
     {
       "name": "SteveCFDNS",
@@ -9102,6 +9646,28 @@
       ]
     },
     {
+      "name": "Z-Library",
+      "bundleIdentifier": "com.ahmedrazak.zlibrary",
+      "developerName": "ashbruh",
+      "subtitle": "Z-Library 客户端",
+      "localizedDescription": "KOReader Z-Library 插件的原生 SwiftUI iOS 移植版，支持搜索、镜像、账号同步与离线下载（第三方项目）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/ashbruh.png?size=256",
+      "tintColor": "#D07F38",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20T14:41:09Z",
+          "downloadURL": "https://github.com/ashbruh/zlibrary-ios/releases/download/v1.0.0/ZLibrary-1.0.0.ipa",
+          "size": 1403337,
+          "localizedDescription": "## ZLibrary for iOS 1.0.0\n\nFirst public release — a native SwiftUI port of the KOReader Z-Library plugin **v1.0.68**. This is an unofficial open-source client and is not affiliated with Z-Library or KOReader.\n\n### Highlights\n\n- Discover: personalized recommendations and the most-popular shelf with filters\n- Search books and scientific articles with language, format, and sort filters plus paged results\n- Book details with descriptions, similar titles, ISBN, and threaded reader comments\n- Favorites, account download history, and booklists synced to your account\n- Smart mirror health checks, auto",
+          "minOSVersion": "17.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "ZEENO",
       "bundleIdentifier": "local.zynpj.jihe",
       "developerName": "85162262",
@@ -9711,6 +10277,44 @@
       ]
     },
     {
+      "name": "屏幕翻译",
+      "bundleIdentifier": "com.wuru.screentranslator",
+      "developerName": "wuru960429-art",
+      "subtitle": "实时屏幕翻译",
+      "localizedDescription": "iPhone 实时屏幕翻译，ReplayKit 广播扩展 + 画中画镜像 + Vision OCR + 翻译，基于开源项目精简改造，需 iOS 26。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/wuru960429-art.png?size=256",
+      "tintColor": "#A02BB4",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.3",
+          "date": "2026-12-20T10:14:16Z",
+          "downloadURL": "https://github.com/wuru960429-art/screen-translator-ios/releases/download/v0.1.3/ScreenTranslator-0.1.3-unsigned.ipa",
+          "size": 31287896,
+          "localizedDescription": "# 屏幕翻译 v0.1.3（未签名 IPA）\n\n基于 [91vrvd/qingyi](https://github.com/91vrvd/qingyi)（MIT）的 iPhone 实时屏幕翻译精简改造版。\n\n## 下载与校验\n\n- `ScreenTranslator-0.1.3-unsigned.ipa`：未签名 IPA，供全能签签名安装。\n- `ScreenTranslator-0.1.3-unsigned.ipa.sha256`：SHA-256 校验文件。\n- `IPA_STRUCTURE.md`：IPA 结构检查报告。\n- `build.log`：GitHub Actions 编译日志。\n\n```bash\nshasum -a 256 ScreenTranslator-0.1.3-unsigned.ipa\n```\n\n## 应用信息\n\n| 项目 | 值 |\n|---|---|\n| 主 App 包名 | `com.wuru.screentranslator` |\n| 广播扩展包名 | `com.wuru.screentranslator.broadcast` |\n| App Group | `group.816bdd632d906e04.5` |\n| 版本 | 0.1.3 (4) |\n| 最低系统 | iOS 26.0 |\n| 架构 | arm64，未签名 |\n\n## 本版修复\n\n",
+          "minOSVersion": "26.0",
+          "buildVersion": "4",
+          "buildNumber": "4"
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-12-20T08:30:26Z",
+          "downloadURL": "https://github.com/wuru960429-art/screen-translator-ios/releases/download/v0.1.2/ScreenTranslator-0.1.2-unsigned.ipa",
+          "size": 31295183,
+          "localizedDescription": "# 屏幕翻译 v0.1.2（未签名 IPA）\r\n\r\n基于开源项目 [91vrvd/qingyi](https://github.com/91vrvd/qingyi)（MIT）精简改造的 iPhone 实时屏幕翻译 App。\r\n\r\n## 下载与校验\r\n\r\n- `ScreenTranslator-0.1.2-unsigned.ipa`：未签名 IPA，供全能签等工具签名安装。\r\n- `ScreenTranslator-0.1.2-unsigned.ipa.sha256`：IPA 的 SHA-256。\r\n- `IPA_STRUCTURE.md`：IPA 结构检查报告（Payload、广播扩展、包名、App Group 等）。\r\n- `build.log`：GitHub Actions 编译日志。\r\n\r\n在电脑或手机上核对哈希：\r\n\r\n```bash\r\nshasum -a 256 ScreenTranslator-0.1.2-unsigned.ipa\r\n# 手机可用 a-Shell：sha256sum ScreenTranslator-0.1.2-unsigned.ipa\r\n```\r\n\r\n## 应用信息\r\n\r\n| 项目 | 值 |\r\n|---|---|\r\n| 主 App 包名 | `com.wuru.screentranslator` |\r\n| 广播扩展包名 | `com.wuru.scr",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-12-20T07:23:52Z",
+          "downloadURL": "https://github.com/wuru960429-art/screen-translator-ios/releases/download/v0.1.1/ScreenTranslator-0.1.1-unsigned.ipa",
+          "size": 31270836,
+          "localizedDescription": "# 屏幕翻译 v0.1.1（未签名 IPA）\n\n基于开源项目 [91vrvd/qingyi](https://github.com/91vrvd/qingyi)（MIT）精简改造的 iPhone 实时屏幕翻译 App。\n\n## 下载与校验\n\n- `ScreenTranslator-0.1.1-unsigned.ipa`：未签名 IPA，供全能签等工具签名安装。\n- `ScreenTranslator-0.1.1-unsigned.ipa.sha256`：IPA 的 SHA-256。\n- `IPA_STRUCTURE.md`：IPA 结构检查报告（Payload、广播扩展、包名、App Group 等）。\n- `build.log`：GitHub Actions 编译日志。\n\n在电脑或手机上核对哈希：\n\n```bash\nshasum -a 256 ScreenTranslator-0.1.1-unsigned.ipa\n# 手机可用 a-Shell：sha256sum ScreenTranslator-0.1.1-unsigned.ipa\n```\n\n## 应用信息\n\n| 项目 | 值 |\n|---|---|\n| 主 App 包名 | `com.wuru.screentranslator` |\n| 广播扩展包名 | `com.wuru.screentranslator.broadcast",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "抖音极简版",
       "bundleIdentifier": "io.github.yc2334756386.douglass",
       "developerName": "yc2334756386-tech",
@@ -9749,6 +10353,28 @@
       ]
     },
     {
+      "name": "拾云 Shiyun",
+      "bundleIdentifier": "com.shiyun.app",
+      "developerName": "KissMeml",
+      "subtitle": "网盘分享链接解析",
+      "localizedDescription": "跨平台网盘分享链接解析与高速下载客户端，基于 YunGet 二次开发。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/KissMeml.png?size=256",
+      "tintColor": "#4BCD37",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-20T20:49:11Z",
+          "downloadURL": "https://github.com/KissMeml/Shiyun/releases/download/v0.1.0/Shiyun-0.1.0-unsigned.ipa",
+          "size": 3242534,
+          "localizedDescription": "拾云 Shiyun 0.1.0 — 首个三端预览版\r\n\r\n## 下载\r\n- **Android**：`app-universal-release.apk`（通用包，推荐）/ `app-arm64-v8a-release.apk` / `app-armeabi-v7a-release.apk` / `app-x86_64-release.apk`（CI 测试签名）\r\n- **Windows 10/11 x64**：`Shiyun-0.1.0-x64-Setup.exe`（NSIS 安装版，用户级安装并保留旧配置）；便携版 `Shiyun-0.1.0-windows-x64-portable.zip`\r\n- **iOS 15+**：`Shiyun-0.1.0-unsigned.ipa`（**未签名 IPA**）\r\n\r\n## 本版要点\r\n- 品牌改为「拾云 / Shiyun」，Android 包名 `com.shiyun.app`；\r\n- 去除上游匿名统计、社区、版本策略、官网 releases 镜像、下载 CDN 与默认插件源；\r\n- iOS 新客户端：SwiftUI + Go gomobile 解析核心，系统 URLSession 后台下载到「文件」App；HLS/BT/磁力暂未接入 iOS 原生下载引擎（方案见 `docs/IOS-DOWNLOAD-ROADMAP.md`）；\r\n-",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
+        }
+      ]
+    },
+    {
       "name": "澄影 Lucida",
       "bundleIdentifier": "com.lucida.rebuild.ios",
       "developerName": "Tiontec",
@@ -9781,6 +10407,28 @@
           "size": 4203048,
           "localizedDescription": "# 6.7.2 更新说明（iOS，build 71）\n\n- 设置新增「拍摄保留位置」。默认关闭，允许定位后在系统照片中查看拍摄地。没有近期定位仍可保存，分享原图可能包含位置。\n- 轻点图库标题选择「全部照片」或「由澄影拍摄」。按拍摄文件标识识别，旧图改名后可能无法识别。\n- 拍摄水印可选液态玻璃药丸或简洁文字，可加深底色。优化圆角边缘和背景模糊。应用于照片与实况封面，RAW 和动态片段不加印。\n- 相册的魔法橡皮擦入口改为「消除」。可选择背景人物或灰尘斑点，双指横滑对比原图。默认保护最大人物区域，建议先手动修正选区，再点消除所选。\n\n## 安装与真机测试清单\n\n请先备份照片和方案。IPA 未签名，请自行签名主应用和小组件后安装。以下项目尚待真机验证。\n\n- [ ] 分别允许、拒绝和关闭位置，检查系统相册地图。\n- [ ] 核对来源筛选，检查横竖照片的药丸边缘和实况播放。\n- [ ] 多人场景检查主体保护，试用斑点选择、修正、撤销、对比和另存。",
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "番茄小说下载器",
+      "bundleIdentifier": "com.tomatonovel.downloader",
+      "developerName": "boyjeffrey95698-lgtm",
+      "subtitle": "番茄小说下载导出",
+      "localizedDescription": "把 Tomato-Novel-Downloader 封装成手机 App，内置本地 Web UI 下载番茄小说并导出 TXT/EPUB（第三方封装版）。未签名 IPA，需签名后安装。",
+      "iconURL": "https://github.com/boyjeffrey95698-lgtm.png?size=256",
+      "tintColor": "#CE304D",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.5.2",
+          "date": "2026-12-20T16:55:52Z",
+          "downloadURL": "https://github.com/boyjeffrey95698-lgtm/Tomato-Novel-Mobile/releases/download/build-latest/TomatoNovelDownloader-iOS-v2.5.2-unsigned.ipa",
+          "size": 6365301,
+          "localizedDescription": "Android APK + iOS 未签名 IPA，由 GitHub Actions 自动构建。\n\n- **Android**：`TomatoNovelDownloader-Android-v2.5.2.apk`（arm64-v8a + armeabi-v7a，Android 8.0+，可直接安装）\n- **iOS**：`TomatoNovelDownloader-iOS-v2.5.2-unsigned.ipa`（arm64，未签名，iOS 15+，需 Sideloadly / AltStore 自签安装）\n\n基于上游 [@zhongbai2333/Tomato-Novel-Downloader](https://github.com/zhongbai2333/Tomato-Novel-Downloader) v2.5.2 构建。",
+          "minOSVersion": "15.0",
+          "buildVersion": "1",
+          "buildNumber": "1"
         }
       ]
     },
